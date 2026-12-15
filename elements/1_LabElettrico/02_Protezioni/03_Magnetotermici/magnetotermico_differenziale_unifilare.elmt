@@ -1,0 +1,72 @@
+<definition version="0.100.0" type="element" link_type="master" width="50" height="80" hotspot_x="15" hotspot_y="50">
+    <uuid uuid="{a277c630-d689-5149-a67b-5450d30968d5}" />
+    <names>
+        <name lang="ar">قاطع تفاضلي مغناطيسي - حراري</name>
+        <name lang="ca">Interruptor diferencial magnetotèrmic</name>
+        <name lang="cs">Jističochránič</name>
+        <name lang="da">Kombineret fejlstrøms- og automatsikring</name>
+        <name lang="de">Kombischalter 1-polig</name>
+        <name lang="el">Θερμομαγνητικός διαφορικός διακόπτης</name>
+        <name lang="en">RCBO (single-line)</name>
+        <name lang="lv">Termomagnētiskais diferenciālais slēdzis</name>
+        <name lang="es">Interruptor diferencial magnetotérmico</name>
+        <name lang="fi">Magneto-termisen vikavirtakytkin</name>
+        <name lang="fr">Disjoncteur différentiel magnéto-thermique</name>
+        <name lang="hr">Magnetotermička diferencijalna sklopka</name>
+        <name lang="hu">Magnetotermikus hibaáram-védőkapcsoló</name>
+        <name lang="it">Magnetotermico differenziale (unifilare)</name>
+        <name lang="ja">電磁熱動式漏電遮断器</name>
+        <name lang="ko">열동.자기식 차동 스위치</name>
+        <name lang="mn">Магнит-дулааны дифференциал унтраалга</name>
+        <name lang="nb">Magnetotermisk jordfeilbryter</name>
+        <name lang="nl">Aardlekschakelaar + automaat</name>
+        <name lang="nl_BE">Magneto-thermische differentieelschakelaar</name>
+        <name lang="pl">Wyłącznik różnicowoprądowy z członem nadprądowym</name>
+        <name lang="pt">Interruptor diferencial magnetotérmico</name>
+        <name lang="pt_BR">Interruptor diferencial termomagnético</name>
+        <name lang="ro">Întrerupător magnetotermic diferențial</name>
+        <name lang="ru">Магнито-тепловой дифференциальный выключатель</name>
+        <name lang="sk">Magnetotermický diferenciálny spínač</name>
+        <name lang="sl">Magnetotermično diferenčno stikalo</name>
+        <name lang="sr">Магнетно-термички диференцијални прекидач</name>
+        <name lang="sv">Magnetotermisk jordfelsbrytare</name>
+        <name lang="tr">Manyeto-termik kaçak akım şalteri</name>
+        <name lang="uk">Магнітотермічний диференційний вимикач</name>
+        <name lang="zh">电磁式漏电断路器</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Interruttore magnetotermico differenziale, rappresentazione unifilare</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">Magnetotermico differenziale</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Scrivi curva, corrente, Idn e tipo, es. C16 0,03 A tipo F. Simbolo unifilare: un solo conduttore rappresenta tutti i poli (indica i poli nelle note o nel nome del circuito).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "../11_singlepole/200_fuses_protective_gears/50_residual_current_circuit_breaker/disjoncteur_differentiel_magnetothermique.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <arc x="-2.5" y="10.5" width="5" height="5" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="0" y1="-40" x2="0" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="20" y="-28" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{474627ca-14d2-5c24-9cbe-0bcb7c60fe16}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="2" y1="-32" x2="-2" y2="-28" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-2" y1="-32" x2="2" y2="-28" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <ellipse x="-5" y="-6" width="10" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <polygon x1="-7" y1="-29" x2="0" y2="-10" x3="0" y3="0" x4="5" y4="0" x5="5" y5="6" x6="0" y6="6" x7="0" y7="10" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="0" y1="20" x2="0" y2="16" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="-4" y1="-20" x2="-10" y2="-20" x3="-10" y3="-4" x4="-5" y4="-4" closed="false" antialias="false" style="line-style:dashed;line-weight:thin;filling:none;color:black" />
+        <terminal uuid="{16a49d46-1c97-5147-b8c3-1cb07e82482f}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{ebf814d7-9a01-5b95-9b42-5834aba39aba}" name="" x="0" y="-40" orientation="n" type="Generic" />
+        <dynamic_text x="20" y="-16" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0f9d7c86-9556-5a66-9678-88b73fd4d4b0}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+    </description>
+</definition>

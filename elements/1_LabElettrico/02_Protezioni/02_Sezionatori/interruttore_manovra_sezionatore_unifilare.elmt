@@ -1,0 +1,69 @@
+<definition version="0.100.0" type="element" link_type="master" width="20" height="60" hotspot_x="10" hotspot_y="30">
+    <uuid uuid="{b6aec9af-981b-5cd7-a14a-3a7d50f65341}" />
+    <names>
+        <name lang="ar">مفتاح عزل</name>
+        <name lang="ca">Interruptor de desconnexió</name>
+        <name lang="cs">Odpínač</name>
+        <name lang="da">Skillekontakt</name>
+        <name lang="de">Trennschalter 1P</name>
+        <name lang="el">Διακόπτης φορτίου</name>
+        <name lang="en">Switch-disconnector (single-line)</name>
+        <name lang="lv">Atdalītājslēdzis</name>
+        <name lang="es">Seccionador</name>
+        <name lang="fi">Erotuskytkin</name>
+        <name lang="fr">Sectionneur</name>
+        <name lang="hr">Rastavni prekidač</name>
+        <name lang="hu">Terheléskapcsoló</name>
+        <name lang="it">Interruttore di manovra-sezionatore (unifilare)</name>
+        <name lang="ja">断路器</name>
+        <name lang="ko">단로기</name>
+        <name lang="mn">Салгагч унтраалга</name>
+        <name lang="nb">Skillebryter</name>
+        <name lang="nl">Scheidingsschakelaar</name>
+        <name lang="nl_BE">Lastscheider</name>
+        <name lang="pl">Rozłącznik</name>
+        <name lang="pt">Seccionador</name>
+        <name lang="pt_BR">Chave seccionadora</name>
+        <name lang="ro">Întrerupător separator</name>
+        <name lang="ru">Выключатель-разъеденитель</name>
+        <name lang="sk">Odpojovač</name>
+        <name lang="sl">Ločilno stikalo</name>
+        <name lang="sr">Раставни прекидач</name>
+        <name lang="sv">Frånskiljare</name>
+        <name lang="tr">Ayırıcı şalter</name>
+        <name lang="uk">Роз'єднувач</name>
+        <name lang="zh">隔离开关1-2</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Interruttore di manovra-sezionatore, rappresentazione unifilare</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">Interruttore di manovra-sezionatore</elementInformation>
+        <elementInformation name="current_rating" show="1">63 A</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Interruttore di manovra-sezionatore: apre e chiude sotto carico ma non protegge dalle sovracorrenti (va protetto a monte). Usalo come generale di quadro. Simbolo unifilare: un solo conduttore rappresenta tutti i poli (indica i poli nelle note o nel nome del circuito).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "../11_singlepole/200_fuses_protective_gears/20_disconnecting_switches/sectionneur1-2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <ellipse x="-2" y="-12" width="4" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <dynamic_text x="3.75" y="-9.5" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{ac316bfc-6431-553a-8d60-695d9cec47b3}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="0" y1="-20" x2="0" y2="-12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="2" y1="-12" x2="-2" y2="-12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{4e1b6cfe-005f-56e9-93bb-51050aebead2}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{87065a9b-619e-5eb5-8d49-fcb08b8d45f9}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="3.75" y="2.5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{638da30a-e9e8-55d9-a92b-833de3d19219}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+    </description>
+</definition>

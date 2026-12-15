@@ -1,0 +1,107 @@
+<definition version="0.100.0" type="element" link_type="simple" width="210" height="60" hotspot_x="10" hotspot_y="30">
+    <uuid uuid="{b871a56d-147f-5fc7-b35d-3a0d70389612}" />
+    <names>
+        <name lang="it">Modulo logico 230 V (8 ingressi, 4 uscite relè)</name>
+        <name lang="en">Logic module 230 V 8DI/4DO relay</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Relè programmabile alimentato a 230 V AC con 8 ingressi digitali e 4 uscite a relè (tipo LOGO! 230RC, Zelio SR2)</elementInformation>
+        <elementInformation name="category" show="1">PLC</elementInformation>
+        <elementInformation name="device_type" show="1">Relè programmabile</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V AC</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Gli ingressi I1...I8 vanno alimentati alla stessa fase L1 tramite pulsanti e finecorsa. Ogni uscita Q è un contatto pulito 1-2: in serie alla bobina o alla lampada da comandare. Sigla A1, A2...</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-10" y="-20" width="200" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-30" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{d6b66eb7-8786-51ca-85e7-a56bc2132f24}" x="0" y="-30" orientation="n" name="L1" type="Generic" />
+        <text text="L1" x="1.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="20" y1="-30" x2="20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{7055fa67-a8cc-52c7-9976-1356f63875ed}" x="20" y="-30" orientation="n" name="N" type="Generic" />
+        <text text="N" x="21.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="40" y1="-30" x2="40" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{ed2d34e7-d44f-5b36-bf7c-e49171362b89}" x="40" y="-30" orientation="n" name="I1" type="Generic" />
+        <text text="I1" x="41.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="60" y1="-30" x2="60" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{001f7636-e426-50a5-bc0a-cd9cf92c2070}" x="60" y="-30" orientation="n" name="I2" type="Generic" />
+        <text text="I2" x="61.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="80" y1="-30" x2="80" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{913458db-675c-5ee9-8a9c-f73cc46a0199}" x="80" y="-30" orientation="n" name="I3" type="Generic" />
+        <text text="I3" x="81.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="100" y1="-30" x2="100" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{1e5c5486-3cab-520c-88b5-9a71af97a928}" x="100" y="-30" orientation="n" name="I4" type="Generic" />
+        <text text="I4" x="101.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="120" y1="-30" x2="120" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{b50f9d0c-f707-5188-84b5-ccdecd1f0ad7}" x="120" y="-30" orientation="n" name="I5" type="Generic" />
+        <text text="I5" x="121.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="140" y1="-30" x2="140" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{b8adf9f3-b08b-5b5a-b46a-ab89b02d72a5}" x="140" y="-30" orientation="n" name="I6" type="Generic" />
+        <text text="I6" x="141.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="160" y1="-30" x2="160" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{fbac8f11-9dd4-5adb-b2fa-bba48ae9149b}" x="160" y="-30" orientation="n" name="I7" type="Generic" />
+        <text text="I7" x="161.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="180" y1="-30" x2="180" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{2e19870a-7197-5b6d-a273-14e73e0327fd}" x="180" y="-30" orientation="n" name="I8" type="Generic" />
+        <text text="I8" x="181.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="0" y1="30" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{97738144-89e3-5d83-a04f-26a963e0e3fe}" x="0" y="30" orientation="s" name="1" type="Generic" />
+        <text text="1" x="1.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="20" y1="30" x2="20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{8b5871c6-d293-5d82-8aba-7cc2e33d952e}" x="20" y="30" orientation="s" name="2" type="Generic" />
+        <text text="2" x="21.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="40" y1="30" x2="40" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{e8284b9e-b371-5fb5-95b0-e8bf892700a6}" x="40" y="30" orientation="s" name="1" type="Generic" />
+        <text text="1" x="41.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="60" y1="30" x2="60" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{a8b516b5-10dd-52fa-a04d-f06b22e479b3}" x="60" y="30" orientation="s" name="2" type="Generic" />
+        <text text="2" x="61.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="80" y1="30" x2="80" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{ba114950-08d4-5723-8a32-b4d39da51a37}" x="80" y="30" orientation="s" name="1" type="Generic" />
+        <text text="1" x="81.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="100" y1="30" x2="100" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{c721ac85-c6d5-5159-b1f9-e469c83d371b}" x="100" y="30" orientation="s" name="2" type="Generic" />
+        <text text="2" x="101.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="120" y1="30" x2="120" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{26bb889c-a1c1-544e-a921-27d15574bcb6}" x="120" y="30" orientation="s" name="1" type="Generic" />
+        <text text="1" x="121.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="140" y1="30" x2="140" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{79439ee0-a3c1-5fd1-8a56-4aa27f365ca5}" x="140" y="30" orientation="s" name="2" type="Generic" />
+        <text text="2" x="141.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Modulo logico 230 V" x="-4" y="-6" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="8 I / 4 Q relè - 230 V AC" x="-4" y="0" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Q1" x="6" y="7" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="0" y1="20" x2="0" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="20" x2="20" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="14" x2="6" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="14" x2="13" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="6" y1="14" x2="13" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="Q2" x="46" y="7" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="40" y1="20" x2="40" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="60" y1="20" x2="60" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="40" y1="14" x2="46" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="60" y1="14" x2="53" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="46" y1="14" x2="53" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="Q3" x="86" y="7" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="80" y1="20" x2="80" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="100" y1="20" x2="100" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="80" y1="14" x2="86" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="100" y1="14" x2="93" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="86" y1="14" x2="93" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="Q4" x="126" y="7" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="120" y1="20" x2="120" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="140" y1="20" x2="140" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="120" y1="14" x2="126" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="140" y1="14" x2="133" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="126" y1="14" x2="133" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="194" y="-18" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0c78e59f-4261-5213-8b00-3b0725d186ca}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

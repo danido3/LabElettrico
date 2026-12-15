@@ -1,0 +1,58 @@
+<definition version="0.90" type="element" link_type="simple" width="40" height="60" hotspot_x="7" hotspot_y="30">
+    <uuid uuid="{8244f02a-8061-5f6d-8863-c81681f23f7c}" />
+    <names>
+        <name lang="ar">صفّارة إنذار</name>
+        <name lang="ca">Sirena</name>
+        <name lang="cs">Siréna</name>
+        <name lang="da">Sirene</name>
+        <name lang="de">Sirene</name>
+        <name lang="el">Σειρήνα</name>
+        <name lang="en">Siren</name>
+        <name lang="lv">Sirēna</name>
+        <name lang="es">Sirena</name>
+        <name lang="fi">Sireeni</name>
+        <name lang="fr">Sirène</name>
+        <name lang="hr">Sirena</name>
+        <name lang="hu">Sziréna</name>
+        <name lang="it">Sirena</name>
+        <name lang="ja">サイレン</name>
+        <name lang="ko">사이렌</name>
+        <name lang="mn">Сирена</name>
+        <name lang="nb">Sirene</name>
+        <name lang="nl">Sirene</name>
+        <name lang="nl_BE">Sirene</name>
+        <name lang="pl">Syrena</name>
+        <name lang="pt">Sirene</name>
+        <name lang="pt_BR">Sirene</name>
+        <name lang="ro">Sirenă</name>
+        <name lang="ru">Сирена</name>
+        <name lang="sk">Siréna</name>
+        <name lang="sl">Sirena</name>
+        <name lang="sr">Сирена</name>
+        <name lang="sv">Siren</name>
+        <name lang="tr">Siren</name>
+        <name lang="uk">Сирена</name>
+        <name lang="zh">警笛</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Sirena di allarme</elementInformation>
+        <elementInformation name="category" show="1">Segnalazione</elementInformation>
+        <elementInformation name="device_type" show="1">Segnalatore acustico</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/12_acoustic_signaling/sirene.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <dynamic_text x="35" y="-8.5" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c5eb0f0e-3234-544e-98c3-d47e3bb3f713}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <polygon x1="20" y1="-10" x2="20" y2="10" x3="30" y3="0" antialias="false" style="line-style:normal;line-weight:normal;filling:white;color:black" />
+        <polygon x1="0" y1="-20" x2="0" y2="-5" x3="20" y3="-5" x4="20" y4="5" x5="0" y5="5" x6="0" y6="20" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal uuid="{4abbf9a5-743a-58d2-8881-23057ee06a1e}" name="A2" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{234c5870-57e0-5ee9-b11c-74f108c0e955}" name="A1" x="0" y="-20" orientation="n" type="Generic" />
+    </description>
+</definition>

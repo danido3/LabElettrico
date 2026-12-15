@@ -1,0 +1,40 @@
+<definition version="0.100.0" type="element" link_type="thumbnail" width="50" height="200" hotspot_x="0" hotspot_y="0">
+    <uuid uuid="{4787b295-ff36-5623-9f0d-7c0976549dcb}" />
+    <names>
+        <name lang="it">Magnetotermico 1P+N (1 modulo) - fronte</name>
+        <name lang="en">MCB 1P+N front</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Vista frontale magnetotermico fase+neutro compatto</elementInformation>
+        <elementInformation name="category" show="1">Fronte quadro</elementInformation>
+        <elementInformation name="device_type" show="1">Interruttore magnetotermico</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Ingombro: 1 modulo DIN (17.5 mm). Scrivi la stessa sigla dello schema.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="1" y="0" width="38" height="200" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="1" y1="55" x2="39" y2="55" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <line x1="1" y1="145" x2="39" y2="145" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <circle x="14" y="19" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="16" y1="21" x2="24" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="14" y="169" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="16" y1="171" x2="24" y2="179" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="12" y="85" width="16" height="30" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="14" y="87" width="12" height="12" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <text text="I" x="18" y="81" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="O" x="17.5" y="124" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="4" y="58" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{e868ca4a-987e-5240-b022-c43d9551e508}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="4" y="128" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b66555b3-38e5-599a-a7be-cc9f3d850309}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+    </description>
+</definition>

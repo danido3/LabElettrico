@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definition version="0.100.0" type="element" link_type="simple" width="400" height="290" hotspot_x="60" hotspot_y="210">
+    <uuid uuid="{908f72e8-1452-503b-be64-0ecfd4449988}" />
+    <names>
+        <name lang="it">Modulo robot Elettronica Veneta MCS-710/EV</name>
+        <name lang="en">Elettronica Veneta MCS-710/EV robot module</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Modulo robot pneumatico didattico: cilindro alto/basso (18Y1), ventosa (18Y2), cilindro avanti/indietro (18Y3), rotazione con motore CC a due rele' (18K1 antiorario, 18K2 orario) ed encoder (CHA, CHB); sensori 18B1 induttivo, 18B2-18B5 reed</elementInformation>
+        <elementInformation name="category" show="1">Trainer</elementInformation>
+        <elementInformation name="device_type" show="1">Robot pneumatico</elementInformation>
+        <elementInformation name="voltage_rating" show="1">24 V DC</elementInformation>
+        <elementInformation name="manufacturer" show="1">Elettronica Veneta</elementInformation>
+        <elementInformation name="manufacturer_reference" show="1">MCS-710/EV</elementInformation>
+        <elementInformation name="notes" show="1">Morsetti = boccole 2 mm del box d'interfaccia (manuale MCS-710/EV). Connettore 25 poli: 1 e 14 = 0V, 2 = 18B1, 3 = 18B2, 4 = 18B3, 5 = 18B4, 6 = 18B5, 7 = CHA, 8 = CHB, 13 e 25 = +24V, 15 = 18Y1, 16 = 18Y2, 17 = 18Y3, 18 = 18K1, 19 = 18K2. Elettrovalvole 5/2 monostabili: la posizione resta finche' la bobina e' alimentata. Non comandare insieme 18K1 e 18K2. Aria compressa 4-5 bar per le esercitazioni (max 6 bar).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Simbolo disegnato per questa libreria come vista semplificata del modulo robot Elettronica Veneta MCS-710/EV e del suo box d'interfaccia.</informations>
+    <description>
+        <rect x="-50" y="-200" width="380" height="150" rx="4" ry="4" style="line-style:normal;line-weight:hight;filling:HTMLGrayGainsboro;color:black" antialias="false" />
+        <text text="MODULO ROBOT mod. MCS-710/EV" x="-44" y="-190" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Elettronica Veneta  -  24 V DC  -  aria compressa max 6 bar" x="-44" y="-182" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="-30" y="-62" width="210" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:HTMLGrayDarkGray;color:black" antialias="false" />
+        <rect x="90" y="-150" width="16" height="88" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:HTMLGrayDarkGray;color:black" antialias="false" />
+        <rect x="110" y="-92" width="30" height="26" rx="0" ry="0" style="line-style:normal;line-weight:hight;filling:white;color:black" antialias="false" />
+        <text text="M =" x="116" y="-76" rotation="0" font="Liberation Sans,5.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="140" y="-88" width="18" height="18" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false" />
+        <text text="ENC" x="142" y="-77" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="140" y="-102" width="31.0" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:yellow;color:black" antialias="false" />
+        <text text="CHA/CHB" x="141.5" y="-96" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="66" y="-76" width="22" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <rect x="54" y="-88" width="19.0" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:yellow;color:black" antialias="false" />
+        <text text="18B1" x="55.5" y="-82" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="-10" y="-168" width="120" height="14" rx="0" ry="0" style="line-style:normal;line-weight:hight;filling:white;color:black" antialias="false" />
+        <line x1="110" y1="-161" x2="124" y2="-161" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:hight;filling:none;color:black" antialias="false" />
+        <text text="cilindro avanti/indietro" x="20" y="-158" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="4" y="-171" width="10" height="3" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="false" />
+        <rect x="2" y="-180" width="19.0" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:yellow;color:black" antialias="false" />
+        <text text="18B4" x="3.5" y="-174" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="86" y="-171" width="10" height="3" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="false" />
+        <rect x="82" y="-180" width="19.0" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:yellow;color:black" antialias="false" />
+        <text text="18B5" x="83.5" y="-174" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="-4" y="-154" width="16" height="48" rx="0" ry="0" style="line-style:normal;line-weight:hight;filling:white;color:black" antialias="false" />
+        <line x1="4" y1="-106" x2="4" y2="-96" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:eleve;filling:none;color:black" antialias="false" />
+        <rect x="-8" y="-96" width="24" height="6" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <text text="ventosa" x="-40" y="-92" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="cilindro" x="-40" y="-136" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="alto/basso" x="-40" y="-129" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="12" y="-150" width="3" height="10" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="false" />
+        <rect x="18" y="-150" width="19.0" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:yellow;color:black" antialias="false" />
+        <text text="18B3" x="19.5" y="-144" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="12" y="-118" width="3" height="10" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="false" />
+        <rect x="18" y="-118" width="19.0" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:yellow;color:black" antialias="false" />
+        <text text="18B2" x="19.5" y="-112" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="-6" y="-74" width="20" height="12" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:HTMLGrayDarkGray;color:black" antialias="false" />
+        <text text="pezzo" x="-5" y="-66" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#FFFFFF" />
+        <line x1="112" y1="-128" x2="150" y2="-128" end1="none" end2="simple" length1="3" length2="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="150" y1="-122" x2="112" y2="-122" end1="none" end2="simple" length1="3" length2="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="rotazione" x="112" y="-134" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18K2 orario" x="152" y="-127" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18K1 antior." x="152" y="-119" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18Y1" x="196" y="-168" rotation="0" font="Liberation Sans,4,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="EV 5/2 monostabile: robot alto/basso" x="236" y="-168" rotation="0" font="Liberation Sans,3.8,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18Y2" x="196" y="-159" rotation="0" font="Liberation Sans,4,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="EV: ventosa (presa del pezzo)" x="236" y="-159" rotation="0" font="Liberation Sans,3.8,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18Y3" x="196" y="-150" rotation="0" font="Liberation Sans,4,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="EV 5/2 monost.: braccio avanti/indietro" x="236" y="-150" rotation="0" font="Liberation Sans,3.8,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18K1/18K2" x="196" y="-141" rotation="0" font="Liberation Sans,4,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="rele' motore: antiorario / orario" x="236" y="-141" rotation="0" font="Liberation Sans,3.8,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18B1" x="196" y="-132" rotation="0" font="Liberation Sans,4,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="induttivo: zero meccanico" x="236" y="-132" rotation="0" font="Liberation Sans,3.8,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18B2/18B3" x="196" y="-123" rotation="0" font="Liberation Sans,4,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="reed: robot in basso / in alto" x="236" y="-123" rotation="0" font="Liberation Sans,3.8,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18B4/18B5" x="196" y="-114" rotation="0" font="Liberation Sans,4,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="reed: braccio ritratto / avanti" x="236" y="-114" rotation="0" font="Liberation Sans,3.8,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="CHA/CHB" x="196" y="-105" rotation="0" font="Liberation Sans,4,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="encoder del motore (canali A, B)" x="236" y="-105" rotation="0" font="Liberation Sans,3.8,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Uscite: si attivano con +24 V sulla boccola." x="196" y="-92" rotation="0" font="Liberation Sans,3.8,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Sensori: +24 V sulla boccola quando attivi." x="196" y="-84" rotation="0" font="Liberation Sans,3.8,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="-50" y="-40" width="380" height="82" rx="3" ry="3" style="line-style:normal;line-weight:hight;filling:white;color:black" antialias="false" />
+        <text text="BOX D'INTERFACCIA" x="-44" y="-31" rotation="0" font="Liberation Sans,5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="boccole 2 mm (stessi segnali sul connettore a 25 poli: il numero piccolo e' il pin)" x="50" y="-31" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="160" y1="-22" x2="160" y2="36" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:hight;filling:none;color:black" antialias="false" />
+        <text text="DIGITAL INPUTS" x="-44" y="-18" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="DIGITAL OUTPUTS" x="166" y="-18" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="2" x="-2" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18B1" x="-7" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="-5" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="-2" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="0" y1="26" x2="0" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{b3583ecb-3a52-58a6-b382-802be764232d}" x="0" y="70" orientation="s" name="18B1" type="Generic" />
+        <text text="3" x="18" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18B2" x="13" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="15" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="18" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="20" y1="26" x2="20" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{8c74d637-e711-5401-b438-da76b517d381}" x="20" y="70" orientation="s" name="18B2" type="Generic" />
+        <text text="4" x="38" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18B3" x="33" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="35" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="38" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="40" y1="26" x2="40" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{e190f9fc-619c-5065-a029-e1500a304041}" x="40" y="70" orientation="s" name="18B3" type="Generic" />
+        <text text="5" x="58" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18B4" x="53" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="55" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="58" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="60" y1="26" x2="60" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{e548b68d-4bf9-59bd-9c4f-38ade44eaa3e}" x="60" y="70" orientation="s" name="18B4" type="Generic" />
+        <text text="6" x="78" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18B5" x="73" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="75" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="78" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="80" y1="26" x2="80" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{128347d6-d7ba-5378-b9da-035c5cbbbbb6}" x="80" y="70" orientation="s" name="18B5" type="Generic" />
+        <text text="7" x="98" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="CHA" x="95" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="95" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="98" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="100" y1="26" x2="100" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{c91ac568-ded5-5f2f-8729-dc3a923fefab}" x="100" y="70" orientation="s" name="CHA" type="Generic" />
+        <text text="8" x="118" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="CHB" x="115" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="115" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="118" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="120" y1="26" x2="120" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{da70f9d4-455c-591b-b449-9ef433f906ac}" x="120" y="70" orientation="s" name="CHB" type="Generic" />
+        <text text="1,14" x="134" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="0V" x="137" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="135" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true" />
+        <ellipse x="138" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="140" y1="26" x2="140" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{70e8e283-26c4-560d-96b2-9e21806ac7eb}" x="140" y="70" orientation="s" name="0V" type="Generic" />
+        <text text="15" x="176" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18Y1" x="173" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="175" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="178" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="180" y1="26" x2="180" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{239c1e39-70e5-57b1-a621-8a2dfe6038f0}" x="180" y="70" orientation="s" name="18Y1" type="Generic" />
+        <text text="16" x="196" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18Y2" x="193" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="195" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="198" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="200" y1="26" x2="200" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{b2fb0b8e-abbd-5705-b3c3-1eb693beb120}" x="200" y="70" orientation="s" name="18Y2" type="Generic" />
+        <text text="17" x="216" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18Y3" x="213" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="215" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="218" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="220" y1="26" x2="220" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{14cdd254-239f-5a26-a678-150900f7b129}" x="220" y="70" orientation="s" name="18Y3" type="Generic" />
+        <text text="18" x="236" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18K1" x="233" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="235" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="238" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="240" y1="26" x2="240" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{5a185613-7387-5816-9221-0f075b89e077}" x="240" y="70" orientation="s" name="18K1" type="Generic" />
+        <text text="19" x="256" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="18K2" x="253" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="255" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="258" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="260" y1="26" x2="260" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{3d2541a7-b3df-5696-9299-cc35ec0c4d88}" x="260" y="70" orientation="s" name="18K2" type="Generic" />
+        <text text="13,25" x="274" y="0" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="+24V" x="273" y="12" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="275" y="16" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="278" y="19" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="280" y1="26" x2="280" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{f734256e-6c88-5e21-b23c-61d86010c4df}" x="280" y="70" orientation="s" name="+24V" type="Generic" />
+        <dynamic_text x="334" y="-197" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0135aea5-8db8-595f-97a9-544dfecbebfc}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

@@ -1,0 +1,26 @@
+<definition width="30" version="0.4" hotspot_x="15" hotspot_y="16" height="40" link_type="simple" type="element" orientation="dyyy">
+    <uuid uuid="{ef1e93e3-b380-5383-8bf3-4bf2ec67c321}" />
+    <names>
+        <name lang="it">Presa 2P+T (unifilare)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Presa 2P+T (simbolo planimetrico/unifilare)</elementInformation>
+        <elementInformation name="category" show="1">Impianto civile</elementInformation>
+        <elementInformation name="device_type" show="1">Presa</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.</informations>
+    <description>
+        <arc width="20" x="-10" y="0" antialias="true" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black" start="180" angle="-180" />
+        <line length1="1.5" length2="1.5" antialias="true" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" x1="-10" y2="0" x2="10" />
+        <line length1="1.5" length2="1.5" antialias="true" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" x1="0" y2="-10" x2="0" />
+        <input x="15" y="0" size="9" rotate="true" text="_" tagg="label" />
+        <terminal x="0" y="-10" orientation="n" uuid="{8a82cbe0-72e2-590c-9fb2-abd0f70c4b7f}" />
+        <dynamic_text x="17" y="-16" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{05a1f8ea-9208-5d38-8142-8199f7e99c46}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

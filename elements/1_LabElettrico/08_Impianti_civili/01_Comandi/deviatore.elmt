@@ -1,0 +1,38 @@
+<definition version="0.100.0" type="element" link_type="simple" width="20" height="40" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{a0fba89b-c1ad-53ff-bc00-a23b7ee0be5a}" />
+    <names>
+        <name lang="it">Deviatore</name>
+        <name lang="en">Two-way switch</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Deviatore da incasso (contatto in scambio)</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Deviatore</elementInformation>
+        <elementInformation name="voltage_rating" show="1">250 V</elementInformation>
+        <elementInformation name="current_rating" show="1">16 A</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Comune C verso la fase (primo deviatore) o verso la lampada (secondo deviatore); 1 e 2 sono i fili "navetta".</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <line x1="-10" y1="-20" x2="-10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="-10" x2="-5" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="20" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="10" x2="-5.5" y2="-11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{fc3459c8-20a2-5e5e-8c62-fed78d2898df}" x="0" y="20" orientation="s" name="C" type="Generic" />
+        <terminal uuid="{ed132784-b0a7-5519-adca-d646a1585818}" x="-10" y="-20" orientation="n" name="1" type="Generic" />
+        <terminal uuid="{c34297c6-3f30-515c-96ec-199bfd5042e0}" x="0" y="-20" orientation="n" name="2" type="Generic" />
+        <text text="C" x="1.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="1" x="-15.5" y="-14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="2" x="1.5" y="-14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="8" y="-4" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c1d1b075-4020-57f4-9f48-828fc109dbad}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

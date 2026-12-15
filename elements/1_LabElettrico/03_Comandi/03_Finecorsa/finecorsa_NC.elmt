@@ -1,0 +1,67 @@
+<definition version="0.100.0" type="element" link_type="simple" width="20" height="60" hotspot_x="9" hotspot_y="30">
+    <uuid uuid="{d46e8ac4-707d-5699-a3d2-500041291dc5}" />
+    <names>
+        <name lang="ar">مفتاح نهاية مشوار (NC)</name>
+        <name lang="ca">Interruptor de límit (NC)</name>
+        <name lang="cs">Koncový spínač NC</name>
+        <name lang="da">Endestopkontakt (NC)</name>
+        <name lang="de">Endschalter Öffner</name>
+        <name lang="el">Τερματικό, κλειστό</name>
+        <name lang="en">Limit switch NC</name>
+        <name lang="lv">Robežslēdzis (NC)</name>
+        <name lang="es">Final de carrera (NC)</name>
+        <name lang="fi">Rajarajakytkin (NC)</name>
+        <name lang="fr">Fin de course (NF)</name>
+        <name lang="hr">Krajnja sklopka (NC)</name>
+        <name lang="hu">Végálláskapcsoló (NC)</name>
+        <name lang="it">Finecorsa NC</name>
+        <name lang="ja">リミットスイッチ (NC)</name>
+        <name lang="ko">리밋 스위치 (NC)</name>
+        <name lang="mn">Хязгаарын унтраалга (NC)</name>
+        <name lang="nb">Grensebryter (NC)</name>
+        <name lang="nl">Eindschakelaar (NC)</name>
+        <name lang="nl_BE">Eindeschakelaar (NC)</name>
+        <name lang="pl">Łącznik krańcowy (zestyk rozwierny)</name>
+        <name lang="pt">Fim de curso (NC)</name>
+        <name lang="pt_BR">Fim de curso (NF)</name>
+        <name lang="ro">Întrerupător de limită (NC)</name>
+        <name lang="ru">Концевой контакт (НЗ)</name>
+        <name lang="sk">Koncový spínač (NC)</name>
+        <name lang="sl">Končno stikalo (NC)</name>
+        <name lang="sr">Гранични прекидач (NC)</name>
+        <name lang="sv">Gränslägesbrytare (NC)</name>
+        <name lang="tr">Limit anahtarı (NC)</name>
+        <name lang="uk">Кінцевий вимикач (NC)</name>
+        <name lang="zh">限位开关_常闭</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Interruttore di posizione (finecorsa) normalmente chiuso</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Finecorsa</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Nel cancello: in serie alla bobina della marcia, la ferma a fine corsa.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "390_sensors_instruments/41_limit_switches/fin_course_nc.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <polygon x1="5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="0" y1="-9" x2="6" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-20" x2="0" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="5.75" y="-9.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b880ddda-0b5f-50f6-8d7f-6c3c02d9606c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <polygon x1="0.53" y1="6" x2="-4.41" y2="-5" x3="3" y3="-5" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal uuid="{4f281d3f-d802-50d2-8ab1-40212685d2bf}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{5770e3cf-371b-5f66-ae0c-d8babee28dcd}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{f9913246-7ab2-5154-85ed-91f1cdbe6d96}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>11</text>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{195865f7-59fe-5c7e-9c13-3b1b1666febe}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>12</text>
+        </dynamic_text>
+    </description>
+</definition>

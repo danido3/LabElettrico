@@ -1,0 +1,33 @@
+<definition version="0.100.0" type="element" link_type="simple" width="40" height="30" hotspot_x="10" hotspot_y="10">
+    <uuid uuid="{a38cdfdd-24b8-5177-a927-bfc3a05b0c16}" />
+    <names>
+        <name lang="it">Uscita digitale del PLC a transistor</name>
+        <name lang="en">PLC transistor output</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Uscita statica PNP del PLC: dà +24 V al carico collegato verso M</elementInformation>
+        <elementInformation name="category" show="1">PLC</elementInformation>
+        <elementInformation name="device_type" show="1">Uscita PLC</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Scrivi l'indirizzo (Q1, Q2...) nel testo accanto. Corrente massima tipica 0,3-0,5 A.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-10" y="-10" width="30" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{5b3c2ed4-0ed7-57c1-bfe6-e1356481a0fb}" x="0" y="20" orientation="s" name="" type="Generic" />
+        <text text="OUT" x="-7" y="-2" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="DC" x="-7" y="6" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="22" y="-8" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{6ea096f0-5d80-51db-9cb0-4d8d9eef2fcb}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{a4880a9d-c0b5-5577-8f79-81d87c33cabc}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>Q1</text>
+        </dynamic_text>
+    </description>
+</definition>

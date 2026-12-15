@@ -1,0 +1,40 @@
+<definition version="0.100.0" type="element" link_type="thumbnail" width="90" height="200" hotspot_x="0" hotspot_y="0">
+    <uuid uuid="{f50e6bce-9fd8-59f1-b444-0847fc19c17c}" />
+    <names>
+        <name lang="it">Alimentatore 24 V DC (2 moduli) - fronte</name>
+        <name lang="en">Power supply front</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Vista frontale alimentatore modulare</elementInformation>
+        <elementInformation name="category" show="1">Fronte quadro</elementInformation>
+        <elementInformation name="device_type" show="1">Alimentatore</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Ingombro: 2 moduli DIN (35 mm). Scrivi la stessa sigla dello schema.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="1" y="0" width="78" height="200" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="1" y1="55" x2="79" y2="55" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <line x1="1" y1="145" x2="79" y2="145" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <circle x="14" y="19" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="16" y1="21" x2="24" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="14" y="169" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="16" y1="171" x2="24" y2="179" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="54" y="19" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="56" y1="21" x2="64" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="54" y="169" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="56" y1="171" x2="64" y2="179" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="6" y="70" width="68" height="50" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="24 V DC" x="10" y="90" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="AC/DC" x="10" y="104" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <circle x="64" y="110" diameter="4" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true" />
+        <dynamic_text x="4" y="58" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4b6c0769-6d10-575e-ab50-3f3436ce3bef}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

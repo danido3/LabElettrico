@@ -1,0 +1,67 @@
+<definition version="0.100.0" type="element" link_type="terminal" width="20" height="40" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{4166ffa4-785f-516c-901a-4bbadcc69788}" />
+    <names>
+        <name lang="ar">طرف توصيل</name>
+        <name lang="ca">Born de continuïtat</name>
+        <name lang="cs">Spojovací svorka</name>
+        <name lang="da">Klemme</name>
+        <name lang="de">Klemme</name>
+        <name lang="el">Ακροδέκτης</name>
+        <name lang="en">Terminal</name>
+        <name lang="lv">Spaiļu bloks</name>
+        <name lang="es">Terminal de unión</name>
+        <name lang="fi">Liitinrima</name>
+        <name lang="fr">Borne continuité</name>
+        <name lang="hr">Stezaljka</name>
+        <name lang="hu">Sorkapocs</name>
+        <name lang="it">Morsetto</name>
+        <name lang="ja">端子ブロック</name>
+        <name lang="ko">단자 블록</name>
+        <name lang="mn">Клеммын блок</name>
+        <name lang="nb">Rekkeklemme</name>
+        <name lang="nl">klem doorgang</name>
+        <name lang="nl_BE">Klemmenblok</name>
+        <name lang="pl">Zacisk</name>
+        <name lang="pt">Terminal de combinação</name>
+        <name lang="pt_BR">Borne de combinacao</name>
+        <name lang="ro">Bloc de borne</name>
+        <name lang="ru">Клеммное соединение</name>
+        <name lang="sk">Svorkovnica</name>
+        <name lang="sl">Vrstna sponka</name>
+        <name lang="sr">Клемни блок</name>
+        <name lang="sv">Plint</name>
+        <name lang="tr">Klemens bloğu</name>
+        <name lang="uk">Клемна колодка</name>
+        <name lang="zh">连续性接线端子</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">generic</kindInformation>
+        <kindInformation name="function">generic</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Morsetto di collegamento</elementInformation>
+        <elementInformation name="category" show="1">Collegamento</elementInformation>
+        <elementInformation name="device_type" show="1">Morsetto</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Numera i morsetti X1:1, X1:2...; la morsettiera si costruisce con il gestore morsettiere di QElectroTech.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "130_terminals_terminal_strips/borne_continuite.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <dynamic_text x="5" y="-2.5" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{cea3cf56-b37a-5f5f-8cf2-6c6ae9607c1c}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text x="5" y="-18" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{3a231276-9d2f-52d2-9f2b-5d8c183132b2}" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="0" y1="10" x2="0" y2="3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-10" x2="0" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <ellipse x="-2.5" y="-2.5" width="5" height="5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{a853440e-2e38-5d55-8113-b33df91dbab5}" name="" x="0" y="-10" orientation="n" type="Generic" />
+        <terminal uuid="{0f7c1c0c-dff4-59b1-8790-5bcbe6b96c13}" name="" x="0" y="10" orientation="s" type="Generic" />
+    </description>
+</definition>

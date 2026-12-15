@@ -1,0 +1,70 @@
+<definition version="0.100.0" type="element" link_type="master" width="40" height="60" hotspot_x="20" hotspot_y="32">
+    <uuid uuid="{dd21e9af-abf7-5b20-a325-2b1b07355e76}" />
+    <names>
+        <name lang="ar">ملف</name>
+        <name lang="ca">Bobina</name>
+        <name lang="cs">Cívka relé</name>
+        <name lang="da">Relæ</name>
+        <name lang="de">Spule</name>
+        <name lang="el">Πηνίο</name>
+        <name lang="en">Contactor coil</name>
+        <name lang="lv">Spole</name>
+        <name lang="es">Bobina</name>
+        <name lang="fi">Käämi</name>
+        <name lang="fr">Bobine</name>
+        <name lang="hr">Zavojnica</name>
+        <name lang="hu">Tekercs</name>
+        <name lang="it">Bobina contattore</name>
+        <name lang="ja">コイル</name>
+        <name lang="ko">코일</name>
+        <name lang="mn">Ороомог</name>
+        <name lang="nb">Spole</name>
+        <name lang="nl">Spoel</name>
+        <name lang="nl_BE">Relais spoel (algemeen)</name>
+        <name lang="pl">Cewka</name>
+        <name lang="pt">Bobina</name>
+        <name lang="pt_BR">Bobina</name>
+        <name lang="ro">Bobina</name>
+        <name lang="ru">Обмотка</name>
+        <name lang="sk">Cievka</name>
+        <name lang="sl">Tuljava</name>
+        <name lang="sr">Каlem</name>
+        <name lang="sv">Spole</name>
+        <name lang="tr">Bobin</name>
+        <name lang="uk">Котушка</name>
+        <name lang="zh">三线圈</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">coil</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Bobina di contattore</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Contattore</elementInformation>
+        <elementInformation name="voltage_rating" show="1">24 V AC</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Morsetti bobina A1-A2. Contatti ausiliari: NA 13-14, 23-24...; NC 21-22, 31-32... (la prima cifra è il numero d'ordine, la seconda la funzione). Contatti di potenza 1-2, 3-4, 5-6.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "310_relays_contactors_contacts/01_coils/bobine3.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <rect x="-14" y="-8" width="28" height="16" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-20" x2="0" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="2" y="11.33" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{ca978e85-d721-5875-919e-9e8635f1227d}" font="Liberation Sans,4,-1,5,25,0,0,0,0,0,Regular">
+            <text>A2</text>
+        </dynamic_text>
+        <dynamic_text x="2" y="-24.67" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{3327e36e-8d83-53eb-930c-fbde111bbaa7}" font="Liberation Sans,4,-1,5,25,0,0,0,0,0,Regular">
+            <text>A1</text>
+        </dynamic_text>
+        <line x1="0" y1="8" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="25" y="-9.17" z="6" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{78f4dfc4-6e7a-5806-98e4-5a0daa249023}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <terminal uuid="{8729bcf1-8907-50df-ab6d-240b47f287e9}" name="A1" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{5a8c86fe-7e38-5467-8ea2-69f5663708b5}" name="A2" x="0" y="20" orientation="s" type="Generic" />
+    </description>
+</definition>

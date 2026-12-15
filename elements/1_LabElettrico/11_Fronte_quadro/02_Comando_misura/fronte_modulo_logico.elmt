@@ -1,0 +1,47 @@
+<definition version="0.100.0" type="element" link_type="thumbnail" width="170" height="200" hotspot_x="0" hotspot_y="0">
+    <uuid uuid="{a92b885c-7ab7-5518-bea0-1589f6b36522}" />
+    <names>
+        <name lang="it">Modulo logico PLC (4 moduli) - fronte</name>
+        <name lang="en">Logic module front</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Vista frontale relè programmabile da 4 moduli (tipo LOGO!)</elementInformation>
+        <elementInformation name="category" show="1">Fronte quadro</elementInformation>
+        <elementInformation name="device_type" show="1">Relè programmabile</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Ingombro: 4 moduli DIN (70 mm). Scrivi la stessa sigla dello schema.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="1" y="0" width="158" height="200" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="1" y1="55" x2="159" y2="55" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <line x1="1" y1="145" x2="159" y2="145" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <rect x="10" y="62" width="140" height="34" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="14" y="66" width="70" height="26" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <text text="PLC" x="18" y="82" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="100" y="72" width="9" height="6" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="112" y="72" width="9" height="6" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="124" y="72" width="9" height="6" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="136" y="72" width="9" height="6" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="1" y1="40" x2="159" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <line x1="1" y1="160" x2="159" y2="160" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <text text="1" x="6" y="52" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="2" x="21" y="52" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="3" x="36" y="52" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="4" x="51" y="52" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="5" x="66" y="52" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="6" x="81" y="52" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="7" x="96" y="52" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="8" x="111" y="52" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="9" x="126" y="52" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="10" x="141" y="52" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="4" y="58" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{75fca076-16c8-5e99-bae9-1f014e669ae5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

@@ -1,0 +1,79 @@
+<definition version="0.100.0" type="element" link_type="master" width="70" height="110" hotspot_x="56" hotspot_y="48">
+    <uuid uuid="{bf31d07c-4d6d-5097-9376-c0ded6033fbb}" />
+    <names>
+        <name lang="ar">قاطع تفاضلي 2ق</name>
+        <name lang="ca">Interruptor diferencial 2P</name>
+        <name lang="cs">Jističochránič 2P</name>
+        <name lang="da">Fejlstrømsafbryder 2P</name>
+        <name lang="de">Fehlerstromschutzschalter 2P</name>
+        <name lang="el">Διαφορικός διακόπτης 2P</name>
+        <name lang="en">RCBO 2P</name>
+        <name lang="lv">Noplūdstrāvas aizsargslēdzis 2P</name>
+        <name lang="es">Disyuntor termico magnetico en polos con dispositivo diferencial 2P</name>
+        <name lang="fr">Disjoncteur differentiel 2P</name>
+        <name lang="hu">Differenciál-védőkapcsoló 2P termikus és zárlatvédelemmel</name>
+        <name lang="it">Magnetotermico differenziale 2P</name>
+        <name lang="pl">Wyłącznik z wbudowanym modułem różnicowoprądowym</name>
+        <name lang="pt_BR">Disjuntor termomagnético diferencial bipolar</name>
+        <name lang="zh">差动开关7</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Interruttore magnetotermico differenziale bipolare</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">Magnetotermico differenziale</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Nel campo "Corrente nominale" scrivi curva, corrente, Idn e tipo, es. C16 0,03 A tipo A.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "200_fuses_protective_gears/50_residual_current_circuit_breaker/int_diff7.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <polygon x1="-20" y1="14" x2="-20" y2="10" x3="-15" y3="10" x4="-15" y4="4" x5="-20" y5="4" x6="-20" y6="-6" x7="-27" y7="-25" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="-29.62" y1="28" x2="10" y2="28" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="I&gt;" x="-24" y="25" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <polygon x1="0" y1="14" x2="0" y2="10" x3="5" y3="10" x4="5" y4="4" x5="0" y5="4" x6="0" y6="-6" x7="-7" y7="-25" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text text="3" x="4" y="-40" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="4" x="4" y="53" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="-30" y="0" width="40" height="42" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="2" x="-16" y="53" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="I&gt;" x="-4" y="25" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-18" y1="-29" x2="-22" y2="-25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-22" y1="-29" x2="-18" y2="-25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="2" y1="-29" x2="-2" y2="-25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-2" y1="-29" x2="2" y2="-25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="20" y="-11.5" z="14" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{259e57ae-3cbb-5839-938f-ee853f947f31}" font="Liberation Sans,8,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="-30" y1="14" x2="10" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="0" x2="-10" y2="28" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="0" x2="10" y2="28" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-20" y1="50" x2="-20" y2="43" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="50" x2="0" y2="43" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="1" x="-16" y="-40" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-20" y1="-27" x2="-20" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-27" x2="0" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="-46" y="-22" width="12" height="12" rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="-34" y1="-16" x2="-53" y2="-16" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="-53" y1="-20" x2="-53" y2="-12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="-40" y1="-10" x2="-40" y2="-22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="-33.59" y1="-16" x2="-3" y2="-16" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <polygon x1="-30" y1="21" x2="-40" y2="21" x3="-40" y3="-10" closed="false" antialias="false" style="line-style:dashed;line-weight:thin;filling:none;color:black" />
+        <line x1="-30" y1="7" x2="-40" y2="7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <text text="ID" x="-16" y="39" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <terminal uuid="{809c13dd-7b89-5f89-8b8a-007e38b9c008}" name="" x="-20" y="-40" orientation="n" type="Generic" />
+        <terminal uuid="{a871bbb4-411b-5387-9e0e-da33b863d307}" name="" x="0" y="-40" orientation="n" type="Generic" />
+        <terminal uuid="{fefd9edb-cf08-5831-a824-6e7124932821}" name="" x="-20" y="50" orientation="s" type="Generic" />
+        <terminal uuid="{c19c255d-9d7c-55b9-b0fa-e63fbd177f86}" name="" x="0" y="50" orientation="s" type="Generic" />
+        <dynamic_text x="20" y="0.5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{78f87c5c-956e-5539-a8ac-64b00d3412b8}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+    </description>
+</definition>

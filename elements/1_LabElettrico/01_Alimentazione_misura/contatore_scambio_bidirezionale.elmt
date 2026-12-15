@@ -1,0 +1,65 @@
+<definition version="0.90" type="element" link_type="simple" width="50" height="60" hotspot_x="28" hotspot_y="30">
+    <uuid uuid="{2059fddb-4cf5-5348-9f1c-27952d37d9c4}" />
+    <names>
+        <name lang="ar">عدّاد طاقة</name>
+        <name lang="ca">Comptador d'energia</name>
+        <name lang="cs">Elektroměr</name>
+        <name lang="da">Energimåler</name>
+        <name lang="de">Energiezähler</name>
+        <name lang="el">Μετρητής ενέργειας, Κιλοβατώρες (KWh)</name>
+        <name lang="en">Bidirectional (exchange) meter</name>
+        <name lang="lv">Enerģijas skaitītājs</name>
+        <name lang="es">Contador de energía</name>
+        <name lang="fi">Energiamittari</name>
+        <name lang="fr">Compteur d’énergie</name>
+        <name lang="hr">Mjerač energije</name>
+        <name lang="hu">Energiamérő</name>
+        <name lang="it">Contatore di scambio (bidirezionale)</name>
+        <name lang="ja">電力量計</name>
+        <name lang="ko">전력량계</name>
+        <name lang="mn">Энергийн тоолуур</name>
+        <name lang="nb">Energimåler</name>
+        <name lang="nl">Energiemeter</name>
+        <name lang="nl_BE">Energiemeter</name>
+        <name lang="pl">Licznik energii</name>
+        <name lang="pt">Contador de energia</name>
+        <name lang="pt_BR">Medidor de energia</name>
+        <name lang="ro">Contor de energie</name>
+        <name lang="ru">Счетчик электроэнергии</name>
+        <name lang="sk">Merač energie</name>
+        <name lang="sl">Števec energije</name>
+        <name lang="sr">Мерач енергије</name>
+        <name lang="sv">Energimätare</name>
+        <name lang="tr">Enerji sayacı</name>
+        <name lang="uk">Лічильник енергії</name>
+        <name lang="zh">电能表2</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Contatore bidirezionale del distributore: energia prelevata e immessa in rete</elementInformation>
+        <elementInformation name="category" show="1">Misura</elementInformation>
+        <elementInformation name="device_type" show="1">Contatore di energia</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Punto di connessione con la rete: a valle ci sono i carichi e l'impianto FV.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "390_sensors_instruments/70_meters_measuring_indicators/compteur_energie_2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <line x1="-10" y1="-20" x2="-10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="-20" x2="10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="-15" y="-15" width="30" height="30" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false" />
+        <dynamic_text x="15" y="-21.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a440bf96-f08f-5dc4-b774-0aee9ee6892a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <text text="kWh" x="-13" y="8.33" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-15" y1="-7" x2="15" y2="-7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{5d86d039-9cb4-5e63-bf58-c51af0d1acd7}" name="N.1" x="10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{5eb11aaa-2491-531c-abe4-d95e4ec45891}" name="N" x="10" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{0e0b4d2d-62a5-5f85-bffb-f98333e760c2}" name="L1" x="-10" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{b71d0c65-24f8-5e7d-a335-71492c91cdaa}" name="L1.1" x="-10" y="20" orientation="s" type="Generic" />
+    </description>
+</definition>

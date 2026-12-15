@@ -1,0 +1,36 @@
+<definition version="0.100.0" type="element" link_type="simple" width="40" height="40" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{d4ed03c9-0bab-5bde-9a0d-59090f42c5cd}" />
+    <names>
+        <name lang="it">Interruttore bipolare</name>
+        <name lang="en">Double-pole switch (2P)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Interruttore bipolare da incasso</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Interruttore</elementInformation>
+        <elementInformation name="voltage_rating" show="1">250 V</elementInformation>
+        <elementInformation name="current_rating" show="1">16 A</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Interrompe fase e neutro (es. comando di uno scaldacqua).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{e4da212c-c456-5fbf-ac0f-5a31619c5414}" x="0" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{4d5007c2-16e9-5a61-b6a7-6194d81abdcc}" x="0" y="20" orientation="s" name="" type="Generic" />
+        <line x1="20" y1="-20" x2="20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="15" y1="-10" x2="20" y2="10" x3="20" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{73aa8f62-97ba-5ac6-bb80-2eb88beb2632}" x="20" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{b92e230b-d4da-51d6-aff9-c5ee68cf0135}" x="20" y="20" orientation="s" name="" type="Generic" />
+        <line x1="-2.5" y1="0" x2="17.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <dynamic_text x="26" y="-16" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{198b6790-0123-5eb2-aee5-7f0a91555c78}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

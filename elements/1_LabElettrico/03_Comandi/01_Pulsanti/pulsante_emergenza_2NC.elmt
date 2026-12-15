@@ -1,0 +1,50 @@
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="40" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{e8557780-b152-5dc8-8056-499a76864ad5}" />
+    <names>
+        <name lang="it">Pulsante di emergenza a fungo 2 NC</name>
+        <name lang="en">Emergency stop 2 NC</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Pulsante di arresto di emergenza a fungo con due contatti NC</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Arresto di emergenza</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Due contatti NC ad apertura positiva (11-12, 21-22): uno per il circuito di comando, uno per la segnalazione o per un secondo circuito.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <line x1="0" y1="-20" x2="0" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-9" x2="6" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{362f6916-47d4-551a-b2b5-a96b3122231d}" x="0" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{76ca6b85-398a-5f68-825f-98a571e67cd4}" x="0" y="20" orientation="s" name="" type="Generic" />
+        <line x1="20" y1="-20" x2="20" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="-9" x2="26" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="25" y1="-10" x2="20" y2="10" x3="20" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{024b8bf0-9e13-5981-882f-d019d3c3509c}" x="20" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{d3ca274c-3ad4-5549-b59f-aad7f85878cd}" x="20" y="20" orientation="s" name="" type="Generic" />
+        <polygon x1="-12" y1="-6" x2="-6" y2="-6" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <arc x="-15" y="-6" width="9" height="12" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-10" y1="0" x2="22.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <dynamic_text x="28" y="-16" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c01d2768-2201-5e6b-bf90-7c84613ae166}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{ddaa0417-7c1c-5297-91b4-259eac3ed2a8}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>11</text>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{a3dfd451-3c71-54d9-86d5-d4350c78f526}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>12</text>
+        </dynamic_text>
+        <dynamic_text x="21.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{f5b021fa-d046-5cbb-958f-d4cdd6d6c12d}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>21</text>
+        </dynamic_text>
+        <dynamic_text x="21.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{e418ecf6-81d9-503f-b4fa-8a76a0d38e63}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>22</text>
+        </dynamic_text>
+    </description>
+</definition>

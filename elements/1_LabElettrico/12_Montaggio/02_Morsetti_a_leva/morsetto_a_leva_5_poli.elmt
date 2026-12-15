@@ -1,0 +1,39 @@
+<definition version="0.100.0" type="element" link_type="simple" width="70" height="20" hotspot_x="10" hotspot_y="0">
+    <uuid uuid="{293de643-76b4-568a-b71f-4564c2839623}" />
+    <names>
+        <name lang="it">Morsetto a leva 5 poli</name>
+        <name lang="en">Lever connector 5 poles</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Morsetto di giunzione a leva a 5 ingressi (tipo Wago 221)</elementInformation>
+        <elementInformation name="category" show="1">Montaggio</elementInformation>
+        <elementInformation name="device_type" show="1">Morsetto di giunzione</elementInformation>
+        <elementInformation name="voltage_rating" show="1">450 V</elementInformation>
+        <elementInformation name="current_rating" show="1">32 A</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Tutti gli ingressi sono collegati tra loro: un morsetto per ogni conduttore (fase, neutro, PE, ritorno lampada...).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-5" y="0" width="50" height="14" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="10" x2="40" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="-2.5" y="2.5" diameter="5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{037d4221-84fc-5a81-a6af-664e09d22f42}" x="0" y="0" orientation="n" name="" type="Generic" />
+        <circle x="7.5" y="2.5" diameter="5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{a1cb4129-1d5f-501a-a07d-b10942d94e23}" x="10" y="0" orientation="n" name="" type="Generic" />
+        <circle x="17.5" y="2.5" diameter="5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{0b023664-446f-5a5e-b342-7e6bba57d9db}" x="20" y="0" orientation="n" name="" type="Generic" />
+        <circle x="27.5" y="2.5" diameter="5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{f3386866-00e9-5169-8a04-711132cfacc3}" x="30" y="0" orientation="n" name="" type="Generic" />
+        <circle x="37.5" y="2.5" diameter="5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{7c916627-6ab6-5634-89b7-1140520fc2fd}" x="40" y="0" orientation="n" name="" type="Generic" />
+        <dynamic_text x="48" y="-14" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a9ed21ae-52c1-54f6-94dc-6b629c894fd3}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

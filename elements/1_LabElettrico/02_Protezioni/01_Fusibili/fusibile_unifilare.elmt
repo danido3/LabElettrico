@@ -1,0 +1,69 @@
+<definition version="0.100.0" type="element" link_type="master" width="20" height="60" hotspot_x="10" hotspot_y="30">
+    <uuid uuid="{bdb7ff49-724a-5742-902a-1db234d6bb41}" />
+    <names>
+        <name lang="ar">مصهر</name>
+        <name lang="ca">Fusible</name>
+        <name lang="cs">Pojistka</name>
+        <name lang="da">Sikring</name>
+        <name lang="de">Sicherung</name>
+        <name lang="el">Ασφάλεια</name>
+        <name lang="en">Fuse (single-line)</name>
+        <name lang="lv">Drošinātājs</name>
+        <name lang="es">Fusible</name>
+        <name lang="fi">Varoke</name>
+        <name lang="fr">Fusible</name>
+        <name lang="hr">Osigurač</name>
+        <name lang="hu">Olvadóbiztosító</name>
+        <name lang="it">Fusibile (unifilare)</name>
+        <name lang="ja">ヒューズ</name>
+        <name lang="ko">퓨즈</name>
+        <name lang="mn">Хайлмаг</name>
+        <name lang="nb">Sikring</name>
+        <name lang="nl">Zekering</name>
+        <name lang="nl_BE">Zekering</name>
+        <name lang="pl">Bezpiecznik topikowy</name>
+        <name lang="pt">Fusível</name>
+        <name lang="pt_BR">Fusível</name>
+        <name lang="ro">Fuzibil</name>
+        <name lang="ru">Предохранитель</name>
+        <name lang="sk">Poistka</name>
+        <name lang="sl">Varovalka</name>
+        <name lang="sr">Осигурач</name>
+        <name lang="sv">Säkring</name>
+        <name lang="tr">Sigorta</name>
+        <name lang="uk">Запобіжник</name>
+        <name lang="zh">熔断器</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Fusibile, rappresentazione unifilare</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">Fusibile</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Nel campo "Corrente nominale" scrivi taglia, tipo e corrente. Simbolo unifilare: un solo conduttore rappresenta tutti i poli (indica i poli nelle note o nel nome del circuito).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "../11_singlepole/200_fuses_protective_gears/10_fuses/fusible.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <line x1="0" y1="-20" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="2" y1="10" x2="2" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-2" y1="10" x2="2" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="5" y="-9.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b32a6cca-5e72-5bbe-8ac6-4301eb30b392}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="2" y1="-10" x2="-2" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-2" y1="-10" x2="-2" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{a2ed13e0-9446-5642-bbd3-afb2c07fffa4}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{1c26c727-9e77-565f-a116-0cbae0059ad3}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="5" y="2.5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a301e313-8e49-5254-bd54-f5a1486f8fdb}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+    </description>
+</definition>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definition version="0.100.0" type="element" link_type="master" width="60" height="60" hotspot_x="10" hotspot_y="30">
+    <uuid uuid="{8718611f-c9b3-5831-a48f-6859278ca749}" />
+    <names>
+        <name lang="ar">مرحل حراري</name>
+        <name lang="ca">Relé tèrmic</name>
+        <name lang="cs">Tepelné relé 3P</name>
+        <name lang="da">Termisk relæ</name>
+        <name lang="de">Überstromrelais 3P</name>
+        <name lang="el">Θερμικό</name>
+        <name lang="en">Thermal overload relay 3P</name>
+        <name lang="lv">Termorelejs</name>
+        <name lang="es">Relé térmico</name>
+        <name lang="fi">Lämpörele</name>
+        <name lang="fr">Relais thermique</name>
+        <name lang="hr">Termički relej</name>
+        <name lang="hu">Hőkioldó 3 pólusú</name>
+        <name lang="it">Relè termico 3P</name>
+        <name lang="ja">熱動継電器</name>
+        <name lang="ko">열동 계전기</name>
+        <name lang="mn">Дулааны реле</name>
+        <name lang="nb">Termisk relé</name>
+        <name lang="nl">Thermisch blok</name>
+        <name lang="nl_BE">Thermisch relais</name>
+        <name lang="pl">Przekaźnik termiczny</name>
+        <name lang="pt">Relé térmico de proteção contra sobrecarga de motor</name>
+        <name lang="pt_BR">Relé térmico de proteção contra sobrecarga de motor</name>
+        <name lang="ro">Releu termic</name>
+        <name lang="ru">Тепловое реле</name>
+        <name lang="sk">Tepelné relé</name>
+        <name lang="sl">Termični rele</name>
+        <name lang="sr">Термички релеј</name>
+        <name lang="sv">Termiskt relä</name>
+        <name lang="tr">Termik röle</name>
+        <name lang="uk">Термічне реле</name>
+        <name lang="zh">四极热继电器</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Relè termico di protezione del motore</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">Relè termico</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Elemento master: collega i contatti 95-96 (NC) e 97-98 (NA) che trovi in "Contatti". Nel campo "Corrente nominale" scrivi la taratura, es. 1,6-2,5 A.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "200_fuses_protective_gears/30_thermal_relays/relais_therm4.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <dynamic_text x="50" y="-9.5" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{1b9aaa54-4e51-56b9-9ca3-d80c88120e83}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="0" y1="-20" x2="0" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="5" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="5" y1="-5" x2="5" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-5" x2="5" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="5" x2="5" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="-20" x2="20" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="5" x2="20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="25" y1="-5" x2="25" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="-5" x2="25" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="5" x2="25" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="40" y1="-20" x2="40" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="40" y1="5" x2="40" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="45" y1="-5" x2="45" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="40" y1="-5" x2="45" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="40" y1="5" x2="45" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{b3975527-2d99-5a8f-a678-573ef698afa0}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{0d0de2e1-ed3b-51af-9dd7-570497696eb8}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{dc931bbb-120c-5eb3-a8c2-3c24c075bb6c}" name="" x="20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{31f886a6-487d-501e-8fe6-76864dd70a6d}" name="" x="20" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{39a5a05b-d221-5fa6-ad1e-f6cbc456113d}" name="" x="40" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{70941011-0ee6-50b4-b8a8-6f4f544eab8d}" name="" x="40" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="50" y="2.5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{381407c3-06ec-5bb3-ac86-9530078482db}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+        <text text="1&#10;L1" x="1.5" y="-14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="3&#10;L2" x="21.5" y="-14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="5&#10;L3" x="41.5" y="-14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="2&#10;T1" x="1.5" y="14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="4&#10;T2" x="21.5" y="14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="6&#10;T3" x="41.5" y="14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+    </description>
+</definition>

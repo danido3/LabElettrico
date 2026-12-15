@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definition version="0.100.0" type="element" link_type="master" width="40" height="60" hotspot_x="20" hotspot_y="30">
+    <uuid uuid="{451188fc-27a2-5ce2-9d34-367ae6c66a00}" />
+    <names>
+        <name lang="ar">مفتاح عزل بمصهرات P+N</name>
+        <name lang="ca">interruptor fusible P+N</name>
+        <name lang="cs">Pojistkový odpínač  1p+N</name>
+        <name lang="da">sikringsafbryder P+N</name>
+        <name lang="de">Sicherungstrenner 1-polig + N</name>
+        <name lang="el">Ασφαλειοδιακόπτης P+N</name>
+        <name lang="en">Fuse disconnector 1P+N</name>
+        <name lang="lv">Slēdzis ar drošinātāju P+N</name>
+        <name lang="es">Seccionador con fusible P+N</name>
+        <name lang="fi">Kytkinvaroke P+N</name>
+        <name lang="fr">Porte fusible P+N</name>
+        <name lang="hr">Osigurač-prekidač P+N</name>
+        <name lang="hu">Olvadóbiztosítós szakaszoló N + F</name>
+        <name lang="it">Sezionatore portafusibili 1P+N</name>
+        <name lang="ja">ヒューズ付き開閉器 P+N</name>
+        <name lang="ko">스위치퓨즈 P+N</name>
+        <name lang="mn">унтраалга-хайлмаг P+N</name>
+        <name lang="nb">sikringsbryter P+N</name>
+        <name lang="nl">Zekeringscheider 1+N</name>
+        <name lang="nl_BE">Schakelaar met zekering P+N</name>
+        <name lang="pl">Odłącznik bezpiecznikowy</name>
+        <name lang="pt">Seccionador-fusível P+N</name>
+        <name lang="pt_BR">Chave fusível P+N</name>
+        <name lang="ro">întrerupător cu fuzibil P+N</name>
+        <name lang="ru">Выключатель-предохранитель P+N</name>
+        <name lang="sk">Prepínač s poistkou P+N</name>
+        <name lang="sl">Varovalka s stikalom P+N</name>
+        <name lang="sr">прекидач-осигурач P+N</name>
+        <name lang="sv">säkringsbrytare P+N</name>
+        <name lang="tr">şalterli sigorta P+N</name>
+        <name lang="uk">Перемикач-запобіжник P+N</name>
+        <name lang="zh">双极熔断器座</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Sezionatore portafusibili fase + neutro</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">Sezionatore portafusibili</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "200_fuses_protective_gears/10_fuses/porte_fusible_bi.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <polygon x1="-15" y1="-10" x2="-10" y2="10" x3="-10" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="5" y1="-10" x2="10" y2="10" x3="10" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="4.31" y1="-4.51" x2="6.81" y2="5.49" x3="10.69" y3="4.51" x4="8.19" y4="-5.49" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="8" y1="-10" x2="12" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="-20" x2="10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="-20" x2="-10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="30" y="-12" z="7" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4a09b490-9e5b-50fe-8712-a204d39d1031}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="-8" y1="-10" x2="-12" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-13" y1="0" x2="5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <terminal uuid="{6bce37d5-06e6-58f8-8856-43e63323e6dc}" name="" x="-10" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{36c4bfba-48a3-5477-94d0-9e8bfc9be8bc}" name="" x="-10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{d7e7616f-1888-564d-b864-da48cea01638}" name="" x="10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{602a6069-9ae3-5ead-a518-4dfe2d46f769}" name="" x="10" y="-20" orientation="n" type="Generic" />
+        <dynamic_text x="30" y="0" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{41972e57-faa7-55ad-9452-af9f7556b7b0}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+        <text text="N" x="-8.5" y="-14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="1" x="11.5" y="-14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="N" x="-8.5" y="19" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="2" x="11.5" y="19" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+    </description>
+</definition>

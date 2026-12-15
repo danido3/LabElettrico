@@ -1,0 +1,52 @@
+<definition version="0.100.0" type="element" link_type="thumbnail" width="170" height="200" hotspot_x="0" hotspot_y="0">
+    <uuid uuid="{eaa73cf5-dfaa-5d47-ae87-6a5b6770d4e2}" />
+    <names>
+        <name lang="it">Interruttore di manovra-sezionatore 4P - fronte</name>
+        <name lang="en">Switch-disconnector 4P front</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Vista frontale interruttore di manovra-sezionatore quadripolare</elementInformation>
+        <elementInformation name="category" show="1">Fronte quadro</elementInformation>
+        <elementInformation name="device_type" show="1">Interruttore di manovra-sezionatore</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Ingombro: 4 moduli DIN (70 mm). Scrivi la stessa sigla dello schema.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="1" y="0" width="158" height="200" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="1" y1="55" x2="159" y2="55" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <line x1="1" y1="145" x2="159" y2="145" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <circle x="14" y="19" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="16" y1="21" x2="24" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="14" y="169" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="16" y1="171" x2="24" y2="179" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="54" y="19" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="56" y1="21" x2="64" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="54" y="169" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="56" y1="171" x2="64" y2="179" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="94" y="19" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="96" y1="21" x2="104" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="94" y="169" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="96" y1="171" x2="104" y2="179" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="134" y="19" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="136" y1="21" x2="144" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="134" y="169" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="136" y1="171" x2="144" y2="179" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="72" y="85" width="16" height="30" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="74" y="87" width="12" height="12" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <text text="I" x="78" y="81" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="O" x="77.5" y="124" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="4" y="58" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2ae63a08-481a-57d9-8bfa-c70978313c14}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="4" y="128" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a39f804b-423a-5166-aa47-31f2beb0900b}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+    </description>
+</definition>

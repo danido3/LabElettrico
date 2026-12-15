@@ -1,0 +1,31 @@
+<definition version="0.100.0" type="element" link_type="simple" width="150" height="80" hotspot_x="0" hotspot_y="0">
+    <uuid uuid="{001d8d69-adb5-547f-80f6-b17eaf061577}" />
+    <names>
+        <name lang="it">Scatola portafrutti 503 (3 moduli)</name>
+        <name lang="en">Wall box 503</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Scatola da incasso 503 per 3 frutti</elementInformation>
+        <elementInformation name="category" show="1">Montaggio</elementInformation>
+        <elementInformation name="device_type" show="1">Scatola portafrutti</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Ogni posto è largo 40 px: appoggia i frutti (simboli «montaggio») dentro i riquadri.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="0" y="0" width="140" height="80" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="10" y="10" width="120" height="60" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <line x1="50" y1="10" x2="50" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="90" y1="10" x2="90" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <circle x="3" y="38" diameter="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <circle x="133" y="38" diameter="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <dynamic_text x="0" y="-14" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{1d0ee678-3cf4-5c23-bf9b-26f47f378c9a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

@@ -1,0 +1,51 @@
+<definition version="0.100.0" type="element" link_type="simple" width="90" height="60" hotspot_x="50" hotspot_y="30">
+    <uuid uuid="{c542dc70-62f0-5a91-8d14-197b84d22577}" />
+    <names>
+        <name lang="it">Shelly Pro 1PM (guida DIN)</name>
+        <name lang="en">Shelly Pro 1PM</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Relè smart su guida DIN con misura di potenza, Wi-Fi e LAN</elementInformation>
+        <elementInformation name="category" show="1">Domotica</elementInformation>
+        <elementInformation name="device_type" show="1">Modulo relè smart con misura</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="current_rating" show="1">16 A</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Da quadro. Relè tra I e O con misura di potenza; SW1 comanda l'uscita, SW2 è configurabile. Porta LAN RJ45.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-48" y="-20" width="76" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-40" y1="-30" x2="-40" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{345b88e3-3358-5b3f-8196-085413a40763}" x="-40" y="-30" orientation="n" name="L" type="Generic" />
+        <text text="L" x="-38.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-30" y1="-30" x2="-30" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{daf35fc7-fbac-5847-9958-bbb8e8b85b07}" x="-30" y="-30" orientation="n" name="N" type="Generic" />
+        <text text="N" x="-28.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-20" y1="-30" x2="-20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{861d1571-b24b-5396-9d81-d6f8c73dc3ed}" x="-20" y="-30" orientation="n" name="SW1" type="Generic" />
+        <text text="SW1" x="-18.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-10" y1="-30" x2="-10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{dba9c233-4659-5b50-a6c0-571fe8ed23ab}" x="-10" y="-30" orientation="n" name="SW2" type="Generic" />
+        <text text="SW2" x="-8.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="20" y1="-30" x2="20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{bd497105-c034-5c85-a50e-c6af38d64c29}" x="20" y="-30" orientation="n" name="I" type="Generic" />
+        <text text="I" x="21.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="20" y1="30" x2="20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{ee5bf001-2abb-5c05-8da4-cd8eda4f5ba9}" x="20" y="30" orientation="s" name="O" type="Generic" />
+        <text text="O" x="21.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Shelly Pro 1PM" x="-45" y="-2" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="DIN - Wi-Fi - LAN" x="-45" y="5" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="20" y1="-20" x2="20" y2="-7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="15" y1="-7" x2="20" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="8" x2="20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="32" y="-18" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{224a4843-3352-595c-99af-97cce1dcd9fa}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

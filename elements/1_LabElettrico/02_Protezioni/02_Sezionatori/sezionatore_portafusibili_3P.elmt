@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definition version="0.100.0" type="element" link_type="master" width="70" height="60" hotspot_x="40" hotspot_y="30">
+    <uuid uuid="{d82ff034-6d64-5531-985d-4e7f851a0089}" />
+    <names>
+        <name lang="ar">مفتاح عزل ثلاثي بمصهرات</name>
+        <name lang="ca">interruptors de fusibles</name>
+        <name lang="cs">Pojistkový odpínač 3p</name>
+        <name lang="da">sikringsafbrydere</name>
+        <name lang="de">Sicherungstrenner 3-polig</name>
+        <name lang="el">Ασφαλειοδιακόπτης 3P</name>
+        <name lang="en">Fuse disconnector 3P</name>
+        <name lang="lv">Slēdži ar drošinātājiem</name>
+        <name lang="es">Seccionador 3P</name>
+        <name lang="fi">Kytkinvarokkeet</name>
+        <name lang="fr">Sectionneur portes fusible tri</name>
+        <name lang="hr">Osigurač-prekidači</name>
+        <name lang="hu">Olvadóbiztosítós szakaszoló karos működtetésű 3F</name>
+        <name lang="it">Sezionatore portafusibili 3P</name>
+        <name lang="ja">ヒューズ付き開閉器</name>
+        <name lang="ko">스위치퓨즈</name>
+        <name lang="mn">унтраалга-хайлмагууд</name>
+        <name lang="nb">sikringsbrytere</name>
+        <name lang="nl">Zekeringscheider 3</name>
+        <name lang="nl_BE">Schakelaars met zekering</name>
+        <name lang="pl">Odłącznik bezpiecznikowy</name>
+        <name lang="pt">Seccionador</name>
+        <name lang="pt_BR">Seccionadora porta-fusíveis</name>
+        <name lang="ro">întrerupătoare cu fuzibil</name>
+        <name lang="ru">Выключатель-предохранитель</name>
+        <name lang="sk">Prepínače s poistkou</name>
+        <name lang="sl">Varovalke s stikalom</name>
+        <name lang="sr">прекидачи-осигурачи</name>
+        <name lang="sv">switchfuses</name>
+        <name lang="tr">şalterli sigortalar</name>
+        <name lang="uk">Перемикачі-запобіжники</name>
+        <name lang="zh">3熔断器隔离开关</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Sezionatore tripolare con fusibili</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">Sezionatore portafusibili</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Contatti principali 1-2, 3-4, 5-6.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "200_fuses_protective_gears/10_fuses/sectionneur_3_fusibles.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <line x1="-33" y1="0" x2="-26" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="-35" y1="-10" x2="-30" y2="10" end1="none" end2="circle" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" />
+        <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="-5.69" y1="-4.51" x2="-3.19" y2="5.49" x3="0.69" y3="4.51" x4="-1.81" y4="-5.49" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="-25" y1="-10" x2="-20" y2="10" x3="-20" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="15" y1="-10" x2="20" y2="10" x3="20" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="2" y1="-10" x2="-2" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="14.31" y1="-4.51" x2="16.81" y2="5.49" x3="20.69" y3="4.51" x4="18.19" y4="-5.49" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="18" y1="-10" x2="22" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="-20" x2="20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="-25.69" y1="-4.51" x2="-23.19" y2="5.49" x3="-19.31" y3="4.51" x4="-21.81" y4="-5.49" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="-20" y1="-20" x2="-20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="40" y="-12" z="14" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{9d9025aa-c22c-5433-ac1a-0b597d70cfb2}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="-18" y1="-10" x2="-22" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-20" y1="0" x2="-5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="-1" y1="0" x2="15" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <terminal uuid="{7f71f06d-f259-5437-a629-3bc2aa673a2c}" name="" x="-20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{cb5ae1f2-2cb1-53f2-b77c-3e3b8b577a60}" name="" x="-20" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{0e62124a-2f4b-5536-9eaf-43ab2f5a1674}" name="" x="20" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{496b09df-ca2f-57d6-a350-b01e082d5acd}" name="" x="20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{67d18d81-93a6-54b3-a1a0-e63a6adcd223}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{2f03192e-90e2-56b7-88ae-118b4a5d2d45}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="40" y="0" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{f5bcaf31-bc0f-5c08-b8cf-ff8edcb4402e}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+        <text text="1" x="-18.5" y="-14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="3" x="1.5" y="-14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="5" x="21.5" y="-14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="2" x="-18.5" y="19" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="4" x="1.5" y="19" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="6" x="21.5" y="19" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+    </description>
+</definition>

@@ -1,0 +1,39 @@
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="50" hotspot_x="20" hotspot_y="30">
+    <uuid uuid="{da263eb5-2a55-5546-af82-f820d9f243b5}" />
+    <names>
+        <name lang="it">Wallbox monofase</name>
+        <name lang="en">EV charger single-phase</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Stazione di ricarica per veicoli elettrici (modo 3), monofase</elementInformation>
+        <elementInformation name="category" show="1">Utilizzatore</elementInformation>
+        <elementInformation name="device_type" show="1">Wallbox</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="current_rating" show="1">32 A</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Circuito dedicato dal quadro. Il punto di ricarica va protetto da un differenziale 30 mA di tipo A con rilevazione delle correnti di guasto continue 6 mA (spesso integrata nella wallbox) oppure di tipo B (CEI 64-8, sez. 722): verifica il manuale.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-20" y="-20" width="50" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="-30" x2="-10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{db6635bc-9139-5b0b-824c-7915ed80aaa9}" x="-10" y="-30" orientation="n" name="L" type="Generic" />
+        <text text="L" x="-8.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="0" y1="-30" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{1a0d0e1f-d255-58d2-87eb-84e113edd564}" x="0" y="-30" orientation="n" name="N" type="Generic" />
+        <text text="N" x="1.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="10" y1="-30" x2="10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{e7b81ff9-0ecc-57a6-99e7-dcbe617c930e}" x="10" y="-30" orientation="n" name="PE" type="Generic" />
+        <text text="PE" x="11.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="EV" x="-16" y="4" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="modo 3" x="6" y="12" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="34" y="-18" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{761aae29-3517-579c-80bc-980a756bae80}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

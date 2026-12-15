@@ -1,0 +1,74 @@
+<definition version="0.100.0" type="element" link_type="slave" width="30" height="60" hotspot_x="19" hotspot_y="30">
+    <uuid uuid="{c7336810-254e-5731-9822-e3f687d1da2b}" />
+    <names>
+        <name lang="ar">مُلامس فصل يفتح متأخرا</name>
+        <name lang="ca">Contacte simple (NC / temporitzador de retard d'encesa)</name>
+        <name lang="cs">Kontakt NC zpožděný přítah</name>
+        <name lang="da">Enkel kontakt (NC / tændingsforsinkelse)</name>
+        <name lang="de">Öffner ansprechverzögert</name>
+        <name lang="el">Κλειστή επαφή, καθυστέρηση ενεργοποίησης</name>
+        <name lang="en">On-delay contact NC</name>
+        <name lang="lv">Vienkāršs kontakts (NC / ieslēgšanas aizture)</name>
+        <name lang="es">Contactor simple (NC / tiempo retardado de encendido)</name>
+        <name lang="fi">Yksinkertainen kosketin (NC / päällekytkentäviive)</name>
+        <name lang="fr">Contact simple (NF / tempo travail)</name>
+        <name lang="hr">Jednostavni kontakt (NC / odgoda uključivanja)</name>
+        <name lang="hu">Egyszerű érintkező (NC / bekapcsolási késleltetés)</name>
+        <name lang="it">Contatto NC ritardato all'apertura (ON-delay)</name>
+        <name lang="ja">単純接点 (NC / 動作遅延タイマー)</name>
+        <name lang="ko">단순 접점 (NC / 스위치 온 지연 타이머)</name>
+        <name lang="mn">Энгийн контакт (NC / асаах сааталтай таймер)</name>
+        <name lang="nb">Enkel kontakt (NC / tidsforsinket innkobling)</name>
+        <name lang="nl">Enkel contact (NC / inschakelvertraging timer)</name>
+        <name lang="nl_BE">Eenvoudig contact (NC / inschakelvertraging)</name>
+        <name lang="pl">Zestyk rozwierny działający z opóźnieniem</name>
+        <name lang="pt">Contacto simples (NC / tempo retardado de ligado)</name>
+        <name lang="pt_BR">Contato simples NF temporizado na energização</name>
+        <name lang="ro">Contact simplu (NC / temporizare la conectare)</name>
+        <name lang="ru">Контакт с задержкой при срабатывании (НЗ)</name>
+        <name lang="sk">Jednoduchý kontakt (NC / oneskorenie zapnutia)</name>
+        <name lang="sl">Enostavni kontakt (NC / zakasnitev vklopa časovnika)</name>
+        <name lang="sr">Прости контакт (NC / тајмер кашњења укључивања)</name>
+        <name lang="sv">Enkelkontakt (NC / tillslagsfördröjd timer)</name>
+        <name lang="tr">Basit kontak (NC / açma gecikmeli zamanlayıcı)</name>
+        <name lang="uk">Простий контакт (NC / таймер затримки ввімкнення)</name>
+        <name lang="zh">常闭延时工作触点</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">delayOn</kindInformation>
+        <kindInformation name="state">NC</kindInformation>
+        <kindInformation name="number">1</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Contatto NC temporizzato ritardato all'eccitazione</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Contatto temporizzato</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Contatto del temporizzatore KT. Numerazione tipica: NA 67-68 o 17-18, NC 55-56 o 15-16 (verifica sul temporizzatore usato).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross_referencing/11_delayed_contacts/con_simple_nf_tmp_t.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <polygon x1="5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="-14.8" y1="1.5" x2="2" y2="1.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-9" x2="6" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-14.8" y1="-1.5" x2="2.5" y2="-1.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <arc x="-15" y="-5" width="10" height="10" start="90" angle="180" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" />
+        <dynamic_text x="7.75" y="-9.5" z="6" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{31dc0cb8-532a-5298-9b77-18a289592899}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{aec272b8-c4fe-5930-a724-6905f81feeb2}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{0883b0c3-771f-574f-920b-8f09063a6f79}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{0735d613-fcf7-5212-bb45-17381af2d761}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>55</text>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{df179b23-e627-5139-b9c2-1eb55011331e}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>56</text>
+        </dynamic_text>
+    </description>
+</definition>

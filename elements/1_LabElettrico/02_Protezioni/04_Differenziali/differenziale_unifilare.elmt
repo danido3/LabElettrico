@@ -1,0 +1,72 @@
+<definition version="0.100.0" type="element" link_type="master" width="30" height="60" hotspot_x="12" hotspot_y="30">
+    <uuid uuid="{11629c72-c81d-531d-ae5d-01e4563ce499}" />
+    <names>
+        <name lang="ar">مفتاح تفاضلي</name>
+        <name lang="ca">Interruptor diferencial</name>
+        <name lang="cs">Proudový chránič</name>
+        <name lang="da">Fejlstrømsafbryder</name>
+        <name lang="de">Fehlerstromschutzschalter</name>
+        <name lang="el">Διαφορικός διακόπτης</name>
+        <name lang="en">RCD (single-line)</name>
+        <name lang="lv">Diferenciālais slēdzis</name>
+        <name lang="es">Interruptor diferencial</name>
+        <name lang="fi">Vikavirtakytkin</name>
+        <name lang="fr">Interrupteur différentiel</name>
+        <name lang="hr">Diferencijalna sklopka</name>
+        <name lang="hu">Hibaáram-védőkapcsoló 2P</name>
+        <name lang="it">Interruttore differenziale puro (unifilare)</name>
+        <name lang="ja">漏電ブレーカ</name>
+        <name lang="ko">차동 스위치</name>
+        <name lang="mn">Дифференциал унтраалга</name>
+        <name lang="nb">Differensialbryter</name>
+        <name lang="nl">Aardlekschakelaar</name>
+        <name lang="nl_BE">Differentieelschakelaar</name>
+        <name lang="pl">Rozłącznik różnicowoprądowy</name>
+        <name lang="pt">Interruptor diferencial</name>
+        <name lang="pt_BR">Interruptor diferencial</name>
+        <name lang="ro">Întrerupător diferențial</name>
+        <name lang="ru">УЗО</name>
+        <name lang="sk">Prúdový chránič</name>
+        <name lang="sl">Diferenčno stikalo</name>
+        <name lang="sr">Диференцијални прекидач</name>
+        <name lang="sv">Differentialbrytare</name>
+        <name lang="tr">Kaçak akım şalteri</name>
+        <name lang="uk">Диференційний вимикач</name>
+        <name lang="zh">漏电断路器1</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Interruttore differenziale puro, rappresentazione unifilare</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">Interruttore differenziale</elementInformation>
+        <elementInformation name="current_rating" show="1">40 A 0,03 A tipo A</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Nel campo "Corrente nominale" scrivi In, Idn e tipo, es. 40 A 0,03 A tipo A: viene mostrato sullo schema. Simbolo unifilare: un solo conduttore rappresenta tutti i poli (indica i poli nelle note o nel nome del circuito).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "../11_singlepole/200_fuses_protective_gears/50_residual_current_circuit_breaker/int_diff1.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-5" y1="-10" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <dynamic_text x="5" y="-15.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{15bc4019-4cc0-5b80-95dc-f681ee70ca08}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <ellipse x="-5" y="13" width="10" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-8" y1="0" x2="-3" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="-6" y1="15" x2="-8" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="-8" y1="0" x2="-8" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <terminal uuid="{9fec3a75-09b1-51b3-9027-15f0bae8b13f}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{019620a9-ee10-5cba-b07d-8c9f9ce97210}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="5" y="-3.5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b07c0a58-cfd8-5de7-9116-70ab668662f1}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+    </description>
+</definition>

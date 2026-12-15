@@ -1,0 +1,74 @@
+<definition version="0.100.0" type="element" link_type="master" width="20" height="70" hotspot_x="10" hotspot_y="40">
+    <uuid uuid="{57c422dd-82b9-5121-a8a6-f5abdfb558b8}" />
+    <names>
+        <name lang="ar">قاطع أحدي القطب</name>
+        <name lang="ca">Interruptor</name>
+        <name lang="cs">Jednopólový jistič</name>
+        <name lang="da">Automatsikring</name>
+        <name lang="de">Leitungsschutzschalter 1P</name>
+        <name lang="el">Διακόπτης κυκλώματος</name>
+        <name lang="en">Circuit breaker (single-line)</name>
+        <name lang="lv">Automātslēdzis</name>
+        <name lang="es">Disyuntor termico magnetico</name>
+        <name lang="fi">Katkaisija</name>
+        <name lang="fr">Disjoncteur unipolaire</name>
+        <name lang="hr">Prekidač</name>
+        <name lang="hu">Hibaáram-védőkapcsoló 1P+N</name>
+        <name lang="it">Interruttore magnetotermico (unifilare)</name>
+        <name lang="ja">遮断器</name>
+        <name lang="ko">회로 차단기</name>
+        <name lang="mn">Хэлхээ таслагч</name>
+        <name lang="nb">Effektbryter</name>
+        <name lang="nl">Lastscheider 1</name>
+        <name lang="nl_BE">Stroomonderbreker</name>
+        <name lang="pl">Wyłącznik</name>
+        <name lang="pt">Disjuntor</name>
+        <name lang="pt_BR">Disjuntor</name>
+        <name lang="ro">Întrerupător automat</name>
+        <name lang="ru">Выключатель</name>
+        <name lang="sk">Istič</name>
+        <name lang="sl">Odklopnik</name>
+        <name lang="sr">Прекидач</name>
+        <name lang="sv">Dvärgbrytare</name>
+        <name lang="tr">Devre kesici</name>
+        <name lang="uk">Автоматичний вимикач</name>
+        <name lang="zh">电机断路器</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Interruttore automatico magnetotermico, rappresentazione unifilare</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">Interruttore magnetotermico</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Nel campo "Corrente nominale" scrivi curva e corrente, es. C16: viene mostrato sullo schema. Simbolo unifilare: un solo conduttore rappresenta tutti i poli (indica i poli nelle note o nel nome del circuito).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "../11_singlepole/200_fuses_protective_gears/11_circuit_breakers/disjonct-m.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <line x1="0" y1="16" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="0" y1="3" x2="0" y2="0" x3="-5" y3="-20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <dynamic_text x="6" y="-18.83" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{1c7d719b-0f76-5109-8b7d-72071713d680}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <arc x="-4" y="10.5" width="8" height="5" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="0" y1="8" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="8" x2="5" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="5" y1="3" x2="5" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="3" x2="5" y2="3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-30" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="2" y1="-22" x2="-2" y2="-18" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-2" y1="-22" x2="2" y2="-18" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{d4661715-54ea-57b6-98eb-0af1e7e21d08}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{c85242bb-62bf-5590-994b-3d6a82b6d323}" name="" x="0" y="-30" orientation="n" type="Generic" />
+        <dynamic_text x="6" y="-6.83" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{f3f54a63-18bd-50ca-b5c3-e6fd254965a2}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+    </description>
+</definition>

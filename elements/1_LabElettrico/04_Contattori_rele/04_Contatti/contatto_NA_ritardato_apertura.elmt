@@ -1,0 +1,73 @@
+<definition version="0.100.0" type="element" link_type="slave" width="40" height="60" hotspot_x="22" hotspot_y="30">
+    <uuid uuid="{2a436629-1696-5a7b-80ff-192687b97215}" />
+    <names>
+        <name lang="ar">مُلامس مُؤقت للوصل (NO) يُفتح مُتأخرا</name>
+        <name lang="ca">Contacte simple (temporitzador de retard d'encesa)</name>
+        <name lang="cs">Kontakt NO zpožděný odpad</name>
+        <name lang="da">Enkel kontakt (tændingsforsinkelse)</name>
+        <name lang="de">Schliesser abfallverzögert</name>
+        <name lang="el">Ανοικτή επαφή, καθυστέρηση απενεργοποίησης</name>
+        <name lang="en">Off-delay contact NO</name>
+        <name lang="lv">Vienkāršs kontakts (ieslēgšanas aizture)</name>
+        <name lang="es">Contactor simple (tiempo retardado de apago)</name>
+        <name lang="fi">Yksinkertainen kosketin (päällekytkentäviive)</name>
+        <name lang="fr">Contact simple (tempo repos)</name>
+        <name lang="hr">Jednostavni kontakt (odgoda uključivanja)</name>
+        <name lang="hu">Egyszerű érintkező (bekapcsolási késleltetés)</name>
+        <name lang="it">Contatto NA ritardato alla riapertura (OFF-delay)</name>
+        <name lang="ja">単純接点 (動作遅延タイマー)</name>
+        <name lang="ko">단순 접점 (스위치 온 지연 타이머)</name>
+        <name lang="mn">Энгийн контакт (асаах сааталтай таймер)</name>
+        <name lang="nb">Enkel kontakt (tidsforsinket innkobling)</name>
+        <name lang="nl">Enkel contact (inschakelvertraging timer)</name>
+        <name lang="nl_BE">Eenvoudig contact (inschakelvertraging)</name>
+        <name lang="pl">Zestyk zwierny działający z opóźnieniem</name>
+        <name lang="pt">Contacto simples (tempo de desligado retardado)</name>
+        <name lang="pt_BR">Contato simples temporizado na energização</name>
+        <name lang="ro">Contact simplu (temporizare la conectare)</name>
+        <name lang="ru">Контакт с задержкой при срабатывании (НР)</name>
+        <name lang="sk">Jednoduchý kontakt (oneskorenie zapnutia)</name>
+        <name lang="sl">Enostavni kontakt (zakasnitev vklopa časovnika)</name>
+        <name lang="sr">Прости контакт (тајмер кашњења укључивања)</name>
+        <name lang="sv">Enkelkontakt (tillslagsfördröjd timer)</name>
+        <name lang="tr">Basit kontak (açma gecikmeli zamanlayıcı)</name>
+        <name lang="uk">Простий контакт (таймер затримки ввімкнення)</name>
+        <name lang="zh">常开延时复位触点</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">delayOff</kindInformation>
+        <kindInformation name="state">NO</kindInformation>
+        <kindInformation name="number">1</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Contatto NA temporizzato ritardato alla diseccitazione</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Contatto temporizzato</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Contatto del temporizzatore KT. Numerazione tipica: NA 67-68 o 17-18, NC 55-56 o 15-16 (verifica sul temporizzatore usato).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross_referencing/11_delayed_contacts/con_simple_tmp_r.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <arc x="-14" y="-5" width="10" height="10" start="270" angle="180" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" />
+        <polygon x1="5" y1="-10" x2="10" y2="10" x3="10" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="-4" y1="1.5" x2="7" y2="1.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="-4" y1="-1.5" x2="7" y2="-1.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <dynamic_text x="12.75" y="-9.5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{984c51c0-c38a-5509-88ec-2cb9a6ee0d20}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="10" y1="-20" x2="10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{0c6e1527-91a8-5661-ab77-b2e115db402b}" name="" x="10" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{c1be9e74-85fc-537b-a8f5-9ceea3c0b6e5}" name="" x="10" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="11.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{33fbb59d-b9ad-5deb-8e85-97507a0ef188}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>67</text>
+        </dynamic_text>
+        <dynamic_text x="11.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{4998d339-4c96-56d0-89f3-d5c4012ba8ec}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>68</text>
+        </dynamic_text>
+    </description>
+</definition>

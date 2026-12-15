@@ -1,0 +1,79 @@
+<definition version="0.90" type="element" link_type="simple" width="80" height="70" hotspot_x="50" hotspot_y="30">
+    <uuid uuid="{2cb26823-50cc-5c52-9c00-db682f13b55a}" />
+    <names>
+        <name lang="ar">محرك ثلاثي الأوجه PE + فرامل</name>
+        <name lang="ca">Motor trifàsic PE + FRE</name>
+        <name lang="cs">Trojfázový brzdový motor</name>
+        <name lang="da">Trefaset motor PE + BREMS</name>
+        <name lang="de">Drehstrom Motor mit Bremse</name>
+        <name lang="el">Τριφασικός κινητήρας PE + ΦΡΕΝΟ</name>
+        <name lang="en">Three-phase motor with brake</name>
+        <name lang="lv">Trīsfāžu motors, PE + bremze</name>
+        <name lang="es">Motor trifásico Tierra + Freno</name>
+        <name lang="fi">Kolmivaihemoottori PE + JARRU</name>
+        <name lang="fr">Moteur triphasé PE + BRAKE</name>
+        <name lang="hr">Trofazni motor PE + KOČNICA</name>
+        <name lang="hu">Háromfázisú motor PE + FÉK</name>
+        <name lang="it">Motore asincrono trifase con freno</name>
+        <name lang="ja">三相エンジン PE + ブレーキ</name>
+        <name lang="ko">삼상 모터 PE + 브레이크</name>
+        <name lang="mn">Гурван фазын хөдөлгүүр PE + ТООРМОС</name>
+        <name lang="nb">Trefasemotor PE + BREMS</name>
+        <name lang="nl">Driefasemotor PE + REM</name>
+        <name lang="nl_BE">Driefasige motor PE + REM</name>
+        <name lang="pl">Silnik trójfazowy PE + BRAKE</name>
+        <name lang="pt">Motor trifásico PE + BRAKE</name>
+        <name lang="pt_BR">Motor trifasico PE + freio</name>
+        <name lang="ro">Motor trifazat PE + FRÂNĂ</name>
+        <name lang="ru">Трёхфазный эл. мотор PE + BRAKE</name>
+        <name lang="sk">Trojfázový motor PE + BRZDA</name>
+        <name lang="sl">Trifazni motor PE + ZAVORA</name>
+        <name lang="sr">Трофазни мотор PE + КОЧНИЦА</name>
+        <name lang="sv">Trefasmotor PE + BROMS</name>
+        <name lang="tr">Üç fazlı motor PE + FREN</name>
+        <name lang="uk">Трифазний двигун PE + ГАЛЬМО</name>
+        <name lang="zh">带制动三相电动机</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Motore asincrono trifase con freno elettromagnetico</elementInformation>
+        <elementInformation name="category" show="1">Utilizzatore</elementInformation>
+        <elementInformation name="device_type" show="1">Motore autofrenante</elementInformation>
+        <elementInformation name="voltage_rating" show="1">400 V</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Morsetti U1-V1-W1, PE e bobina del freno. Il freno si sblocca quando la bobina è alimentata.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "391_consumers_actuators/10_engines/motor_three_brake.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <polygon x1="-40" y1="-20" x2="-40" y2="20" x3="-30" y3="20" x4="-30" y4="14" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="-20" y1="0" x2="-23" y2="2" x3="-23" y3="18" x4="-20" y4="20" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text text="W1" x="8" y="-9" rotation="270" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="V1" x="-2" y="-11" rotation="270" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="PE" x="18" y="-11" rotation="270" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="M" x="-10.25" y="18" rotation="0" font="Liberation Sans,18,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="-15" y="-5" width="30" height="30" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <dynamic_text x="-21" y="29.5" z="8" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4b3a2929-f9ce-57c1-a002-b2a3710ede74}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="0" y1="-20" x2="0" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="-20" x2="10" y2="-1.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="-20" x2="-10" y2="-1.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <arc x="-17.5" y="-7.5" width="35" height="35" start="320" angle="70" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="true" />
+        <rect x="-35" y="6" width="10" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-25" y1="10" x2="-24" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-30" y1="6" x2="-30" y2="-17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="U1" x="-12" y="-10" rotation="270" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <polygon x1="20" y1="-20" x2="20" y2="10" x3="18" y3="12" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal uuid="{5dbd9109-303d-5fd0-9e86-91e3f3b447a6}" name="A1" x="-40" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{50e98a26-d334-5ed2-a2fe-936c1145c21d}" name="V1" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{fc9b7675-7290-5e22-a1de-f35a909db34d}" name="W1" x="10" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{c97c66fb-57fd-5ea9-8550-03abbf2dc8eb}" name="U1" x="-10" y="-20" orientation="n" type="Generic" />
+        <line x1="-30" y1="-21" x2="-30" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{accaf5f0-8263-54dd-bec3-e43f2796912c}" name="A2" x="-30" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{447c16aa-c2f0-5f98-b0cc-6615b60c7d95}" name="PE" x="20" y="-20" orientation="n" type="Generic" />
+    </description>
+</definition>

@@ -1,0 +1,68 @@
+<definition type="element" link_type="simple" hotspot_x="5" hotspot_y="24" width="10" height="50" version="0.100.1">
+    <uuid uuid="{83d983a4-70a1-58cc-8aad-f59f9432a402}" />
+    <names>
+        <name lang="ar">وحدة شمسية كهروضوئية</name>
+        <name lang="ca">Mòdul solar fotovoltaic</name>
+        <name lang="cs">Fotovoltaický solární modul</name>
+        <name lang="da">Fotovoltaisk solmodul</name>
+        <name lang="de">Photovoltaik-Solar-Modul</name>
+        <name lang="el">Φωτοβολταϊκό ηλιακό πλαίσιο</name>
+        <name lang="en">PV module / string</name>
+        <name lang="lv">Fotoelektriskais modulis</name>
+        <name lang="es">Módulo solar fotovoltaico</name>
+        <name lang="fi">Aurinkosähkömoduuli</name>
+        <name lang="fr">Module solaire photovoltaïque</name>
+        <name lang="hr">Fotonaponski solarni modul</name>
+        <name lang="hu">Fotovoltaikus napelem modul</name>
+        <name lang="it">Modulo / stringa fotovoltaica</name>
+        <name lang="ja">太陽光発電モジュール</name>
+        <name lang="ko">태양광 모듈</name>
+        <name lang="mn">Фотовольт нарны модуль</name>
+        <name lang="nb">Fotovoltaisk solmodul</name>
+        <name lang="nl">Fotovoltaïsche zonnemodule</name>
+        <name lang="nl_BE">Fotovoltaïsche zonnemodule</name>
+        <name lang="pl">Moduł fotowoltaiczny</name>
+        <name lang="pt">Módulo solar fotovoltaico</name>
+        <name lang="pt_BR">Módulo solar fotovoltaico</name>
+        <name lang="ro">Modul solar fotovoltaic</name>
+        <name lang="ru">Фотоэлектрический солнечный модуль</name>
+        <name lang="sk">Fotovoltaický solárny modul</name>
+        <name lang="sl">Fotovoltaični solarni modul</name>
+        <name lang="sr">Фотоволтаични соларни модул</name>
+        <name lang="sv">Fotovoltaisk solmodul</name>
+        <name lang="tr">Fotovoltaik güneş modülü</name>
+        <name lang="uk">Фотоелектричний сонячний модуль</name>
+        <name lang="zh">光伏太阳能组件</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Generatore fotovoltaico (modulo o stringa di moduli in serie)</elementInformation>
+        <elementInformation name="category" show="1">Produzione</elementInformation>
+        <elementInformation name="device_type" show="1">Generatore fotovoltaico</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Nelle note indica moduli per stringa, Voc e Isc della stringa e potenza di picco (es. 12 x 333 Wp = 4 kWp).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "392_generators_sources/10_generators/photovoltaic_solar_module.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <line end1="none" end2="none" y1="-20" antialias="false" y2="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5" />
+        <dynamic_text frame="false" Halignment="AlignLeft" x="-2" y="-25" z="2" rotation="0" font="Liberation Sans,5,-1,5,25,0,0,0,0,0,Regular" text_width="-1" uuid="{ddf750cc-fa95-5b2c-819c-6aee7749c654}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
+            <text>+</text>
+        </dynamic_text>
+        <dynamic_text frame="false" Halignment="AlignLeft" x="-2" y="7" z="3" rotation="0" font="Liberation Sans,5,-1,5,25,0,0,0,0,0,Regular" text_width="-1" uuid="{32c2f0b0-adb3-52c8-99d3-11cadd4f07a5}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
+            <text>−</text>
+        </dynamic_text>
+        <dynamic_text frame="false" Halignment="AlignLeft" x="-30" y="-17" z="4" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{26a7b645-0c86-56fe-96e4-651961e5f734}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <rect ry="0" x="-3" y="-10" antialias="false" style="line-style:normal;line-weight:normal;filling:white;color:black" width="6" height="20" rx="0" />
+        <polygon y1="-10" antialias="false" y2="-5" y3="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-3" x2="0" x3="3" />
+        <terminal type="Generic" x="0" y="20" name="−" uuid="{a7a1e0b5-74e2-5101-a2eb-516efe20e411}" orientation="s" />
+        <terminal type="Generic" x="0" y="-20" name="+" uuid="{4aa3ff6a-0cb8-583e-afef-d617f44c5eab}" orientation="n" />
+        <text text="+" x="3" y="-16" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="−" x="3" y="19" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+    </description>
+</definition>

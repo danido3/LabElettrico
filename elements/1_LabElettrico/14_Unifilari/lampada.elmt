@@ -1,0 +1,25 @@
+<definition version="0.5" height="30" hotspot_x="15" hotspot_y="15" type="element" link_type="simple" width="30" orientation="dyyy">
+    <uuid uuid="{3dd8f921-7b00-5d5b-a8af-f55eb0d07491}" />
+    <names>
+        <name lang="it">Lampada (unifilare)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Punto luce (simbolo planimetrico/unifilare)</elementInformation>
+        <elementInformation name="category" show="1">Impianto civile</elementInformation>
+        <elementInformation name="device_type" show="1">Lampada</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.</informations>
+    <description>
+        <line y2="10" x2="10" end1="none" x1="-10" length1="1.5" y1="-10" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" antialias="true" />
+        <line y2="-10" x2="10" end1="none" x1="-10" length1="1.5" y1="10" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" antialias="true" />
+        <input text="_" size="9" tagg="label" y="0" x="15" />
+        <terminal y="0" orientation="w" x="0" uuid="{f1ae3352-4f0e-52d6-8414-ca5488ccdcf0}" />
+        <dynamic_text x="17" y="-15" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{d08092cd-694a-590f-86ed-343166cfb0e3}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

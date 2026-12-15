@@ -1,0 +1,69 @@
+<definition version="0.100.0" type="element" link_type="simple" width="30" height="60" hotspot_x="15" hotspot_y="30">
+    <uuid uuid="{3e591d9f-57de-5013-bcbd-06b20a6873be}" />
+    <names>
+        <name lang="ar">مصباح</name>
+        <name lang="ca">Llum</name>
+        <name lang="cs">Kontrolka</name>
+        <name lang="da">Lys</name>
+        <name lang="de">Meldeleuchte</name>
+        <name lang="el">Λυχνία</name>
+        <name lang="en">Pilot light</name>
+        <name lang="lv">Gaismas indikators</name>
+        <name lang="es">Lámpara</name>
+        <name lang="fi">Valo</name>
+        <name lang="fr">Lampe</name>
+        <name lang="hr">Svjetlo</name>
+        <name lang="hu">Lámpa</name>
+        <name lang="it">Lampada di segnalazione</name>
+        <name lang="ja">表示灯</name>
+        <name lang="ko">등</name>
+        <name lang="mn">Гэрэл</name>
+        <name lang="nb">Lampe</name>
+        <name lang="nl">Lamp</name>
+        <name lang="nl_BE">Licht</name>
+        <name lang="pl">Lampa</name>
+        <name lang="pt">Lâmpada</name>
+        <name lang="pt_BR">Lâmpada</name>
+        <name lang="ro">Lumină</name>
+        <name lang="ru">Лампа</name>
+        <name lang="sk">Kontrolka</name>
+        <name lang="sl">Luč</name>
+        <name lang="sr">Светло</name>
+        <name lang="sv">Indikeringslampa</name>
+        <name lang="tr">Işık</name>
+        <name lang="uk">Світло</name>
+        <name lang="zh">灯2</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Lampada spia di segnalazione</elementInformation>
+        <elementInformation name="category" show="1">Segnalazione</elementInformation>
+        <elementInformation name="device_type" show="1">Lampada spia</elementInformation>
+        <elementInformation name="voltage_rating" show="1">24 V AC</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Colori CEI EN 60204-1: verde marcia, rosso allarme/arresto, giallo anomalia. Scrivi il colore nelle note.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <ellipse x="-10" y="-10" width="20" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="7" y1="-7" x2="-7" y2="7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-7" y1="-7" x2="7" y2="7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="15" y="-9.5" z="6" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{7d76de23-9470-545f-965b-4c847e376a45}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <terminal uuid="{74b8a926-f0ba-5948-8335-6526463dec0e}" name="A1" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{e09b83fe-9fa9-5654-aa1a-966d292f9962}" name="A2" x="0" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{442c74ee-45ea-541b-ba8b-eb927f71eac2}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>X1</text>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{85772337-f247-559a-90a9-b6b165ffaaec}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>X2</text>
+        </dynamic_text>
+    </description>
+</definition>

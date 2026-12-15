@@ -1,0 +1,69 @@
+<definition version="0.100.0" type="element" link_type="simple" width="20" height="60" hotspot_x="10" hotspot_y="30">
+    <uuid uuid="{6a9ea8eb-f026-5f9a-8420-b5e7d10e2aad}" />
+    <names>
+        <name lang="ar">حامي من الصواعق</name>
+        <name lang="ca">Protector de sobretensions</name>
+        <name lang="cs">Bleskojistka, ochrana proti přepětí</name>
+        <name lang="da">Overspændingsbeskytter</name>
+        <name lang="de">Blitzschutz</name>
+        <name lang="el">Απαγωγέας υπέρτασης</name>
+        <name lang="en">SPD (single-line)</name>
+        <name lang="lv">Pārsprieguma aizsargierīce</name>
+        <name lang="es">Protección contra descargas</name>
+        <name lang="fi">Ylijännitesuoja</name>
+        <name lang="fr">Parafoudre</name>
+        <name lang="hr">Odvodnik prenapona</name>
+        <name lang="hu">Túlfeszültség védő</name>
+        <name lang="it">SPD (unifilare)</name>
+        <name lang="ja">サージ保護器</name>
+        <name lang="ko">과전압 보호기</name>
+        <name lang="mn">Хэт хүчдэлийн хамгаалагч</name>
+        <name lang="nb">Overspenningsvern</name>
+        <name lang="nl">Overspanning beveiliging</name>
+        <name lang="nl_BE">Overspanningsafleider</name>
+        <name lang="pl">Ogranicznik przepięć</name>
+        <name lang="pt">Descarregador de sobretensões</name>
+        <name lang="pt_BR">DPS - Dispositivo de proteção contra surtos</name>
+        <name lang="ro">Protector la supratensiune</name>
+        <name lang="ru">Ограничитель перенапряжения</name>
+        <name lang="sk">Prepäťová ochrana</name>
+        <name lang="sl">Odvodnik prenapetosti</name>
+        <name lang="sr">Заштитник од пренапона</name>
+        <name lang="sv">Överspänningsskydd</name>
+        <name lang="tr">Aşırı gerilim koruyucu</name>
+        <name lang="uk">Обмежувач перенапруги</name>
+        <name lang="zh">电涌保护器</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Scaricatore di sovratensione, rappresentazione unifilare</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">SPD</elementInformation>
+        <elementInformation name="current_rating" show="1">Tipo 2</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Collega il morsetto in basso alla barra PE con il percorso più corto possibile (idealmente &lt; 0,5 m in totale). A monte serve la protezione indicata dal costruttore (fusibile o magnetotermico). Simbolo unifilare: un solo conduttore rappresenta tutti i poli (indica i poli nelle note o nel nome del circuito).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "200_fuses_protective_gears/90_overvoltage_protections/parafoudre.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <line x1="0" y1="-8" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="-2" y1="-8" x2="-2" y2="-8" x3="2" y3="-8" x4="0" y4="-2" antialias="true" style="line-style:normal;line-weight:thin;filling:black;color:black" />
+        <line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="7" y="-8.83" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2785d750-674a-53a0-aa78-0dbcdea177f4}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="4" y1="10" x2="4" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-4" y1="10" x2="4" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="4" y1="-10" x2="-4" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-4" y1="-10" x2="-4" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{f79ce07a-a254-5f4f-9db4-1c60aefeb25a}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{ce9dd040-fd39-5379-9454-3000f48c23bb}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="7" y="3.17" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{6817fbb1-b1e0-5f36-ad4a-fb62bd0b329f}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+    </description>
+</definition>

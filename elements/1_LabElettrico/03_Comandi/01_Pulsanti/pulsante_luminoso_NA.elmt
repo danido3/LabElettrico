@@ -1,0 +1,51 @@
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="40" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{84bf736d-509b-5ff6-a806-121aa41cae1d}" />
+    <names>
+        <name lang="it">Pulsante luminoso NA (marcia)</name>
+        <name lang="en">Illuminated push-button NO</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Pulsante NA con lampada incorporata</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Pulsante luminoso</elementInformation>
+        <elementInformation name="voltage_rating" show="1">24 V AC</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Contatto 13-14, lampada X1-X2: la lampada si accende di solito con un contatto ausiliario del contattore (segnala la marcia).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{987db6b1-846c-50ed-bd2a-88781ee7f941}" x="0" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{cc83c014-e5d8-5fa1-a1c7-6aa3dfed4b1c}" x="0" y="20" orientation="s" name="" type="Generic" />
+        <polygon x1="-7" y1="-5" x2="-10" y2="-5" x3="-10" y3="5" x4="-7" y4="5" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-10" y1="0" x2="-2.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <circle x="25" y="-5" diameter="10" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="26.5" y1="-3.5" x2="33.5" y2="3.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="26.5" y1="3.5" x2="33.5" y2="-3.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="30" y1="-20" x2="30" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="30" y1="5" x2="30" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{7fd71f29-950b-5fd8-a05e-4a36d080a441}" x="30" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{8819302c-27f2-5745-bf09-467fdbc84a23}" x="30" y="20" orientation="s" name="" type="Generic" />
+        <dynamic_text x="38" y="-16" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c71739d0-74b4-57a7-84c9-5c044a81e0c7}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{3f2083a5-e902-58a7-b58b-9fa639ba3129}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>13</text>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{25c30d17-5ad9-5316-b396-d3e6d54856de}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>14</text>
+        </dynamic_text>
+        <dynamic_text x="31.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{272c12d4-fccb-5abc-b47e-8ea84fd57eb9}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>X1</text>
+        </dynamic_text>
+        <dynamic_text x="31.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{529a0a96-f879-5bd8-b5a1-8e36eb2d53b6}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>X2</text>
+        </dynamic_text>
+    </description>
+</definition>

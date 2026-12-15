@@ -1,0 +1,31 @@
+<definition version="0.100.0" type="element" link_type="simple" width="20" height="40" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{ae514142-8b21-53e8-aa62-28dafd6e7345}" />
+    <names>
+        <name lang="it">Interruttore unipolare</name>
+        <name lang="en">One-way switch (1P)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Interruttore unipolare da incasso (contatto in chiusura)</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Interruttore</elementInformation>
+        <elementInformation name="voltage_rating" show="1">250 V</elementInformation>
+        <elementInformation name="current_rating" show="1">16 A</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Interrompe la fase che va al punto luce.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{7eeddd7b-2091-5d2f-bd26-56a8660e4617}" x="0" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{019d55ce-2e35-538d-9bcb-6d03d788e39d}" x="0" y="20" orientation="s" name="" type="Generic" />
+        <dynamic_text x="6" y="-16" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{117d0559-3f7f-57b2-ab41-2bc376bbec23}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

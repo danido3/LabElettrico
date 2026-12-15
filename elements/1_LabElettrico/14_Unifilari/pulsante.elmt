@@ -1,0 +1,25 @@
+<definition width="30" version="0.4" hotspot_x="15" hotspot_y="16" height="30" link_type="simple" type="element" orientation="dyyy">
+    <uuid uuid="{ef2407c5-9f17-5d27-956d-a48950f21076}" />
+    <names>
+        <name lang="it">Pulsante (unifilare)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Pulsante (simbolo planimetrico/unifilare)</elementInformation>
+        <elementInformation name="category" show="1">Impianto civile</elementInformation>
+        <elementInformation name="device_type" show="1">Pulsante</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.</informations>
+    <description>
+        <circle x="-10" y="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="20" />
+        <input x="15" y="0" size="9" rotate="true" text="_" tagg="label" />
+        <circle x="-6" y="-6" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <terminal x="0" y="-10" orientation="n" uuid="{20a7c6ec-09c4-5bf6-8fc3-2f7ddafc12bc}" />
+        <dynamic_text x="17" y="-16" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{5c024312-6ddf-506b-a01a-1835d1d32f32}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

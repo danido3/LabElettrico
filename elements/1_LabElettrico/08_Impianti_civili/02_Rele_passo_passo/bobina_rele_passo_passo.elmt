@@ -1,0 +1,71 @@
+<definition version="0.100.0" type="element" link_type="master" width="40" height="60" hotspot_x="20" hotspot_y="32">
+    <uuid uuid="{af05ab87-625a-51fc-af8c-23af400337e7}" />
+    <names>
+        <name lang="ar">مفتاح تحكم عن بعد</name>
+        <name lang="ca">Interruptor controlat a distància</name>
+        <name lang="cs">Dálkově ovládaný spínač</name>
+        <name lang="da">Fjernbetjent afbryder</name>
+        <name lang="de">Stromstossrelais</name>
+        <name lang="el">Τηλεχειριζόμενος διακόπτης</name>
+        <name lang="en">Impulse relay coil</name>
+        <name lang="lv">Tālvadības slēdzis</name>
+        <name lang="es">Interruptor a control remoto 1P1T</name>
+        <name lang="fi">Kauko-ohjattu kytkin</name>
+        <name lang="fr">Télérupteur</name>
+        <name lang="hr">Daljinski upravljana sklopka</name>
+        <name lang="hu">Távoli vezérlésű relé</name>
+        <name lang="it">Relè passo-passo (bobina)</name>
+        <name lang="ja">遠隔操作スイッチ</name>
+        <name lang="ko">원격 제어 스위치</name>
+        <name lang="mn">Алсын удирдлагатай унтраалга</name>
+        <name lang="nb">Fjernstyrt bryter</name>
+        <name lang="nl">Afstand bestuurbaar schakelaar</name>
+        <name lang="nl_BE">Op afstand bediende schakelaar</name>
+        <name lang="pl">Łącznik zdalnie sterowany</name>
+        <name lang="pt">Interruptor de comando remoto</name>
+        <name lang="pt_BR">Telerruptor</name>
+        <name lang="ro">Întrerupător cu comandă la distanță</name>
+        <name lang="ru">Выключатель с дистанционным управлением</name>
+        <name lang="sk">Diaľkovo ovládaný spínač</name>
+        <name lang="sl">Daljinsko krmiljeno stikalo</name>
+        <name lang="sr">Даљински управљан прекидач</name>
+        <name lang="sv">Fjärrstyrd brytare</name>
+        <name lang="tr">Uzaktan kumandalı şalter</name>
+        <name lang="uk">Вимикач з дистанційним керуванням</name>
+        <name lang="zh">脉冲继电器</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">coil</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Bobina di relè passo-passo (relè interruttore)</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Relè passo-passo</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Elemento master: collegagli il "Contatto relè passo-passo". Ogni impulso dei pulsanti cambia lo stato del contatto.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "310_relays_contactors_contacts/01_coils/telerupteur.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <rect x="-14" y="-8" width="28" height="16" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-20" x2="0" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="2" y="10" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{0bb086b0-3f68-512d-bbb2-deaa04dba714}" font="Liberation Sans,4,-1,5,25,0,0,0,0,0,Regular">
+            <text>A2</text>
+        </dynamic_text>
+        <dynamic_text x="2" y="-25" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{d2c54302-a295-5316-9edd-a4dd0882ca15}" font="Liberation Sans,4,-1,5,25,0,0,0,0,0,Regular">
+            <text>A1</text>
+        </dynamic_text>
+        <line x1="0" y1="8" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="25" y="-9" z="6" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{854e9ff3-7deb-5868-ba47-382d7804c7d6}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <polygon x1="-9" y1="4" x2="0" y2="4" x3="0" y3="-4" x4="10" y4="-4" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal uuid="{17847987-149b-5c21-bf0a-42db5d9dfe03}" name="A1" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{141ac2e8-2e63-5230-951f-3b3e9f7ef1a6}" name="A2" x="0" y="20" orientation="s" type="Generic" />
+    </description>
+</definition>

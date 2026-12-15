@@ -1,0 +1,59 @@
+<definition version="0.100.0" type="element" link_type="simple" width="130" height="60" hotspot_x="60" hotspot_y="30">
+    <uuid uuid="{3c5345ef-ab6d-51b4-8f4c-0241541cad83}" />
+    <names>
+        <name lang="it">Inverter ibrido (FV + batteria + backup)</name>
+        <name lang="en">Hybrid inverter</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Inverter ibrido monofase con ingresso FV, batteria e uscita di backup</elementInformation>
+        <elementInformation name="category" show="1">Produzione</elementInformation>
+        <elementInformation name="device_type" show="1">Inverter ibrido</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Morsetti a sinistra in basso: rete (a valle del contatore di scambio; il meter del sistema misura lo scambio). A destra in basso: uscita backup/EPS per i carichi privilegiati. Verifica i nomi dei morsetti sul manuale del modello scelto.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-60" y="-20" width="120" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-50" y1="-30" x2="-50" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{8eca1253-d94e-58fb-a5b2-ee9ce825b533}" x="-50" y="-30" orientation="n" name="PV+" type="Generic" />
+        <text text="PV+" x="-48.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-30" y1="-30" x2="-30" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{4f83dfb1-70e6-5b6c-8fe9-4c7b428c0c90}" x="-30" y="-30" orientation="n" name="PV−" type="Generic" />
+        <text text="PV−" x="-28.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="20" y1="-30" x2="20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{044bbe65-fd02-5736-ab67-4a4412d5021e}" x="20" y="-30" orientation="n" name="BAT+" type="Generic" />
+        <text text="BAT+" x="21.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="40" y1="-30" x2="40" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{c260fd61-761d-5054-ace9-b3dbb2bb32ad}" x="40" y="-30" orientation="n" name="BAT−" type="Generic" />
+        <text text="BAT−" x="41.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-50" y1="30" x2="-50" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{eae2b4b3-e46a-5861-8fb5-5dd5858cc4ee}" x="-50" y="30" orientation="s" name="L" type="Generic" />
+        <text text="L" x="-48.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-40" y1="30" x2="-40" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{7baa5f04-f2df-5351-95bc-008d4a95c774}" x="-40" y="30" orientation="s" name="N" type="Generic" />
+        <text text="N" x="-38.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-30" y1="30" x2="-30" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{5332f617-d608-514f-a50d-374516cb7010}" x="-30" y="30" orientation="s" name="PE" type="Generic" />
+        <text text="PE" x="-28.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="30" y1="30" x2="30" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{cad1528d-a78e-555d-adb2-022ed71769bc}" x="30" y="30" orientation="s" name="L" type="Generic" />
+        <text text="L" x="31.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="40" y1="30" x2="40" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{2817234a-63a3-58ad-83d2-39c05ed2802d}" x="40" y="30" orientation="s" name="N" type="Generic" />
+        <text text="N" x="41.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Inverter ibrido" x="-22" y="2" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="ingresso FV" x="-57" y="-5" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="batteria" x="20" y="-5" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="rete" x="-57" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="backup (EPS)" x="20" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="64" y="-18" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{73299a08-6d94-5317-bd62-5ba41022f8ae}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

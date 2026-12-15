@@ -1,0 +1,70 @@
+<definition version="0.100.0" type="element" link_type="slave" width="20" height="60" hotspot_x="10" hotspot_y="30">
+    <uuid uuid="{2fff61a7-861d-539d-aea4-cf8d763bfad6}" />
+    <names>
+        <name lang="ar">مُلامس بسيط (NO)</name>
+        <name lang="ca">Contacte senzill</name>
+        <name lang="cs">Spínací kontakt</name>
+        <name lang="da">Enkel kontakt</name>
+        <name lang="de">Schliesser</name>
+        <name lang="el">Απλή επαφή, ανοικτή</name>
+        <name lang="en">Auxiliary contact NO</name>
+        <name lang="lv">Vienkāršs kontakts</name>
+        <name lang="es">Contactor simple</name>
+        <name lang="fi">Yksinkertainen kosketin</name>
+        <name lang="fr">Contact simple</name>
+        <name lang="hr">Jednostavni kontakt</name>
+        <name lang="hu">Egyszerű érintkező</name>
+        <name lang="it">Contatto ausiliario NA</name>
+        <name lang="ja">単純接点</name>
+        <name lang="ko">단순 접점</name>
+        <name lang="mn">Энгийн контакт</name>
+        <name lang="nb">Enkel kontakt</name>
+        <name lang="nl">contact enkel</name>
+        <name lang="nl_BE">Eenvoudig contact</name>
+        <name lang="pl">Zestyk zwierny</name>
+        <name lang="pt">Contacto simples (NO)</name>
+        <name lang="pt_BR">Contato simples</name>
+        <name lang="ro">Contact simplu</name>
+        <name lang="ru">Проктой контакт (НР)</name>
+        <name lang="sk">Jednoduchý kontakt</name>
+        <name lang="sl">Enostavni kontakt</name>
+        <name lang="sr">Прости контакт</name>
+        <name lang="sv">Enkelkontakt</name>
+        <name lang="tr">Basit kontak</name>
+        <name lang="uk">Простий контакт</name>
+        <name lang="zh">简单连接器</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">simple</kindInformation>
+        <kindInformation name="state">NO</kindInformation>
+        <kindInformation name="number">1</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Contatto ausiliario normalmente aperto</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Contatto</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Collegalo alla bobina (contattore Q, relè KA, temporizzatore KT) con il riferimento incrociato: seleziona il contatto, poi nel riquadro Proprietà della selezione, scheda Riferimento incrociato, tasto destro sulla bobina &gt; Collegare l'elemento. Numera i morsetti: NA x3-x4, NC x1-x2.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <dynamic_text x="2.75" y="-9.5" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{488069f7-1273-5aaa-b5be-9642d5a88b07}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{4f961968-ea70-5ca8-9c32-f3151d0d8d70}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{e88b245b-9047-5b62-ba04-78425b6ce764}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{e023afa1-4b73-54ed-b7df-2e26af466696}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>13</text>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{fd148f7f-396b-57c6-af51-21a7243524ca}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>14</text>
+        </dynamic_text>
+    </description>
+</definition>

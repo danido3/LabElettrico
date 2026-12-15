@@ -1,0 +1,41 @@
+<definition version="0.100.0" type="element" link_type="simple" width="50" height="50" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{a3a0eb1b-b331-55f8-ae29-f1d2ca12f285}" />
+    <names>
+        <name lang="it">Presa CEE 2P+T 16 A 230 V (blu)</name>
+        <name lang="en">CEE socket 2P+E 16 A 230 V</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Presa industriale CEE (IEC 60309) 2P+T 16 A 230 V, colore blu</elementInformation>
+        <elementInformation name="category" show="1">Utilizzatore</elementInformation>
+        <elementInformation name="device_type" show="1">Presa industriale</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="current_rating" show="1">16 A</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Blu = 230 V; con interblocco se richiesto. Protezione tipica: magnetotermico differenziale C16 30 mA.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <circle x="-13" y="-3" diameter="26" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-10" y1="-20" x2="-10" y2="1.69" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{ee4828c5-9405-569d-baad-dad7af1e4092}" x="-10" y="-20" orientation="n" name="L" type="Generic" />
+        <text text="L" x="-8.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="0" y1="-20" x2="0" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{9a0afa12-9658-5e2d-8f70-27a8131d3545}" x="0" y="-20" orientation="n" name="N" type="Generic" />
+        <text text="N" x="1.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="10" y1="-20" x2="10" y2="1.69" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{8562d88d-7f03-5dc6-bc38-3375b103e1fb}" x="10" y="-20" orientation="n" name="PE" type="Generic" />
+        <text text="PE" x="11.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="16" y="-18" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{685245f4-850d-52be-a9ad-80b29eef6def}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-12" y="10" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{86ccad54-049f-5b9a-ae77-0ec4d9a7e4d3}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+    </description>
+</definition>

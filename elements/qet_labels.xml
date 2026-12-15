@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sigle: CEI Tab. 21, con QF, ID, QM, QS, KA, KT, RP -->
+<labels>
+  <category name="1_LabElettrico">
+    <category name="01_Alimentazione_misura">
+      <category name="01_Trasformatori">
+        <prefix>T</prefix>
+      </category>
+      <category name="02_Alimentatori">
+        <prefix>T</prefix>
+      </category>
+      <prefix />
+    </category>
+    <category name="02_Protezioni">
+      <category name="01_Fusibili">
+        <prefix>F</prefix>
+      </category>
+      <category name="02_Sezionatori">
+        <prefix>QS</prefix>
+      </category>
+      <category name="03_Magnetotermici">
+        <prefix>QF</prefix>
+      </category>
+      <category name="04_Differenziali">
+        <prefix>ID</prefix>
+      </category>
+      <category name="05_Salvamotori">
+        <prefix>QM</prefix>
+      </category>
+      <category name="06_Rele_termici">
+        <prefix>F</prefix>
+      </category>
+      <category name="07_SPD">
+        <prefix>F</prefix>
+      </category>
+    </category>
+    <category name="03_Comandi">
+      <category name="01_Pulsanti">
+        <prefix>S</prefix>
+      </category>
+      <category name="02_Selettori">
+        <prefix>S</prefix>
+      </category>
+      <category name="03_Finecorsa">
+        <prefix>B</prefix>
+      </category>
+      <category name="04_Galleggianti">
+        <prefix>B</prefix>
+      </category>
+    </category>
+    <category name="04_Contattori_rele">
+      <category name="01_Bobine_contattori">
+        <prefix>Q</prefix>
+      </category>
+      <category name="02_Bobine_rele_ausiliari">
+        <prefix>KA</prefix>
+      </category>
+      <category name="03_Bobine_temporizzatori">
+        <prefix>KT</prefix>
+      </category>
+      <category name="04_Contatti">
+        <prefix />
+      </category>
+      <category name="05_Rele_a_zoccolo">
+        <prefix>KA</prefix>
+      </category>
+    </category>
+    <category name="05_Segnalazione">
+      <category name="01_Lampade_spia">
+        <prefix>P</prefix>
+      </category>
+      <category name="02_Segnalatori_acustici">
+        <prefix>P</prefix>
+      </category>
+    </category>
+    <category name="06_Utilizzatori">
+      <category name="01_Motori">
+        <prefix>M</prefix>
+      </category>
+      <category name="02_Elettrovalvole">
+        <prefix>Q</prefix>
+      </category>
+      <category name="03_Prese_industriali">
+        <prefix>X</prefix>
+      </category>
+    </category>
+    <category name="07_Morsetti">
+      <prefix>X</prefix>
+    </category>
+    <category name="08_Impianti_civili">
+      <category name="01_Comandi">
+        <prefix>S</prefix>
+      </category>
+      <category name="02_Rele_passo_passo">
+        <prefix>RP</prefix>
+      </category>
+      <category name="03_Punti_luce">
+        <prefix>P</prefix>
+      </category>
+      <category name="04_Prese">
+        <prefix>X</prefix>
+      </category>
+    </category>
+    <category name="09_Domotica">
+      <category name="01_Moduli_rele_Shelly">
+        <prefix>K</prefix>
+      </category>
+    </category>
+    <category name="10_Fotovoltaico_EV">
+      <category name="01_Moduli_FV">
+        <prefix>G</prefix>
+      </category>
+      <category name="02_Inverter">
+        <prefix>T</prefix>
+      </category>
+      <category name="03_Accumulo">
+        <prefix>G</prefix>
+      </category>
+      <category name="04_Sezionatori_DC">
+        <prefix>QS</prefix>
+      </category>
+      <category name="05_Ricarica_EV">
+        <prefix>EV</prefix>
+      </category>
+    </category>
+    <category name="11_Fronte_quadro">
+      <category name="01_Protezioni">
+        <prefix />
+      </category>
+      <category name="02_Comando_misura">
+        <prefix />
+      </category>
+      <category name="03_Centralini">
+        <prefix />
+      </category>
+    </category>
+    <category name="12_Montaggio">
+      <category name="01_Cassette_scatole">
+        <prefix />
+      </category>
+      <category name="02_Morsetti_a_leva">
+        <prefix>X</prefix>
+      </category>
+    </category>
+    <category name="13_PLC">
+      <category name="01_Moduli_logici">
+        <prefix>A</prefix>
+      </category>
+      <category name="02_Ingressi_uscite">
+        <prefix>A</prefix>
+      </category>
+      <category name="03_Sensori">
+        <prefix>B</prefix>
+      </category>
+      <category name="04_PLC_Siemens">
+        <prefix>A</prefix>
+      </category>
+    </category>
+    <category name="14_Unifilari">
+      <prefix />
+    </category>
+    <category name="15_Esercitazioni">
+      <prefix />
+    </category>
+  </category>
+  <category name="2_Componenti">
+    <category name="01_Alimentazione_terra">
+      <prefix />
+    </category>
+    <category name="02_Sezionamento_protezione">
+      <prefix>Q</prefix>
+    </category>
+    <category name="03_Comando_manuale">
+      <prefix>S</prefix>
+    </category>
+    <category name="04_Contattori_rele">
+      <prefix>K</prefix>
+    </category>
+    <category name="05_Utilizzatori">
+      <prefix>M</prefix>
+    </category>
+    <category name="06_Segnalazione">
+      <prefix>P</prefix>
+    </category>
+    <category name="07_Sensori_strumenti">
+      <prefix>B</prefix>
+    </category>
+    <category name="08_Alimentatori_trasformatori">
+      <prefix>T</prefix>
+    </category>
+    <category name="09_Automazione">
+      <prefix>A</prefix>
+    </category>
+    <category name="10_Morsetti_cavi_connettori">
+      <prefix>X</prefix>
+    </category>
+    <category name="11_Cartiglio_riferimenti">
+      <prefix />
+    </category>
+  </category>
+  <category name="8_Cataloghi_marche">
+    <category name="Siemens_modulari">
+      <category name="MCB">
+        <prefix>QF</prefix>
+      </category>
+      <category name="RCBO">
+        <prefix>QF</prefix>
+      </category>
+      <category name="AFDD">
+        <prefix>QF</prefix>
+      </category>
+      <category name="AFDD+MCB">
+        <prefix>QF</prefix>
+      </category>
+      <category name="RCCB">
+        <prefix>ID</prefix>
+      </category>
+      <category name="SPD">
+        <prefix>F</prefix>
+      </category>
+      <category name="TERM">
+        <prefix />
+      </category>
+    </category>
+    <category name="Solion_FV">
+      <prefix />
+    </category>
+  </category>
+</labels>

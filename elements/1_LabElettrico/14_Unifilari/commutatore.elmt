@@ -1,0 +1,28 @@
+<definition width="70" version="0.4" hotspot_x="35" hotspot_y="45" height="60" link_type="simple" type="element" orientation="dyyy">
+    <uuid uuid="{869e8da6-0bca-55ce-a477-21d9522a7f7b}" />
+    <names>
+        <name lang="it">Commutatore unipolare (unifilare)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Commutatore (simbolo planimetrico/unifilare)</elementInformation>
+        <elementInformation name="category" show="1">Impianto civile</elementInformation>
+        <elementInformation name="device_type" show="1">Commutatore</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.</informations>
+    <description>
+        <line length1="1.5" length2="1.5" antialias="true" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-34" x1="-29" y2="-40" x2="-16" />
+        <line length1="1.5" length2="1.5" antialias="true" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" x1="-4" y2="-40" x2="-16" />
+        <circle x="-10" y="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="20" />
+        <line length1="1.5" length2="1.5" antialias="true" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" x1="4" y2="-40" x2="16" />
+        <line length1="1.5" length2="1.5" antialias="true" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-40" x1="16" y2="-34" x2="29" />
+        <input x="20" y="0" size="9" rotate="true" text="_" tagg="label" />
+        <terminal x="0" y="-10" orientation="n" uuid="{7b2bba82-b70f-56e7-89cd-15b93ab8569c}" />
+        <dynamic_text x="37" y="-45" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{28b12e44-e8a6-5ab1-98f7-5d49935bf791}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

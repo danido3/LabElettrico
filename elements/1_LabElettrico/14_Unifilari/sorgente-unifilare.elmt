@@ -1,0 +1,20 @@
+<definition width="30" version="0.4" hotspot_x="14" hotspot_y="4" height="10" link_type="simple" type="element" orientation="dyyy">
+    <uuid uuid="{6a3b44d4-e118-5deb-8580-15c610485c8b}" />
+    <names>
+        <name lang="it">Sorgente unifilare</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Arrivo linea (simbolo planimetrico/unifilare)</elementInformation>
+        <elementInformation name="category" show="1">Impianto civile</elementInformation>
+        <elementInformation name="device_type" show="1">Sorgente</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.</informations>
+    <description>
+        <input x="5" y="-20" size="9" rotate="true" text="_" tagg="label" />
+        <line length1="1.5" length2="1.5" antialias="true" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" x1="-10" y2="0" x2="10" />
+        <terminal x="10" y="0" orientation="e" uuid="{83f634fc-4f8c-5def-9e9c-5a9041ec69ac}" />
+    </description>
+</definition>

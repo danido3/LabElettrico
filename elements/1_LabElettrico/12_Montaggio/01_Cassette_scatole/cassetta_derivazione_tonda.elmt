@@ -1,0 +1,30 @@
+<definition version="0.100.0" type="element" link_type="simple" width="90" height="80" hotspot_x="40" hotspot_y="40">
+    <uuid uuid="{0ed9becf-1e2f-5e14-8a64-38e031b0dbd3}" />
+    <names>
+        <name lang="it">Cassetta di derivazione tonda Ø80</name>
+        <name lang="en">Round junction box</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Cassetta di derivazione tonda da incasso Ø 80 mm</elementInformation>
+        <elementInformation name="category" show="1">Montaggio</elementInformation>
+        <elementInformation name="device_type" show="1">Cassetta di derivazione</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <circle x="-40" y="-40" diameter="80" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <circle x="-35" y="-35" diameter="70" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="true" />
+        <terminal uuid="{252572fb-216d-5fad-b528-7954d5382410}" x="0" y="-40" orientation="n" name="" type="Generic" />
+        <terminal uuid="{4b430d9b-8807-51ec-9c2d-7dae198b3e20}" x="0" y="40" orientation="s" name="" type="Generic" />
+        <terminal uuid="{1d78a203-e3a7-5f50-92ed-1f4677f451de}" x="-40" y="0" orientation="w" name="" type="Generic" />
+        <terminal uuid="{f3ba13a1-93a8-59ea-81c5-7a5eb5bc724a}" x="40" y="0" orientation="e" name="" type="Generic" />
+        <dynamic_text x="44" y="-40" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{3c1d37e7-3956-594b-ba66-efc24fb8cdc3}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

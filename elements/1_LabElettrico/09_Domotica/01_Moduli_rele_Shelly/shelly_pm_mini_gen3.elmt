@@ -1,0 +1,42 @@
+<definition version="0.100.0" type="element" link_type="simple" width="70" height="60" hotspot_x="20" hotspot_y="30">
+    <uuid uuid="{8ecfba4a-ad42-52af-a14c-8a447d9eb296}" />
+    <names>
+        <name lang="it">Shelly PM Mini Gen3 (solo misura)</name>
+        <name lang="en">Shelly PM Mini Gen3</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Misuratore di potenza Wi-Fi/Bluetooth da incasso</elementInformation>
+        <elementInformation name="category" show="1">Domotica</elementInformation>
+        <elementInformation name="device_type" show="1">Misuratore di energia smart</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Solo misura, nessun relè: la corrente del carico passa da L a O. I due morsetti O sono collegati internamente. Utile per monitorare i consumi di un elettrodomestico.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-18" y="-20" width="56" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="-30" x2="-10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{f47047cd-332c-5590-ac86-c337f5ab3a9a}" x="-10" y="-30" orientation="n" name="L" type="Generic" />
+        <text text="L" x="-8.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="0" y1="-30" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{b55ef57c-2b09-521e-8651-7ed8a69dc979}" x="0" y="-30" orientation="n" name="N" type="Generic" />
+        <text text="N" x="1.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-10" y1="30" x2="-10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{a19aa35a-e32e-5b69-b05a-3600808cd819}" x="-10" y="30" orientation="s" name="O" type="Generic" />
+        <text text="O" x="-8.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Shelly PM" x="4" y="-2" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Mini Gen3" x="4" y="5" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="misura" x="4" y="12" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-10" y1="-20" x2="-10" y2="-4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="-14" y="-4" diameter="8" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-10" y1="4" x2="-10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="42" y="-18" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b8543d97-f73d-5be8-87a0-bcf642f98dce}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

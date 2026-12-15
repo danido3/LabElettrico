@@ -1,0 +1,64 @@
+<definition version="0.100.0" type="element" link_type="simple" width="40" height="60" hotspot_x="21" hotspot_y="28">
+    <uuid uuid="{49341b8f-8ff3-5c29-aab0-e359da3d7f86}" />
+    <names>
+        <name lang="ar">مصدر وحيد القطبية + أرضي PE + محايد N</name>
+        <name lang="ca">Font unipolar + PE + N</name>
+        <name lang="cs">Přípojnice 1f+N+PE</name>
+        <name lang="da">En-polet kilde + PE +N</name>
+        <name lang="de">Wechselstrom + PE +N</name>
+        <name lang="el">Μονοφασικό +N +PE</name>
+        <name lang="en">Single-phase supply L+N+PE</name>
+        <name lang="lv">Vienpola avots + PE + N</name>
+        <name lang="es">Fuente unipolo + PE +N</name>
+        <name lang="fi">Yksivaiheinen lähde + PE +N</name>
+        <name lang="fr">Source unipolaire + PE +N</name>
+        <name lang="hr">Jednopolni izvor + PE + N</name>
+        <name lang="hu">F + N + PE</name>
+        <name lang="it">Alimentazione monofase L-N-PE</name>
+        <name lang="ja">単極電源 + PE +N</name>
+        <name lang="ko">단극 전원 + PE +N</name>
+        <name lang="mn">Нэг туйлын эх үүсвэр + PE +N</name>
+        <name lang="nb">Enpolet kilde + PE + N</name>
+        <name lang="nl">1 fase + aarde + nul</name>
+        <name lang="nl_BE">Eenfasige bron + PE + N</name>
+        <name lang="pl">Linia jednofazowa (trójprzewodowa)</name>
+        <name lang="pt">Fonte unipolar + PE +N</name>
+        <name lang="pt_BR">Fonte unipolar + PE + N</name>
+        <name lang="ro">Sursă unipolară + PE + N</name>
+        <name lang="ru">Однополюсный + PE +N</name>
+        <name lang="sk">Jednopólový zdroj + PE +N</name>
+        <name lang="sl">Enopolni vir + PE + N</name>
+        <name lang="sr">Једнополски извор + PE + N</name>
+        <name lang="sv">Enpolig källa + PE +N</name>
+        <name lang="tr">Tek kutuplu kaynak + PE + N</name>
+        <name lang="uk">Однополюсне джерело + PE +N</name>
+        <name lang="zh">单相PE N电源</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Alimentazione monofase con conduttore di protezione</elementInformation>
+        <elementInformation name="category" show="1">Alimentazione</elementInformation>
+        <elementInformation name="device_type" show="1">Linea di alimentazione</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "110_network_supplies/src_1p_pe_n.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <dynamic_text x="-12" y="-46.95" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{22ae820f-9440-5bf6-a853-af88167ea369}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="0" y1="20" x2="10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-20" x2="10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="PE" x="-12" y="23" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="0" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="N" x="-12" y="3" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="L" x="-12" y="-17" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <terminal uuid="{67575ad6-41a2-52ca-a2c6-6646cf2b2580}" name="N" x="10" y="0" orientation="e" type="Generic" />
+        <terminal uuid="{6a421b28-6e0a-5626-ad6c-4d8235bb500b}" name="PE" x="10" y="20" orientation="e" type="Generic" />
+        <terminal uuid="{92b0f083-f0c8-5a82-9e7c-8cd6730f6a32}" name="L" x="10" y="-20" orientation="e" type="Generic" />
+    </description>
+</definition>

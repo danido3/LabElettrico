@@ -1,0 +1,38 @@
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="50" hotspot_x="20" hotspot_y="30">
+    <uuid uuid="{9ea08508-344e-563e-a725-4916431e4e7d}" />
+    <names>
+        <name lang="it">Batteria di accumulo</name>
+        <name lang="en">Storage battery</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Sistema di accumulo a batterie (es. litio LFP con BMS)</elementInformation>
+        <elementInformation name="category" show="1">Accumulo</elementInformation>
+        <elementInformation name="device_type" show="1">Batteria</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Indica capacità utile (kWh) e tensione nominale. Collegala ai morsetti BAT dell'inverter ibrido, con la protezione DC prevista dal costruttore.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-20" y="-20" width="50" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="-30" x2="-10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{4ee3b411-6338-5de6-86e7-0be74ce87839}" x="-10" y="-30" orientation="n" name="+" type="Generic" />
+        <text text="+" x="-8.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="0" y1="-30" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{dd0d94b8-6d0d-5386-b50c-edb8d2ad4cbf}" x="0" y="-30" orientation="n" name="−" type="Generic" />
+        <text text="−" x="1.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="BAT" x="10" y="-2" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="kWh" x="10" y="5" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-13" y1="-4" x2="3" y2="-4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="-9" y="1" width="8" height="2" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <line x1="-5" y1="-20" x2="-5" y2="-4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-5" y1="3" x2="-5" y2="12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="34" y="-18" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a737b598-fa4b-55c5-9cc1-dfed2028c59c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

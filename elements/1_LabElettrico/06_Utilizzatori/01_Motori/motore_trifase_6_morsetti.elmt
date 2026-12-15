@@ -1,0 +1,101 @@
+<definition version="0.90" type="element" link_type="simple" width="190" height="140" hotspot_x="136" hotspot_y="110">
+    <uuid uuid="{2971dc1f-f053-5092-9b69-4b7dce3179f2}" />
+    <names>
+        <name lang="ar">محرك تحريضي، ثلاثي الأوجه 6 طرفيات توصيل</name>
+        <name lang="ca">Motor d'inducció, trifàsic 6 terminals</name>
+        <name lang="cs">Trojfázový indukční motor 6 svorek</name>
+        <name lang="da">Induktionsmotor, tre-faset 6 klemmer</name>
+        <name lang="de">Drehstrom-Asynchronmotor 6 Klemmen</name>
+        <name lang="el">Επαγωγικός κινητήρας, τριφασικός 6 ακροδέκτες</name>
+        <name lang="en">Three-phase motor 6 terminals</name>
+        <name lang="lv">Trīsfāžu asinhronais motors ar 6 spailēm</name>
+        <name lang="es">Motor de inducción, trifásico 6 terminales</name>
+        <name lang="fi">Induktiomoottori, kolmivaihe 6 liitintä</name>
+        <name lang="hr">Asinkroni motor, trofazni 6 stezaljki</name>
+        <name lang="hu">Aszinkron motor, három fázisú 6 kivezetéssel</name>
+        <name lang="it">Motore trifase 6 morsetti (stella-triangolo)</name>
+        <name lang="ja">三相誘導電動機 6 端子</name>
+        <name lang="ko">유도 전동기, 삼상 6 단자</name>
+        <name lang="mn">Индукцийн мотор, гурван фазын 6 клемм</name>
+        <name lang="nb">Induksjonsmotor, trefase 6 klemmer</name>
+        <name lang="nl">Inductiemotor, driefase 6 klemmen</name>
+        <name lang="nl_BE">Inductiemotor, driefasige 6 klemmen</name>
+        <name lang="pl">Silnik indukcyjny trójfazowy 6 zacisków</name>
+        <name lang="pt">Motor de indução, trifásico 6 terminais</name>
+        <name lang="pt_BR">motor de inducao trifasico 6 bornes</name>
+        <name lang="ro">Motor de inducție trifazat 6 borne</name>
+        <name lang="ru">Асинхронный двигатель, трёхфазный 6 клемм</name>
+        <name lang="sk">Asynchrónny motor, trojfázový 6 svoriek</name>
+        <name lang="sl">Indukcijski motor, trifazni 6 sponk</name>
+        <name lang="sr">Асинхрони мотор, трофазни 6 клема</name>
+        <name lang="sv">Induktionsmotor, trefas 6 anslutningar</name>
+        <name lang="tr">Asenkron motor, üç fazlı 6 klemens</name>
+        <name lang="uk">Асинхронний двигун, трифазний 6 клем</name>
+        <name lang="zh">6端子感应电动机</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Motore asincrono trifase con 6 morsetti U1-V1-W1 / U2-V2-W2</elementInformation>
+        <elementInformation name="category" show="1">Utilizzatore</elementInformation>
+        <elementInformation name="device_type" show="1">Motore</elementInformation>
+        <elementInformation name="voltage_rating" show="1">400 V</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Per l'avviamento stella-triangolo.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "391_consumers_actuators/10_engines/induction_motor_6_terminals.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <dynamic_text x="35" y="-100" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a8601bf7-cc34-5ade-883e-3847690687e3}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <text text="V2" x="1" y="13" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="V1" x="1" y="-85" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="W1" x="21" y="-85" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="W2" x="21" y="13" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="M" x="-7" y="-53" rotation="0" font="Liberation Sans,14,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="3" x="-9" y="-40" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="U2" x="-19" y="13" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <arc x="-1" y="-46.5" width="6" height="5" start="4" angle="176" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <arc x="5" y="-46.5" width="6" height="5" start="180" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <ellipse x="-40" y="-80" width="80" height="80" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-100" x2="0" y2="-80" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-20" y1="-100" x2="-20" y2="-75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="-100" x2="20" y2="-75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="-115" y="-90" z="15" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{548d1afd-7036-532d-837b-293f9525cbd5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+        </dynamic_text>
+        <line x1="0" y1="20" x2="0" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-20" y1="20" x2="-20" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="20" x2="20" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="-121" y="-71" z="19" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{a0843b9d-fb12-5c65-9faf-a8bb9f25b20f}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text>P= kW</text>
+        </dynamic_text>
+        <arc x="-42" y="-82" width="84" height="84" start="315" angle="15" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <dynamic_text x="-121" y="-41" z="20" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{fff468f5-68d3-5df0-bed7-76bc0b2d3d37}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text>I= A</text>
+        </dynamic_text>
+        <dynamic_text x="-121" y="-56" z="20" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{1d019036-8fed-52e6-b9f8-2e200bbc9238}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text>n= 1/min</text>
+        </dynamic_text>
+        <line x1="38" y1="-11" x2="34" y2="-14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="U1" x="-19" y="-85" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-12" y1="-20" x2="-7" y2="-15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-7" y1="-15" x2="-2" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-7" y1="-15" x2="-7" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="3" y1="-22" x2="-4" y2="-6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="6" y1="-20" x2="1" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="1" y1="-10" x2="11" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="6" y1="-20" x2="11" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{bd8ce60f-0f2b-5712-9fe2-9f5c5be73762}" name="" x="-20" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{363c8661-60af-576f-bfdc-7ceb79ac6131}" name="" x="20" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{06c7d04b-5b65-59ab-8e23-1055bb9bf9d1}" name="" x="-20" y="-100" orientation="n" type="Generic" />
+        <terminal uuid="{b39e608a-ae8a-5d60-b1a7-735c4f7b06f9}" name="" x="20" y="-100" orientation="n" type="Generic" />
+        <terminal uuid="{f08475e0-e295-50fb-bdcf-6e74cb47b648}" name="" x="0" y="-100" orientation="n" type="Generic" />
+        <line x1="42" y1="-11" x2="40" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{66792770-c7a0-5ee0-bd95-1a54a0fec152}" name="" x="40" y="-10" orientation="e" type="Generic" />
+        <terminal uuid="{5a660e11-ed56-57df-844b-ebc72d210b19}" name="" x="0" y="20" orientation="s" type="Generic" />
+    </description>
+</definition>

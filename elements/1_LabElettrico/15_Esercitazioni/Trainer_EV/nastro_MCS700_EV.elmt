@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definition version="0.100.0" type="element" link_type="simple" width="320" height="260" hotspot_x="60" hotspot_y="195">
+    <uuid uuid="{df26c419-2951-5fe5-a282-4c7515c99921}" />
+    <names>
+        <name lang="it">Nastro trasportatore Elettronica Veneta MCS-700/EV</name>
+        <name lang="en">Elettronica Veneta MCS-700/EV conveyor module</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Modulo nastro trasportatore didattico: motore in CC a due sensi di marcia comandato da due rele' (19K1 orario, 19K2 antiorario), sensore a fibra ottica 19B1 per la presenza del pezzo</elementInformation>
+        <elementInformation name="category" show="1">Trainer</elementInformation>
+        <elementInformation name="device_type" show="1">Nastro trasportatore</elementInformation>
+        <elementInformation name="voltage_rating" show="1">24 V DC</elementInformation>
+        <elementInformation name="manufacturer" show="1">Elettronica Veneta</elementInformation>
+        <elementInformation name="manufacturer_reference" show="1">MCS-700/EV</elementInformation>
+        <elementInformation name="notes" show="1">Morsetti = boccole 2 mm del box d'interfaccia (manuale MCS-700/EV): 19B1 uscita del sensore a fibra ottica, 19K1 e 19K2 bobine dei rele' del motore (con diodo, verso 0V), 0V massa, +24V alimentazione 1L+. Gli stessi segnali sono sul connettore a 25 poli: 1 e 14 = 0V, 2 = 19B1, 13 e 25 = +24V, 15 = 19K1, 16 = 19K2. Non dare +24 V insieme a 19K1 e 19K2.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Simbolo disegnato per questa libreria come vista semplificata del modulo Elettronica Veneta MCS-700/EV e del suo box d'interfaccia.</informations>
+    <description>
+        <rect x="-50" y="-185" width="290" height="135" rx="4" ry="4" style="line-style:normal;line-weight:hight;filling:HTMLGrayGainsboro;color:black" antialias="false" />
+        <text text="MODULO NASTRO TRASPORTATORE mod. MCS-700/EV" x="-44" y="-175" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Elettronica Veneta  -  24 V DC" x="-44" y="-167" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="-30" y="-120" width="40" height="40" style="line-style:normal;line-weight:hight;filling:white;color:black" antialias="true" />
+        <ellipse x="-14" y="-104" width="8" height="8" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true" />
+        <ellipse x="190" y="-120" width="40" height="40" style="line-style:normal;line-weight:hight;filling:white;color:black" antialias="true" />
+        <text text="M" x="205" y="-102" rotation="0" font="Liberation Sans,7,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="=" x="206" y="-92" rotation="0" font="Liberation Sans,7,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-10" y1="-120" x2="210" y2="-120" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:eleve;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="-80" x2="210" y2="-80" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:eleve;filling:none;color:black" antialias="false" />
+        <rect x="-10" y="-123" width="220" height="3" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <rect x="70" y="-143" width="22" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:HTMLGrayDarkGray;color:black" antialias="false" />
+        <text text="pezzo" x="72" y="-131" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#FFFFFF" />
+        <rect x="120" y="-160" width="26" height="12" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <text text="19B1" x="123" y="-152" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#FFFFFF" />
+        <line x1="133" y1="-148" x2="133" y2="-132" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:hight;filling:none;color:yellow" antialias="false" />
+        <ellipse x="129" y="-133" width="8" height="6" style="line-style:normal;line-weight:normal;filling:yellow;color:black" antialias="true" />
+        <text text="sensore a fibra ottica" x="150" y="-153" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="motore CC" x="196" y="-68" rotation="0" font="Liberation Sans,4.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="30" y1="-106" x2="90" y2="-106" end1="none" end2="simple" length1="3" length2="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="19K1 - marcia oraria" x="32" y="-96" rotation="0" font="Liberation Sans,4.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="170" y1="-106" x2="110" y2="-106" end1="none" end2="simple" length1="3" length2="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="19K2 - marcia antioraria" x="112" y="-96" rotation="0" font="Liberation Sans,4.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="-50" y="-40" width="290" height="80" rx="3" ry="3" style="line-style:normal;line-weight:hight;filling:white;color:black" antialias="false" />
+        <text text="BOX D'INTERFACCIA" x="-44" y="-31" rotation="0" font="Liberation Sans,5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="boccole 2 mm (stessi segnali sul connettore a 25 poli)" x="60" y="-31" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="98" y1="-24" x2="98" y2="34" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:hight;filling:none;color:black" antialias="false" />
+        <text text="DIGITAL INPUTS" x="-44" y="-19" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="DIGITAL OUTPUTS" x="104" y="-19" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="19B1" x="-6" y="13" rotation="0" font="Liberation Sans,5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="-5" y="17" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="-2" y="20" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="0" y1="27" x2="0" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{e5000673-ffcc-5b60-86e9-db30dde7e0fe}" x="0" y="60" orientation="s" name="19B1" type="Generic" />
+        <text text="pin 2" x="7" y="25" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="19K1" x="114" y="13" rotation="0" font="Liberation Sans,5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="115" y="17" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="118" y="20" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="120" y1="27" x2="120" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{f796c4eb-2a29-5ebf-a814-77e7a7218313}" x="120" y="60" orientation="s" name="19K1" type="Generic" />
+        <text text="pin 15" x="127" y="25" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="19K2" x="154" y="13" rotation="0" font="Liberation Sans,5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="155" y="17" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="158" y="20" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="160" y1="27" x2="160" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{8b68ff20-7927-5ddb-ae32-4f0e97618326}" x="160" y="60" orientation="s" name="19K2" type="Generic" />
+        <text text="pin 16" x="167" y="25" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="0V" x="37" y="13" rotation="0" font="Liberation Sans,5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="35" y="17" width="10" height="10" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true" />
+        <ellipse x="38" y="20" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="40" y1="27" x2="40" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{a6da8d95-fb89-5e4e-b0a1-b28e69e0a692}" x="40" y="60" orientation="s" name="0V" type="Generic" />
+        <text text="pin 1, 14" x="47" y="25" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="+24V" x="194" y="13" rotation="0" font="Liberation Sans,5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="195" y="17" width="10" height="10" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="198" y="20" width="4" height="4" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="200" y1="27" x2="200" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{566fa60c-129e-59d3-9743-cceb8853d9bd}" x="200" y="60" orientation="s" name="+24V" type="Generic" />
+        <text text="pin 13, 25" x="207" y="25" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="19B1: uscita del sensore (+24 V con pezzo davanti)" x="-44" y="-9" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="0V / +24V: alimentazione 24 V DC" x="-44" y="-1" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="19K1 / 19K2: bobine dei rele' del motore" x="104" y="-9" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="(+24 V su 19K1 = orario, su 19K2 = antiorario)" x="104" y="-1" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="244" y="-182" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{553ad782-b24d-58b4-9874-fc9576b9a949}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

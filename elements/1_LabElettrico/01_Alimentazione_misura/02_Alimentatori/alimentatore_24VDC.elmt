@@ -1,0 +1,46 @@
+<definition version="0.100.0" type="element" link_type="simple" width="70" height="60" hotspot_x="30" hotspot_y="30">
+    <uuid uuid="{612f1f9e-de44-5fda-8773-af208b1a8c0b}" />
+    <names>
+        <name lang="it">Alimentatore 24 V DC</name>
+        <name lang="en">Power supply 24 V DC</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Alimentatore switching 230 V AC / 24 V DC su guida DIN</elementInformation>
+        <elementInformation name="category" show="1">Alimentazione</elementInformation>
+        <elementInformation name="device_type" show="1">Alimentatore</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V AC / 24 V DC</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Alimenta il circuito di comando a 24 V DC (bobine, PLC, sensori). Indica la corrente massima, es. 2,5 A.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-30" y="-20" width="60" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-20" y1="-30" x2="-20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{dc10d3f1-280d-5f77-972d-d5be16e19e47}" x="-20" y="-30" orientation="n" name="L" type="Generic" />
+        <text text="L" x="-18.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-10" y1="-30" x2="-10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{d4aa0ee1-171c-53fe-a76f-0ead3e83c536}" x="-10" y="-30" orientation="n" name="N" type="Generic" />
+        <text text="N" x="-8.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="0" y1="-30" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{6fa8f9c8-37ed-5f86-bfa9-c7bab992fa26}" x="0" y="-30" orientation="n" name="PE" type="Generic" />
+        <text text="PE" x="1.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-20" y1="30" x2="-20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{a32e36b3-96bb-5577-9548-e399dc3038dc}" x="-20" y="30" orientation="s" name="+" type="Generic" />
+        <text text="+" x="-18.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-10" y1="30" x2="-10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{63a509e3-5fe7-598e-ab07-47bca8a4b1cd}" x="-10" y="30" orientation="s" name="−" type="Generic" />
+        <text text="−" x="-8.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="~" x="-27" y="-2" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="=" x="14" y="13" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="24 V DC" x="2" y="0" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-30" y1="20" x2="30" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="34" y="-18" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{94c88eef-748d-53d7-8849-28db7d9955c3}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

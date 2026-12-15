@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definition version="0.100.0" type="element" link_type="simple" width="420" height="250" hotspot_x="50" hotspot_y="190">
+    <uuid uuid="{25526a15-f6e9-5085-a439-5578f1a17f16}" />
+    <names>
+        <name lang="it">Pulsantiera Elettronica Veneta PULS/EV</name>
+        <name lang="en">Elettronica Veneta PULS/EV push-button station</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Pulsantiera didattica per trainer PLC: START 1/STOP 1, selettore I-0-II, START 2/STOP 2, RESET, EMERGENZA; 4 spie su Q_.0-Q_.3</elementInformation>
+        <elementInformation name="category" show="1">Trainer</elementInformation>
+        <elementInformation name="device_type" show="1">Pulsantiera</elementInformation>
+        <elementInformation name="voltage_rating" show="1">24 V DC</elementInformation>
+        <elementInformation name="manufacturer" show="1">Elettronica Veneta</elementInformation>
+        <elementInformation name="manufacturer_reference" show="1">PULS/EV</elementInformation>
+        <elementInformation name="notes" show="1">Morsetti = boccole 2 mm (I_.0-I_.7, +24V, EMERG., 0V, Q_.0-Q_.3), come da schema di cablaggio generale del manuale PULS/EV. I_ e Q_ prendono il byte del PLC a cui si collega (es. I0.0 o I1.0). EM-EM = secondo contatto NC del pulsante di emergenza, libero. Lo stesso segnale arriva sul connettore a 25 poli.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Simbolo disegnato per questa libreria come vista frontale semplificata della pulsantiera Elettronica Veneta PULS/EV.</informations>
+    <description>
+        <rect x="-40" y="-175" width="380" height="205" rx="4" ry="4" style="line-style:normal;line-weight:hight;filling:HTMLGrayGainsboro;color:black" antialias="false" />
+        <text text="PULSANTIERA mod. PULS/EV" x="-34" y="-164" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Elettronica Veneta" x="-34" y="-156" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="-36" y="-151" width="372" height="88" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false" />
+        <rect x="-18" y="-148" width="36" height="80" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <rect x="-15" y="-145" width="30" height="30" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:HTMLGreenForestGreen;color:black" antialias="false" />
+        <text text="I" x="-1.5" y="-125" rotation="0" font="Liberation Sans,10,-1,5,75,0,0,0,0,0,Regular" color="#FFFFFF" />
+        <rect x="-15" y="-113" width="30" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false" />
+        <rect x="-15" y="-101" width="30" height="30" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="false" />
+        <ellipse x="-7" y="-94" width="14" height="16" style="line-style:normal;line-weight:hight;filling:none;color:white" antialias="true" />
+        <text text="START/STOP 1" x="-20" y="-53" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="58" y="-145" width="34" height="12" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false" />
+        <text text="I  0  II" x="66" y="-136" rotation="0" font="Liberation Sans,5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="58" y="-127" width="34" height="34" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <ellipse x="62" y="-123" width="26" height="26" style="line-style:normal;line-weight:normal;filling:HTMLGreenForestGreen;color:black" antialias="true" />
+        <rect x="72" y="-122" width="6" height="24" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <text text="SELETTORE" x="60" y="-53" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="132" y="-148" width="36" height="80" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <rect x="135" y="-145" width="30" height="30" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:HTMLGreenForestGreen;color:black" antialias="false" />
+        <text text="I" x="148.5" y="-125" rotation="0" font="Liberation Sans,10,-1,5,75,0,0,0,0,0,Regular" color="#FFFFFF" />
+        <rect x="135" y="-113" width="30" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false" />
+        <rect x="135" y="-101" width="30" height="30" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="false" />
+        <ellipse x="143" y="-94" width="14" height="16" style="line-style:normal;line-weight:hight;filling:none;color:white" antialias="true" />
+        <text text="START/STOP 2" x="130" y="-53" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="203" y="-145" width="34" height="12" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false" />
+        <text text="RESET" x="210" y="-136" rotation="0" font="Liberation Sans,5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="203" y="-127" width="34" height="34" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <ellipse x="207" y="-123" width="26" height="26" style="line-style:normal;line-weight:normal;filling:blue;color:black" antialias="true" />
+        <ellipse x="212" y="-118" width="16" height="16" style="line-style:normal;line-weight:normal;filling:cyan;color:black" antialias="true" />
+        <text text="RESET" x="210" y="-53" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="276" y="-145" width="38" height="12" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:yellow;color:black" antialias="false" />
+        <text text="EMERG." x="283" y="-136" rotation="0" font="Liberation Sans,5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="278" y="-127" width="34" height="34" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <ellipse x="271" y="-134" width="48" height="48" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="279" y="-126" width="32" height="32" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <text text="EMERGENZA" x="280" y="-53" rotation="0" font="Liberation Sans,4.5,-1,5,75,0,0,0,0,0,Regular" color="#000000" />
+        <text text="S0  START 1  (NA)  -  I_.0" x="-34" y="-43" rotation="0" font="Liberation Sans,4.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="S1  STOP 1  (NC)  -  I_.1" x="-34" y="-34" rotation="0" font="Liberation Sans,4.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="S2  selettore pos. I  (NA)  -  I_.2" x="-34" y="-25" rotation="0" font="Liberation Sans,4.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="S3  selettore pos. II  (NA)  -  I_.3" x="-34" y="-16" rotation="0" font="Liberation Sans,4.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="S4  START 2  (NA)  -  I_.4" x="136" y="-43" rotation="0" font="Liberation Sans,4.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="S5  STOP 2  (NC)  -  I_.5" x="136" y="-34" rotation="0" font="Liberation Sans,4.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="S6  RESET  (NC)  -  I_.6" x="136" y="-25" rotation="0" font="Liberation Sans,4.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="S7  EMERGENZA  (NC)  -  I_.7 + EM-EM" x="136" y="-16" rotation="0" font="Liberation Sans,4.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Spie P0...P3 = uscite Q_.0...Q_.3 (verso 0V)  -  comuni: +24V, 0V" x="-34" y="-5" rotation="0" font="Liberation Sans,4.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="-12" y="4" width="324" height="24" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false" />
+        <text text="I_.0" x="-6" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="-4" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="-1.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="0" y1="24" x2="0" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{26fbd174-6a79-54c4-9112-431713d625e7}" x="0" y="50" orientation="s" name="I_.0" type="Generic" />
+        <text text="I_.1" x="14" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="16" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="18.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="20" y1="24" x2="20" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{5f8d9827-4e46-5a2a-98dc-3d695e0bedf0}" x="20" y="50" orientation="s" name="I_.1" type="Generic" />
+        <text text="I_.2" x="34" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="36" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="38.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="40" y1="24" x2="40" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{77f037b7-4826-5939-a283-9e893f0d809b}" x="40" y="50" orientation="s" name="I_.2" type="Generic" />
+        <text text="I_.3" x="54" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="56" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="58.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="60" y1="24" x2="60" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{81443671-dde3-5112-a8e2-86adc8ddc1a6}" x="60" y="50" orientation="s" name="I_.3" type="Generic" />
+        <text text="I_.4" x="74" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="76" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="78.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="80" y1="24" x2="80" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{dd8adc7f-8bf9-5d9a-96f3-a2aae554e90c}" x="80" y="50" orientation="s" name="I_.4" type="Generic" />
+        <text text="I_.5" x="94" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="96" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="98.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="100" y1="24" x2="100" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{732775f0-4959-544e-a7ec-a2539c023c19}" x="100" y="50" orientation="s" name="I_.5" type="Generic" />
+        <text text="I_.6" x="114" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="116" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="118.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="120" y1="24" x2="120" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{8fe4f3b0-7c13-5eee-a87e-fa73127f91a6}" x="120" y="50" orientation="s" name="I_.6" type="Generic" />
+        <text text="I_.7" x="134" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="136" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="138.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="140" y1="24" x2="140" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{960e6843-4874-5456-a446-467f71c2bfad}" x="140" y="50" orientation="s" name="I_.7" type="Generic" />
+        <text text="+24V" x="154" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="156" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="158.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="160" y1="24" x2="160" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{4be5b5a6-7b64-5258-8e29-54a1222c4377}" x="160" y="50" orientation="s" name="+24V" type="Generic" />
+        <text text="EM" x="177" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="176" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:HTMLYellowGold;color:black" antialias="true" />
+        <ellipse x="178.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="180" y1="24" x2="180" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{c833ecb8-de61-56a1-894e-858db845ff08}" x="180" y="50" orientation="s" name="EMERG.1" type="Generic" />
+        <text text="EM" x="197" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="196" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:HTMLYellowGold;color:black" antialias="true" />
+        <ellipse x="198.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="200" y1="24" x2="200" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{06f42dd6-3ced-59e2-a7b5-eaa0f224df9d}" x="200" y="50" orientation="s" name="EMERG.2" type="Generic" />
+        <text text="0V" x="217" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="216" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true" />
+        <ellipse x="218.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="220" y1="24" x2="220" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{d6ad8b31-16c8-5404-b3e1-0456e6c227cd}" x="220" y="50" orientation="s" name="0V" type="Generic" />
+        <text text="Q_.0" x="234" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="236" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="238.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="240" y1="24" x2="240" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{66307b45-405b-5c3d-a938-803c6e6f3d67}" x="240" y="50" orientation="s" name="Q_.0" type="Generic" />
+        <text text="Q_.1" x="254" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="256" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="258.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="260" y1="24" x2="260" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{42086bd9-562e-5955-98d8-e328607dca92}" x="260" y="50" orientation="s" name="Q_.1" type="Generic" />
+        <text text="Q_.2" x="274" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="276" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="278.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="280" y1="24" x2="280" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{16886772-1513-5668-a20a-cae4638d14f9}" x="280" y="50" orientation="s" name="Q_.2" type="Generic" />
+        <text text="Q_.3" x="294" y="11" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <ellipse x="296" y="16" width="8" height="8" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="true" />
+        <ellipse x="298.5" y="18.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" />
+        <line x1="300" y1="24" x2="300" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{f42b7988-d645-5a76-84da-665db4ccd55c}" x="300" y="50" orientation="s" name="Q_.3" type="Generic" />
+        <text text="Boccole 2 mm (stessi segnali sul connettore a 25 poli)" x="208" y="-5" rotation="0" font="Liberation Sans,3.5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="344" y="-179" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{d7777b7b-28e0-5e55-be64-3555a77213ce}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

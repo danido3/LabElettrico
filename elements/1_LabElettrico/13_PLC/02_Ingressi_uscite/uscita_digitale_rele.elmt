@@ -1,0 +1,42 @@
+<definition version="0.100.0" type="element" link_type="simple" width="40" height="30" hotspot_x="10" hotspot_y="10">
+    <uuid uuid="{fda64648-5102-5cfc-9d81-a50e9d9ba888}" />
+    <names>
+        <name lang="it">Uscita digitale del PLC a relè</name>
+        <name lang="en">PLC relay output</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Uscita a relè del PLC (contatto 1-2), da disegnare sopra la bobina o la lampada che comanda</elementInformation>
+        <elementInformation name="category" show="1">PLC</elementInformation>
+        <elementInformation name="device_type" show="1">Uscita PLC</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Scrivi l'indirizzo (Q1, Q2...) nel testo accanto. Il contatto 1-2 va in serie al carico.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-10" y="-10" width="30" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="10" x2="10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{e6144849-d09e-5d2b-8f73-70664b8b1ca7}" x="0" y="20" orientation="s" name="" type="Generic" />
+        <terminal uuid="{e90fbb39-7732-567a-9cab-910173483aa2}" x="10" y="20" orientation="s" name="" type="Generic" />
+        <line x1="0" y1="10" x2="0" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="10" x2="10" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="6" x2="3" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="6" x2="7" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="3" y1="6" x2="7" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="OUT" x="-7" y="-2" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="22" y="-8" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{edc94e29-5238-5823-9e85-1707b48369a1}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{1791656a-0172-5c49-a087-0426e7b8e3c4}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>Q1</text>
+        </dynamic_text>
+        <dynamic_text x="11.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{33836c14-2223-5ff4-a8a3-71cd5dbff09e}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+        </dynamic_text>
+    </description>
+</definition>

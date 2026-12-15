@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definition version="0.100.0" type="element" link_type="master" width="40" height="70" hotspot_x="20" hotspot_y="40">
+    <uuid uuid="{42b945c7-d7fc-5c4f-a99b-b5a52c86666a}" />
+    <names>
+        <name lang="ar">قطب ثنائي القطبية قطبين محميين</name>
+        <name lang="ca">Interruptor</name>
+        <name lang="cs">Dvoupólový jistič 2 póly chránící</name>
+        <name lang="da">Automatsikring</name>
+        <name lang="de">Leitungsschutzschalter 2P</name>
+        <name lang="el">Διακόπτης κυκλώματος</name>
+        <name lang="en">Circuit breaker 2P</name>
+        <name lang="lv">Automātslēdzis</name>
+        <name lang="es">Disyuntor termico magnetico en 2P</name>
+        <name lang="fi">Katkaisija</name>
+        <name lang="fr">Disjoncteur bipolaire 2 poles proteges</name>
+        <name lang="hr">Prekidač</name>
+        <name lang="hu">Kismegszakító 2 pólusú</name>
+        <name lang="it">Interruttore magnetotermico 2P</name>
+        <name lang="ja">遮断器</name>
+        <name lang="ko">회로 차단기</name>
+        <name lang="mn">Хэлхээ таслагч</name>
+        <name lang="nb">Effektbryter</name>
+        <name lang="nl">Lastscheider 2</name>
+        <name lang="nl_BE">Stroomonderbreker</name>
+        <name lang="pl">Wyłącznik</name>
+        <name lang="pt">Disjuntor</name>
+        <name lang="pt_BR">Disjuntor termomagnético bipolar (2P)</name>
+        <name lang="ro">Întrerupător automat</name>
+        <name lang="ru">Выключатель</name>
+        <name lang="sk">Istič</name>
+        <name lang="sl">Odklopnik</name>
+        <name lang="sr">Прекидач</name>
+        <name lang="sv">Dvärgbrytare</name>
+        <name lang="tr">Devre kesici</name>
+        <name lang="uk">Автоматичний вимикач</name>
+        <name lang="zh">双极断路器</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Interruttore automatico magnetotermico bipolare</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">Interruttore magnetotermico</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Nel campo "Corrente nominale" scrivi curva e corrente, es. C16: viene mostrato sullo schema.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "200_fuses_protective_gears/11_circuit_breakers/disjonct-m_2f.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <line x1="-12.5" y1="-10" x2="7.5" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="15.5" x2="10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="15.5" x2="-10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <arc x="6" y="10.5" width="8" height="5" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <arc x="-14" y="10.5" width="8" height="5" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <polygon x1="-10" y1="10.5" x2="-10" y2="8" x3="-5" y3="8" x4="-5" y4="3" x5="-10" y5="3" x6="-10" y6="0" x7="-15" y7="-20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="10" y1="10.5" x2="10" y2="8" x3="15" y3="8" x4="15" y4="3" x5="10" y5="3" x6="10" y6="0" x7="5" y7="-20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="-10" y1="-30" x2="-10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-8" y1="-26" x2="-12" y2="-22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <dynamic_text x="16" y="-17.83" z="11" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{766e6321-9eee-51b3-aafc-1a34201cbde9}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="-12" y1="-26" x2="-8" y2="-22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="10" y1="-30" x2="10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="12" y1="-26" x2="8" y2="-22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="8" y1="-26" x2="12" y2="-22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-12" y1="-20" x2="-8" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="8" y1="-20" x2="12" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{1c84ac66-cc00-5fdf-9234-baa35f76ed86}" name="IN.1" x="-10" y="-30" orientation="n" type="Generic" />
+        <terminal uuid="{19b89f43-d70b-54ee-92cc-7d66f474876e}" name="OUT.2" x="-10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{ab5160ce-d4e6-545c-9c89-210de18df691}" name="IN.3" x="10" y="-30" orientation="n" type="Generic" />
+        <terminal uuid="{539ee9b2-e6d1-5879-b2ef-70649d78c447}" name="OUT.4" x="10" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="16" y="-5.83" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{67c8821b-6441-51ce-9cd8-b1786a0cb2ba}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+        <text text="1" x="-6" y="-24" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="3" x="14" y="-24" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="2" x="-6" y="19" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="4" x="14" y="19" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+    </description>
+</definition>

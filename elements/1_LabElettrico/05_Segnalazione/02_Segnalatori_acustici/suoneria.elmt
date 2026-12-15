@@ -1,0 +1,59 @@
+<definition version="0.90" type="element" link_type="simple" width="40" height="60" hotspot_x="7" hotspot_y="30">
+    <uuid uuid="{a91bf1f5-a5de-5a31-9bf9-ccd67e5762a5}" />
+    <names>
+        <name lang="ar">جرس</name>
+        <name lang="ca">Campana</name>
+        <name lang="cs">Zvonek</name>
+        <name lang="da">Klokke</name>
+        <name lang="de">Klingel</name>
+        <name lang="el">Κουδούνι</name>
+        <name lang="en">Bell</name>
+        <name lang="lv">Zvans</name>
+        <name lang="es">Timbre</name>
+        <name lang="fi">Kello</name>
+        <name lang="fr">Sonnerie</name>
+        <name lang="hr">Zvono</name>
+        <name lang="hu">Csengő</name>
+        <name lang="it">Suoneria / campanello</name>
+        <name lang="ja">ベル</name>
+        <name lang="ko">벨</name>
+        <name lang="mn">Хонх</name>
+        <name lang="nb">Klokke</name>
+        <name lang="nl">Bel</name>
+        <name lang="nl_BE">Bel</name>
+        <name lang="pl">Dzwonek</name>
+        <name lang="pt">Campaínha</name>
+        <name lang="pt_BR">Campaínha</name>
+        <name lang="ro">Clopot</name>
+        <name lang="ru">Звонок</name>
+        <name lang="sk">Zvonček</name>
+        <name lang="sl">Zvonec</name>
+        <name lang="sr">Звоно</name>
+        <name lang="sv">Klocka</name>
+        <name lang="tr">Çan</name>
+        <name lang="uk">Дзвінок</name>
+        <name lang="zh">响铃</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Suoneria elettrica</elementInformation>
+        <elementInformation name="category" show="1">Segnalazione</elementInformation>
+        <elementInformation name="device_type" show="1">Segnalatore acustico</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/12_acoustic_signaling/sonnerie.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <dynamic_text x="35" y="-8.5" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{6cd786f3-2549-55a8-a5ea-111ef2c8a64f}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <arc x="10" y="-10" width="20" height="20" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="20" y1="-10" x2="20" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="0" y1="-20" x2="0" y2="-5" x3="20" y3="-5" x4="20" y4="5" x5="0" y5="5" x6="0" y6="20" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal uuid="{461accec-6bb4-5e72-80d7-f46a57637c3f}" name="A2" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{d62e2478-408f-5f9a-83e0-e617591b1558}" name="A1" x="0" y="-20" orientation="n" type="Generic" />
+    </description>
+</definition>

@@ -1,0 +1,73 @@
+<definition version="0.100.0" type="element" link_type="master" width="40" height="60" hotspot_x="20" hotspot_y="32">
+    <uuid uuid="{c2b9bd5a-118c-5278-b0df-1b109a044e02}" />
+    <names>
+        <name lang="ar">ملف مُؤقت مع تاخير الإستجابة</name>
+        <name lang="ca">Bobina amb retard d'encesa</name>
+        <name lang="cs">Relé se zpožděným zapnutím</name>
+        <name lang="da">Relæ med tændingsforsinkelse</name>
+        <name lang="de">Relais ansprechverzögert</name>
+        <name lang="el">Πηνίο χρονικού, καθυστέρηση ενεργοποίησης</name>
+        <name lang="en">On-delay timer coil</name>
+        <name lang="lv">Spole ar ieslēgšanas aizturi</name>
+        <name lang="es">Bobina de trabajo temporizado</name>
+        <name lang="fi">Käämi, päällekytkentäviive</name>
+        <name lang="fr">Bobine tempo travail</name>
+        <name lang="hr">Zavojnica s odgodom uključivanja</name>
+        <name lang="hu">Tekercs be késleltetéssel</name>
+        <name lang="it">Temporizzatore ritardato all'eccitazione</name>
+        <name lang="ja">オン遅延付きコイル</name>
+        <name lang="ko">온 지연 코일</name>
+        <name lang="mn">Асах сааталтай ороомог</name>
+        <name lang="nb">Spole med innkoblingsforsinkelse</name>
+        <name lang="nl">mechanisch met opkomvertraging</name>
+        <name lang="nl_BE">Spoel met inschakel vertraging</name>
+        <name lang="pl">Cewka przekaźnika działająca ze zwłoką przy wzbudzeniu</name>
+        <name lang="pt">Bobina com atraso na ativação</name>
+        <name lang="pt_BR">Bobina com on retardo</name>
+        <name lang="ro">Bobina cu întârziere la pornire</name>
+        <name lang="ru">Обмотка</name>
+        <name lang="sk">Cievka s oneskorením zapnutia</name>
+        <name lang="sl">Tuljava z zakasnitvijo vklopa</name>
+        <name lang="sr">Каlem са кашњењем укључења</name>
+        <name lang="sv">Spole med tillslagsfördröjning</name>
+        <name lang="tr">Açma gecikmeli bobin</name>
+        <name lang="uk">Котушка з затримкою вмикання</name>
+        <name lang="zh">通电延时线圈</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">coil</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Bobina di temporizzatore ritardato all'eccitazione (ON-delay)</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Temporizzatore</elementInformation>
+        <elementInformation name="voltage_rating" show="1">24 V AC</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">I suoi contatti commutano dopo il tempo impostato dall'eccitazione. Indica il tempo nelle note. Usalo per stella-triangolo e marcia temporizzata.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "310_relays_contactors_contacts/01_coils/bobine_tempo_travail.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <rect x="10" y="-8" width="4" height="16" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="-14" y="-8" width="28" height="16" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="14" y1="-8" x2="10" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="10" y1="-8" x2="14" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="0" y1="-20" x2="0" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="2" y="11.33" z="6" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{3f007df1-0047-5b40-92b8-b478a44bb45b}" font="Liberation Sans,4,-1,5,25,0,0,0,0,0,Regular">
+            <text>A2</text>
+        </dynamic_text>
+        <dynamic_text x="2" y="-24.67" z="7" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{80a3c5f0-558c-521e-9b91-24be7f6dcf59}" font="Liberation Sans,4,-1,5,25,0,0,0,0,0,Regular">
+            <text>A1</text>
+        </dynamic_text>
+        <line x1="0" y1="8" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="25" y="-9" z="9" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{16bd8b19-90c7-540d-903d-b6d55f14657f}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <terminal uuid="{26fb11d4-89f1-50d8-af36-8d3536315bf7}" name="A1" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{3cc510f4-65bd-5e2c-9926-3b502c2c8c4f}" name="A2" x="0" y="20" orientation="s" type="Generic" />
+    </description>
+</definition>

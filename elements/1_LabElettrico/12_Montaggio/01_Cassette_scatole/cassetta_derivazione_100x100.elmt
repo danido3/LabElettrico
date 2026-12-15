@@ -1,0 +1,39 @@
+<definition version="0.100.0" type="element" link_type="simple" width="110" height="100" hotspot_x="50" hotspot_y="50">
+    <uuid uuid="{8bf44304-85b7-5372-8658-ab6f7b32a6fc}" />
+    <names>
+        <name lang="it">Cassetta di derivazione 100x100</name>
+        <name lang="en">Junction box 100x100</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Cassetta di derivazione da incasso 100x100 mm</elementInformation>
+        <elementInformation name="category" show="1">Montaggio</elementInformation>
+        <elementInformation name="device_type" show="1">Cassetta di derivazione</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Morsetti di ingresso su ogni lato: collega i conduttori e mettici dentro i morsetti a leva.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-50" y="-50" width="100" height="100" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="-44" y="-44" width="88" height="88" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <terminal uuid="{d0991bc2-7425-5bd3-85b5-417a2affcdbf}" x="-20" y="-50" orientation="n" name="" type="Generic" />
+        <terminal uuid="{2b498c7a-986d-5925-9683-2b9108d6d141}" x="-20" y="50" orientation="s" name="" type="Generic" />
+        <terminal uuid="{fe2c7e9b-bf50-5285-948f-92ad285e1f70}" x="-50" y="-20" orientation="w" name="" type="Generic" />
+        <terminal uuid="{d451d5c0-bbed-51a9-9913-73a5308971b7}" x="50" y="-20" orientation="e" name="" type="Generic" />
+        <terminal uuid="{bd8decbe-53c6-5f60-8470-21ab85fed73b}" x="0" y="-50" orientation="n" name="" type="Generic" />
+        <terminal uuid="{41e34cd7-3997-5c0a-b092-d52413f3211a}" x="0" y="50" orientation="s" name="" type="Generic" />
+        <terminal uuid="{2a96483b-2c0c-5feb-badb-459cf0254405}" x="-50" y="0" orientation="w" name="" type="Generic" />
+        <terminal uuid="{cd89de61-313a-56c7-bd31-88b7c9f1d224}" x="50" y="0" orientation="e" name="" type="Generic" />
+        <terminal uuid="{49faf7a2-0eb5-5105-885e-05ee07ecfd88}" x="20" y="-50" orientation="n" name="" type="Generic" />
+        <terminal uuid="{93b522e5-6fd1-5e10-ae10-cec38c12fa61}" x="20" y="50" orientation="s" name="" type="Generic" />
+        <terminal uuid="{de8bf693-8c8d-52f8-8cd0-530342a97b21}" x="-50" y="20" orientation="w" name="" type="Generic" />
+        <terminal uuid="{f360c8c6-e784-5219-b092-367066fc8f27}" x="50" y="20" orientation="e" name="" type="Generic" />
+        <dynamic_text x="54" y="-50" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0b3bd5f2-1e80-5d18-879c-3173de1e58fe}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

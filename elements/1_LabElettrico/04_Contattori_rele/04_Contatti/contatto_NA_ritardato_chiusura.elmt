@@ -1,0 +1,73 @@
+<definition version="0.100.0" type="element" link_type="slave" width="30" height="60" hotspot_x="20" hotspot_y="30">
+    <uuid uuid="{a2f57a06-aeb4-55c1-803e-c8f9636230bd}" />
+    <names>
+        <name lang="ar">مُلامس وصل يُغلق متأخرا</name>
+        <name lang="ca">Contacte simple (temporitzador de retard d'encesa)</name>
+        <name lang="cs">Kontakt NO zpožděný přítah</name>
+        <name lang="da">Enkel kontakt (tændingsforsinkelse)</name>
+        <name lang="de">Schliesser ansprechverzögert</name>
+        <name lang="el">Ανοικτή επαφή, καθυστέρηση ενεργοποίησης</name>
+        <name lang="en">On-delay contact NO</name>
+        <name lang="lv">Vienkāršs kontakts (ieslēgšanas aizture)</name>
+        <name lang="es">Contactor simple (tiempo retardado de encendido)</name>
+        <name lang="fi">Yksinkertainen kosketin (päällekytkentäviive)</name>
+        <name lang="fr">Contact simple (tempo travail)</name>
+        <name lang="hr">Jednostavni kontakt (odgoda uključivanja)</name>
+        <name lang="hu">Egyszerű érintkező (bekapcsolási késleltetés)</name>
+        <name lang="it">Contatto NA ritardato alla chiusura (ON-delay)</name>
+        <name lang="ja">単純接点 (動作遅延タイマー)</name>
+        <name lang="ko">단순 접점 (스위치 온 지연 타이머)</name>
+        <name lang="mn">Энгийн контакт (асаах сааталтай таймер)</name>
+        <name lang="nb">Enkel kontakt (tidsforsinket innkobling)</name>
+        <name lang="nl">Enkel contact (inschakelvertraging timer)</name>
+        <name lang="nl_BE">Eenvoudig contact (inschakelvertraging)</name>
+        <name lang="pl">Zestyk zwierny działający z opóźnieniem</name>
+        <name lang="pt">Contacto simples (tempo retardado de ligado)</name>
+        <name lang="pt_BR">Contato simples temporizado na energização</name>
+        <name lang="ro">Contact simplu (temporizare la conectare)</name>
+        <name lang="ru">Контакт с задержкой при срабатывании (НР)</name>
+        <name lang="sk">Jednoduchý kontakt (oneskorenie zapnutia)</name>
+        <name lang="sl">Enostavni kontakt (zakasnitev vklopa časovnika)</name>
+        <name lang="sr">Прости контакт (тајмер кашњења укључивања)</name>
+        <name lang="sv">Enkelkontakt (tillslagsfördröjd timer)</name>
+        <name lang="tr">Basit kontak (açma gecikmeli zamanlayıcı)</name>
+        <name lang="uk">Простий контакт (таймер затримки ввімкнення)</name>
+        <name lang="zh">常开延时工作触点</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">delayOn</kindInformation>
+        <kindInformation name="state">NO</kindInformation>
+        <kindInformation name="number">1</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Contatto NA temporizzato ritardato all'eccitazione</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Contatto temporizzato</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Contatto del temporizzatore KT. Numerazione tipica: NA 67-68 o 17-18, NC 55-56 o 15-16 (verifica sul temporizzatore usato).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross_referencing/11_delayed_contacts/con_simple_tmp_t.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="-14.8" y1="1.5" x2="-3" y2="1.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="-14.8" y1="-1.5" x2="-3" y2="-1.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <arc x="-15" y="-5" width="10" height="10" start="90" angle="180" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" />
+        <dynamic_text x="2.75" y="-9.5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{be174b2c-f2aa-533b-acd7-db9fd53ef22a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{ff94f272-9fd5-5840-b215-3e57f6028cd0}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{888d9db0-37bc-586b-8b7e-4adff1404b71}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{6128fd57-5216-5688-96ed-3bbce326e712}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>67</text>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{c5a0d1aa-731d-5eb1-ac24-a55bbbf250c1}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>68</text>
+        </dynamic_text>
+    </description>
+</definition>

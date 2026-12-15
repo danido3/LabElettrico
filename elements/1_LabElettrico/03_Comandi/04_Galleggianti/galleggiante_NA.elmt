@@ -1,0 +1,69 @@
+<definition version="0.100.0" type="element" link_type="simple" width="40" height="60" hotspot_x="28" hotspot_y="31">
+    <uuid uuid="{59dd5f3a-56e1-5ce0-ad49-4be9ddb8bb80}" />
+    <names>
+        <name lang="ar">NO مشغّل بمستوى سائل</name>
+        <name lang="ca">NO Accionat pel nivell d'un líquid</name>
+        <name lang="cs">Hladinový spínač NO</name>
+        <name lang="da">NO Aktiveret af niveauet af en væske</name>
+        <name lang="de">Niveauschalter Schliesser</name>
+        <name lang="el">Ανοικτή επαφή ενεργοποιούμενη από τη στάθμη υγρού</name>
+        <name lang="en">Float switch NO</name>
+        <name lang="lv">Šķidruma līmeņa vadīts sensors NO</name>
+        <name lang="es">Accionado por el nivel de un liquido NA</name>
+        <name lang="fi">NO nesteen pinnan ohjaama</name>
+        <name lang="fr">Actionné par le niveau d'un liquide NO</name>
+        <name lang="hr">NO pokretan razinom tekućine</name>
+        <name lang="hu">NO Folyadék szintje által működtetett</name>
+        <name lang="it">Galleggiante NA (livello)</name>
+        <name lang="ja">液面レベルで作動 NO</name>
+        <name lang="ko">NO 액체 레벨에 의해 작동</name>
+        <name lang="mn">NO Шингэний түвшнээр ажилладаг</name>
+        <name lang="nb">NO aktivert av nivået til en væske</name>
+        <name lang="nl">vloeistofniveau 2 (NO)</name>
+        <name lang="nl_BE">NO bediend door het niveau van een vloeistof</name>
+        <name lang="pl">Zestyk zwierny sterowany poziomem cieczy</name>
+        <name lang="pt">NO Acionado pelo nível de um líquido</name>
+        <name lang="pt_BR">NA acionado pelo nível de um líquido</name>
+        <name lang="ro">NO Acționat de nivelul unui lichid</name>
+        <name lang="ru">НР приводится в действие уровнем жидкости</name>
+        <name lang="sk">NO ovládaný hladinou kvapaliny</name>
+        <name lang="sl">NO sprožen z nivojem tekočine</name>
+        <name lang="sr">NO активиран нивоом течности</name>
+        <name lang="sv">NO manövrerad av nivån av en vätska</name>
+        <name lang="tr">NO Bir sıvının seviyesiyle çalıştırılan</name>
+        <name lang="uk">NO Приводиться в дію рівнем рідини</name>
+        <name lang="zh">液位常开</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Interruttore a galleggiante, contatto normalmente aperto</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Interruttore di livello</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Automazione elettropompa: galleggiante di minimo e di massimo.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "390_sensors_instruments/12_sensors_level/niv_liquide_no.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <arc x="-22" y="-4.5" width="12" height="7" start="200" angle="140" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <arc x="-22" y="-2.5" width="12" height="7" start="20" angle="140" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <dynamic_text x="-10" y="8" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{06d534a4-1bc8-58f3-9406-bb548ee3320e}" font="Liberation Sans,4,-1,5,25,0,0,0,0,0,Regular">
+            <text>14</text>
+        </dynamic_text>
+        <dynamic_text x="-10" y="-24" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{2b0483c1-41e9-5cb7-8404-4496b71b42d1}" font="Liberation Sans,4,-1,5,25,0,0,0,0,0,Regular">
+            <text>13</text>
+        </dynamic_text>
+        <dynamic_text x="1" y="-12" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{1ad88680-b2a5-5b90-a031-448ca7e56c2a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-16" y1="-6" x2="-16" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="0" x2="-3" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <terminal uuid="{23d1ce62-81b6-5c28-b21e-1e3452c65f85}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{6e3df0db-61c9-59c7-820c-c8892b0a3c21}" name="" x="0" y="-20" orientation="n" type="Generic" />
+    </description>
+</definition>

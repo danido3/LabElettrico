@@ -1,0 +1,72 @@
+<definition version="0.100.0" type="element" link_type="simple" width="90" height="40" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{9966f8d0-fe52-53fb-87f0-b2c9976c9bfc}" />
+    <names>
+        <name lang="it">Relè a zoccolo con 2 contatti in scambio</name>
+        <name lang="en">Plug-in relay 2 CO</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Relè ausiliario da zoccolo con bobina e due contatti in scambio, disegnati insieme</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Relè ausiliario</elementInformation>
+        <elementInformation name="voltage_rating" show="1">24 V AC</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Bobina A1-A2; contatti 11 comune / 12 NC / 14 NA e 21 / 22 / 24. Disegno compatto: utile per schemi piccoli e per il cablaggio dello zoccolo.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-8" y="-8" width="16" height="16" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-20" x2="0" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="8" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{1f6b95d0-8ad7-5cf1-a3af-e2dddf33f438}" x="0" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{51a941e5-cb21-509b-99b0-e2684d1daafc}" x="0" y="20" orientation="s" name="" type="Generic" />
+        <line x1="30" y1="-20" x2="30" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="30" y1="-10" x2="35" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="40" y1="-20" x2="40" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="40" y1="20" x2="40" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="40" y1="10" x2="34.5" y2="-11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{6e623b01-e06c-52d4-9bbd-f3446dc31254}" x="30" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{c6678f55-cdf9-58ea-bb24-456bef70ec43}" x="40" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{a6692862-291c-5736-ba71-8b4ba4cb445e}" x="40" y="20" orientation="s" name="" type="Generic" />
+        <line x1="60" y1="-20" x2="60" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="60" y1="-10" x2="65" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="70" y1="-20" x2="70" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="70" y1="20" x2="70" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="70" y1="10" x2="64.5" y2="-11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{22536424-a365-5ea4-a5c2-743c5ba3e5ed}" x="60" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{700d6caa-0ac8-55dd-b630-14b6ac97b95c}" x="70" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{0042cfef-bc69-5738-a6a3-341efd3a8b9d}" x="70" y="20" orientation="s" name="" type="Generic" />
+        <line x1="8" y1="0" x2="67.25" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <dynamic_text x="76" y="-16" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{98285e3a-607e-5a85-8978-b82839c0df2f}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{774957c4-f662-57b4-88ae-0a00f53222d3}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>A1</text>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{1b9be0af-2797-5eb2-be98-33e33bba1718}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>A2</text>
+        </dynamic_text>
+        <dynamic_text x="31.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{c7385e3e-76e7-5211-84e5-ae633fd08519}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>12</text>
+        </dynamic_text>
+        <dynamic_text x="41.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{2f802cbe-ac19-525a-a485-7d467e859108}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>14</text>
+        </dynamic_text>
+        <dynamic_text x="41.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{5759022f-4d90-587f-92c4-4b5721662be1}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>11</text>
+        </dynamic_text>
+        <dynamic_text x="61.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{b54c9adf-47b5-50d6-aa81-2a4822624cf2}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>22</text>
+        </dynamic_text>
+        <dynamic_text x="71.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{86944a2d-075f-5c6e-8e87-4c2f735c0b6b}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>24</text>
+        </dynamic_text>
+        <dynamic_text x="71.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{91510966-8ca4-563e-8bea-6fb5aa7f34ce}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>21</text>
+        </dynamic_text>
+    </description>
+</definition>

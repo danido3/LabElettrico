@@ -1,0 +1,40 @@
+<definition version="0.100.0" type="element" link_type="simple" width="50" height="60" hotspot_x="20" hotspot_y="30">
+    <uuid uuid="{fc5a8b89-2fa8-51cb-8ead-d508eeb4853d}" />
+    <names>
+        <name lang="it">Sensore induttivo PNP NA (3 fili)</name>
+        <name lang="en">Inductive sensor PNP NO</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Sensore di prossimità induttivo a 3 fili, uscita PNP normalmente aperta</elementInformation>
+        <elementInformation name="category" show="1">Sensore</elementInformation>
+        <elementInformation name="device_type" show="1">Sensore di prossimità</elementInformation>
+        <elementInformation name="voltage_rating" show="1">10-30 V DC</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Marrone (BN) a +24 V, blu (BU) a 0 V, nero (BK) all'ingresso del PLC: con il metallo davanti l'uscita va a +24 V.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-20" y="-15" width="30" height="30" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="-5" y1="-12" x2="2" y2="-5" x3="-5" y3="2" x4="-12" y4="-5" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-9" y1="-5" x2="-1" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-30" x2="0" y2="-15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{ca2a25de-618d-553b-9db8-014fe9a5f8f0}" x="0" y="-30" orientation="n" name="" type="Generic" />
+        <line x1="0" y1="15" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{4d0af7ff-2516-55f1-91d8-bf110f363014}" x="0" y="30" orientation="s" name="" type="Generic" />
+        <line x1="10" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{7e5704d3-281a-54c0-8a4d-6c758f37ba8c}" x="20" y="0" orientation="e" name="" type="Generic" />
+        <text text="BN +" x="2" y="-24" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="BU −" x="2" y="28" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="BK" x="12" y="-2" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="NA" x="-18" y="12" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="PNP" x="-18" y="-17" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="24" y="-26" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{51773a26-29fa-5b5d-b45b-1acb32da17f5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

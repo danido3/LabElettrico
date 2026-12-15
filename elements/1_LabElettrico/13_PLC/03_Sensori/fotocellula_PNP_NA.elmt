@@ -1,0 +1,42 @@
+<definition version="0.100.0" type="element" link_type="simple" width="50" height="60" hotspot_x="20" hotspot_y="30">
+    <uuid uuid="{0a329f46-faec-5f47-a87a-e9db7a48c5e2}" />
+    <names>
+        <name lang="it">Fotocellula a riflessione PNP NA (3 fili)</name>
+        <name lang="en">Photoelectric sensor PNP NO</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Sensore fotoelettrico a riflessione (con catarifrangente), 3 fili, uscita PNP</elementInformation>
+        <elementInformation name="category" show="1">Sensore</elementInformation>
+        <elementInformation name="device_type" show="1">Sensore di prossimità</elementInformation>
+        <elementInformation name="voltage_rating" show="1">10-30 V DC</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Collegamenti come il sensore induttivo: BN +24 V, BU 0 V, BK all'ingresso. Allinea il catarifrangente di fronte.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-20" y="-15" width="30" height="30" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="-5" y1="-12" x2="2" y2="-5" x3="-5" y3="2" x4="-12" y4="-5" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-16" y1="6" x2="-8" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-8" y1="10" x2="-11" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-8" y1="10" x2="-9" y2="7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-30" x2="0" y2="-15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{a84b8500-36dc-5863-8f36-33a623390507}" x="0" y="-30" orientation="n" name="" type="Generic" />
+        <line x1="0" y1="15" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{7a3a332e-3109-5cf1-b7a4-6057754b1ab5}" x="0" y="30" orientation="s" name="" type="Generic" />
+        <line x1="10" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{c32f857f-4730-5184-b991-5d055c0f8a70}" x="20" y="0" orientation="e" name="" type="Generic" />
+        <text text="BN +" x="2" y="-24" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="BU −" x="2" y="28" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="BK" x="12" y="-2" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="NA" x="3" y="12" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="PNP" x="-18" y="-17" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="24" y="-26" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{030dfed1-0fcb-5ca0-9b3e-fc2fe0f14af9}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

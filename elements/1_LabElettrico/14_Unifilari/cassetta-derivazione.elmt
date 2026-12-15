@@ -1,0 +1,28 @@
+<definition version="0.5" height="30" hotspot_x="14" hotspot_y="14" type="element" link_type="simple" width="30" orientation="dyyy">
+    <uuid uuid="{f60799b6-727a-520e-a96a-8e05b5248e2d}" />
+    <names>
+        <name lang="it">Cassetta di derivazione (unifilare)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Cassetta di derivazione (simbolo planimetrico/unifilare)</elementInformation>
+        <elementInformation name="category" show="1">Impianto civile</elementInformation>
+        <elementInformation name="device_type" show="1">Cassetta</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.</informations>
+    <description>
+        <circle y="-10" diameter="20" x="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <circle y="-2" diameter="4" x="-2" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <input text="_" size="9" tagg="label" y="0" x="15" />
+        <terminal y="-10" orientation="n" x="0" uuid="{ec2fae54-5899-59e3-94e6-3bad2b7879fe}" />
+        <terminal y="0" orientation="w" x="-10" uuid="{30a8522b-467c-5f63-84f1-4c241b1bf034}" />
+        <terminal y="0" orientation="e" x="10" uuid="{b0c5ff6b-499e-5b95-8a06-2e60460b3e15}" />
+        <terminal y="10" orientation="s" x="0" uuid="{4a9c5d57-fbec-5647-bb73-955cc2c2fc47}" />
+        <dynamic_text x="18" y="-14" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{859f221f-0912-5736-be3c-810135ddd682}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

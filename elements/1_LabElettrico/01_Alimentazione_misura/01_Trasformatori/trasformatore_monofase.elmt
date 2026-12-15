@@ -1,0 +1,77 @@
+<definition version="0.100.0" type="element" link_type="simple" width="50" height="70" hotspot_x="19" hotspot_y="35">
+    <uuid uuid="{19be18e5-ee84-581a-a052-47c038b26975}" />
+    <names>
+        <name lang="ar">محوّل أحادي الوجه</name>
+        <name lang="ca">Transductor monofàsic</name>
+        <name lang="cs">Jednofázový transformátor</name>
+        <name lang="da">Enfaset transducer</name>
+        <name lang="de">Transformator einphasig</name>
+        <name lang="el">Μονοφασικός μετασχηματιστής</name>
+        <name lang="en">Single-phase control transformer</name>
+        <name lang="lv">Vienfāzes pārveidotājs</name>
+        <name lang="es">Transformador monofásico</name>
+        <name lang="fi">Yksivaiheinen muunnin</name>
+        <name lang="fr">Transformateur monophasé</name>
+        <name lang="hr">Jednofazni transduktor</name>
+        <name lang="hu">Egyfázisú átalakító</name>
+        <name lang="it">Trasformatore monofase (circuito di comando)</name>
+        <name lang="ja">単相変成器</name>
+        <name lang="ko">단상 변환기</name>
+        <name lang="mn">Нэг фазын хувиргагч</name>
+        <name lang="nb">Enfaset transduser</name>
+        <name lang="nl">eenfase transformator</name>
+        <name lang="nl_BE">Eenfasige transducer</name>
+        <name lang="pl">Transformator jednofazowy</name>
+        <name lang="pt">Transformador monofásico</name>
+        <name lang="pt_BR">Transformador monofásico</name>
+        <name lang="ro">Transductor monofazat</name>
+        <name lang="ru">Однофазный трансформатор</name>
+        <name lang="sk">Jednofázový transduktor</name>
+        <name lang="sl">Enofazni transduktor</name>
+        <name lang="sr">Једнофазни трансдуктор</name>
+        <name lang="sv">Enfasig transduktor</name>
+        <name lang="tr">Tek fazlı dönüştürücü</name>
+        <name lang="uk">Однофазний трансдуктор</name>
+        <name lang="zh">单相变压器</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Trasformatore monofase per il circuito di comando</elementInformation>
+        <elementInformation name="category" show="1">Alimentazione</elementInformation>
+        <elementInformation name="device_type" show="1">Trasformatore</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Indica primario/secondario, es. 400/24 V, e la potenza in VA nelle note.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "330_transformers_power_supplies/10_transformers/transfo_mono.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <dynamic_text x="20" y="7.5" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{b56260d8-bf04-505e-9a99-0dbdc5cd4a86}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>___V</text>
+        </dynamic_text>
+        <ellipse x="-5" y="-5" width="20" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <dynamic_text x="20" y="-19.5" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{e46e61cd-1f84-5622-ab71-b1e4ad6b9278}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>___V</text>
+        </dynamic_text>
+        <ellipse x="-5" y="-15" width="20" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <dynamic_text x="18" y="-9.5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{f5537e66-370c-5891-8cc2-0e4a8d85ae61}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="0" y1="-25" x2="0" y2="-14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="14" x2="0" y2="25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="-25" x2="10" y2="-14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="14" x2="10" y2="25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="0" x2="-4" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-26" x2="0" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{f0794699-500e-5715-9f4c-534b0cbb166d}" name="" x="0" y="-30" orientation="n" type="Generic" />
+        <line x1="10" y1="26" x2="10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{c1641073-52b4-5aca-98d4-a33bc87d17b3}" name="" x="10" y="30" orientation="s" type="Generic" />
+        <line x1="0" y1="26" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{e1119226-818b-512a-85f2-05c7ae81680d}" name="" x="0" y="30" orientation="s" type="Generic" />
+        <line x1="10" y1="-26" x2="10" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{5fe4bea9-54bc-52d7-be69-5d67f8e5b35d}" name="" x="10" y="-30" orientation="n" type="Generic" />
+        <terminal uuid="{10fe38d2-9bb1-5e17-8e9c-2944fa020a88}" name="" x="-10" y="0" orientation="w" type="Generic" />
+    </description>
+</definition>

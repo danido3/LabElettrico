@@ -1,0 +1,48 @@
+<definition version="0.100.0" type="element" link_type="simple" width="40" height="40" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{d8c49188-ab7a-55b7-b48e-697ef6e85c39}" />
+    <names>
+        <name lang="it">Pulsante doppio NC + NA</name>
+        <name lang="en">Push-button NC + NO</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Pulsante con un contatto NC e un contatto NA azionati insieme</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Pulsante</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Utile per gli interblocchi: premendolo apre 11-12 e chiude 23-24 (es. inversione di marcia senza passare dall'arresto).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <line x1="0" y1="-20" x2="0" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-9" x2="6" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{13858d8e-1d0d-5d27-85ca-bbd6865d106a}" x="0" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{43ae920a-2e5e-5f00-9677-0e9d17f520b9}" x="0" y="20" orientation="s" name="" type="Generic" />
+        <line x1="20" y1="-20" x2="20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="15" y1="-10" x2="20" y2="10" x3="20" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{0369c7cc-d022-56a1-a72b-f531cd3967c8}" x="20" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{81d6be4f-d307-5687-856d-250e7aa39de0}" x="20" y="20" orientation="s" name="" type="Generic" />
+        <polygon x1="-7" y1="-5" x2="-10" y2="-5" x3="-10" y3="5" x4="-7" y4="5" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-10" y1="0" x2="17.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <dynamic_text x="26" y="-16" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{3c142d2c-acec-5b0b-a80a-4a6b2b3738b2}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{c972617a-e1f8-5c5a-a599-252ac37787b2}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>11</text>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{56223e4b-86f7-52b4-b42e-07b280aa6eee}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>12</text>
+        </dynamic_text>
+        <dynamic_text x="21.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{66132634-4137-5629-9900-5ecbd6f33407}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>23</text>
+        </dynamic_text>
+        <dynamic_text x="21.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{ca5edfc7-71e1-532c-8064-cc5a8e1b08ce}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>24</text>
+        </dynamic_text>
+    </description>
+</definition>

@@ -1,0 +1,71 @@
+<definition version="0.100.0" type="element" link_type="simple" width="30" height="60" hotspot_x="17" hotspot_y="30">
+    <uuid uuid="{5ed62916-4c8c-586e-93c2-d499dc5ecd56}" />
+    <names>
+        <name lang="ar">زرّ توقف طارئ (NC)</name>
+        <name lang="ca">Parada d'emergència (NC)</name>
+        <name lang="cs">Nouzové zastavení</name>
+        <name lang="da">Nødstop (NC)</name>
+        <name lang="de">Pilzdrucktaster Öffner</name>
+        <name lang="el">Στάση κινδύνου (NC)</name>
+        <name lang="en">Emergency stop NC</name>
+        <name lang="lv">Avārijas apturēšanas poga (NC)</name>
+        <name lang="es">Paro de emergencia (NC)</name>
+        <name lang="fi">Hätäpysäytys (NC)</name>
+        <name lang="fr">Arrêt d'urgence (NF)</name>
+        <name lang="hr">Nužno zaustavljanje (NC)</name>
+        <name lang="hu">Vészleállító (NC)</name>
+        <name lang="it">Pulsante di emergenza a fungo (NC)</name>
+        <name lang="ja">非常停止 (NC)</name>
+        <name lang="ko">비상 정지 (NC)</name>
+        <name lang="mn">Яаралтай зогсоол (ХТ)</name>
+        <name lang="nb">Nødstopp (NC)</name>
+        <name lang="nl">Noodstop drukknop (NC)</name>
+        <name lang="nl_BE">Noodstop (NC)</name>
+        <name lang="pl">Łącznik przyciskowy (przycisk bezpieczeństwa)</name>
+        <name lang="pt">Paragem de emergência (NC)</name>
+        <name lang="pt_BR">Botão de emergência (NF)</name>
+        <name lang="ro">Oprire de urgență (NC)</name>
+        <name lang="ru">Аварийный стоп</name>
+        <name lang="sk">Núdzové zastavenie (NC)</name>
+        <name lang="sl">Zasilni izklop (NC)</name>
+        <name lang="sr">Нужно заустављање (НЗ)</name>
+        <name lang="sv">Nödstopp (NC)</name>
+        <name lang="tr">Acil durdurma (NK)</name>
+        <name lang="uk">Аварійний стоп (NC)</name>
+        <name lang="zh">辅助触点</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Pulsante di arresto di emergenza a fungo, con ritenuta</elementInformation>
+        <elementInformation name="category" show="1">Comando</elementInformation>
+        <elementInformation name="device_type" show="1">Arresto di emergenza</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Contatto NC ad apertura positiva, in serie a monte di tutto il circuito di comando.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/au.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <polygon x1="5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="-4" y1="-2" x2="-1" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" />
+        <arc x="-11" y="-5" width="8" height="10" start="90" angle="180" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" />
+        <line x1="-4" y1="-2" x2="-4" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-9" x2="6" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-20" x2="0" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="5.75" y="-9.5" z="7" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{cf55786a-0835-5c58-be1c-3ef3d5330f6f}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="-7" y1="-5" x2="-7" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line x1="-7" y1="0" x2="3" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <terminal uuid="{7f2f4387-0ba3-530c-aa55-feef665da8a0}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{4135aac4-58dc-5de4-a359-9cacba28ff30}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{1b10c961-432e-5933-93b9-7761cebf40bd}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>11</text>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="13.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{961e757e-89d5-5066-9e60-2ba163b8205e}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>12</text>
+        </dynamic_text>
+    </description>
+</definition>

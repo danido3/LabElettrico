@@ -1,0 +1,43 @@
+<definition version="0.100.0" type="element" link_type="simple" width="50" height="30" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{4842ee30-5694-559b-8dcb-9815bf51224b}" />
+    <names>
+        <name lang="it">Presa 2P+T 10/16 A (bipasso)</name>
+        <name lang="en">Socket outlet 2P+E 10/16 A</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Presa di corrente 2P+T 10/16 A bipasso</elementInformation>
+        <elementInformation name="category" show="1">Utilizzatore</elementInformation>
+        <elementInformation name="device_type" show="1">Presa di corrente</elementInformation>
+        <elementInformation name="voltage_rating" show="1">250 V</elementInformation>
+        <elementInformation name="current_rating" show="1">16 A</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Protezione tipica: magnetotermico C16. Sezione minima consigliata 2,5 mm².</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <line x1="-10" y1="-20" x2="-10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <arc x="-14" y="0" width="8" height="8" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="10" y1="-20" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <arc x="6" y="0" width="8" height="8" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="0" y1="-20" x2="0" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <rect x="-1.5" y="2" width="3" height="6" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <text text="L" x="-15.5" y="-12" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="PE" x="1.5" y="-12" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="N" x="11.5" y="-12" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <terminal uuid="{9f5833ac-6904-5e05-a73a-6581f1196b3b}" x="-10" y="-20" orientation="n" name="L" type="Generic" />
+        <terminal uuid="{e5961a9b-6abd-5ede-a7ab-940c2fa6bd74}" x="0" y="-20" orientation="n" name="PE" type="Generic" />
+        <terminal uuid="{d9d2ec2f-a7a6-5094-82e7-373e9aa55ce0}" x="10" y="-20" orientation="n" name="N" type="Generic" />
+        <dynamic_text x="16" y="-18" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{f567bc7c-1758-5afa-9d41-3e86ba88bf2f}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-12" y="10" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{3ee5ccd4-226f-50af-aa8c-533f604152a6}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+    </description>
+</definition>

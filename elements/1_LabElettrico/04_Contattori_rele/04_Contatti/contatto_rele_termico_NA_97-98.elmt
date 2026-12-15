@@ -1,0 +1,72 @@
+<definition version="0.100.0" type="element" link_type="slave" width="30" height="60" hotspot_x="21" hotspot_y="31">
+    <uuid uuid="{5d1c9f10-0201-5232-8eda-5fb2d675b481}" />
+    <names>
+        <name lang="ar">مرحل حراري NO</name>
+        <name lang="ca">Relé tèrmic NO</name>
+        <name lang="cs">Tepelné relé (NO)</name>
+        <name lang="da">Termisk relæ NO</name>
+        <name lang="de">Schliesser thermisch betätigt</name>
+        <name lang="el">Θερμικό, ανοικτό</name>
+        <name lang="en">Overload relay contact NO</name>
+        <name lang="lv">Termorelejs NO</name>
+        <name lang="es">Relé termico NA</name>
+        <name lang="fi">Lämpörele NO</name>
+        <name lang="fr">Actionné par un dispositif thermique NO</name>
+        <name lang="hr">Termički relej NO</name>
+        <name lang="hu">Hőrelé NO</name>
+        <name lang="it">Contatto relè termico NA (97-98)</name>
+        <name lang="ja">熱動継電器 NO</name>
+        <name lang="ko">열 릴레이 NO</name>
+        <name lang="mn">Дулааны реле NO</name>
+        <name lang="nb">Termisk relé NO</name>
+        <name lang="nl">Thermisch bediend contact (NO)</name>
+        <name lang="nl_BE">Thermisch relais NO</name>
+        <name lang="pl">Zestyk zwierny przekaźnika cieplnego</name>
+        <name lang="pt">Relé térmico NO</name>
+        <name lang="pt_BR">Relé térmico NA</name>
+        <name lang="ro">Releu termic NO</name>
+        <name lang="ru">Тепловое реле НР</name>
+        <name lang="sk">Tepelné relé NO</name>
+        <name lang="sl">Termični rele NO</name>
+        <name lang="sr">Термички релеј NO</name>
+        <name lang="sv">Termiskt relä NO</name>
+        <name lang="tr">Termik röle NO</name>
+        <name lang="uk">Теплове реле NO</name>
+        <name lang="zh">热动常开从属触点</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">simple</kindInformation>
+        <kindInformation name="state">NO</kindInformation>
+        <kindInformation name="number">1</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Contatto NA del relè termico</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">Contatto relè termico</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Contatto del relè termico: NC 95-96 nel circuito di comando (in serie alla bobina), NA 97-98 per la segnalazione di intervento.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross_referencing/15_protection_contacts/act_termique_no_esclave.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <polygon x1="-18" y1="7" x2="-18" y2="3" x3="-13" y3="3" x4="-13" y4="-3" x5="-18" y5="-3" x6="-18" y6="-7" closed="false" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="-13" y1="0" x2="-3" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <dynamic_text x="-13" y="8" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{dbdd235b-0ce4-5c2c-a065-1ee10b9a2d7d}" font="Liberation Sans,4,-1,5,25,0,0,0,0,0,Regular">
+            <text>98</text>
+        </dynamic_text>
+        <dynamic_text x="-13" y="-24" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{c4749b65-e9a0-5d5e-971a-a7b4e3330ee6}" font="Liberation Sans,4,-1,5,25,0,0,0,0,0,Regular">
+            <text>97</text>
+        </dynamic_text>
+        <dynamic_text x="1" y="-12" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{772b9f51-17c0-5f82-8e72-f43b7a9dc579}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{63bae4b5-890a-5585-ae3f-325b48d76792}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{e6f0490a-7eb8-5841-80df-214c47c495f6}" name="" x="0" y="-20" orientation="n" type="Generic" />
+    </description>
+</definition>

@@ -1,0 +1,76 @@
+<definition version="0.90" type="element" link_type="simple" width="60" height="60" hotspot_x="29" hotspot_y="38">
+    <uuid uuid="{b998ae46-09dd-5a4b-a1ff-91c22785e439}" />
+    <names>
+        <name lang="ar">محرّك ثلاثي الأوجه</name>
+        <name lang="ca">Motor trifàsic</name>
+        <name lang="cs">Trojfázový motor</name>
+        <name lang="da">Trefaset motor</name>
+        <name lang="de">Drehstrom Motor</name>
+        <name lang="el">Τριφασικός κινητήρας</name>
+        <name lang="en">Three-phase induction motor</name>
+        <name lang="lv">Trīsfāžu motors</name>
+        <name lang="es">Motor trifásico</name>
+        <name lang="fi">Kolmivaihemoottori</name>
+        <name lang="fr">Moteur triphasé</name>
+        <name lang="hr">Trofazni motor</name>
+        <name lang="hu">Háromfázisú motor</name>
+        <name lang="it">Motore asincrono trifase</name>
+        <name lang="ja">三相エンジン</name>
+        <name lang="ko">삼상 모터</name>
+        <name lang="mn">Гурван фазын хөдөлгүүр</name>
+        <name lang="nb">Trefasemotor</name>
+        <name lang="nl">Draaistroommotor</name>
+        <name lang="nl_BE">Driefasige motor</name>
+        <name lang="pl">Silnik trójfazowy</name>
+        <name lang="pt">Motor trifásico</name>
+        <name lang="pt_BR">motor trifásico</name>
+        <name lang="ro">Motor trifazat</name>
+        <name lang="ru">Трёхфазный эл. мотор</name>
+        <name lang="sk">Trojfázový motor</name>
+        <name lang="sl">Trifazni motor</name>
+        <name lang="sr">Трофазни мотор</name>
+        <name lang="sv">Trefasmotor</name>
+        <name lang="tr">Üç fazlı motor</name>
+        <name lang="uk">Трифазний двигун</name>
+        <name lang="zh">三相电动机</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Motore asincrono trifase con morsetti U1-V1-W1 e PE</elementInformation>
+        <elementInformation name="category" show="1">Utilizzatore</elementInformation>
+        <elementInformation name="device_type" show="1">Motore</elementInformation>
+        <elementInformation name="voltage_rating" show="1">400 V</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Scrivi potenza e corrente di targa nei campi; per l'inversione di marcia scambia due fasi.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "391_consumers_actuators/10_engines/moteur_tri.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <ellipse x="-15" y="-15" width="30" height="30" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <arc x="-14.5" y="-15.5" width="32" height="32" start="300" angle="80" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <text text="W1" x="21" y="-24" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="V1" x="2" y="-24" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="M" x="-6" y="0" rotation="0" font="Liberation Sans,11,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="21" y="-12" z="6" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{befe68c3-bb88-5760-8b53-6e6a21022d4b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="0" y1="-30" x2="0" y2="-15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="-20" y1="-30" x2="-20" y2="-20" x3="-11" y3="-11" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="20" y1="-30" x2="20" y2="-20" x3="11" y3="-11" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text text="U1" x="-19" y="-24" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="17" y1="13" x2="25" y2="13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="18" y1="15" x2="24" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="19.61" y1="17" x2="22.42" y2="17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x1="18" y1="4" x2="20" y2="10" x3="21" y3="13" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text text="3" x="-8" y="10" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <arc x="4" y="4" width="4" height="4" start="180" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <arc x="0" y="4" width="4" height="4" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <terminal uuid="{01ead51e-58c4-524f-85ac-7df7b8ae721f}" name="W1" x="20" y="-30" orientation="n" type="Generic" />
+        <terminal uuid="{c76f55d7-b5f9-5d06-af83-79d712ede0dd}" name="U1" x="-20" y="-30" orientation="n" type="Generic" />
+        <terminal uuid="{0497222c-aba5-50c6-86a4-9ab70204432d}" name="PE" x="20" y="10" orientation="n" type="Generic" />
+        <terminal uuid="{9498dc86-9e50-58b9-b364-1f937f36d35c}" name="V1" x="0" y="-30" orientation="n" type="Generic" />
+    </description>
+</definition>

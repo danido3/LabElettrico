@@ -1,0 +1,82 @@
+<definition version="0.100.0" type="element" link_type="slave" width="60" height="60" hotspot_x="28" hotspot_y="30">
+    <uuid uuid="{e3c7e5bd-3d12-54bd-892e-1da23b5bca40}" />
+    <names>
+        <name lang="ar">مُلامس قدرة- كونتكتور (NO)</name>
+        <name lang="ca">Contactar el contactor de potència</name>
+        <name lang="cs">Silový kontakt 3p</name>
+        <name lang="da">Hovedkontakt kontaktor</name>
+        <name lang="de">Leistungsschliesser 3-polig</name>
+        <name lang="el">Επαφές ρελέ ισχύος, ανοικτές</name>
+        <name lang="en">Power contacts 3 NO</name>
+        <name lang="lv">Jaudas kontaktora kontakts</name>
+        <name lang="es">Interruptor de potencia contactor</name>
+        <name lang="fi">Koskettimen teho kontaktorille</name>
+        <name lang="fr">Contact puissance contacteur</name>
+        <name lang="hr">Kontakt snažnog kontaktora</name>
+        <name lang="hu">Teljesítmény kontaktor érintkező</name>
+        <name lang="it">Contatti di potenza 3 NA</name>
+        <name lang="ja">電力用接触器接点</name>
+        <name lang="ko">전력 접점 접촉기</name>
+        <name lang="mn">Контакт хүчний контактор</name>
+        <name lang="nb">Kontakt kraftkontaktor</name>
+        <name lang="nl">Last contact</name>
+        <name lang="nl_BE">Vermogenscontact contacteur</name>
+        <name lang="pl">Stycznik</name>
+        <name lang="pt">Interruptor de potência contactor</name>
+        <name lang="pt_BR">Contator de potência</name>
+        <name lang="ro">Contact de putere contactor</name>
+        <name lang="ru">Контакт контактора (НР)</name>
+        <name lang="sk">Výkonový kontakt stýkača</name>
+        <name lang="sl">Kontakt močnostnega kontaktorja</name>
+        <name lang="sr">Контакт снаге контактора</name>
+        <name lang="sv">Kontakt effektkontaktor</name>
+        <name lang="tr">Güç kontağı kontaktör</name>
+        <name lang="uk">Силовий контакт контактора</name>
+        <name lang="zh">常开功率触点4</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">power</kindInformation>
+        <kindInformation name="state">NO</kindInformation>
+        <kindInformation name="number">3</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Contatti principali tripolari del contattore</elementInformation>
+        <elementInformation name="category" show="1">Potenza</elementInformation>
+        <elementInformation name="device_type" show="1">Contatto di potenza</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Collegalo alla bobina del contattore (sigla Q). Morsetti 1-2, 3-4, 5-6 (1L1-2T1, 3L2-4T2, 5L3-6T3).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross_referencing/02_power_contacts/com_puiss4.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <text text="3&#10;L2" x="5" y="-20" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="5&#10;L3" x="25" y="-20" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="4&#10;T2" x="4" y="19" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="2&#10;T1" x="-16" y="19" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="6&#10;T3" x="24" y="19" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <polygon x1="15" y1="-10" x2="20" y2="10" x3="20" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="-25" y1="-10" x2="-20" y2="10" x3="-20" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="-20" y1="-20" x2="-20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="25" y="-9.5" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c3d4e796-abf0-538d-a827-93a655377965}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <arc x="-22.5" y="-14.5" width="5" height="5" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <arc x="-2.5" y="-14.5" width="5" height="5" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="20" y1="-20" x2="20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <arc x="17.5" y="-14.5" width="5" height="5" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-23" y1="0" x2="17" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <text text="1&#10;L1" x="-16" y="-20" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <terminal uuid="{d3e63899-2280-566d-8d5a-b5c0bba287ed}" name="" x="-20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{48871a20-af78-5185-ae5e-9265c02201f0}" name="" x="-20" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{e0fbbb0b-8924-53b3-8e3e-eb94f2580a05}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{dc8c8bc2-62c0-5932-9853-9c06a83d46fa}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{87375e4b-bc52-5039-8bbd-5a084490c74f}" name="" x="20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{ffd6159c-8e99-5aec-9d7b-8daf87301fe8}" name="" x="20" y="20" orientation="s" type="Generic" />
+    </description>
+</definition>

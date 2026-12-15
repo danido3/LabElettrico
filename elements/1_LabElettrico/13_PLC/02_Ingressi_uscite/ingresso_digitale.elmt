@@ -1,0 +1,32 @@
+<definition version="0.100.0" type="element" link_type="simple" width="40" height="30" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{1e346bf2-0c8c-57f1-a7a2-5fd6dc7d39d1}" />
+    <names>
+        <name lang="it">Ingresso digitale del PLC</name>
+        <name lang="en">PLC digital input</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Morsetto di ingresso del PLC, da disegnare nello schema sotto al pulsante o al sensore che lo comanda</elementInformation>
+        <elementInformation name="category" show="1">PLC</elementInformation>
+        <elementInformation name="device_type" show="1">Ingresso PLC</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Nel testo accanto scrivi l'indirizzo (I1, I2...). La sigla è quella del PLC (A1).</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-10" y="-10" width="30" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{504b86df-2323-5c98-ab79-5174ba164014}" x="0" y="-20" orientation="n" name="" type="Generic" />
+        <text text="IN" x="-7" y="4" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="22" y="-8" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{5401822a-cfc4-58d6-99d6-db861bd5b932}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{27d3f8c4-086c-5963-9773-8d7a1045444a}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>I1</text>
+        </dynamic_text>
+    </description>
+</definition>

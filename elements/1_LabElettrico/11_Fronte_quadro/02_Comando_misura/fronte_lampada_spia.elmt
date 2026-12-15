@@ -1,0 +1,35 @@
+<definition version="0.100.0" type="element" link_type="thumbnail" width="50" height="200" hotspot_x="0" hotspot_y="0">
+    <uuid uuid="{0b8c7782-5586-5761-b1cb-416d662abac2}" />
+    <names>
+        <name lang="it">Lampada spia modulare - fronte</name>
+        <name lang="en">Modular pilot light front</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Vista frontale lampada di segnalazione modulare</elementInformation>
+        <elementInformation name="category" show="1">Fronte quadro</elementInformation>
+        <elementInformation name="device_type" show="1">Lampada spia</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Ingombro: 1 modulo DIN (17.5 mm). Scrivi la stessa sigla dello schema.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="1" y="0" width="38" height="200" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="1" y1="55" x2="39" y2="55" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <line x1="1" y1="145" x2="39" y2="145" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:gray" antialias="false" />
+        <circle x="14" y="19" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="16" y1="21" x2="24" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="14" y="169" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="16" y1="171" x2="24" y2="179" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="12" y="92" diameter="16" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="14.5" y1="94.5" x2="25.5" y2="105.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="14.5" y1="105.5" x2="25.5" y2="94.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="4" y="58" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{21700f8d-1ccd-5df1-92b2-bc3617452978}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

@@ -1,0 +1,49 @@
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="60" hotspot_x="40" hotspot_y="30">
+    <uuid uuid="{92671446-3633-5fc2-aee9-6f6a766d372f}" />
+    <names>
+        <name lang="it">Shelly 1 Mini Gen3 (contatto pulito)</name>
+        <name lang="en">Shelly 1 Mini Gen3</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Modulo relè Wi-Fi/Bluetooth da incasso con contatto pulito NA</elementInformation>
+        <elementInformation name="category" show="1">Domotica</elementInformation>
+        <elementInformation name="device_type" show="1">Modulo relè smart</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="current_rating" show="1">8 A</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="notes" show="1">Contatto pulito NA tra I e O (max 240 V AC / 30 V DC). Per una luce: fase su I, O alla lampada. Protezione a monte: magnetotermico curva B o C da max 10 A. Morsetti: L fase, N neutro, SW ingresso per interruttore o pulsante esistente.</elementInformation>
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.</informations>
+    <description>
+        <rect x="-38" y="-20" width="66" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-30" y1="-30" x2="-30" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{f942d3e3-fa65-59a8-8837-5ab9fd9de801}" x="-30" y="-30" orientation="n" name="L" type="Generic" />
+        <text text="L" x="-28.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-20" y1="-30" x2="-20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{ccbf4141-39ab-58ba-a771-7909ad9d691a}" x="-20" y="-30" orientation="n" name="N" type="Generic" />
+        <text text="N" x="-18.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-10" y1="-30" x2="-10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{84b6335d-3f7c-53cd-a159-1bf755a2a145}" x="-10" y="-30" orientation="n" name="SW" type="Generic" />
+        <text text="SW" x="-8.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="20" y1="-30" x2="20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{306b0994-5f8f-5c4a-8f93-18bd05a00ef1}" x="20" y="-30" orientation="n" name="I" type="Generic" />
+        <text text="I" x="21.5" y="-15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="20" y1="30" x2="20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{f625167e-fc0a-5e15-8e30-41378518dcf4}" x="20" y="30" orientation="s" name="O" type="Generic" />
+        <text text="O" x="21.5" y="18" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Shelly 1" x="-35" y="-2" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Mini Gen3" x="-35" y="5" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="Wi-Fi" x="-35" y="12" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="20" y1="-20" x2="20" y2="-7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="15" y1="-7" x2="20" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="8" x2="20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="32" y="-18" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{656e8025-d2d8-5803-91f8-607b9e1c9e34}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>
