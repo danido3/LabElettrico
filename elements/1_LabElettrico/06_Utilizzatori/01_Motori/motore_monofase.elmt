@@ -47,6 +47,9 @@
 Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
 Simbolo derivato dall'elemento "391_consumers_actuators/10_engines/moteur_mono1.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
     <description>
+        <text text="U1" x="-18" y="-14" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="U2" x="22" y="-14" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="PE" x="12" y="29" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
         <polygon x1="20" y1="-20" x2="20" y2="9" x3="15" y3="9" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <polygon x1="-20" y1="-20" x2="-20" y2="10" x3="-15" y3="10" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <ellipse x="-15" y="-5" width="30" height="30" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
@@ -56,9 +59,9 @@ Simbolo derivato dall'elemento "391_consumers_actuators/10_engines/moteur_mono1.
             <text />
             <info_name>label</info_name>
         </dynamic_text>
-        <line x1="10" y1="25" x2="10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{ae9c4466-d96d-530a-adbc-05f77e49628d}" name="" x="10" y="30" orientation="s" type="Generic" />
-        <terminal uuid="{b571b080-84fe-5e72-997c-a2eb14b799ff}" name="" x="-20" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{14af73f6-7604-5eec-b0ba-21c4b87adb4e}" name="" x="20" y="-20" orientation="n" type="Generic" />
+        <line x1="10" y1="21.2" x2="10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{ae9c4466-d96d-530a-adbc-05f77e49628d}" name="PE" x="10" y="30" orientation="s" type="Generic" />
+        <terminal uuid="{b571b080-84fe-5e72-997c-a2eb14b799ff}" name="U1" x="-20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{14af73f6-7604-5eec-b0ba-21c4b87adb4e}" name="U2" x="20" y="-20" orientation="n" type="Generic" />
     </description>
 </definition>

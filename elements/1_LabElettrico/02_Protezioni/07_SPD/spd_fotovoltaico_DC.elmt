@@ -48,6 +48,10 @@
 Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
 Simbolo derivato dall'elemento "200_fuses_protective_gears/90_overvoltage_protections/parafoudre_3.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
     <description>
+        <line x1="-10" y1="15" x2="-10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="+" x="-18" y="-14" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="−" x="2" y="-14" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="PE" x="-8" y="21" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
         <line x1="0" y1="-8" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-20" y1="-8" x2="-20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <polygon x1="-2" y1="-8" x2="-2" y2="-8" x3="2" y3="-8" x4="0" y4="-2" antialias="true" style="line-style:normal;line-weight:thin;filling:black;color:black" />
@@ -67,9 +71,9 @@ Simbolo derivato dall'elemento "200_fuses_protective_gears/90_overvoltage_protec
         <line x1="-24" y1="-10" x2="-24" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-4" y1="-10" x2="-4" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="0" y1="15" x2="-20" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{87a06572-8b7a-5a25-9262-3e0f92160f4b}" name="" x="-20" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{5a5c8d0d-8dab-53d5-a1b2-fc6dbbdf1648}" name="" x="-10" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{a8c30041-c623-5757-a4b7-dd7301c7b8bc}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{87a06572-8b7a-5a25-9262-3e0f92160f4b}" name="+" x="-20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{5a5c8d0d-8dab-53d5-a1b2-fc6dbbdf1648}" name="PE" x="-10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{a8c30041-c623-5757-a4b7-dd7301c7b8bc}" name="-" x="0" y="-20" orientation="n" type="Generic" />
         <dynamic_text x="7" y="4.67" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0084d70c-5d00-5a75-baac-c3563792ed5f}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
             <text />
             <info_name>current_rating</info_name>

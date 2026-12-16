@@ -14,7 +14,7 @@
         <name lang="fr">Parafoudre</name>
         <name lang="hr">Odvodnik prenapona</name>
         <name lang="hu">Túlfeszültség védő</name>
-        <name lang="it">SPD tipo 2, 1P+N (monofase)</name>
+        <name lang="it">SPD tipo 2 1P+N, schema 2+0 (L-PE e N-PE)</name>
         <name lang="ja">サージ保護器</name>
         <name lang="ko">과전압 보호기</name>
         <name lang="mn">Хэт хүчдэлийн хамгаалагч</name>
@@ -43,12 +43,16 @@
         <elementInformation name="current_rating" show="1">In 20 kA, Up 1,5 kV</elementInformation>
         <elementInformation name="manufacturer" show="1" />
         <elementInformation name="manufacturer_reference" show="1" />
-        <elementInformation name="notes" show="1">Collega il morsetto in basso alla barra PE con il percorso più corto possibile (idealmente &lt; 0,5 m in totale). A monte serve la protezione indicata dal costruttore (fusibile o magnetotermico).</elementInformation>
+        <elementInformation name="notes" show="1">Schema 2+0: un modulo tra L e PE e uno tra N e PE. Nei sistemi TT, se l'SPD è a monte del differenziale, serve invece lo schema 1+1 (L-N e N-PE), come previsto dalla CEI 64-8 (sez. 534). Collega il morsetto PE alla barra PE con il percorso più corto possibile (idealmente &lt; 0,5 m in totale). A monte serve la protezione indicata dal costruttore (fusibile o magnetotermico).</elementInformation>
     </elementInformations>
     <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
 Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
 Simbolo derivato dall'elemento "200_fuses_protective_gears/90_overvoltage_protections/parafoudre_3.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
     <description>
+        <line x1="-10" y1="15" x2="-10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="L" x="-18" y="-14" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="N" x="2" y="-14" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="PE" x="-8" y="21" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
         <line x1="0" y1="-8" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-20" y1="-8" x2="-20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <polygon x1="-2" y1="-8" x2="-2" y2="-8" x3="2" y3="-8" x4="0" y4="-2" antialias="true" style="line-style:normal;line-weight:thin;filling:black;color:black" />
@@ -68,9 +72,9 @@ Simbolo derivato dall'elemento "200_fuses_protective_gears/90_overvoltage_protec
         <line x1="-24" y1="-10" x2="-24" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-4" y1="-10" x2="-4" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="0" y1="15" x2="-20" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{9e31be4e-5955-5252-87b8-08d8f9f98cfe}" name="" x="-20" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{d60fdb79-3be5-5e7a-8a58-ff79e32caba0}" name="" x="-10" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{d31d777c-7c89-56f1-afb3-6b17f274e628}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{9e31be4e-5955-5252-87b8-08d8f9f98cfe}" name="L" x="-20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{d60fdb79-3be5-5e7a-8a58-ff79e32caba0}" name="PE" x="-10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{d31d777c-7c89-56f1-afb3-6b17f274e628}" name="N" x="0" y="-20" orientation="n" type="Generic" />
         <dynamic_text x="7" y="4.67" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0afee763-2f4d-54d9-9fef-57eb10dfb56b}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
             <text />
             <info_name>current_rating</info_name>

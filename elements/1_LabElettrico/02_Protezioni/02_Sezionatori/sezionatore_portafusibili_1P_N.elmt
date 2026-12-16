@@ -63,8 +63,8 @@ Simbolo derivato dall'elemento "200_fuses_protective_gears/10_fuses/porte_fusibl
         </dynamic_text>
         <line x1="-8" y1="-10" x2="-12" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-13" y1="0" x2="5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
-        <terminal uuid="{6bce37d5-06e6-58f8-8856-43e63323e6dc}" name="" x="-10" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{36c4bfba-48a3-5477-94d0-9e8bfc9be8bc}" name="" x="-10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{6bce37d5-06e6-58f8-8856-43e63323e6dc}" name="N" x="-10" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{36c4bfba-48a3-5477-94d0-9e8bfc9be8bc}" name="N" x="-10" y="20" orientation="s" type="Generic" />
         <terminal uuid="{d7e7616f-1888-564d-b864-da48cea01638}" name="2" x="10" y="20" orientation="s" type="Generic" />
         <terminal uuid="{602a6069-9ae3-5ead-a518-4dfe2d46f769}" name="1" x="10" y="-20" orientation="n" type="Generic" />
         <dynamic_text x="30" y="0" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{41972e57-faa7-55ad-9452-af9f7556b7b0}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">

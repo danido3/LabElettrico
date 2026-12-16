@@ -67,10 +67,10 @@ Simbolo derivato dall'elemento "200_fuses_protective_gears/11_circuit_breakers/d
         <line x1="8" y1="-26" x2="12" y2="-22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
         <line x1="-10" y1="-30" x2="-10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-12" y1="-20" x2="-8" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{10dc8a65-005a-51e9-a011-0200279dc888}" name="OUT.4" x="10" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{eb00cd73-b32c-54f5-b8a4-73612ad77d73}" name="OUT.2" x="-10" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{f97d833b-4739-5fc0-a0ed-c9687511704f}" name="IN.3" x="10" y="-30" orientation="n" type="Generic" />
-        <terminal uuid="{de55c78a-4fbb-518d-ac5e-d643e2e719b4}" name="IN.1" x="-10" y="-30" orientation="n" type="Generic" />
+        <terminal uuid="{10dc8a65-005a-51e9-a011-0200279dc888}" name="2" x="10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{eb00cd73-b32c-54f5-b8a4-73612ad77d73}" name="N" x="-10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{f97d833b-4739-5fc0-a0ed-c9687511704f}" name="1" x="10" y="-30" orientation="n" type="Generic" />
+        <terminal uuid="{de55c78a-4fbb-518d-ac5e-d643e2e719b4}" name="N" x="-10" y="-30" orientation="n" type="Generic" />
         <dynamic_text x="20" y="-5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{d07beff3-89fa-5b68-90a3-62a7b654a1e6}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
             <text />
             <info_name>current_rating</info_name>

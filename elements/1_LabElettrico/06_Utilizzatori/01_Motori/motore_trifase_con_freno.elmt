@@ -42,18 +42,21 @@
         <elementInformation name="voltage_rating" show="1">400 V</elementInformation>
         <elementInformation name="manufacturer" show="1" />
         <elementInformation name="manufacturer_reference" show="1" />
-        <elementInformation name="notes" show="1">Morsetti U1-V1-W1, PE e bobina del freno. Il freno si sblocca quando la bobina è alimentata.</elementInformation>
+        <elementInformation name="notes" show="1">Morsetti U1-V1-W1, PE e bobina del freno A1-A2 (sulla targa del costruttore possono essere indicati come BA1-BA2 per freno in c.a. o BD1-BD2 per freno in c.c.). Il freno si sblocca quando la bobina è alimentata.</elementInformation>
     </elementInformations>
     <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
 Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
 Simbolo derivato dall'elemento "391_consumers_actuators/10_engines/motor_three_brake.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
     <description>
+        <text text="3~" x="-7" y="20" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="A1" x="-42" y="-10" rotation="270" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="A2" x="-32" y="-10" rotation="270" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
         <polygon x1="-40" y1="-20" x2="-40" y2="20" x3="-30" y3="20" x4="-30" y4="14" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <polygon x1="-20" y1="0" x2="-23" y2="2" x3="-23" y3="18" x4="-20" y4="20" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <text text="W1" x="8" y="-9" rotation="270" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
         <text text="V1" x="-2" y="-11" rotation="270" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
         <text text="PE" x="18" y="-11" rotation="270" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
-        <text text="M" x="-10.25" y="18" rotation="0" font="Liberation Sans,18,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="M" x="-6" y="10" rotation="0" font="Liberation Sans,11,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
         <ellipse x="-15" y="-5" width="30" height="30" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
         <dynamic_text x="-21" y="29.5" z="8" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4b3a2929-f9ce-57c1-a002-b2a3710ede74}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text />
