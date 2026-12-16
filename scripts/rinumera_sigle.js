@@ -1,6 +1,6 @@
 // ==QETScript==
 // @name Rinumera sigle per tipo
-// @tooltip Rinumera le sigle per tipo di componente (Q1, Q2... KA1, KA2... S1, S2...) seguendo l'ordine dei fogli, da sinistra a destra. I frontali con la stessa sigla vengono aggiornati insieme.
+// @tooltip Rinumera le sigle per tipo di componente (Q1, Q2... KA1, KA2... S1, S2...) seguendo l'ordine dei fogli e, in ogni foglio, per colonne da sinistra a destra e dall'alto in basso. Si ferma se due bobine o protezioni hanno la stessa sigla. I frontali con la stessa sigla vengono aggiornati insieme.
 // @context canvas
 // ==/QETScript==
 // LabElettrico_IT - rinumerazione delle sigle per prefisso.
@@ -27,15 +27,29 @@
             // i frontali (miniature) non decidono l'ordine, seguono lo schema
             var isThumb = (lt === 'unknown' || lt === 'thumbnail');
             if (isThumb) thumbs++;
-            occ.push({ f: f, id: ids[i], lab: lab, pre: m[1], x: x, y: y, thumb: isThumb });
+            occ.push({ f: f, id: ids[i], lab: lab, pre: m[1], x: x, y: y, thumb: isThumb, lt: lt });
         }
     }
     if (!occ.length) { qet.showMessage('Nessuna sigla del tipo Q1, KA2, S3... trovata nel progetto.'); return; }
 
+    // due bobine/protezioni (master) con la stessa sigla: non si sa se sono lo
+    // stesso componente o due diversi, quindi prima vanno sistemate a mano
+    var masters = {}, doppie = [];
+    occ.forEach(function (o) {
+        if (o.lt !== 'master') return;
+        masters[o.lab] = (masters[o.lab] || 0) + 1;
+        if (masters[o.lab] === 2) doppie.push(o.lab);
+    });
+    if (doppie.length) {
+        qet.showMessage('Rinumerazione NON fatta: queste sigle sono usate da più bobine o protezioni diverse:\n\n' +
+            doppie.join(', ') + '\n\nDai a ognuna una sigla diversa (o elimina i doppioni), poi rilancia lo script.');
+        return;
+    }
+
     // prima comparsa di ogni sigla: foglio, poi colonna (60 px), poi altezza
     var first = {};
     occ.forEach(function (o) {
-        var k = [o.thumb ? 1 : 0, o.f, Math.floor(o.x / 60), o.y];
+        var k = [o.thumb ? 1 : 0, o.f, Math.floor(o.x / 60), o.y, o.x, o.lab];
         var old = first[o.lab];
         if (!old || cmp(k, old.k) < 0) first[o.lab] = { k: k, pre: o.pre };
     });

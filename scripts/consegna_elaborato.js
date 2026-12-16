@@ -14,7 +14,8 @@ var CARTELLA_CONSEGNE = '';
 var CONSEGNA_ANCHE_CON_ERRORI = false;
 // nomi da non accettare come autore (il docente, i valori di esempio del
 // modello). Ogni docente aggiunge il proprio nome all'inizio, es. /^(rossi mario|docente|...
-var AUTORI_NON_VALIDI = /^(docente|autore|studente|nome cognome|cognome nome)(\s*-\s*classe)?$/i;
+// (la classe scritta dopo il nome, es. «Studente 2A», non conta: viene tolta prima del controllo)
+var AUTORI_NON_VALIDI = /^(docente|autore|studente|nome cognome|cognome nome|nome|cognome)$/i;
 // -----------------------------------------------------------------------------
 
 (function () {
@@ -26,55 +27,88 @@ var AUTORI_NON_VALIDI = /^(docente|autore|studente|nome cognome|cognome nome)(\s
     }
 
     // ---- 1. chi consegna --------------------------------------------------
-    var autore = (qet.folioProperty(0, 'author') || '').trim();
-    if (!autore || AUTORI_NON_VALIDI.test(autore)) {
+    function pulito(s) { return s.replace(/[\x00-\x1F\\\/:*?"<>|#&']/g, ' ').replace(/\s+/g, ' ').trim().substring(0, 60); }
+    var autore = pulito(qet.folioProperty(0, 'author') || '');
+    // senza la classe in fondo (2A, 4 B, - classe 3C...) e senza trattini
+    var soloNome = autore.replace(/[\s\-,]*(classe\s*)?\d+\s*[A-Za-z]{0,2}$/i, '').replace(/\s*-?\s*classe$/i, '').trim();
+    var parole = soloNome.split(/[\s\-]+/).filter(function (p) { return /[A-Za-zÀ-ÿ]{2,}/.test(p); });
+    if (!autore || AUTORI_NON_VALIDI.test(soloNome) || parole.length < 2) {
         qet.showMessage('Consegna: nel cartiglio manca il tuo nome.\n\n' +
-            'Fai doppio clic sul cartiglio del foglio 1 e scrivi in «Autore» Cognome e Nome (anche la classe, es. «Rossi Mario 2A»), poi rilancia «Consegna elaborato».');
+            'Fai doppio clic sul cartiglio del foglio 1 e scrivi in «Autore» Cognome e Nome (anche la classe, es. «Rossi Mario 2A»), poi rilancia «Consegna elaborato».' +
+            (autore ? '\n\nOra c\'è scritto: «' + autore + '»' : ''));
         return;
     }
 
-    // ---- 2. controllo dello schema (come «Controlla lo schema») -----------
+    // ---- 2. controllo dello schema --------------------------------------
+    // ---- controllo (uguale in «Controlla lo schema» e «Consegna elaborato») ----
     var err = [], warn = [];
     var SKIP_LT = { next_report: 1, previous_report: 1, junction: 1, unknown: 1, thumbnail: 1 };
-    var NO_LABEL_OK = /sorgente|alimentazione|rete|terra|massa|freccia|rinvio|nodo|cartiglio|testo|cassetta|scatola|centralino|fronte|ingresso digitale|uscita digitale|morsett|canalina|guida din/i;
-    var NO_FILI_OK = /morsett|fronte|cassetta|scatola|centralino|canalina|guida din|cartiglio/i;   // viste di montaggio e fronte quadro
-    var PARTIAL_OK = /modulo logico|modulo di espansione|plc|morsett|sorgente|alimentazione|rete|cassetta|scatola|motore|dahlander|trasformatore|shelly|inverter|contatore/i;
-    var labels = {}, wiresNoNum = 0;
-    function where(f) { var t = qet.folioTitle(f); return 'foglio ' + (f + 1) + (t ? ' (' + t + ')' : ''); }
+    // simboli senza sigla: alimentazioni, rinvii, viste di montaggio e fronte quadro
+    var NO_LABEL_OK = /sorgente|alimentazione|rete|terra|massa|freccia|rinvio|nodo|cartiglio|testo|cassetta|scatola|centralino|fronte|ingresso digitale|uscita digitale|^morsett|canalina|guida din/i;
+    // simboli che possono restare senza fili (viste di montaggio e fronte quadro)
+    var NO_FILI_OK = /^morsett|fronte|cassetta|scatola|centralino|canalina|guida din|cartiglio/i;
+    // simboli che si usano spesso solo in parte (moduli con molti ingressi/uscite)
+    var PARTIAL_OK = /modulo logico|modulo di espansione|plc|cpu|^morsett|sorgente|alimentazione|rete|cassetta|scatola|trasformatore|shelly|inverter|contatore|relè a zoccolo|pulsantiera|trainer|nastro|robot/i;
+    var labels = Object.create(null);   // sigla -> simboli (solo master e simboli semplici)
+    var wiresNoNum = 0, wiresTot = 0, componenti = 0;
+    var titoli = [];
+    for (var f0 = 0; f0 < nF; f0++) titoli.push(qet.folioTitle(f0) || '');
+    function where(f) { return 'foglio ' + (f + 1) + (titoli[f] ? ' (' + titoli[f] + ')' : ''); }
+    var FOGLIO_MATERIALI = /^Elenco materiali( \(\d+\))?$/;
+
     for (var f = 0; f < nF; f++) {
-        if (qet.folioTitle(f) === 'Elenco materiali') continue;
+        if (FOGLIO_MATERIALI.test(titoli[f])) continue;
         var ids = qet.elementUuids(f);
         for (var i = 0; i < ids.length; i++) {
-            var id = ids[i], lt = qet.elementLinkType(f, id);
+            var id = ids[i];
+            var lt = qet.elementLinkType(f, id);
             if (SKIP_LT[lt]) continue;
             var name = qet.elementName(f, id) || 'simbolo';
             var lab = (qet.elementLabel(f, id) || '').trim();
             var who = (lab ? lab + ' ' : '') + '«' + name + '», ' + where(f);
+            if (!NO_FILI_OK.test(name)) componenti++;
+
+            // morsetti collegati
             var terms = qet.elementTerminals(f, id), used = 0;
             for (var t = 0; t < terms.length; t++) {
                 var m = /\((\d+) conductor/.exec(terms[t]);
                 if (m && parseInt(m[1], 10) > 0) used++;
             }
-            if (terms.length && used === 0 && !NO_FILI_OK.test(name)) warn.push('Non collegato: ' + who);
-            else if (terms.length && used < terms.length && !PARTIAL_OK.test(name) && lt !== 'terminal')
-                warn.push('Collegato a metà: ' + who);
+            if (terms.length && used === 0 && !NO_FILI_OK.test(name) && lt !== 'terminal') warn.push('Non collegato: ' + who);
+            else if (terms.length && used > 0 && used < terms.length && !PARTIAL_OK.test(name) && lt !== 'terminal')
+                warn.push('Collegato a metà (' + used + ' morsetti su ' + terms.length + '): ' + who);
+
+            // riferimento incrociato bobina-contatti
             var linked = qet.linkedElements(f, id) || [];
-            if (lt === 'slave' && linked.length === 0) err.push('Contatto non collegato alla sua bobina: ' + who);
-            if (lt === 'master' && linked.length === 0 && /bobina/i.test(name)) warn.push('Bobina senza contatti: ' + who);
+            if (lt === 'slave' && linked.length === 0)
+                err.push('Contatto senza riferimento alla sua bobina: ' + who + '  (Proprietà della selezione > Riferimento incrociato)');
+            if (lt === 'master' && linked.length === 0 && /bobina/i.test(name))
+                warn.push('Bobina senza contatti collegati: ' + who);
+
+            // sigle
             if (lt === 'master' || lt === 'simple') {
                 if (!lab && !NO_LABEL_OK.test(name)) err.push('Manca la sigla: «' + name + '», ' + where(f));
-                if (lab) (labels[lab] = labels[lab] || []).push({ lt: lt, w: where(f) });
+                if (lab) (labels[lab] = labels[lab] || []).push({ lt: lt, w: where(f), n: name });
             }
         }
+        // fili
         var cs = qet.conductorUuids(f);
-        for (var c = 0; c < cs.length; c++)
+        for (var c = 0; c < cs.length; c++) {
+            wiresTot++;
             if (!(qet.conductorPropertyByUuid(f, cs[c], 'num') || '').trim()) wiresNoNum++;
+        }
     }
+    if (!componenti) err.push('Lo schema è vuoto: non ci sono componenti da controllare.');
+    // sigle doppie: due bobine/protezioni con la stessa sigla sono un errore, gli altri casi da verificare
     Object.keys(labels).forEach(function (l) {
-        var M = labels[l].filter(function (x) { return x.lt === 'master'; });
-        if (M.length > 1 && !/^X/.test(l)) err.push('Sigla ' + l + ' usata per ' + M.length + ' bobine/protezioni diverse');
+        var L = labels[l]; if (L.length < 2) return;
+        if (L.every(function (x) { return /^morsett/i.test(x.n); })) return;   // morsetti a leva: stessa sigla voluta
+        var masters = L.filter(function (x) { return x.lt === 'master'; });
+        if (masters.length > 1) err.push('Sigla ' + l + ' usata per ' + masters.length + ' bobine/protezioni diverse (' + masters.map(function (x) { return x.w; }).join(', ') + ')');
+        else warn.push('Sigla ' + l + ' su ' + L.length + ' simboli: controlla che siano lo stesso componente (' + L.map(function (x) { return x.n; }).join(', ') + ')');
     });
-    if (wiresNoNum) warn.push(wiresNoNum + ' fili senza numero');
+    if (wiresNoNum) warn.push(wiresNoNum + ' fili su ' + wiresTot + ' senza numero');
+    // ---- fine controllo ----
 
     function elenco(a) { return '- ' + a.slice(0, 12).join('\n- ') + (a.length > 12 ? '\n- ... (altri ' + (a.length - 12) + ')' : ''); }
     if (err.length && !CONSEGNA_ANCHE_CON_ERRORI) {
@@ -97,10 +131,9 @@ var AUTORI_NON_VALIDI = /^(docente|autore|studente|nome cognome|cognome nome)(\s
     var cartella = CARTELLA_CONSEGNE;
     if (!cartella) cartella = percorso.replace(/[\\\/][^\\\/]*$/, '');
     cartella = cartella.replace(/[\\\/]+$/, '');
-    var titolo = (qet.projectTitle() || qet.folioTitle(0) || percorso.replace(/^.*[\\\/]/, '').replace(/\.qetz?$/i, '')).trim();
-    function pulito(s) { return s.replace(/[\\\/:*?"<>|#&']/g, ' ').replace(/\s+/g, ' ').trim().substring(0, 60); }
-    var base = pulito(autore) + ' - ' + pulito(titolo) + ' - ' + d.getFullYear() + '-' + due(d.getMonth() + 1) + '-' + due(d.getDate()) +
-        ' ' + due(d.getHours()) + '.' + due(d.getMinutes());
+    var titolo = pulito(qet.projectTitle() || qet.folioTitle(0) || '') || pulito(percorso.replace(/^.*[\\\/]/, '').replace(/\.qetz?$/i, '')) || 'schema';
+    var base = autore + ' - ' + titolo + ' - ' + d.getFullYear() + '-' + due(d.getMonth() + 1) + '-' + due(d.getDate()) +
+        ' ' + due(d.getHours()) + '.' + due(d.getMinutes()) + '.' + due(d.getSeconds());
     var est = /\.qetz$/i.test(percorso) ? '.qetz' : '.qet';
     // la copia consegnata porta nel cartiglio la data di consegna
     var copia = cartella + '/' + base + est;
@@ -109,10 +142,10 @@ var AUTORI_NON_VALIDI = /^(docente|autore|studente|nome cognome|cognome nome)(\s
 
     if (!okQ && !okP) {
         qet.showMessage('Consegna NON fatta: non riesco a scrivere nella cartella\n' + cartella +
-            '\n\nControlla che la cartella esista (o chiedi al docente).');
+            '\n\nControlla che la cartella esista e che la rete sia collegata (o chiedi al docente).');
         return;
     }
-    qet.showMessage('Consegna fatta.\n\n' +
+    qet.showMessage((okQ && okP ? 'Consegna fatta.\n\n' : 'CONSEGNA INCOMPLETA: avvisa il docente e rilancia «Consegna elaborato».\n\n') +
         (okQ ? 'Progetto: ' + base + est + '\n' : 'ATTENZIONE: la copia del progetto non è stata scritta.\n') +
         (okP ? 'PDF: ' + base + '.pdf\n' : 'ATTENZIONE: il PDF non è stato creato.\n') +
         'Cartella: ' + cartella +

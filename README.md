@@ -102,12 +102,12 @@ La cartella `scripts` contiene sei script per il menu *Script* di QElectroTech 0
 | `consegna_elaborato.js` | Controlla, salva e copia progetto e PDF nella cartella delle consegne con nome «Cognome Nome - titolo - data ora». |
 | `elenco_materiali.js` | Crea o aggiorna il foglio «Elenco materiali». |
 | `rinumera_sigle.js` | Rinumera le sigle per tipo (Q1, Q2… KA1, KA2…) nell'ordine dei fogli. |
-| `verifica_togli_collegamenti.js` | Salva una copia `_VERIFICA_collegamenti` senza fili, da far collegare. |
-| `verifica_togli_sigle.js` | Salva una copia `_VERIFICA_sigle` senza sigle, numeri dei morsetti e numeri dei fili. |
+| `verifica_togli_collegamenti.js` | Salva la soluzione, poi una copia `_VERIFICA_collegamenti data ora` senza fili, da far collegare. |
+| `verifica_togli_sigle.js` | Salva la soluzione, poi una copia `_VERIFICA_sigle data ora` senza sigle, numeri dei morsetti e numeri dei fili. |
 
 Impostazioni da adattare in `consegna_elaborato.js` (in testa al file): `CARTELLA_CONSEGNE` (cartella delle consegne, es. `'//SERVER/consegne/2A'`; vuota = cartella del progetto), `CONSEGNA_ANCHE_CON_ERRORI` e `AUTORI_NON_VALIDI`, dove ogni docente aggiunge il proprio nome perché non venga accettato come autore dell'elaborato.
 
-Gli script che creano le verifiche salvano sempre una **copia**: il progetto con la soluzione non viene modificato.
+Gli script che creano le verifiche salvano prima la soluzione e poi scrivono una **copia** con data e ora nel nome, quindi non sovrascrivono verifiche già preparate. Per scrivere la copia tolgono fili o sigle dal progetto aperto: dopo, premere **Ctrl+Z** (tutto lo script è un solo passo di annullamento) e non salvare prima. Il file della soluzione su disco resta intatto finché non si salva.
 
 ## Note sui simboli dei prodotti
 
