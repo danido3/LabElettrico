@@ -61,8 +61,8 @@ Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross
             <info_name>label</info_name>
         </dynamic_text>
         <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{ff94f272-9fd5-5840-b215-3e57f6028cd0}" name="" x="0" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{888d9db0-37bc-586b-8b7e-4adff1404b71}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{ff94f272-9fd5-5840-b215-3e57f6028cd0}" name="67" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{888d9db0-37bc-586b-8b7e-4adff1404b71}" name="68" x="0" y="20" orientation="s" type="Generic" />
         <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{6128fd57-5216-5688-96ed-3bbce326e712}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
             <text>67</text>
         </dynamic_text>

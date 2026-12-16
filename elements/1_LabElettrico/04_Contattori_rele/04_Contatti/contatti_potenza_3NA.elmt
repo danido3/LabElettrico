@@ -72,11 +72,11 @@ Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross
         <arc x="17.5" y="-14.5" width="5" height="5" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
         <line x1="-23" y1="0" x2="17" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
         <text text="1&#10;L1" x="-16" y="-20" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
-        <terminal uuid="{d3e63899-2280-566d-8d5a-b5c0bba287ed}" name="" x="-20" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{48871a20-af78-5185-ae5e-9265c02201f0}" name="" x="-20" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{e0fbbb0b-8924-53b3-8e3e-eb94f2580a05}" name="" x="0" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{dc8c8bc2-62c0-5932-9853-9c06a83d46fa}" name="" x="0" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{87375e4b-bc52-5039-8bbd-5a084490c74f}" name="" x="20" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{ffd6159c-8e99-5aec-9d7b-8daf87301fe8}" name="" x="20" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{d3e63899-2280-566d-8d5a-b5c0bba287ed}" name="1" x="-20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{48871a20-af78-5185-ae5e-9265c02201f0}" name="2" x="-20" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{e0fbbb0b-8924-53b3-8e3e-eb94f2580a05}" name="3" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{dc8c8bc2-62c0-5932-9853-9c06a83d46fa}" name="4" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{87375e4b-bc52-5039-8bbd-5a084490c74f}" name="5" x="20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{ffd6159c-8e99-5aec-9d7b-8daf87301fe8}" name="6" x="20" y="20" orientation="s" type="Generic" />
     </description>
 </definition>

@@ -70,12 +70,12 @@ Simbolo derivato dall'elemento "200_fuses_protective_gears/30_thermal_relays/rel
         <line x1="45" y1="-5" x2="45" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="40" y1="-5" x2="45" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="40" y1="5" x2="45" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{b3975527-2d99-5a8f-a678-573ef698afa0}" name="" x="0" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{0d0de2e1-ed3b-51af-9dd7-570497696eb8}" name="" x="0" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{dc931bbb-120c-5eb3-a8c2-3c24c075bb6c}" name="" x="20" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{31f886a6-487d-501e-8fe6-76864dd70a6d}" name="" x="20" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{39a5a05b-d221-5fa6-ad1e-f6cbc456113d}" name="" x="40" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{70941011-0ee6-50b4-b8a8-6f4f544eab8d}" name="" x="40" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{b3975527-2d99-5a8f-a678-573ef698afa0}" name="1" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{0d0de2e1-ed3b-51af-9dd7-570497696eb8}" name="2" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{dc931bbb-120c-5eb3-a8c2-3c24c075bb6c}" name="3" x="20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{31f886a6-487d-501e-8fe6-76864dd70a6d}" name="4" x="20" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{39a5a05b-d221-5fa6-ad1e-f6cbc456113d}" name="5" x="40" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{70941011-0ee6-50b4-b8a8-6f4f544eab8d}" name="6" x="40" y="20" orientation="s" type="Generic" />
         <dynamic_text x="50" y="2.5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{381407c3-06ec-5bb3-ac86-9530078482db}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
             <text />
             <info_name>current_rating</info_name>

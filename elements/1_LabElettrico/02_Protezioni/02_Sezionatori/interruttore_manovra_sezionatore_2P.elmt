@@ -51,10 +51,10 @@ Simbolo derivato dall'elemento "200_fuses_protective_gears/20_disconnecting_swit
             <text />
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{4f9132ae-e7e8-5f09-a57a-bef1143d06ee}" name="" x="-20" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{af2d164c-2a76-5f95-94a6-c11250bbcb5d}" name="" x="0" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{84d1033f-f72a-5b79-b20a-5857d81678d0}" name="" x="0" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{ed2f512e-4e8b-501c-8e4d-c60b3e13db6a}" name="" x="-20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{4f9132ae-e7e8-5f09-a57a-bef1143d06ee}" name="2" x="-20" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{af2d164c-2a76-5f95-94a6-c11250bbcb5d}" name="4" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{84d1033f-f72a-5b79-b20a-5857d81678d0}" name="3" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{ed2f512e-4e8b-501c-8e4d-c60b3e13db6a}" name="1" x="-20" y="-20" orientation="n" type="Generic" />
         <dynamic_text x="8" y="-20" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{5aab6613-832a-59ce-a724-5760e34be984}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
             <text />
             <info_name>current_rating</info_name>

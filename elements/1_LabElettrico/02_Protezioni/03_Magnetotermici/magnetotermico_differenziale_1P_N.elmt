@@ -66,8 +66,8 @@ Simbolo derivato dall'elemento "200_fuses_protective_gears/50_residual_current_c
         <text text="ID" x="-16" y="40" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
         <polygon x1="-10" y1="0" x2="10" y2="0" x3="10" y3="42" x4="-30" y4="42" x5="-30" y5="28" x6="-10" y6="28" x7="-10" y7="0" x8="10" y8="0" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <terminal uuid="{c5568b57-3e12-5a54-a1e0-7bd1f97f18dd}" name="" x="-20" y="-40" orientation="n" type="Generic" />
-        <terminal uuid="{7b3de67b-8f41-5ea9-a486-972cd60ed697}" name="" x="0" y="-40" orientation="n" type="Generic" />
-        <terminal uuid="{e41a3c4b-5716-5784-ac36-ada8314b5aef}" name="" x="0" y="50" orientation="s" type="Generic" />
+        <terminal uuid="{7b3de67b-8f41-5ea9-a486-972cd60ed697}" name="1" x="0" y="-40" orientation="n" type="Generic" />
+        <terminal uuid="{e41a3c4b-5716-5784-ac36-ada8314b5aef}" name="2" x="0" y="50" orientation="s" type="Generic" />
         <terminal uuid="{765ae4dc-a068-5350-b2bf-0cb08d43243b}" name="" x="-20" y="50" orientation="s" type="Generic" />
         <dynamic_text x="25" y="0.5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{966fe9dd-6f62-5b1f-a0ab-3bf674c5e4ba}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
             <text />

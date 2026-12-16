@@ -67,10 +67,10 @@ Simbolo derivato dall'elemento "200_fuses_protective_gears/50_residual_current_c
         <polygon x1="-30" y1="21" x2="-40" y2="21" x3="-40" y3="-10" closed="false" antialias="false" style="line-style:dashed;line-weight:thin;filling:none;color:black" />
         <line x1="-30" y1="7" x2="-40" y2="7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
         <text text="ID" x="-16" y="39" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
-        <terminal uuid="{809c13dd-7b89-5f89-8b8a-007e38b9c008}" name="" x="-20" y="-40" orientation="n" type="Generic" />
-        <terminal uuid="{a871bbb4-411b-5387-9e0e-da33b863d307}" name="" x="0" y="-40" orientation="n" type="Generic" />
-        <terminal uuid="{fefd9edb-cf08-5831-a824-6e7124932821}" name="" x="-20" y="50" orientation="s" type="Generic" />
-        <terminal uuid="{c19c255d-9d7c-55b9-b0fa-e63fbd177f86}" name="" x="0" y="50" orientation="s" type="Generic" />
+        <terminal uuid="{809c13dd-7b89-5f89-8b8a-007e38b9c008}" name="1" x="-20" y="-40" orientation="n" type="Generic" />
+        <terminal uuid="{a871bbb4-411b-5387-9e0e-da33b863d307}" name="3" x="0" y="-40" orientation="n" type="Generic" />
+        <terminal uuid="{fefd9edb-cf08-5831-a824-6e7124932821}" name="2" x="-20" y="50" orientation="s" type="Generic" />
+        <terminal uuid="{c19c255d-9d7c-55b9-b0fa-e63fbd177f86}" name="4" x="0" y="50" orientation="s" type="Generic" />
         <dynamic_text x="20" y="0.5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{78f87c5c-956e-5539-a8ac-64b00d3412b8}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
             <text />
             <info_name>current_rating</info_name>

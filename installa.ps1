@@ -15,12 +15,15 @@ Write-Host ' ============================================================'
 
 # 0) controlli preliminari, prima di toccare qualsiasi file
 if (-not (Test-Path -LiteralPath (Join-Path $src $LIB))) { Errore 'non trovo elements\1_LabElettrico. Estrai prima tutto lo zip e lancia INSTALLA.bat dalla cartella estratta.' }
+$nSimboli = @(Get-ChildItem -LiteralPath (Join-Path $src $LIB) -Recurse -Filter '*.elmt' -File).Count
+if ($nSimboli -eq 0) { Errore 'la cartella elements\1_LabElettrico del pacchetto non contiene simboli: pacchetto danneggiato.' }
 $nuovo = Join-Path $src 'qet_labels.xml'
 try {
     $n = New-Object System.Xml.XmlDocument; $n.Load($nuovo)
 } catch { Errore ('il qet_labels.xml del pacchetto non e'' leggibile: ' + $_.Exception.Message) }
-$catNuova = $n.DocumentElement.SelectSingleNode("category[@name='$LIB']")
-if ($n.DocumentElement.Name -ne 'labels' -or $catNuova -eq $null) { Errore 'il qet_labels.xml del pacchetto non contiene le sigle della libreria: pacchetto danneggiato.' }
+$cats = @($n.DocumentElement.SelectNodes("category[@name='$LIB']"))
+if ($n.DocumentElement.Name -cne 'labels' -or $cats.Count -ne 1 -or @($cats[0].SelectNodes('.//prefix')).Count -eq 0) { Errore 'il qet_labels.xml del pacchetto non contiene le sigle della libreria: pacchetto danneggiato.' }
+$catNuova = $cats[0]
 while (Get-Process -Name 'qelectrotech' -ErrorAction SilentlyContinue) {
     Read-Host ' QElectroTech e'' aperto: chiudilo e premi Invio'
 }
@@ -35,34 +38,45 @@ if ($rc -ge 8) {
 }
 Write-Host (' - simboli copiati in ' + (Join-Path $dest $LIB))
 
-# 2) sigle
+# 2) sigle: ogni scrittura passa da un file temporaneo, cosi' il file non resta mai a meta'
 $utente = Join-Path $dest 'qet_labels.xml'
-if (-not (Test-Path -LiteralPath $utente)) {
-    Copy-Item -LiteralPath $nuovo -Destination $utente
-    Write-Host ' - sigle installate (qet_labels.xml nuovo)'
-} else {
-    $backup = Join-Path $dest ('qet_labels_backup_' + (Get-Date -Format 'yyyyMMdd-HHmmss-fff') + '.xml')
-    Copy-Item -LiteralPath $utente -Destination $backup
-    $u = New-Object System.Xml.XmlDocument
-    $leggibile = $true
-    try { $u.Load($utente) } catch { $leggibile = $false }
-    if (-not $leggibile -or $u.DocumentElement -eq $null -or $u.DocumentElement.Name -ne 'labels') {
-        # file vuoto, danneggiato o di formato diverso: si usa quello della libreria
-        Copy-Item -LiteralPath $nuovo -Destination $utente -Force
-        Write-Host ' - il tuo qet_labels.xml non era leggibile: e'' stato sostituito con quello della libreria' -ForegroundColor Yellow
+function Sostituisci($origine) {
+    $tmp = $utente + '.tmp'
+    Copy-Item -LiteralPath $origine -Destination $tmp -Force
+    Move-Item -LiteralPath $tmp -Destination $utente -Force
+}
+try {
+    if (-not (Test-Path -LiteralPath $utente)) {
+        Sostituisci $nuovo
+        Write-Host ' - sigle installate (qet_labels.xml nuovo; prima non esisteva, quindi non c''e'' copia di sicurezza)'
     } else {
-        foreach ($v in @($u.DocumentElement.SelectNodes("category[@name='$LIB']"))) { [void]$u.DocumentElement.RemoveChild($v) }
-        [void]$u.DocumentElement.AppendChild($u.ImportNode($catNuova, $true))
-        # scrittura su file temporaneo e poi sostituzione: il file non resta mai a meta'
-        $tmp = $utente + '.tmp'
-        $set = New-Object System.Xml.XmlWriterSettings
-        $set.Indent = $true; $set.IndentChars = '  '; $set.Encoding = New-Object System.Text.UTF8Encoding($false)
-        $w = [System.Xml.XmlWriter]::Create($tmp, $set)
-        try { $u.Save($w) } finally { $w.Close() }
-        Move-Item -LiteralPath $tmp -Destination $utente -Force
-        Write-Host ' - sigle di 1_LabElettrico aggiornate; le altre sigle sono rimaste come prima'
+        $backup = Join-Path $dest ('qet_labels_backup_' + (Get-Date -Format 'yyyyMMdd-HHmmss-fff') + '.xml')
+        Copy-Item -LiteralPath $utente -Destination $backup
+        $u = New-Object System.Xml.XmlDocument
+        $danneggiato = $false
+        try { $u.Load($utente) }
+        catch [System.Xml.XmlException] { $danneggiato = $true }
+        if (-not $danneggiato -and ($u.DocumentElement -eq $null -or $u.DocumentElement.Name -cne 'labels')) { $danneggiato = $true }
+        if ($danneggiato) {
+            # file vuoto, danneggiato o di formato diverso: si usa quello della libreria
+            Sostituisci $nuovo
+            Write-Host ' - il tuo qet_labels.xml non era valido: e'' stato sostituito con quello della libreria' -ForegroundColor Yellow
+        } else {
+            foreach ($v in @($u.DocumentElement.SelectNodes("category[@name='$LIB']"))) { [void]$u.DocumentElement.RemoveChild($v) }
+            [void]$u.DocumentElement.AppendChild($u.ImportNode($catNuova, $true))
+            $tmpx = $utente + '.nuovo'
+            $set = New-Object System.Xml.XmlWriterSettings
+            $set.Indent = $true; $set.IndentChars = '  '; $set.Encoding = New-Object System.Text.UTF8Encoding($false)
+            $w = [System.Xml.XmlWriter]::Create($tmpx, $set)
+            try { $u.Save($w) } finally { $w.Close() }
+            Sostituisci $tmpx
+            Remove-Item -LiteralPath $tmpx -ErrorAction SilentlyContinue
+            Write-Host ' - sigle di 1_LabElettrico aggiornate; le altre sigle sono rimaste come prima'
+        }
+        Write-Host ('   copia di sicurezza del file precedente: ' + (Split-Path $backup -Leaf))
     }
-    Write-Host ('   copia di sicurezza del file precedente: ' + (Split-Path $backup -Leaf))
+} catch {
+    Errore ('i simboli sono stati copiati, ma le sigle NON sono state aggiornate: ' + $_.Exception.Message + ' Il tuo qet_labels.xml non e'' stato modificato (oppure c''e'' la copia di sicurezza nella stessa cartella). Riprova chiudendo i programmi che usano la cartella di QElectroTech.')
 }
 Write-Host ''
 Write-Host ' Fatto. Apri QElectroTech: la libreria e'' in Collezioni > Collezione utente >' -ForegroundColor Green

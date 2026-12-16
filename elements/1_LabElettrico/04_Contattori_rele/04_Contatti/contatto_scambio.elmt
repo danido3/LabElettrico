@@ -59,9 +59,9 @@ Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross
         </dynamic_text>
         <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <polygon x1="-20" y1="-20" x2="-20" y2="-8" x3="-12" y3="-8" closed="false" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
-        <terminal uuid="{f0e5f8d9-a788-5afb-962b-2017cae5aafe}" name="" x="0" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{18761e33-5bc6-585c-a3cd-5e6b3901161b}" name="" x="0" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{6ff6af73-8809-5e21-9f9b-751fec52aaa4}" name="" x="-20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{f0e5f8d9-a788-5afb-962b-2017cae5aafe}" name="14" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{18761e33-5bc6-585c-a3cd-5e6b3901161b}" name="11" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{6ff6af73-8809-5e21-9f9b-751fec52aaa4}" name="12" x="-20" y="-20" orientation="n" type="Generic" />
         <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{211c19ca-5f02-50c5-8215-f422c24bf050}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
             <text>14</text>
         </dynamic_text>

@@ -20,13 +20,13 @@ Simbolo disegnato per questa libreria.</informations>
         <line x1="0" y1="-20" x2="0" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="0" y1="-9" x2="6" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <polygon x1="5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-        <terminal uuid="{362f6916-47d4-551a-b2b5-a96b3122231d}" x="0" y="-20" orientation="n" name="" type="Generic" />
-        <terminal uuid="{76ca6b85-398a-5f68-825f-98a571e67cd4}" x="0" y="20" orientation="s" name="" type="Generic" />
+        <terminal uuid="{362f6916-47d4-551a-b2b5-a96b3122231d}" x="0" y="-20" orientation="n" name="11" type="Generic" />
+        <terminal uuid="{76ca6b85-398a-5f68-825f-98a571e67cd4}" x="0" y="20" orientation="s" name="12" type="Generic" />
         <line x1="20" y1="-20" x2="20" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="20" y1="-9" x2="26" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <polygon x1="25" y1="-10" x2="20" y2="10" x3="20" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-        <terminal uuid="{024b8bf0-9e13-5981-882f-d019d3c3509c}" x="20" y="-20" orientation="n" name="" type="Generic" />
-        <terminal uuid="{d3ca274c-3ad4-5549-b59f-aad7f85878cd}" x="20" y="20" orientation="s" name="" type="Generic" />
+        <terminal uuid="{024b8bf0-9e13-5981-882f-d019d3c3509c}" x="20" y="-20" orientation="n" name="21" type="Generic" />
+        <terminal uuid="{d3ca274c-3ad4-5549-b59f-aad7f85878cd}" x="20" y="20" orientation="s" name="22" type="Generic" />
         <polygon x1="-12" y1="-6" x2="-6" y2="-6" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
         <arc x="-15" y="-6" width="9" height="12" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
         <line x1="-10" y1="0" x2="22.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />

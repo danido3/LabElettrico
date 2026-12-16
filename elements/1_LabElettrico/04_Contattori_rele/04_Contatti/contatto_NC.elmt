@@ -59,8 +59,8 @@ Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross
             <text />
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{d3ed6e8f-1af1-5c0b-be6e-f60b41c7427a}" name="" x="0" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{920db2e6-3bc1-590f-85db-762276efc569}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{d3ed6e8f-1af1-5c0b-be6e-f60b41c7427a}" name="21" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{920db2e6-3bc1-590f-85db-762276efc569}" name="22" x="0" y="20" orientation="s" type="Generic" />
         <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{efad1e39-0516-53a0-b3dc-1dc542f4e797}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
             <text>21</text>
         </dynamic_text>

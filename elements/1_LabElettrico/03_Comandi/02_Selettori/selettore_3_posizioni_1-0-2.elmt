@@ -19,12 +19,12 @@ Simbolo disegnato per questa libreria.</informations>
     <description>
         <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-        <terminal uuid="{d48d2d21-39c1-53d4-a7d4-52ea4772d455}" x="0" y="-20" orientation="n" name="" type="Generic" />
-        <terminal uuid="{5e7c2636-3ba2-57f3-b6eb-b4aba97ecf02}" x="0" y="20" orientation="s" name="" type="Generic" />
+        <terminal uuid="{d48d2d21-39c1-53d4-a7d4-52ea4772d455}" x="0" y="-20" orientation="n" name="13" type="Generic" />
+        <terminal uuid="{5e7c2636-3ba2-57f3-b6eb-b4aba97ecf02}" x="0" y="20" orientation="s" name="14" type="Generic" />
         <line x1="20" y1="-20" x2="20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <polygon x1="15" y1="-10" x2="20" y2="10" x3="20" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-        <terminal uuid="{d5d49b9b-fc58-5ec8-bb9b-6e190679fe0f}" x="20" y="-20" orientation="n" name="" type="Generic" />
-        <terminal uuid="{fffbf60a-af1e-5120-8703-4e606410a781}" x="20" y="20" orientation="s" name="" type="Generic" />
+        <terminal uuid="{d5d49b9b-fc58-5ec8-bb9b-6e190679fe0f}" x="20" y="-20" orientation="n" name="23" type="Generic" />
+        <terminal uuid="{fffbf60a-af1e-5120-8703-4e606410a781}" x="20" y="20" orientation="s" name="24" type="Generic" />
         <polygon x1="-18" y1="4" x2="-15" y2="4" x3="-15" y3="-4" x4="-12" y4="-4" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
         <line x1="-15" y1="0" x2="17.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
         <text text="1-0-2" x="-19" y="-8" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />

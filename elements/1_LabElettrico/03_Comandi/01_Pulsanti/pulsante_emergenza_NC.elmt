@@ -59,8 +59,8 @@ Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/au.elmt"
         </dynamic_text>
         <line x1="-7" y1="-5" x2="-7" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
         <line x1="-7" y1="0" x2="3" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
-        <terminal uuid="{7f2f4387-0ba3-530c-aa55-feef665da8a0}" name="" x="0" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{4135aac4-58dc-5de4-a359-9cacba28ff30}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{7f2f4387-0ba3-530c-aa55-feef665da8a0}" name="11" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{4135aac4-58dc-5de4-a359-9cacba28ff30}" name="12" x="0" y="20" orientation="s" type="Generic" />
         <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{1b10c961-432e-5933-93b9-7761cebf40bd}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
             <text>11</text>
         </dynamic_text>

@@ -20,8 +20,8 @@ Simbolo disegnato per questa libreria.</informations>
     <description>
         <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-        <terminal uuid="{987db6b1-846c-50ed-bd2a-88781ee7f941}" x="0" y="-20" orientation="n" name="" type="Generic" />
-        <terminal uuid="{cc83c014-e5d8-5fa1-a1c7-6aa3dfed4b1c}" x="0" y="20" orientation="s" name="" type="Generic" />
+        <terminal uuid="{987db6b1-846c-50ed-bd2a-88781ee7f941}" x="0" y="-20" orientation="n" name="13" type="Generic" />
+        <terminal uuid="{cc83c014-e5d8-5fa1-a1c7-6aa3dfed4b1c}" x="0" y="20" orientation="s" name="14" type="Generic" />
         <polygon x1="-7" y1="-5" x2="-10" y2="-5" x3="-10" y3="5" x4="-7" y4="5" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
         <line x1="-10" y1="0" x2="-2.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
         <circle x="25" y="-5" diameter="10" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
@@ -29,8 +29,8 @@ Simbolo disegnato per questa libreria.</informations>
         <line x1="26.5" y1="3.5" x2="33.5" y2="-3.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="30" y1="-20" x2="30" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="30" y1="5" x2="30" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{7fd71f29-950b-5fd8-a05e-4a36d080a441}" x="30" y="-20" orientation="n" name="" type="Generic" />
-        <terminal uuid="{8819302c-27f2-5745-bf09-467fdbc84a23}" x="30" y="20" orientation="s" name="" type="Generic" />
+        <terminal uuid="{7fd71f29-950b-5fd8-a05e-4a36d080a441}" x="30" y="-20" orientation="n" name="X1" type="Generic" />
+        <terminal uuid="{8819302c-27f2-5745-bf09-467fdbc84a23}" x="30" y="20" orientation="s" name="X2" type="Generic" />
         <dynamic_text x="38" y="-16" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c71739d0-74b4-57a7-84c9-5c044a81e0c7}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text />
             <info_name>label</info_name>

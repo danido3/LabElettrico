@@ -67,7 +67,7 @@ Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross
             <text />
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{f23c4425-9914-5264-a3c0-4beb035b66ba}" name="" x="0" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{88850735-3e77-5a10-94da-0a37bf9b3116}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{f23c4425-9914-5264-a3c0-4beb035b66ba}" name="95" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{88850735-3e77-5a10-94da-0a37bf9b3116}" name="96" x="0" y="20" orientation="s" type="Generic" />
     </description>
 </definition>

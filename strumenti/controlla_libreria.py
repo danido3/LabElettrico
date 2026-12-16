@@ -16,7 +16,7 @@ import sys
 import xml.etree.ElementTree as ET
 
 LINK_TYPES = {'simple', 'master', 'slave', 'terminal', 'thumbnail', 'next_report', 'previous_report'}
-RE_UUID = re.compile(r'^\{?[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\}?$')
+RE_UUID = re.compile(r'^(\{[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\}|[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$')
 # simboli senza sigla/morsetti per natura (viste frontali, montaggio, unifilari)
 SENZA_SIGLA = re.compile(r'Fronte_quadro|Montaggio|14_Unifilari|Centralini')
 TESTI = ('text', 'dynamic_text', 'input')
@@ -43,7 +43,8 @@ def uuid_norm(u):
 
 
 def controlla_cartelle(root):
-    for d, ds, fs in os.walk(root):
+    def nonleggibile(e): err(str(e.filename), 'cartella non leggibile: %s' % e.strerror)
+    for d, ds, fs in os.walk(root, onerror=nonleggibile):
         rel = os.path.relpath(d, root)
         if 'qet_directory' not in fs:
             err(rel, 'cartella senza qet_directory')
@@ -64,6 +65,8 @@ def controlla_elemento(f, rel, uuids, stats):
     if r.tag != 'definition':
         err(rel, 'radice %r invece di definition' % r.tag)
         return
+    if r.get('type') != 'element':
+        err(rel, 'attributo type=%r invece di element' % r.get('type'))
     W, H = num(r.get('width'), 'width'), num(r.get('height'), 'height')
     hx, hy = num(r.get('hotspot_x'), 'hotspot_x'), num(r.get('hotspot_y'), 'hotspot_y')
     if W <= 0 or H <= 0:
@@ -80,7 +83,8 @@ def controlla_elemento(f, rel, uuids, stats):
         err(rel, 'uuid uguale a ' + uuids[uuid_norm(uid)])
     else:
         uuids[uuid_norm(uid)] = rel
-    names = {n.get('lang'): (n.text or '').strip() for n in r.iter('name')}
+    nb = r.find('names')
+    names = {n.get('lang'): (n.text or '').strip() for n in (nb.findall('name') if nb is not None else [])}
     if not names.get('it'):
         err(rel, 'manca il nome italiano')
     lt = r.get('link_type', 'simple')
@@ -93,6 +97,8 @@ def controlla_elemento(f, rel, uuids, stats):
             err(rel, 'contatto: tipo %r' % kinds.get('type'))
         if kinds.get('state') not in ('NO', 'NC', 'SW'):
             err(rel, 'contatto: stato %r' % kinds.get('state'))
+        if not re.fullmatch(r'[1-9][0-9]?', kinds.get('number') or ''):
+            err(rel, 'contatto: numero di contatti %r' % kinds.get('number'))
     if lt == 'master' and kinds.get('type') not in ('coil', 'protection', 'commutator'):
         err(rel, 'comando: tipo %r' % kinds.get('type'))
     desc = r.find('description')
@@ -130,6 +136,9 @@ def controlla_elemento(f, rel, uuids, stats):
         err(rel, 'nessun testo per la sigla')
     if len(lab) > 1:
         nota(rel, '%d testi per la sigla' % len(lab))
+    for t in desc.iter('dynamic_text'):
+        if t.get('text_from') == 'ElementInfo' and not (t.findtext('info_name') or '').strip():
+            err(rel, 'testo dinamico ElementInfo senza info_name (x=%s, y=%s)' % (t.get('x'), t.get('y')))
     if not terms:
         stats['senza_morsetti'] += 1
         if not speciale:
@@ -137,23 +146,34 @@ def controlla_elemento(f, rel, uuids, stats):
     # ingombro del disegno dentro il riquadro (margine 2 px)
     x0, x1, y0, y1 = -hx - 2, W - hx + 2, -hy - 2, H - hy + 2
     for e in desc:
+        if e.tag == 'terminal':
+            continue
         xs, ys = [], []
-        for k in ('x', 'x1', 'x2'):
-            if e.get(k) is not None: xs.append(num(e.get(k), k))
-        for k in ('y', 'y1', 'y2'):
-            if e.get(k) is not None: ys.append(num(e.get(k), k))
-        if e.tag in ('rect', 'ellipse', 'arc') and xs and ys:
-            xs.append(xs[0] + num(e.get('width', 0), 'width'))
-            ys.append(ys[0] + num(e.get('height', 0), 'height'))
-        if e.tag == 'circle' and xs and ys:
-            dmt = num(e.get('diameter', 0), 'diameter')
-            xs.append(xs[0] + dmt); ys.append(ys[0] + dmt)
-        if e.tag == 'polygon':
-            i = 1
-            while e.get('x%d' % i) is not None:
-                xs.append(num(e.get('x%d' % i), 'x%d' % i)); ys.append(num(e.get('y%d' % i), 'y%d' % i)); i += 1
+        if e.tag == 'line':
+            for k in ('x1', 'y1', 'x2', 'y2'):
+                if e.get(k) is None: raise ValueError('linea senza %s' % k)
+            xs = [num(e.get('x1'), 'x1'), num(e.get('x2'), 'x2')]; ys = [num(e.get('y1'), 'y1'), num(e.get('y2'), 'y2')]
+        elif e.tag in ('rect', 'ellipse', 'arc', 'circle'):
+            x, y = num(e.get('x'), 'x di ' + e.tag), num(e.get('y'), 'y di ' + e.tag)
+            if e.tag == 'circle':
+                w = h = num(e.get('diameter'), 'diameter')
+            else:
+                w, h = num(e.get('width'), 'width di ' + e.tag), num(e.get('height'), 'height di ' + e.tag)
+            if w <= 0 or h <= 0:
+                err(rel, '%s con dimensioni non positive (%g x %g)' % (e.tag, w, h)); continue
+            if e.tag == 'arc':
+                num(e.get('start'), 'start di arc'); num(e.get('angle'), 'angle di arc')
+            xs, ys = [x, x + w], [y, y + h]
+        elif e.tag == 'polygon':
+            idx = sorted(int(k[1:]) for k in e.attrib if re.fullmatch(r'x[0-9]+', k))
+            if not idx or idx != list(range(1, len(idx) + 1)):
+                err(rel, 'poligono con vertici non numerati da 1 in sequenza'); continue
+            for i in idx:
+                xs.append(num(e.get('x%d' % i), 'x%d' % i)); ys.append(num(e.get('y%d' % i), 'y%d' % i))
+        elif e.tag in TESTI:
+            xs, ys = [num(e.get('x'), 'x del testo')], [num(e.get('y'), 'y del testo')]
         fuori = [a for a in xs if not x0 <= a <= x1] + [b for b in ys if not y0 <= b <= y1]
-        if fuori and e.tag != 'terminal':
+        if fuori:
             m = 'disegno fuori riquadro (%s)' % e.tag
             (nota if e.tag in TESTI else err)(rel, m)
 
@@ -182,6 +202,11 @@ def controlla_sigle(labels, root):
             if s not in nomi: err('qet_labels.xml', 'manca la categoria per la cartella %s/%s' % (rel, s))
         for c in figli:
             n = c.get('name')
+            pf = c.findall('prefix')
+            if len(pf) > 1:
+                err('qet_labels.xml', 'categoria %s/%s con %d prefissi' % (rel, n, len(pf)))
+            if not c.findall('category') and not pf:
+                err('qet_labels.xml', 'categoria %s/%s senza <prefix> (usa <prefix /> se la sigla e\' vuota)' % (rel, n))
             if n not in sotto:
                 err('qet_labels.xml', 'categoria %s/%s senza cartella' % (rel, n))
             else:
@@ -207,6 +232,8 @@ def main():
             err(rel, 'XML non valido: %s' % e)
         except ValueError as e:
             err(rel, str(e))
+        except OSError as e:
+            err(rel, 'file non leggibile: %s' % e.strerror)
     if stats['elementi'] == 0:
         err(root, 'nessun simbolo trovato')
     if len(sys.argv) > 2:

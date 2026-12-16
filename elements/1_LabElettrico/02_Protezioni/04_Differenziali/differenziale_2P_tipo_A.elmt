@@ -67,10 +67,10 @@ Simbolo derivato dall'elemento "200_fuses_protective_gears/50_residual_current_c
         <line x1="-8" y1="0" x2="17" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
         <line x1="-6" y1="15" x2="-8" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
         <line x1="-8" y1="0" x2="-8" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
-        <terminal uuid="{6a2dee9f-38b0-53e7-b96a-025575798e02}" name="" x="0" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{33baa08f-46e2-563a-ac73-929d1b6c52ee}" name="" x="0" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{65e8becb-47cb-5429-8761-d68a79942c56}" name="" x="20" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{bd01e107-eb20-5b05-9c02-eda501368645}" name="" x="20" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{6a2dee9f-38b0-53e7-b96a-025575798e02}" name="1" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{33baa08f-46e2-563a-ac73-929d1b6c52ee}" name="2" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{65e8becb-47cb-5429-8761-d68a79942c56}" name="3" x="20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{bd01e107-eb20-5b05-9c02-eda501368645}" name="4" x="20" y="20" orientation="s" type="Generic" />
         <dynamic_text x="25" y="-3.5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{3609de1d-9eb2-5d38-800d-f7dd46f63d5c}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
             <text />
             <info_name>current_rating</info_name>

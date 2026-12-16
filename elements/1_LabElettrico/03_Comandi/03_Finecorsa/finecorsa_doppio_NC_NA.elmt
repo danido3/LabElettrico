@@ -20,13 +20,13 @@ Simbolo disegnato per questa libreria.</informations>
         <line x1="0" y1="-20" x2="0" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="0" y1="-9" x2="6" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <polygon x1="5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-        <terminal uuid="{14a35e60-f3d5-5b07-92bc-7d38f210d996}" x="0" y="-20" orientation="n" name="" type="Generic" />
-        <terminal uuid="{d30dbd20-7985-55ab-89cc-06bf2d481439}" x="0" y="20" orientation="s" name="" type="Generic" />
+        <terminal uuid="{14a35e60-f3d5-5b07-92bc-7d38f210d996}" x="0" y="-20" orientation="n" name="11" type="Generic" />
+        <terminal uuid="{d30dbd20-7985-55ab-89cc-06bf2d481439}" x="0" y="20" orientation="s" name="12" type="Generic" />
         <polygon x1="0.53" y1="6" x2="-4.41" y2="-5" x3="3" y3="-5" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
         <line x1="20" y1="-20" x2="20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <polygon x1="15" y1="-10" x2="20" y2="10" x3="20" y3="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-        <terminal uuid="{6506b241-172c-5a68-a29d-1d059318a628}" x="20" y="-20" orientation="n" name="" type="Generic" />
-        <terminal uuid="{10de3dbd-7126-5fb0-8374-208953bdc5eb}" x="20" y="20" orientation="s" name="" type="Generic" />
+        <terminal uuid="{6506b241-172c-5a68-a29d-1d059318a628}" x="20" y="-20" orientation="n" name="23" type="Generic" />
+        <terminal uuid="{10de3dbd-7126-5fb0-8374-208953bdc5eb}" x="20" y="20" orientation="s" name="24" type="Generic" />
         <line x1="2.5" y1="0" x2="17.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
         <dynamic_text x="26" y="-16" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{35e99ae5-22b5-576a-8420-e9d6f997eb43}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text />

@@ -60,8 +60,8 @@ Simbolo derivato dall'elemento "380_signaling_operating/21_selector_switches/con
             <text />
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{a26dbaa9-4008-5062-a60a-db87043464f0}" name="" x="10" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{62e69171-338e-5da2-8b3e-2da3223b2367}" name="" x="10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{a26dbaa9-4008-5062-a60a-db87043464f0}" name="13" x="10" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{62e69171-338e-5da2-8b3e-2da3223b2367}" name="14" x="10" y="20" orientation="s" type="Generic" />
         <dynamic_text x="11.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{e2dd98b9-2a34-57a6-883c-3f8800f0f3e1}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
             <text>13</text>
         </dynamic_text>

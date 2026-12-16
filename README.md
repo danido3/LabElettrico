@@ -53,11 +53,13 @@ Caratteristiche principali:
 1. Apri la pagina [Releases](https://github.com/danido3/LabElettrico/releases/latest) e, sotto **Assets**, scarica il file **`LabElettrico_v….zip`** (non «Source code»). Estrailo in una cartella.
 2. Chiudi QElectroTech.
 3. Fai doppio clic su **INSTALLA.bat**. Windows può mostrare l'avviso «PC protetto» perché lo script non è firmato: se lo zip l'hai scaricato da questa pagina, scegli *Ulteriori informazioni › Esegui comunque*.
+
+   **Sui PC della scuola** gestiti da un amministratore, gli script PowerShell possono essere bloccati dai criteri di sicurezza: non aggirarli, chiedi all'amministratore di eseguire l'installazione oppure usa l'installazione a mano qui sotto, che richiede solo di copiare file.
 4. Riapri QElectroTech: la libreria compare in **Collezioni › Collezione utente › 1 - Laboratorio elettrico (IT)**.
 
 L'installatore copia la cartella `1_LabElettrico` e, nel file delle sigle `qet_labels.xml`, **sostituisce solo la parte di questa libreria**: le sigle delle tue altre collezioni restano come prima. Prima di modificarlo ne salva una copia, `qet_labels_backup_<data-ora>.xml`, nella stessa cartella. Se il tuo `qet_labels.xml` era danneggiato, lo sostituisce con quello della libreria (la copia resta comunque).
 
-**Tornare indietro.** Chiudi QElectroTech, apri la cartella `%APPDATA%\QElectroTech\QElectroTech\elements`, cancella `qet_labels.xml` e rinomina la copia `qet_labels_backup_<data-ora>.xml` in `qet_labels.xml`. Per togliere la libreria, cancella la cartella `1_LabElettrico`.
+**Tornare indietro.** Chiudi QElectroTech e apri la cartella `%APPDATA%\QElectroTech\QElectroTech\elements`. Se c'è una copia `qet_labels_backup_<data-ora>.xml`, cancella `qet_labels.xml` e rinomina la copia più recente in `qet_labels.xml`. Se non c'è nessuna copia, vuol dire che prima dell'installazione il file non esisteva: basta cancellare `qet_labels.xml`. Per togliere la libreria, cancella la cartella `1_LabElettrico`.
 
 **A mano (Windows, Linux, macOS)**
 
@@ -78,12 +80,15 @@ L'installatore copia la cartella `1_LabElettrico` e, nel file delle sigle `qet_l
 
 La cartella `strumenti` contiene gli script Python usati per mantenere la libreria:
 
-- `controlla_libreria.py` – controllo **strutturale** automatico: file XML leggibili, UUID validi e non ripetuti, dimensioni e morsetti sulla griglia, morsetti dentro il riquadro, nomi italiani delle cartelle e dei simboli, corrispondenza tra cartelle e `qet_labels.xml`. Distingue gli **errori** dalle **note** (ad esempio testi fuori dal riquadro, che QElectroTech accetta) e termina con codice 1 se trova errori; lo stesso controllo gira su GitHub a ogni modifica (scheda *Actions*). Non controlla la correttezza elettrica dei simboli (numerazioni, passo dei poli): quella resta una verifica a vista;
+- `controlla_libreria.py` – controllo **strutturale** automatico: file XML leggibili, UUID nel formato corretto e non ripetuti, testi dinamici completi, dimensioni e morsetti sulla griglia, morsetti dentro il riquadro, nomi italiani delle cartelle e dei simboli, corrispondenza tra cartelle e `qet_labels.xml`. Distingue gli **errori** dalle **note** (ad esempio testi fuori dal riquadro, che QElectroTech accetta) e termina con codice 1 se trova errori; lo stesso controllo gira su GitHub a ogni modifica (scheda *Actions*). Non controlla la correttezza elettrica dei simboli (numerazioni, passo dei poli): quella resta una verifica a vista;
 - `genera_catalogo.py` – rigenera il catalogo PDF (richiede `reportlab` e `cairosvg`);
 - `genera_cpu_s7_1200.py`, `genera_pulsantiera_PULS_EV.py`, `genera_nastro_MCS700_EV.py`, `genera_robot_MCS710_EV.py` – generano i simboli disegnati come vista frontale.
 
+- `tests/test_controllo.py` – test di regressione: copie della libreria con errori voluti, per verificare che il controllo li riconosca.
+
 ```
 python strumenti/controlla_libreria.py elements/1_LabElettrico elements/qet_labels.xml
+python tests/test_controllo.py
 python strumenti/genera_catalogo.py elements/1_LabElettrico elements/qet_labels.xml docs/Catalogo_simboli_LabElettrico_IT.pdf
 ```
 

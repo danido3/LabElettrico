@@ -63,7 +63,7 @@ Simbolo derivato dall'elemento "390_sensors_instruments/12_sensors_level/niv_liq
         <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-16" y1="-6" x2="-16" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-10" y1="0" x2="-3" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
-        <terminal uuid="{23d1ce62-81b6-5c28-b21e-1e3452c65f85}" name="" x="0" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{6e3df0db-61c9-59c7-820c-c8892b0a3c21}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{23d1ce62-81b6-5c28-b21e-1e3452c65f85}" name="14" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{6e3df0db-61c9-59c7-820c-c8892b0a3c21}" name="13" x="0" y="-20" orientation="n" type="Generic" />
     </description>
 </definition>

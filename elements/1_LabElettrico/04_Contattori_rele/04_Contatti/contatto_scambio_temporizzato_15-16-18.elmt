@@ -71,8 +71,8 @@ Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross
         </dynamic_text>
         <line x1="-20" y1="0" x2="-8" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
         <arc x="-23.65" y="-2.95" width="8" height="8" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-        <terminal uuid="{9040e4b0-57d8-578d-a7ab-05db368420a9}" name="" x="-20" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{b6591e2a-6248-5a8a-9cb6-7d5abe1d2047}" name="" x="0" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{199da6b5-5351-53d7-b69e-95a28b032069}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{9040e4b0-57d8-578d-a7ab-05db368420a9}" name="16" x="-20" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{b6591e2a-6248-5a8a-9cb6-7d5abe1d2047}" name="18" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{199da6b5-5351-53d7-b69e-95a28b032069}" name="15" x="0" y="20" orientation="s" type="Generic" />
     </description>
 </definition>

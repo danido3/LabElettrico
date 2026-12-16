@@ -22,11 +22,11 @@ Simbolo disegnato per questa libreria.</informations>
         <polygon x1="-5" y1="-12" x2="2" y2="-5" x3="-5" y3="2" x4="-12" y4="-5" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
         <line x1="-9" y1="-5" x2="-1" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="0" y1="-30" x2="0" y2="-15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{ae257315-b38c-5388-b426-4550544491be}" x="0" y="-30" orientation="n" name="" type="Generic" />
+        <terminal uuid="{ae257315-b38c-5388-b426-4550544491be}" x="0" y="-30" orientation="n" name="BN" type="Generic" />
         <line x1="0" y1="15" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{d1a2973e-9687-5ea6-a5d7-1f41c6b72425}" x="0" y="30" orientation="s" name="" type="Generic" />
+        <terminal uuid="{d1a2973e-9687-5ea6-a5d7-1f41c6b72425}" x="0" y="30" orientation="s" name="BU" type="Generic" />
         <line x1="10" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{d22b07d1-1850-538a-8924-b22d12f2a1aa}" x="20" y="0" orientation="e" name="" type="Generic" />
+        <terminal uuid="{d22b07d1-1850-538a-8924-b22d12f2a1aa}" x="20" y="0" orientation="e" name="BK" type="Generic" />
         <text text="BN +" x="2" y="-24" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
         <text text="BU −" x="2" y="28" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
         <text text="BK" x="12" y="-2" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />

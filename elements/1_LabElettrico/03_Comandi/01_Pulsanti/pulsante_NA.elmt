@@ -55,8 +55,8 @@ Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir
         </dynamic_text>
         <line x1="-10" y1="0" x2="-3" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
         <polygon x1="-7" y1="-5" x2="-10" y2="-5" x3="-10" y3="5" x4="-7" y4="5" closed="false" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
-        <terminal uuid="{a38e11f6-f965-57a1-bb1c-94089551d1f7}" name="" x="0" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{a4b5e145-c980-58a1-bbac-a18d3e048441}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{a38e11f6-f965-57a1-bb1c-94089551d1f7}" name="13" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{a4b5e145-c980-58a1-bbac-a18d3e048441}" name="14" x="0" y="20" orientation="s" type="Generic" />
         <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{6ced3510-a054-5aa6-a672-961a94e95e5d}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
             <text>13</text>
         </dynamic_text>

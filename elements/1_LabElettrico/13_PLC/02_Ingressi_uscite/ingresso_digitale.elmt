@@ -19,7 +19,7 @@ Simbolo disegnato per questa libreria.</informations>
     <description>
         <rect x="-10" y="-10" width="30" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{504b86df-2323-5c98-ab79-5174ba164014}" x="0" y="-20" orientation="n" name="" type="Generic" />
+        <terminal uuid="{504b86df-2323-5c98-ab79-5174ba164014}" x="0" y="-20" orientation="n" name="I1" type="Generic" />
         <text text="IN" x="-7" y="4" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
         <dynamic_text x="22" y="-8" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{5401822a-cfc4-58d6-99d6-db861bd5b932}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text />

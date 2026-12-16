@@ -66,7 +66,7 @@ Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross
         </dynamic_text>
         <polygon x1="-5" y1="-10" x2="0" y2="10" x3="0" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{63bae4b5-890a-5585-ae3f-325b48d76792}" name="" x="0" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{e6f0490a-7eb8-5841-80df-214c47c495f6}" name="" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{63bae4b5-890a-5585-ae3f-325b48d76792}" name="98" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{e6f0490a-7eb8-5841-80df-214c47c495f6}" name="97" x="0" y="-20" orientation="n" type="Generic" />
     </description>
 </definition>

@@ -77,14 +77,14 @@ Simbolo derivato dall'elemento "200_fuses_protective_gears/20_disconnecting_swit
         <line x1="10" y1="-20" x2="10" y2="-11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="12" y1="-11" x2="8" y2="-11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-50" y1="11" x2="-55" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal uuid="{b39c949a-71f5-53f7-9c6e-c0a489dc1a47}" name="" x="-10" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{ada0f2cc-7e09-5999-8579-d4d7f1f413ae}" name="" x="30" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{29efb8ea-1234-51fa-801c-6c3ac3ae4f17}" name="" x="10" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{7ae1e3b4-7874-5a66-8cc5-edaae5129edf}" name="" x="30" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{f5fa2d06-0ca4-54fc-889f-ef23ef4925f9}" name="" x="10" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{e08f1e41-158c-5da4-97f5-7a14e040fdef}" name="" x="-30" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{c69336e9-542a-50ea-95a0-b97c55490cfb}" name="" x="-30" y="20" orientation="s" type="Generic" />
-        <terminal uuid="{c93679e0-da54-542d-badc-43dc184ef55b}" name="" x="-10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{b39c949a-71f5-53f7-9c6e-c0a489dc1a47}" name="3" x="-10" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{ada0f2cc-7e09-5999-8579-d4d7f1f413ae}" name="7" x="30" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{29efb8ea-1234-51fa-801c-6c3ac3ae4f17}" name="6" x="10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{7ae1e3b4-7874-5a66-8cc5-edaae5129edf}" name="8" x="30" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{f5fa2d06-0ca4-54fc-889f-ef23ef4925f9}" name="5" x="10" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{e08f1e41-158c-5da4-97f5-7a14e040fdef}" name="1" x="-30" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{c69336e9-542a-50ea-95a0-b97c55490cfb}" name="2" x="-30" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{c93679e0-da54-542d-badc-43dc184ef55b}" name="4" x="-10" y="20" orientation="s" type="Generic" />
         <dynamic_text x="32.75" y="5" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{f6996420-7f15-5e16-97af-ac96792d95ea}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
             <text />
             <info_name>current_rating</info_name>

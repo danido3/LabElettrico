@@ -11,8 +11,10 @@ Molti simboli derivano dalla collezione ufficiale di QElectroTech
 "informazioni" del file .elmt indica l'elemento di origine: questa
 attribuzione va mantenuta.
 
-STRUMENTI (cartella strumenti)
-Gli script Python sono distribuiti con licenza MIT:
+SCRIPT (cartelle strumenti e tests, INSTALLA.bat, installa.ps1)
+Gli script sono distribuiti con licenza MIT:
+
+Copyright (c) 2026 danido3 - Laboratorio elettrico (IT)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

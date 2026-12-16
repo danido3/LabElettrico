@@ -53,8 +53,8 @@ Simbolo derivato dall'elemento "390_sensors_instruments/41_limit_switches/fin_de
         </dynamic_text>
         <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <polygon x1="-4" y1="-6" x2="-9" y2="-4" x3="-1" y3="6.5" closed="false" antialias="true" style="line-style:normal;line-weight:thin;filling:none;color:black" />
-        <terminal uuid="{2e8fd833-376b-577c-a21b-838de5c1313b}" name="" x="0" y="-20" orientation="n" type="Generic" />
-        <terminal uuid="{29e4ccbb-f83c-51ad-abdd-0054cd45ab1a}" name="" x="0" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{2e8fd833-376b-577c-a21b-838de5c1313b}" name="13" x="0" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{29e4ccbb-f83c-51ad-abdd-0054cd45ab1a}" name="14" x="0" y="20" orientation="s" type="Generic" />
         <dynamic_text x="1.5" y="-19.5" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{ad95386f-a00c-585a-84c8-d693dcc79554}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
             <text>13</text>
         </dynamic_text>
