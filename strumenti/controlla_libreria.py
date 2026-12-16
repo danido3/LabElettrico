@@ -57,8 +57,23 @@ for f in sorted(glob.glob(ROOT+'/**/*.elmt',recursive=True)):
             v=e.get(k)
             if v is not None and e.tag not in('text','dynamic_text') and not (-hy-2<=float(v)<=H-hy+2): iss(f,'disegno fuori riquadro in y (%s=%s, %s)'%(k,v,e.tag)); break
     if not terms and not front: stats['senza_morsetti']+=1; iss(f,'(info) nessun morsetto')
+# --- risultato: errori (bloccanti) e note (informative)
+TESTI = ('dynamic_text', 'text', 'input')
+def e_nota(m):
+    if m.startswith('(info)'): return True
+    # QElectroTech accetta testi fuori dal riquadro dell'elemento: e' solo una nota
+    if m.startswith('disegno fuori riquadro') and m.rstrip(')').split(', ')[-1] in TESTI: return True
+    return False
+errori, note = [], []
+for k, v in issues.items():
+    for m in dict.fromkeys(v):
+        (note if e_nota(m) else errori).append('%-75s %s' % (k[:75], m))
 print(dict(stats))
-n=0
-for k,v in issues.items():
-    for m in dict.fromkeys(v): print('%-75s %s'%(k[:75],m)); n+=1
-print('TOTALE segnalazioni:',n)
+if note:
+    print('\nNOTE (%d, non bloccanti):' % len(note))
+    for r in note: print('  ' + r)
+if errori:
+    print('\nERRORI (%d):' % len(errori))
+    for r in errori: print('  ' + r)
+print('\nRISULTATO: %d errori, %d note' % (len(errori), len(note)))
+sys.exit(1 if errori else 0)

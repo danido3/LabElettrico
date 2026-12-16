@@ -4,6 +4,20 @@ Libreria italiana di **165 simboli** per [QElectroTech](https://qelectrotech.org
 
 Il catalogo completo, da stampare o da dare agli studenti, è in [`docs/Catalogo_simboli_LabElettrico_IT.pdf`](docs/Catalogo_simboli_LabElettrico_IT.pdf).
 
+## Anteprima
+
+| Protezioni | Contattori e relè |
+|---|---|
+| ![Protezioni](docs/anteprime/protezioni.png) | ![Contattori e relè](docs/anteprime/contattori.png) |
+
+| PLC Siemens S7-1200 CPU 1215C DC/DC/DC |
+|---|
+| ![CPU 1215C](docs/anteprime/cpu_1215C.png) |
+
+| Pulsantiera Elettronica Veneta PULS/EV | Modulo robot MCS-710/EV |
+|---|---|
+| ![Pulsantiera PULS/EV](docs/anteprime/pulsantiera_PULS_EV.png) | ![Robot MCS-710/EV](docs/anteprime/robot_MCS710_EV.png) |
+
 ## Contenuto
 
 | Cartella | Simboli |
@@ -34,22 +48,32 @@ Caratteristiche principali:
 
 ## Installazione
 
-1. Chiudi QElectroTech.
-2. Scarica il repository (pulsante **Code › Download ZIP**) ed estrailo.
-3. Copia il contenuto della cartella `elements` dentro la cartella degli elementi utente di QElectroTech:
-   - Windows: `%APPDATA%\QElectroTech\QElectroTech\elements`
-   - Linux: `~/.local/share/QElectroTech/QElectroTech/elements`
-   - macOS: `~/Library/Application Support/QElectroTech/QElectroTech/elements`
-4. Se hai già un `qet_labels.xml`, fanne prima una copia: quello della libreria lo sostituisce.
-5. Riapri QElectroTech: la libreria compare in **Collezioni › Collezione utente › 1 - Laboratorio elettrico (IT)**.
+**Windows (consigliato)**
 
-Per aggiornare, ripeti la copia: i simboli già usati negli schemi non cambiano, perché ogni progetto ne conserva una copia.
+1. Scarica lo zip dell'ultima versione da [Releases](https://github.com/danido3/LabElettrico/releases/latest) ed estrailo.
+2. Chiudi QElectroTech.
+3. Fai doppio clic su **INSTALLA.bat** (se Windows avvisa «PC protetto»: *Ulteriori informazioni › Esegui comunque*).
+4. Riapri QElectroTech: la libreria compare in **Collezioni › Collezione utente › 1 - Laboratorio elettrico (IT)**.
+
+L'installazione copia la cartella `1_LabElettrico` e, nel file delle sigle `qet_labels.xml`, **aggiorna solo la parte di questa libreria**: le sigle delle tue altre collezioni restano come prima. Prima di modificarlo ne salva una copia (`qet_labels_backup_AAAAMMGG-hhmmss.xml`).
+
+**A mano (Windows, Linux, macOS)**
+
+Copia `elements/1_LabElettrico` nella cartella degli elementi utente di QElectroTech:
+
+- Windows: `%APPDATA%\QElectroTech\QElectroTech\elements`
+- Linux: `~/.local/share/QElectroTech/QElectroTech/elements`
+- macOS: `~/Library/Application Support/QElectroTech/QElectroTech/elements`
+
+Per le sigle: se non hai un `qet_labels.xml`, copia quello della libreria; se lo hai già, aggiungici il blocco `<category name="1_LabElettrico">` di `elements/qet_labels.xml`.
+
+Per aggiornare, ripeti l'installazione. I simboli già usati negli schemi non cambiano, perché ogni progetto ne conserva una copia.
 
 ## Strumenti
 
 La cartella `strumenti` contiene gli script Python usati per mantenere la libreria:
 
-- `controlla_libreria.py` – controllo automatico (XML, UUID, griglia, morsetti, nomi italiani);
+- `controlla_libreria.py` – controllo automatico (XML, UUID, griglia, morsetti, nomi italiani). Distingue gli **errori** dalle **note** (ad esempio testi fuori dal riquadro, che QElectroTech accetta) e termina con codice 1 se trova errori: lo stesso controllo gira su GitHub a ogni modifica (scheda *Actions*);
 - `genera_catalogo.py` – rigenera il catalogo PDF (richiede `reportlab` e `cairosvg`);
 - `genera_cpu_s7_1200.py`, `genera_pulsantiera_PULS_EV.py`, `genera_nastro_MCS700_EV.py`, `genera_robot_MCS710_EV.py` – generano i simboli disegnati come vista frontale.
 
