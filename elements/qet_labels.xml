@@ -161,6 +161,12 @@
     </category>
     <category name="15_Esercitazioni">
       <prefix />
+      <category name="Trainer_EV">
+        <prefix />
+      </category>
+      <category name="Varie">
+        <prefix />
+      </category>
     </category>
   </category>
 </labels>

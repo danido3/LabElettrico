@@ -50,35 +50,40 @@ Caratteristiche principali:
 
 **Windows (consigliato)**
 
-1. Scarica lo zip dell'ultima versione da [Releases](https://github.com/danido3/LabElettrico/releases/latest) ed estrailo.
+1. Apri la pagina [Releases](https://github.com/danido3/LabElettrico/releases/latest) e, sotto **Assets**, scarica il file **`LabElettrico_v….zip`** (non «Source code»). Estrailo in una cartella.
 2. Chiudi QElectroTech.
-3. Fai doppio clic su **INSTALLA.bat** (se Windows avvisa «PC protetto»: *Ulteriori informazioni › Esegui comunque*).
+3. Fai doppio clic su **INSTALLA.bat**. Windows può mostrare l'avviso «PC protetto» perché lo script non è firmato: se lo zip l'hai scaricato da questa pagina, scegli *Ulteriori informazioni › Esegui comunque*.
 4. Riapri QElectroTech: la libreria compare in **Collezioni › Collezione utente › 1 - Laboratorio elettrico (IT)**.
 
-L'installazione copia la cartella `1_LabElettrico` e, nel file delle sigle `qet_labels.xml`, **aggiorna solo la parte di questa libreria**: le sigle delle tue altre collezioni restano come prima. Prima di modificarlo ne salva una copia (`qet_labels_backup_AAAAMMGG-hhmmss.xml`).
+L'installatore copia la cartella `1_LabElettrico` e, nel file delle sigle `qet_labels.xml`, **sostituisce solo la parte di questa libreria**: le sigle delle tue altre collezioni restano come prima. Prima di modificarlo ne salva una copia, `qet_labels_backup_<data-ora>.xml`, nella stessa cartella. Se il tuo `qet_labels.xml` era danneggiato, lo sostituisce con quello della libreria (la copia resta comunque).
+
+**Tornare indietro.** Chiudi QElectroTech, apri la cartella `%APPDATA%\QElectroTech\QElectroTech\elements`, cancella `qet_labels.xml` e rinomina la copia `qet_labels_backup_<data-ora>.xml` in `qet_labels.xml`. Per togliere la libreria, cancella la cartella `1_LabElettrico`.
 
 **A mano (Windows, Linux, macOS)**
 
-Copia `elements/1_LabElettrico` nella cartella degli elementi utente di QElectroTech:
+1. Chiudi QElectroTech.
+2. Copia `elements/1_LabElettrico` nella cartella degli elementi utente:
+   - Windows: `%APPDATA%\QElectroTech\QElectroTech\elements`
+   - Linux: `~/.local/share/QElectroTech/QElectroTech/elements`
+   - macOS: `~/Library/Application Support/QElectroTech/QElectroTech/elements`
 
-- Windows: `%APPDATA%\QElectroTech\QElectroTech\elements`
-- Linux: `~/.local/share/QElectroTech/QElectroTech/elements`
-- macOS: `~/Library/Application Support/QElectroTech/QElectroTech/elements`
+   Se hai una versione portatile o un percorso personalizzato, la cartella giusta è quella indicata in QElectroTech in *Impostazioni › Configura QElectroTech › Generale*, alla voce della collezione utente.
+3. Sigle: se in quella cartella non c'è un `qet_labels.xml`, copia quello della libreria. Se c'è già, **fanne prima una copia**, poi aprilo con un editor di testo e:
+   - se contiene già un blocco `<category name="1_LabElettrico"> … </category>`, **sostituiscilo** con quello di `elements/qet_labels.xml`;
+   - altrimenti incolla quel blocco **dentro** `<labels>`, subito prima della riga `</labels>`.
 
-Per le sigle: se non hai un `qet_labels.xml`, copia quello della libreria; se lo hai già, aggiungici il blocco `<category name="1_LabElettrico">` di `elements/qet_labels.xml`.
-
-Per aggiornare, ripeti l'installazione. I simboli già usati negli schemi non cambiano, perché ogni progetto ne conserva una copia.
+**Aggiornare.** Ripeti l'installazione. I simboli già usati negli schemi non cambiano, perché ogni progetto ne conserva una copia. L'installazione non cancella i simboli che una versione nuova ha rinominato o tolto: per avere la libreria identica alla nuova versione, prima di installare cancella la cartella `1_LabElettrico` (non metterci simboli tuoi: tienili in una cartella separata).
 
 ## Strumenti
 
 La cartella `strumenti` contiene gli script Python usati per mantenere la libreria:
 
-- `controlla_libreria.py` – controllo automatico (XML, UUID, griglia, morsetti, nomi italiani). Distingue gli **errori** dalle **note** (ad esempio testi fuori dal riquadro, che QElectroTech accetta) e termina con codice 1 se trova errori: lo stesso controllo gira su GitHub a ogni modifica (scheda *Actions*);
+- `controlla_libreria.py` – controllo **strutturale** automatico: file XML leggibili, UUID validi e non ripetuti, dimensioni e morsetti sulla griglia, morsetti dentro il riquadro, nomi italiani delle cartelle e dei simboli, corrispondenza tra cartelle e `qet_labels.xml`. Distingue gli **errori** dalle **note** (ad esempio testi fuori dal riquadro, che QElectroTech accetta) e termina con codice 1 se trova errori; lo stesso controllo gira su GitHub a ogni modifica (scheda *Actions*). Non controlla la correttezza elettrica dei simboli (numerazioni, passo dei poli): quella resta una verifica a vista;
 - `genera_catalogo.py` – rigenera il catalogo PDF (richiede `reportlab` e `cairosvg`);
 - `genera_cpu_s7_1200.py`, `genera_pulsantiera_PULS_EV.py`, `genera_nastro_MCS700_EV.py`, `genera_robot_MCS710_EV.py` – generano i simboli disegnati come vista frontale.
 
 ```
-python strumenti/controlla_libreria.py elements/1_LabElettrico
+python strumenti/controlla_libreria.py elements/1_LabElettrico elements/qet_labels.xml
 python strumenti/genera_catalogo.py elements/1_LabElettrico elements/qet_labels.xml docs/Catalogo_simboli_LabElettrico_IT.pdf
 ```
 
