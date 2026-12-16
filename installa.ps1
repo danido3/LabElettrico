@@ -78,6 +78,27 @@ try {
 } catch {
     Errore ('i simboli sono stati copiati, ma le sigle NON sono state aggiornate: ' + $_.Exception.Message + ' Il tuo qet_labels.xml non e'' stato modificato (oppure c''e'' la copia di sicurezza nella stessa cartella). Riprova chiudendo i programmi che usano la cartella di QElectroTech.')
 }
+# 3) script per QElectroTech (menu Script)
+$srcScript = Join-Path $src 'scripts'
+if (Test-Path -LiteralPath $srcScript) {
+    $dstScript = Join-Path $env:APPDATA 'QElectroTech\QElectroTech\scripts'
+    New-Item -ItemType Directory -Force -Path $dstScript | Out-Null
+    $stamp = Get-Date -Format 'yyyyMMdd-HHmmss'
+    $salvati = 0
+    foreach ($js in Get-ChildItem -LiteralPath $srcScript -Filter '*.js' -File) {
+        $dst = Join-Path $dstScript $js.Name
+        if (Test-Path -LiteralPath $dst) {
+            if ((Get-FileHash -LiteralPath $dst).Hash -ne (Get-FileHash -LiteralPath $js.FullName).Hash) {
+                Copy-Item -LiteralPath $dst -Destination ($dst + '.backup_' + $stamp) -Force
+                $salvati++
+            }
+        }
+        Copy-Item -LiteralPath $js.FullName -Destination $dst -Force
+    }
+    Write-Host (' - script copiati in ' + $dstScript)
+    if ($salvati -gt 0) { Write-Host ('   ' + $salvati + ' script gia'' presenti e diversi: copia di sicurezza con estensione .backup_' + $stamp) -ForegroundColor Yellow }
+}
+
 Write-Host ''
 Write-Host ' Fatto. Apri QElectroTech: la libreria e'' in Collezioni > Collezione utente >' -ForegroundColor Green
 Write-Host ' "1 - Laboratorio elettrico (IT)".' -ForegroundColor Green

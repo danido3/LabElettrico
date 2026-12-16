@@ -92,6 +92,23 @@ python tests/test_controllo.py
 python strumenti/genera_catalogo.py elements/1_LabElettrico elements/qet_labels.xml docs/Catalogo_simboli_LabElettrico_IT.pdf
 ```
 
+## Script per QElectroTech
+
+La cartella `scripts` contiene sei script per il menu *Script* di QElectroTech 0.200 (versione di sviluppo con il supporto agli script). `INSTALLA.bat` li copia in `%APPDATA%\QElectroTech\QElectroTech\scripts`; se uno script con lo stesso nome c'è già ed è diverso (per esempio perché avete cambiato le impostazioni), ne salva prima una copia con estensione `.backup_data-ora`.
+
+| Script | A cosa serve |
+|---|---|
+| `controlla_schema.js` | Autoverifica per gli studenti: simboli scollegati, contatti senza bobina, sigle mancanti o doppie, fili senza numero. Non modifica nulla. |
+| `consegna_elaborato.js` | Controlla, salva e copia progetto e PDF nella cartella delle consegne con nome «Cognome Nome - titolo - data ora». |
+| `elenco_materiali.js` | Crea o aggiorna il foglio «Elenco materiali». |
+| `rinumera_sigle.js` | Rinumera le sigle per tipo (Q1, Q2… KA1, KA2…) nell'ordine dei fogli. |
+| `verifica_togli_collegamenti.js` | Salva una copia `_VERIFICA_collegamenti` senza fili, da far collegare. |
+| `verifica_togli_sigle.js` | Salva una copia `_VERIFICA_sigle` senza sigle, numeri dei morsetti e numeri dei fili. |
+
+Impostazioni da adattare in `consegna_elaborato.js` (in testa al file): `CARTELLA_CONSEGNE` (cartella delle consegne, es. `'//SERVER/consegne/2A'`; vuota = cartella del progetto), `CONSEGNA_ANCHE_CON_ERRORI` e `AUTORI_NON_VALIDI`, dove ogni docente aggiunge il proprio nome perché non venga accettato come autore dell'elaborato.
+
+Gli script che creano le verifiche salvano sempre una **copia**: il progetto con la soluzione non viene modificato.
+
 ## Note sui simboli dei prodotti
 
 I simboli di prodotti commerciali (Siemens, Elettronica Veneta, Shelly…) sono disegni semplificati realizzati per questa libreria a partire dalle informazioni pubbliche dei manuali (piedinature, morsetti). Non sono disegni ufficiali dei produttori: prima di cablare, verifica sempre sul manuale del dispositivo. I marchi appartengono ai rispettivi proprietari.
