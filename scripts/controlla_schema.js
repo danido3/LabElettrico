@@ -8,7 +8,7 @@
 (function () {
     var nF = qet.folioCount();
     // ---- controllo (uguale in «Controlla lo schema» e «Consegna elaborato») ----
-    var err = [], warn = [];
+    var err = [], warn = [], info = [];
     var SKIP_LT = { next_report: 1, previous_report: 1, junction: 1, unknown: 1, thumbnail: 1 };
     // simboli senza sigla: alimentazioni, rinvii, viste di montaggio e fronte quadro
     var NO_LABEL_OK = /sorgente|alimentazione|rete|terra|massa|freccia|rinvio|nodo|cartiglio|testo|cassetta|scatola|centralino|fronte|ingresso digitale|uscita digitale|^morsett|canalina|guida din/i;
@@ -21,6 +21,24 @@
     var titoli = [];
     for (var f0 = 0; f0 < nF; f0++) titoli.push(qet.folioTitle(f0) || '');
     function where(f) { return 'foglio ' + (f + 1) + (titoli[f] ? ' (' + titoli[f] + ')' : ''); }
+    // vista di un simbolo: dal titolo del foglio, ma i simboli «- fronte» e «(unifilare)» decidono da soli.
+    // La stessa sigla in viste diverse (funzionale, montaggio, topografico) è normale.
+    var NOME_VISTA = { funzionale: 'schema funzionale', montaggio: 'schema di montaggio', topografico: 'schema topografico', unifilare: 'schema unifilare' };
+    function vista(f, name) {
+        if (/- fronte$|^centralino/i.test(name)) return 'montaggio';
+        var t = titoli[f];
+        if (/topograf|planimetr|pianta/i.test(t)) return 'topografico';
+        if (/montaggio|cablaggio|layout|fronte|pannello|disposizione/i.test(t)) return 'montaggio';
+        if (/unifilare/i.test(t) || /\(unifilare\)|^sorgente unifilare/i.test(name)) return 'unifilare';
+        return 'funzionale';
+    }
+    // tipo di componente dal nome del simbolo, per capire se la stessa sigla indica la stessa cosa
+    var SINONIMI = { sorgente: 'alimentazione', linea: 'alimentazione', arrivo: 'alimentazione', cicalino: 'ronzatore', suoneria: 'ronzatore',
+                     campanello: 'ronzatore', campanella: 'ronzatore', scatola: 'cassetta', contatti: 'contatto' };
+    function tipo(name) {
+        var w = name.toLowerCase().replace(/^bobina\s+/, '').split(/[\s(,-]+/)[0];
+        return SINONIMI[w] || w;
+    }
     var FOGLIO_MATERIALI = /^Elenco materiali( \(\d+\))?$/;
 
     for (var f = 0; f < nF; f++) {
@@ -55,7 +73,7 @@
             // sigle
             if (lt === 'master' || lt === 'simple') {
                 if (!lab && !NO_LABEL_OK.test(name)) err.push('Manca la sigla: «' + name + '», ' + where(f));
-                if (lab) (labels[lab] = labels[lab] || []).push({ lt: lt, w: where(f), n: name });
+                if (lab) (labels[lab] = labels[lab] || []).push({ lt: lt, w: where(f), n: name, v: vista(f, name), t: tipo(name) });
             }
         }
         // fili
@@ -66,14 +84,31 @@
         }
     }
     if (!componenti) err.push('Lo schema è vuoto: non ci sono componenti da controllare.');
-    // sigle doppie: due bobine/protezioni con la stessa sigla sono un errore, gli altri casi da verificare
+    // sigle ripetute: nella stessa vista sono doppioni, tra viste diverse è normale
+    var ripetuteOk = [];
     Object.keys(labels).forEach(function (l) {
         var L = labels[l]; if (L.length < 2) return;
         if (L.every(function (x) { return /^morsett/i.test(x.n); })) return;   // morsetti a leva: stessa sigla voluta
-        var masters = L.filter(function (x) { return x.lt === 'master'; });
-        if (masters.length > 1) err.push('Sigla ' + l + ' usata per ' + masters.length + ' bobine/protezioni diverse (' + masters.map(function (x) { return x.w; }).join(', ') + ')');
-        else warn.push('Sigla ' + l + ' su ' + L.length + ' simboli: controlla che siano lo stesso componente (' + L.map(function (x) { return x.n; }).join(', ') + ')');
+        var perVista = {}, problema = false;
+        L.forEach(function (x) { (perVista[x.v] = perVista[x.v] || []).push(x); });
+        Object.keys(perVista).forEach(function (v) {
+            var V = perVista[v]; if (V.length < 2) return;
+            var masters = V.filter(function (x) { return x.lt === 'master'; });
+            problema = true;
+            if (masters.length > 1) err.push('Sigla ' + l + ' usata per ' + masters.length + ' bobine/protezioni diverse nello ' + NOME_VISTA[v] + ' (' + masters.map(function (x) { return x.w; }).join(', ') + ')');
+            else warn.push('Sigla ' + l + ' su ' + V.length + ' simboli nello ' + NOME_VISTA[v] + ': controlla che siano lo stesso componente (' + V.map(function (x) { return x.n + ', ' + x.w; }).join('; ') + ')');
+        });
+        var viste = Object.keys(perVista);
+        if (viste.length > 1) {
+            var tipi = {}; L.forEach(function (x) { tipi[x.t] = 1; });
+            if (Object.keys(tipi).length > 1) {
+                problema = true;
+                warn.push('Sigla ' + l + ' indica componenti diversi nei vari schemi: ' + L.map(function (x) { return '«' + x.n + '» nello ' + NOME_VISTA[x.v]; }).join(', ') + '. Controlla il simbolo o la sigla.');
+            }
+            if (!problema) ripetuteOk.push(l);
+        }
     });
+    if (ripetuteOk.length) info.push('Sigle ripetute tra schemi diversi (funzionale, montaggio, topografico): ' + ripetuteOk.join(', ') + '. È normale: è lo stesso componente disegnato in viste diverse, non va corretto.');
     if (wiresNoNum) warn.push(wiresNoNum + ' fili su ' + wiresTot + ' senza numero');
     // ---- fine controllo ----
 
@@ -83,5 +118,6 @@
         msg = (err.length ? 'ERRORI (' + err.length + '):\n- ' + err.slice(0, 15).join('\n- ') + (err.length > 15 ? '\n- ... e altri ' + (err.length - 15) + ': correggi questi e rilancia il controllo' : '') + '\n\n' : 'Nessun errore.\n\n') +
               (warn.length ? 'DA CONTROLLARE (' + warn.length + '):\n- ' + warn.slice(0, 15).join('\n- ') + (warn.length > 15 ? '\n- ... e altri ' + (warn.length - 15) : '') : '');
     }
+    if (info.length) msg += '\n\nINFORMAZIONI (non sono errori):\n- ' + info.join('\n- ');
     qet.showMessage('Controllo dello schema\n\n' + msg);
 })();
