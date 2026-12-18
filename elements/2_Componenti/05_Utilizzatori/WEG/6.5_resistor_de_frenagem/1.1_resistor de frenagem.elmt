@@ -2,7 +2,7 @@
     <uuid uuid="{da831809-9c37-50ad-ad5b-6f7979cd666a}" />
     <names>
         <name lang="pt">RESISTOR</name>
-        <name lang="it">Resistenza di frenatura</name>
+        <name lang="it">Resistenza di frenatura (orizzontale)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Resistenza di frenatura</elementInformation>

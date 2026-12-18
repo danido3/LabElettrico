@@ -1,7 +1,7 @@
 <definition height="60" hotspot_x="20" hotspot_y="34" link_type="master" type="element" version="0.80" width="40">
     <uuid uuid="{06a60c4d-ad4f-53bd-b0e2-c2e3558d6801}" />
     <names>
-        <name lang="it">Int. Aut. Magneto-termico 1P+N</name>
+        <name lang="it">Int. Aut. Magneto-termico 1P+N (GB2CD05)</name>
         <name lang="nl">Lastscheider 1P+N</name>
         <name lang="pl">Wyłącznik</name>
         <name lang="de">Leitungsschutzschalter 1P+N</name>

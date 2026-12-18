@@ -2,7 +2,7 @@
     <uuid uuid="{6a051c18-1c01-4caf-bb47-b5a6b7685e28}" />
     <names>
         <name lang="pt">Plaqueta</name>
-        <name lang="it">Targhetta Tag</name>
+        <name lang="it">Targhetta Tag (50x30)</name>
     </names>
     <elementInformations>
         <elementInformation name="unity" show="1"></elementInformation>

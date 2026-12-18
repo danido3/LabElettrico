@@ -2,7 +2,7 @@
     <uuid uuid="{f57a5e39-6082-5697-98c1-907538fc42f3}" />
     <names>
         <name lang="pt">REFERENCIA 1 CABO</name>
-        <name lang="it">Riferimento cavi</name>
+        <name lang="it">Riferimento cavi (variante 1)</name>
     </names>
     <elementInformations>
         <elementInformation name="supplier" show="1" />

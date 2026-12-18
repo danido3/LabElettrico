@@ -2,7 +2,7 @@
     <uuid uuid="{2b085880-e1fc-40b7-bed2-743b08e5a4d5}" />
     <names>
         <name lang="pt">Seta Cota Vermelha 1</name>
-        <name lang="it">Quota rosso</name>
+        <name lang="it">Quota rosso (20x30)</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

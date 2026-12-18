@@ -2,7 +2,7 @@
     <uuid uuid="{7f42d197-89e4-5125-ae0f-8ca5bb648c0f}" />
     <names>
         <name lang="pt">CLP CLIC 02</name>
-        <name lang="it">Espansione relè programmabile CLIC 02</name>
+        <name lang="it">Espansione relè programmabile CLIC 02 (quadrato, 8 morsetti)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Espansione relè programmabile CLIC 02</elementInformation>

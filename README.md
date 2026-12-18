@@ -52,6 +52,8 @@ Caratteristiche principali:
 
 Simboli raccolti da altre librerie e ordinati per l'uso in laboratorio. Non sono rivisti come quelli di `1_LabElettrico` (descrizioni e note restano quelle originali, spesso in francese, inglese, portoghese o sloveno), ma i nomi sono in italiano e i difetti di disegno tipici di queste librerie sono stati corretti: morsetti sulla griglia di 10 px, UUID, riquadro, testo della sigla. Su GitHub il controllo `strumenti/controlla_raccolte.py` verifica che restino così.
 
+I doppioni veri (stesso prodotto e stesso disegno in due posti) sono stati tolti: l'elenco è in `elementi_rimossi.txt`, accanto al simbolo che resta. Se li avevi da un'installazione precedente, INSTALLA li sposta (non li cancella) nella cartella `QElectroTech\LabElettrico_simboli_rimossi` dentro `%APPDATA%\QElectroTech`. Gli schemi già disegnati non cambiano, perché ogni schema contiene la sua copia dei simboli.
+
 | Cartella | Simboli | Contenuto e provenienza |
 |---|---|---|
 | `2_Componenti` – Componenti per funzione | 919 | simboli di prodotti ordinati per funzione (protezioni, comandi, contattori, sensori, automazione, morsetti…): 198 dalla collezione QElectroTech, 709 dalla libreria WEG, 12 senza autore indicato |
@@ -105,8 +107,9 @@ L'installatore copia le cartelle scelte e, nel file delle sigle `qet_labels.xml`
 La cartella `strumenti` contiene gli script Python usati per mantenere la libreria:
 
 - `controlla_libreria.py` – controllo **strutturale** automatico: file XML leggibili, UUID nel formato corretto e non ripetuti, testi dinamici completi, dimensioni e morsetti sulla griglia, morsetti dentro il riquadro, nomi italiani delle cartelle e dei simboli, corrispondenza tra cartelle e `qet_labels.xml`. Distingue gli **errori** dalle **note** (ad esempio testi fuori dal riquadro, che QElectroTech accetta) e termina con codice 1 se trova errori; lo stesso controllo gira su GitHub a ogni modifica (scheda *Actions*). Non controlla la correttezza elettrica dei simboli (numerazioni, passo dei poli): quella resta una verifica a vista;
-- `controlla_raccolte.py` – controllo delle raccolte aggiuntive: file XML leggibili, elementi validi, `qet_directory` in ogni cartella, percorsi non troppo lunghi per Windows, categorie di `qet_labels.xml` con la loro cartella e gli stessi controlli di disegno della libreria (morsetti in griglia e con UUID, UUID non ripetuti, riquadro, testo della sigla). Non pretende i dati didattici della libreria (descrizione, note);
+- `controlla_raccolte.py` – controllo delle raccolte aggiuntive: file XML leggibili, elementi validi, `qet_directory` in ogni cartella, percorsi non troppo lunghi per Windows, categorie di `qet_labels.xml` con la loro cartella, **doppioni** (copie identiche e simboli con lo stesso nome nella stessa cartella) e gli stessi controlli di disegno della libreria (morsetti in griglia e con UUID, UUID non ripetuti, riquadro, testo della sigla). Non pretende i dati didattici della libreria (descrizione, note);
 - `ripara_simboli.py` – corregge in automatico i difetti di disegno delle raccolte: porta i morsetti sulla griglia ricollegandoli al disegno con un tratto di linea, separa i morsetti doppi, assegna gli UUID mancanti o ripetuti, allarga il riquadro, aggiunge il testo della sigla dove manca. Le coordinate del disegno non cambiano;
+- `distingui_nomi.py` – quando nella stessa cartella più simboli hanno lo stesso nome italiano (codici diversi, pezzi di canalina, versioni orizzontale/verticale), aggiunge tra parentesi ciò che li distingue: codice, designazione, orientamento, morsetti, misure o, se non basta, «variante 1, 2, …»;
 - `traduzioni_nomi.py` – regole usate per tradurre in italiano i nomi delle raccolte;
 - `genera_catalogo.py` – rigenera il catalogo PDF (richiede `reportlab` e `cairosvg`);
 - `genera_cpu_s7_1200.py`, `genera_pulsantiera_PULS_EV.py`, `genera_nastro_MCS700_EV.py`, `genera_robot_MCS710_EV.py` – generano i simboli disegnati come vista frontale.

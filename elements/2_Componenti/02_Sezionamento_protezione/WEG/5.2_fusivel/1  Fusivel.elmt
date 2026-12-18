@@ -2,7 +2,7 @@
     <uuid uuid="{ca71e999-9a17-5a9e-89f4-a248e4454e21}" />
     <names>
         <name lang="pt">Fusível</name>
-        <name lang="it">Fusibile</name>
+        <name lang="it">Fusibile (variante 1)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">coil</kindInformation>

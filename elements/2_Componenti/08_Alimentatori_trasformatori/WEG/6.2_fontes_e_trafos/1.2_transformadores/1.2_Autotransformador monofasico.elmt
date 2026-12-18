@@ -2,7 +2,7 @@
     <uuid uuid="{53177962-d5a1-5591-8e60-1ad84ba6b6be}" />
     <names>
         <name lang="pr">Autotransformador monofasico</name>
-        <name lang="it">Autotrasformatore monofase</name>
+        <name lang="it">Autotrasformatore monofase (orizzontale)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Autotrasformatore monofase</elementInformation>

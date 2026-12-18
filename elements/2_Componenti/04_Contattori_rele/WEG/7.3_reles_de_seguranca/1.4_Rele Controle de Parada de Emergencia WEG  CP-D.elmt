@@ -2,7 +2,7 @@
     <uuid uuid="{a7be460b-722a-5edc-b8b8-0ebc8984c58d}" />
     <names>
         <name lang="pt">RELÉ DE SEGURANÇA CP-D</name>
-        <name lang="it">Relè controllo di arresto di emergenza WEG CP-D</name>
+        <name lang="it">Relè controllo di arresto di emergenza WEG CP-D (770x140)</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="machine_manufacturer_reference">RLS12381113</elementInformation>

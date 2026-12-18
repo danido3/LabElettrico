@@ -2,7 +2,7 @@
     <uuid uuid="{95c6b851-c8f5-5ea2-b26d-dce127604f00}" />
     <names>
         <name lang="pt">CONTATO FECHADO NF</name>
-        <name lang="it">Contatto chiuso NC</name>
+        <name lang="it">Contatto chiuso NC (20x60)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">simple</kindInformation>

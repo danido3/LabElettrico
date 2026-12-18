@@ -91,6 +91,32 @@ def raccolte():
         if not ris[-1]: print(p.stdout[-600:])
     finally:
         shutil.rmtree(tmp)
+    # doppioni: una copia identica viene trovata; due simboli diversi con lo stesso nome
+    # vengono trovati e distingui_nomi.py li rende distinguibili
+    tmp = tempfile.mkdtemp()
+    try:
+        dst = os.path.join(tmp, '5_Pneumatica')
+        shutil.copytree(os.path.join(BASE, 'elements', '5_Pneumatica'), dst)
+        d = os.path.join(dst, '21_tanks')
+        shutil.copy(os.path.join(d, 'reservoir.elmt'), os.path.join(d, 'copia.elmt'))
+        p = subprocess.run([sys.executable, RACCOLTE, tmp], capture_output=True, text=True)
+        ris.append(p.returncode == 1 and 'doppione:' in p.stdout)
+        print('%-4s %s' % ('OK' if ris[-1] else 'NO', 'raccolta: copia identica trovata'))
+        f = os.path.join(d, 'copia.elmt')
+        t = open(f, encoding='utf-8').read()
+        t = re.sub(r'<uuid uuid="[^"]*"', '<uuid uuid="{00000000-0000-5000-8000-000000000001}"', t, count=1)
+        t = t.replace('<name lang="en">', '<name lang="en">Copia ', 1)
+        open(f, 'w', encoding='utf-8').write(t)
+        p = subprocess.run([sys.executable, RACCOLTE, tmp], capture_output=True, text=True)
+        ris.append(p.returncode == 1 and 'stesso nome italiano' in p.stdout and 'doppione:' not in p.stdout)
+        print('%-4s %s' % ('OK' if ris[-1] else 'NO', 'raccolta: stesso nome nella stessa cartella trovato'))
+        subprocess.run([sys.executable, os.path.join(BASE, 'strumenti', 'distingui_nomi.py'), tmp], capture_output=True)
+        p = subprocess.run([sys.executable, RACCOLTE, tmp], capture_output=True, text=True)
+        ris.append(p.returncode == 0)
+        print('%-4s %s' % ('OK' if ris[-1] else 'NO', 'raccolta: dopo distingui_nomi.py nessun errore'))
+        if not ris[-1]: print(p.stdout[-600:])
+    finally:
+        shutil.rmtree(tmp)
     return ris
 
 

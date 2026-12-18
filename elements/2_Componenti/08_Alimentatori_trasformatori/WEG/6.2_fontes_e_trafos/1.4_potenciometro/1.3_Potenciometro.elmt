@@ -2,7 +2,7 @@
     <uuid uuid="{68672b17-aa5d-54e2-a603-106826397d4f}" />
     <names>
         <name lang="pt">POTENCIOMETRO</name>
-        <name lang="it">Potenziometro</name>
+        <name lang="it">Potenziometro (40x50)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">commutator</kindInformation>

@@ -2,7 +2,7 @@
     <uuid uuid="{820c5b50-98e6-5a33-a2fa-9edb6eacd7d4}" />
     <names>
         <name lang="pt">LAMPADA</name>
-        <name lang="it">Spia torre</name>
+        <name lang="it">Spia torre (5 morsetti)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Spia torre</elementInformation>

@@ -2,7 +2,7 @@
     <uuid uuid="{f44cccf2-b4e5-5f02-9278-d9c00e74797a}" />
     <names>
         <name lang="pt">Chave Porta Fusível 3 Polos  _A</name>
-        <name lang="it">Sezionatore portafusibili 3 poli</name>
+        <name lang="it">Sezionatore portafusibili 3 poli (morsetti a destra e a sinistra, 6 morsetti)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">coil</kindInformation>

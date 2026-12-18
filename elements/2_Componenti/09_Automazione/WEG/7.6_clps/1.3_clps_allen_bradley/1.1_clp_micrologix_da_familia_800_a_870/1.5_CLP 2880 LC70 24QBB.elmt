@@ -2,7 +2,7 @@
     <uuid uuid="{a2594ccf-5dbb-561b-a9cb-822102020611}" />
     <names>
         <name lang="pt">CLP Micrologix 2880-LC70-24QBB</name>
-        <name lang="it">PLC 2880 LC70 24QBB</name>
+        <name lang="it">PLC 2880 LC70 24QBB (variante 1)</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="comment" />

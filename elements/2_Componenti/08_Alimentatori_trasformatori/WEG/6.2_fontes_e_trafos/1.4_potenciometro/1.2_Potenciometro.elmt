@@ -2,7 +2,7 @@
     <uuid uuid="{c2d77450-562a-5f92-ab8e-fe2e97212959}" />
     <names>
         <name lang="pt">POTENCIOMETRO 2</name>
-        <name lang="it">Potenziometro</name>
+        <name lang="it">Potenziometro (70x40)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Potenziometro</elementInformation>

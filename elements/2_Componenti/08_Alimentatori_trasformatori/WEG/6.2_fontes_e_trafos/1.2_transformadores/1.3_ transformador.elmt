@@ -2,7 +2,7 @@
     <uuid uuid="{9e8b2bd5-5f3d-5ed5-89dc-71c6fb3f4bf8}" />
     <names>
         <name lang="pt"> TRANSFORMADOR TRIFÁSICO</name>
-        <name lang="it">Trasformatore</name>
+        <name lang="it">Trasformatore (7 morsetti)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Trasformatore</elementInformation>

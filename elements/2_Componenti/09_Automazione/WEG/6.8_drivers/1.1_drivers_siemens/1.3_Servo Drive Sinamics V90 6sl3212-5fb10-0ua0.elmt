@@ -4,7 +4,7 @@
         <name lang="pt">SERVO DRIVER SINAMICS V90 PN 6SL3210-5FE10-4UF0
 
 </name>
-        <name lang="it">Servo driver Sinamics V90 6sl3212-5fb10-0ua0</name>
+        <name lang="it">Servo driver Sinamics V90 6sl3212-5fb10-0ua0 (variante 1)</name>
     </names>
     <elementInformations>
         <elementInformation name="manufacturer_reference" show="1" />

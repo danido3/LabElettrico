@@ -9,7 +9,7 @@
         <name lang="el">Θερμομαγνητικό</name>
         <name lang="cs">Magnetotepelný jistič</name>
         <name lang="fr">Disjoncteur magnéto-thermique</name>
-        <name lang="it">Interr. magneto-termico</name>
+        <name lang="it">Interr. magneto-termico (MDW-C80-3)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">protection</kindInformation>

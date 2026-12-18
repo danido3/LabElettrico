@@ -2,7 +2,7 @@
     <uuid uuid="{33944628-67ce-54ef-8f7f-1d33e07e0013}" />
     <names>
         <name lang="pt">Chave Porta Fusível 4 Polos  _A</name>
-        <name lang="it">Sezionatore portafusibili 4 poli</name>
+        <name lang="it">Sezionatore portafusibili 4 poli (variante 3)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">coil</kindInformation>

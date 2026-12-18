@@ -6,7 +6,7 @@
         <name lang="pl">Lampa</name>
         <name lang="pt">Lâmpada</name>
         <name lang="de">Meldeleuchte</name>
-        <name lang="it">Luce</name>
+        <name lang="it">Luce (XB4BVB5)</name>
         <name lang="es">Lámpara</name>
         <name lang="fr">XB4BVB5_ORANGE</name>
         <name lang="cs">Světlo</name>
@@ -27,7 +27,9 @@
         <elementInformation name="plant" show="1" />
         <elementInformation name="manufacturer" show="1">Schneider Electric</elementInformation>
     </elementInformations>
-    <informations>Author: The QElectroTech team
+    <informations>Author: The QElectroTech team
+
+
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
     <description>
         <circle y="-10" antialias="true" diameter="20" x="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" />

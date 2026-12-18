@@ -2,7 +2,7 @@
     <uuid uuid="{87231ba8-582f-484d-99a3-c3f413bd353c}" />
     <names>
         <name lang="pt">Chave Seletora</name>
-        <name lang="it">Selettore</name>
+        <name lang="it">Selettore (con sigla)</name>
     </names>
     <elementInformations>
         <elementInformation name="designation" show="1"></elementInformation>

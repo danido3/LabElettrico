@@ -2,7 +2,7 @@
     <uuid uuid="{3951eb19-8661-5924-833b-027736aa88ed}" />
     <names>
         <name lang="pt">BOTÃO DE EMERGÊNCIA 2NF</name>
-        <name lang="it">Pulsante emergenza 2NC</name>
+        <name lang="it">Pulsante emergenza 2NC (variante 2)</name>
     </names>
     <kindInformations>
         <kindInformation show="1" name="type">commutator</kindInformation>

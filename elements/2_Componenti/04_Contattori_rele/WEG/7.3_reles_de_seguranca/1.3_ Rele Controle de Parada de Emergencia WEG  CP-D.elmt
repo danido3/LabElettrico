@@ -2,7 +2,7 @@
     <uuid uuid="{e3c9ccfc-74f7-534b-bfd2-13cc942b480c}" />
     <names>
         <name lang="pt">RELÉ DE SEGURANÇA CP-D</name>
-        <name lang="it">Relè controllo di arresto di emergenza WEG CP-D</name>
+        <name lang="it">Relè controllo di arresto di emergenza WEG CP-D (790x140)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Relè controllo di arresto di emergenza WEG CP-D</elementInformation>

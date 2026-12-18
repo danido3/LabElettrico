@@ -2,7 +2,7 @@
     <uuid uuid="{2e4c9e0f-81d1-5d3b-9c2f-61c9733f503b}" />
     <names>
         <name lang="pt">MOTOR TRIFÁSICO 1</name>
-        <name lang="it">Motore trifase</name>
+        <name lang="it">Motore trifase (variante 1)</name>
     </names>
     <elementInformations>
         <elementInformation name="plant" show="1" />

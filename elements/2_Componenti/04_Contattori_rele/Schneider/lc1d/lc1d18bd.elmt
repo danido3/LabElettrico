@@ -1,7 +1,7 @@
 <definition version="0.80" link_type="master" hotspot_x="30" height="60" width="70" type="element" hotspot_y="30">
     <uuid uuid="{61ac5026-7b06-563d-85d2-805780449e75}" />
     <names>
-        <name lang="it">3 Contatti NA di potenza</name>
+        <name lang="it">3 Contatti NA di potenza (LC1D18BD)</name>
         <name lang="fr">LC1D18BD</name>
         <name lang="nl">Last contact</name>
         <name lang="es">Interruptor de potencia contactor</name>

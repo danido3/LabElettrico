@@ -2,7 +2,7 @@
     <uuid uuid="{0cede54b-5281-5154-b27a-a8d5b0004393}" />
     <names>
         <name lang="pt">FONTE RETIFICADORA L1 + L2 + L3 + PE</name>
-        <name lang="it">Alimentatore switching</name>
+        <name lang="it">Alimentatore switching (6 morsetti)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Alimentatore switching</elementInformation>

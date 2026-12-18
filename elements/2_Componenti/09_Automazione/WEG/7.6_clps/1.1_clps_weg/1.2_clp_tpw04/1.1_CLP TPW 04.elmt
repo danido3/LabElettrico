@@ -2,7 +2,7 @@
     <uuid uuid="{02429963-6749-51b3-a538-1b40c586aa12}" />
     <names>
         <name lang="pt">CLP TPW 04</name>
-        <name lang="it">PLC TPW 04</name>
+        <name lang="it">PLC TPW 04 (variante 1)</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer_reference" />

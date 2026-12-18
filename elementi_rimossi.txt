@@ -1,0 +1,12 @@
+# Simboli tolti dal pacchetto perche' doppioni di un altro simbolo (stesso prodotto, stesso disegno).
+# INSTALLA li sposta dalla collezione utente in QElectroTech\LabElettrico_simboli_rimossi.
+# Una riga per simbolo, percorso relativo alla cartella elements. Accanto, dopo "=>", il simbolo che resta.
+2_Componenti/02_Sezionamento_protezione/Schneider/dt40/adc840F.elmt => 2_Componenti/02_Sezionamento_protezione/Hager/03-disjoncteur_diff/adc840F.elmt
+2_Componenti/02_Sezionamento_protezione/Schneider/dt40/adc832F.elmt => 2_Componenti/02_Sezionamento_protezione/Hager/03-disjoncteur_diff/adc832F.elmt
+5_Pneumatica/45_valves/11_relief_valves/vanne_arret.elmt => 5_Pneumatica/31_control_valves/11_manual_actuation/vanne_arret.elmt
+8_Cataloghi_marche/Solion_FV/solion_ponudbe/04_gateway_backup/Sigenergy/shema/Sigen_Gateway_C60-2.elmt => 8_Cataloghi_marche/Solion_FV/solion_ponudbe/04_gateway_backup/Sigenergy/shema/Sigen_Energy_Gateway_C_I_60-2_kW.elmt
+8_Cataloghi_marche/Solion_FV/solion_ponudbe/01_razsmerniki/Sigenergy/shema/Sigen_Hibridni_razsmernik_HYB_110.0_kW_M1_z_Backup.elmt => 8_Cataloghi_marche/Solion_FV/solion_ponudbe/01_razsmerniki/Sigenergy/shema/Sigen_Hybrid_Inverter_110.0_kW_M1_z_Backup_HYB.elmt
+8_Cataloghi_marche/Solion_FV/solion_ponudbe/07_polnilnice/Sigenergy/shema/Sigen_EV_AC_Charger_22_kW_with_5m_cable_Type_2.elmt => 8_Cataloghi_marche/Solion_FV/solion_ponudbe/07_polnilnice/Sigenergy/shema/Sigen_EV_AC_Charger_22_kW_s_5m_kablom_Tip_2.elmt
+8_Cataloghi_marche/Solion_FV/solion_ponudbe/04_gateway_backup/Sigenergy/omara_2D/Sigen_Gateway_C60-2.elmt => 8_Cataloghi_marche/Solion_FV/solion_ponudbe/04_gateway_backup/Sigenergy/omara_2D/Sigen_Energy_Gateway_C_I_60-2_kW.elmt
+8_Cataloghi_marche/Solion_FV/solion_ponudbe/01_razsmerniki/Sigenergy/omara_2D/Sigen_Hibridni_razsmernik_HYB_110.0_kW_M1_z_Backup.elmt => 8_Cataloghi_marche/Solion_FV/solion_ponudbe/01_razsmerniki/Sigenergy/omara_2D/Sigen_Hybrid_Inverter_110.0_kW_M1_z_Backup_HYB.elmt
+8_Cataloghi_marche/Solion_FV/solion_ponudbe/07_polnilnice/Sigenergy/omara_2D/Sigen_EV_AC_Charger_22_kW_with_5m_cable_Type_2.elmt => 8_Cataloghi_marche/Solion_FV/solion_ponudbe/07_polnilnice/Sigenergy/omara_2D/Sigen_EV_AC_Charger_22_kW_s_5m_kablom_Tip_2.elmt

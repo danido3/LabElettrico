@@ -2,7 +2,7 @@
     <uuid uuid="{f202f102-57de-51b3-944d-d67d9efa2ef9}" />
     <names>
         <name lang="pt">CLP Micrologix 2880-LC10-12QWB</name>
-        <name lang="it">PLC 2080 LC10 12QWB</name>
+        <name lang="it">PLC 2080 LC10 12QWB (variante 2)</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="label" />

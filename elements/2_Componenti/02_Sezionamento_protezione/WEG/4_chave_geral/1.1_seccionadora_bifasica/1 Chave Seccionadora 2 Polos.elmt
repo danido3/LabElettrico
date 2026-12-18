@@ -2,7 +2,7 @@
     <uuid uuid="{2bd5efba-f6e9-5c4a-85fe-a7f0ed0547a3}" />
     <names>
         <name lang="pt">Chave Seccionadora Bifásica </name>
-        <name lang="it">Sezionatore 2 poli</name>
+        <name lang="it">Sezionatore 2 poli (variante 1)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">coil</kindInformation>

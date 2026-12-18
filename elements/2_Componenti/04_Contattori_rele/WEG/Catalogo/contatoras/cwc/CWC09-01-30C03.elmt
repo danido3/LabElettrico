@@ -1,7 +1,7 @@
 <definition hotspot_y="29" orientation="dyyy" height="60" hotspot_x="20" link_type="master" width="60" version="0.70" type="element">
     <uuid uuid="{5d268d95-0aa2-551c-b594-37f45cea5a3b}" />
     <names>
-        <name lang="it">Bobina</name>
+        <name lang="it">Bobina (CWC09-01-30C03 + DIC0-1 C33)</name>
         <name lang="nl">Spoel</name>
         <name lang="pl">Cewka</name>
         <name lang="cs">Cívka</name>

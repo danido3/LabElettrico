@@ -2,7 +2,7 @@
     <uuid uuid="{f8cbb6e9-d97a-53d8-a909-3104413f1f6f}" />
     <names>
         <name lang="pt">Chave Seccionadora Trifásica </name>
-        <name lang="it">Sezionatore 3 poli</name>
+        <name lang="it">Sezionatore 3 poli (variante 1)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">coil</kindInformation>

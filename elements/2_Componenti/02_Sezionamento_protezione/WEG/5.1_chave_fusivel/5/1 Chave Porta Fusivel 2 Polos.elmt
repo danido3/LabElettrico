@@ -2,7 +2,7 @@
     <uuid uuid="{c08f3558-63ed-5a5c-9e8b-319388210b2c}" />
     <names>
         <name lang="pt">Chave Porta Fusível</name>
-        <name lang="it">Sezionatore portafusibili 2 poli</name>
+        <name lang="it">Sezionatore portafusibili 2 poli (variante 1)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">coil</kindInformation>

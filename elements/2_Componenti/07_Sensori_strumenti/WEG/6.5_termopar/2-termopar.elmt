@@ -2,7 +2,7 @@
     <uuid uuid="{13bedd3b-bfe0-58e3-8ad0-0c13290d49a5}" />
     <names>
         <name lang="pt">Termopar</name>
-        <name lang="it">Termocoppia</name>
+        <name lang="it">Termocoppia (variante 2)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Termocoppia</elementInformation>

@@ -2,7 +2,7 @@
     <uuid uuid="{52877a30-a308-5055-bb3e-cccd7928a88d}" />
     <names>
         <name lang="pt">RESISTOR VERDE</name>
-        <name lang="it">Resistenza di frenatura</name>
+        <name lang="it">Resistenza di frenatura (verticale)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Resistenza di frenatura</elementInformation>

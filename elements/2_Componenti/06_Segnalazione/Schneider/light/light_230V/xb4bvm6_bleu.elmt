@@ -7,7 +7,7 @@
         <name lang="el">Λυχνία</name>
         <name lang="pl">Lampa</name>
         <name lang="de">Meldeleuchte</name>
-        <name lang="it">Luce</name>
+        <name lang="it">Luce (XB4BVM6)</name>
         <name lang="fr">XB4BVM6_BLEU</name>
         <name lang="pt">Lâmpada</name>
         <name lang="nl">Lamp</name>
@@ -25,7 +25,8 @@
         <elementInformation name="label" show="1" />
         <elementInformation name="quantity" show="1" />
     </elementInformations>
-    <informations>Author: The QElectroTech team
+    <informations>Author: The QElectroTech team
+
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
     <description>
         <circle diameter="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" x="-10" y="-10" />

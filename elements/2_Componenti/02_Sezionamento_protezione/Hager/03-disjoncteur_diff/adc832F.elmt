@@ -5,7 +5,7 @@
         <name lang="pl">Wyłącznik</name>
         <name lang="es">Disyuntor termico magnetico en polo P+N</name>
         <name lang="nl">Lastscheider 1P+N</name>
-        <name lang="it">Int. Aut. Magneto-termico 1P+N</name>
+        <name lang="it">Int. Aut. Magneto-termico 1P+N (ADC832F)</name>
         <name lang="ar">قاطع ثنائي القطبية - 1 قطب محمي</name>
         <name lang="en">Circuit-breaker</name>
         <name lang="fr">Disjoncteur différentiel C32A 30mA</name>
@@ -29,8 +29,10 @@
         <elementInformation show="1" name="designation">ADC832F</elementInformation>
         <elementInformation show="1" name="supplier" />
     </elementInformations>
-    <informations>S.DEFFAUX
-Author: The QElectroTech team
+    <informations>S.DEFFAUX
+
+Author: The QElectroTech team
+
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
     <description>
         <line x1="10" antialias="false" end1="none" length2="1.5" length1="1.5" y1="18" y2="40" end2="none" x2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" />

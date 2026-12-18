@@ -2,7 +2,7 @@
     <uuid uuid="{097d0e6d-988e-5c49-80c8-c83a1825a241}" />
     <names>
         <name lang="pt">CLP CLIC 02</name>
-        <name lang="it">Relè programmabile CLIC 02</name>
+        <name lang="it">Relè programmabile CLIC 02 (16 morsetti, 250x190)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Relè programmabile CLIC 02</elementInformation>

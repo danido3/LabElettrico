@@ -2,7 +2,7 @@
     <uuid uuid="{67d30e39-23d3-54bf-823a-3c994c88f688}" />
     <names>
         <name lang="pt">Resistência</name>
-        <name lang="it">Resistenza</name>
+        <name lang="it">Resistenza (quadrato)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Resistenza</elementInformation>

@@ -53,6 +53,28 @@ foreach ($cart in $installa) {
     Write-Host (' - simboli copiati in ' + (Join-Path $dest $cart))
 }
 
+# 1b) simboli tolti dal pacchetto perche' doppioni: se c'erano da un'installazione
+#     precedente li sposta (non li cancella) in QElectroTech\LabElettrico_simboli_rimossi
+$listaRimossi = Join-Path $qui 'elementi_rimossi.txt'
+if (Test-Path -LiteralPath $listaRimossi) {
+    $archivio = Join-Path (Split-Path -Parent $dest) ('LabElettrico_simboli_rimossi\' + (Get-Date -Format 'yyyyMMdd-HHmmss'))
+    $spostati = 0
+    foreach ($riga in Get-Content -LiteralPath $listaRimossi -Encoding UTF8) {
+        $riga = ($riga -split '#')[0]
+        $rel = ($riga -split '=>')[0].Trim()
+        if (-not $rel) { continue }
+        if ($installa -notcontains ($rel -split '/')[0]) { continue }
+        $vecchio = Join-Path $dest ($rel -replace '/', '\')
+        if (Test-Path -LiteralPath $vecchio -PathType Leaf) {
+            $nuovoPosto = Join-Path $archivio ($rel -replace '/', '\')
+            New-Item -ItemType Directory -Force -Path (Split-Path -Parent $nuovoPosto) | Out-Null
+            Move-Item -LiteralPath $vecchio -Destination $nuovoPosto -Force
+            $spostati++
+        }
+    }
+    if ($spostati -gt 0) { Write-Host (' - ' + $spostati + ' simboli doppioni spostati in ' + $archivio) }
+}
+
 # 2) sigle: ogni scrittura passa da un file temporaneo, cosi' il file non resta mai a meta'
 $utente = Join-Path $dest 'qet_labels.xml'
 function Sostituisci($origine) {

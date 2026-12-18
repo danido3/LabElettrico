@@ -7,7 +7,7 @@
         <name lang="nl">Zekeringscheider 3</name>
         <name lang="pl">Odłącznik bezpiecznikowy</name>
         <name lang="en">FSW-250-3 - FNH1-400K-A x3</name>
-        <name lang="it">Sezionatore con fusibile 3P</name>
+        <name lang="it">Sezionatore con fusibile 3P (FSW-250-3 - FNH1-400K-A x3)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">protection</kindInformation>

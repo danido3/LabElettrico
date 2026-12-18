@@ -2,7 +2,7 @@
     <uuid uuid="{b8619faa-ebad-50cc-a89c-a8dba779b8b4}" />
     <names>
         <name lang="cs">Dvojpólový jistič 1 pól chránící</name>
-        <name lang="it">Int. Aut. Magneto-termico 1P+N</name>
+        <name lang="it">Int. Aut. Magneto-termico 1P+N (LEG0406771)</name>
         <name lang="de">Leitungsschutzschalter 1P+N</name>
         <name lang="pl">Wyłącznik</name>
         <name lang="en">Circuit-breaker</name>

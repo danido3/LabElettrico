@@ -2,7 +2,7 @@
     <uuid uuid="{df669794-9e50-5a96-972f-64f5bbf5534d}" />
     <names>
         <name lang="pt">MOTOR TRIFÁSICO 220VCA</name>
-        <name lang="it">Motore trifase</name>
+        <name lang="it">Motore trifase (130x120)</name>
     </names>
     <elementInformations>
         <elementInformation name="manufacturer" show="1">WEG</elementInformation>

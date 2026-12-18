@@ -2,7 +2,7 @@
     <uuid uuid="{45b947bb-1ac8-5fb0-a8be-bd335581d148}" />
     <names>
         <name lang="pt">MOTOR TRIFÁSICO 1</name>
-        <name lang="it">Motore trifase</name>
+        <name lang="it">Motore trifase (130x100)</name>
     </names>
     <elementInformations>
         <elementInformation name="manufacturer" show="1">WEG</elementInformation>

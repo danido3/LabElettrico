@@ -2,7 +2,7 @@
     <uuid uuid="{da4832f7-fae6-5302-8ec4-01ed1a02f8a3}" />
     <names>
         <name lang="pt">SERVO DRIVE  ASDA B2</name>
-        <name lang="it">Servo driver ASDA B2</name>
+        <name lang="it">Servo driver ASDA B2 (variante 1)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Servo driver ASDA B2</elementInformation>

@@ -2,7 +2,7 @@
     <uuid uuid="{ff56eed2-a67c-5c63-9a1d-a3a2aea06f69}" />
     <names>
         <name lang="pt">Chave Seccionadora Quadripolar </name>
-        <name lang="it">Sezionatore 4 poli</name>
+        <name lang="it">Sezionatore 4 poli (variante 1)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">coil</kindInformation>

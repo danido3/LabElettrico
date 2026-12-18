@@ -2,7 +2,7 @@
     <uuid uuid="{54cb2dc7-25a3-57e2-b010-094bd33acca0}" />
     <names>
         <name lang="pt">CONECTOR ENCODER</name>
-        <name lang="it">Connettore encoder</name>
+        <name lang="it">Connettore encoder (30x50)</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Connettore encoder</elementInformation>

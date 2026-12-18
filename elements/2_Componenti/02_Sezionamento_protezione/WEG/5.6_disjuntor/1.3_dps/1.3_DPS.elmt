@@ -2,7 +2,7 @@
     <uuid uuid="{1d8b4ab0-9d18-52b4-a6cf-48d4562efede}" />
     <names>
         <name lang="pt">Dispositivo de proteção contra surtos DPS</name>
-        <name lang="it">SPD</name>
+        <name lang="it">SPD (6 morsetti)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">protection</kindInformation>
