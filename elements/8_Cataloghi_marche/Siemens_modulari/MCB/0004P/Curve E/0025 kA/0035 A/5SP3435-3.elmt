@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="148" height="184" link_type="thumbnail" type="element" hotspot_x="74" hotspot_y="92">
     <uuid uuid="{360be818-971f-574e-a23d-eb82fc959aeb}" />
-    <names><name lang="it">Magnetotermico Siemens 5SP3435-3 generale selettivo (SHU) (SHU), 4P, E 35, 400V</name>
+    <names><name lang="it">Magnetotermico Siemens 5SP3435-3 generale selettivo (SHU), 4P, E 35, 400V</name>
         <name lang="en">5SP3435-3 Hauptleitungsschutzschalter (SHU), 4-polig, E 35, 400V</name>
         <name lang="de">5SP3435-3 Hauptleitungsschutzschalter (SHU), 4-polig, E 35, 400V</name>
     </names>

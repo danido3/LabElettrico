@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition type="element" version="0.80" link_type="simple" width="50" height="210" hotspot_x="5" hotspot_y="6">
     <uuid uuid="{89b7b74a-0a71-4d03-8d4d-8255fec04f3b}" />
-    <names><name lang="it">Magnetotermico Legrand 406286 - Déclencheur a seuil di surtension POP 275V~</name>
+    <names><name lang="it">Magnetotermico Legrand 406286 - sganciatore a soglia di sovratensione POP 275V~</name>
         <name lang="fr">406286 - Déclencheur à seuil de surtension POP 275V~</name>
     </names>
     <elementInformations>

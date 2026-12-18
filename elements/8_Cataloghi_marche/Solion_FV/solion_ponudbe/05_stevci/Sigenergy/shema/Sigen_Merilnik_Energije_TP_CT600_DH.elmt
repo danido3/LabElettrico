@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="520" height="240" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{04e42d83-d7aa-5e9b-9534-cb8bdbb78d4b}" />
-    <names><name lang="it">Contatore di energia Sigen Merilnik Energije TP CT600 DH</name>
+    <names><name lang="it">Contatore di energia Sigen TP CT600 DH</name>
         <name lang="en">Sigen Merilnik Energije TP CT600 DH</name>
         <name lang="sl">Sigen Merilnik Energije TP CT600 DH</name>
     </names>

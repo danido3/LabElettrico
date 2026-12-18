@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="1200" height="300" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{654cdd16-f0a1-517e-b829-6ff53d7e7c69}" />
-    <names><name lang="it">Batteria Dyness STACK100 – krmilnik/BDU SBDU100 (vista frontale)</name>
+    <names><name lang="it">Batteria Dyness STACK100 – controllore/BDU SBDU100 (vista frontale)</name>
         <name lang="en">Dyness STACK100 – krmilnik/BDU SBDU100 (front view)</name>
         <name lang="sl">Dyness STACK100 – krmilnik/BDU SBDU100 (pogled od spredaj)</name>
     </names>

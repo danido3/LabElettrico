@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="100" height="60" hotspot_x="60" hotspot_y="30">
     <uuid uuid="{b406a209-1100-580e-b0f7-0e1f447fda85}" />
-    <names><name lang="it">Générateur photovoltaïque (orizzontale)</name>
+    <names><name lang="it">Generatore fotovoltaico (orizzontale)</name>
         <name lang="en">PV generator (horizontal)</name>
         <name lang="fr">Générateur photovoltaïque (horizontal)</name>
         <name lang="sl">PV generator (vodoravno)</name>

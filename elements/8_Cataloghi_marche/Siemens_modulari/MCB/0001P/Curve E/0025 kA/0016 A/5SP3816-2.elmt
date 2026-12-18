@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="40" height="184" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
     <uuid uuid="{f056c391-30de-534a-b050-8f64e00afcb0}" />
-    <names><name lang="it">Magnetotermico Siemens 5SP3816-2 generale selettivo (SHU) (SHU), 3x 1P, E 16A, 230/400V montaggio auf 40mm-sbarre</name>
+    <names><name lang="it">Magnetotermico Siemens 5SP3816-2 generale selettivo (SHU), 3x 1P, E 16A, 230/400V montaggio auf 40mm-sbarre</name>
         <name lang="en">5SP3816-2 Hauptleitungsschutzschalter (SHU), 3x 1-polig, E 16A, 230/400V Montage auf 40mm-Sammelschienen</name>
         <name lang="de">5SP3816-2 Hauptleitungsschutzschalter (SHU), 3x 1-polig, E 16A, 230/400V Montage auf 40mm-Sammelschienen</name>
     </names>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="76" height="184" link_type="thumbnail" type="element" hotspot_x="38" hotspot_y="92">
     <uuid uuid="{10335c0f-4f8d-50b4-9863-36c9f287fbe4}" />
-    <names><name lang="it">Magnetotermico Siemens 5SP3225-3 generale selettivo (SHU) (SHU), 2P, E 25, 400V</name>
+    <names><name lang="it">Magnetotermico Siemens 5SP3225-3 generale selettivo (SHU), 2P, E 25, 400V</name>
         <name lang="en">5SP3225-3 Hauptleitungsschutzschalter (SHU), 2-polig, E 25, 400V</name>
         <name lang="de">5SP3225-3 Hauptleitungsschutzschalter (SHU), 2-polig, E 25, 400V</name>
     </names>

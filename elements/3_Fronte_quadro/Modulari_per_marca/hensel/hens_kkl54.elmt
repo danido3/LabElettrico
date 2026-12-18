@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition width="190" link_type="simple" type="element" version="0.90" hotspot_x="95" height="110" hotspot_y="55">
     <uuid uuid="{3fdcbfec-fc4b-4822-abd6-44c1c8e82016}" />
-    <names><name lang="it">Hensel KKL 54 - Hauptleitungsabzweigmorsetto</name>
+    <names><name lang="it">Hensel KKL 54 - morsetto di derivazione dalla linea principale</name>
         <name lang="de">KKL 54 - Hauptleitungsabzweigklemme</name>
     </names>
     <elementInformations>

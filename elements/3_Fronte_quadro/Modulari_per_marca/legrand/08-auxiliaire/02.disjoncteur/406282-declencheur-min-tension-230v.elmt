@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition type="element" version="0.80" link_type="simple" width="50" height="210" hotspot_x="5" hotspot_y="5">
     <uuid uuid="{3f168227-0d22-45c2-b936-be224a43db17}" />
-    <names><name lang="it">Magnetotermico Legrand 406282 - Déclencheur a minimum di tension (MT) 230V</name>
+    <names><name lang="it">Magnetotermico Legrand 406282 - sganciatore di minima tensione (MT) 230V</name>
         <name lang="fr">406282 - Déclencheur à minimum de tension (MT) 230V</name>
     </names>
     <elementInformations>

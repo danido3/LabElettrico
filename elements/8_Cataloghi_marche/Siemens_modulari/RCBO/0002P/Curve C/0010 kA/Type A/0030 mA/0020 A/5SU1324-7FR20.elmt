@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="76" height="184" link_type="thumbnail" type="element" hotspot_x="38" hotspot_y="92">
     <uuid uuid="{4bc3bdfc-38a4-5b5f-aa0d-bd254a1d4132}" />
-    <names><name lang="it">Magnetotermico differenziale Siemens 5SU1324-7FR20, 10 kA, 2P tipo A, 30 mA, curva C, In: 20A Un: 230V super-resistent</name>
+    <names><name lang="it">Magnetotermico differenziale Siemens 5SU1324-7FR20, 10 kA, 2P tipo A, 30 mA, curva C, In: 20A Un: 230V superresistente</name>
         <name lang="en">5SU1324-7FR20 FI/LS-Schalter, 10 kA, 2P Typ A, 30 mA, C-Char, In: 20A Un: 230V super-resistent</name>
         <name lang="de">5SU1324-7FR20 FI/LS-Schalter, 10 kA, 2P Typ A, 30 mA, C-Char, In: 20A Un: 230V super-resistent</name>
     </names>

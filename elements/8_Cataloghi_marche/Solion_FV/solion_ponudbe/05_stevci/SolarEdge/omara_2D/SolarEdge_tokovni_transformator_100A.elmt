@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="90" height="120" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{9441eaaa-be78-5de5-9740-45fd30d3e61d}" />
-    <names><name lang="it">Contatore di energia SolarEdge tokovni transformator 100A (vista frontale)</name>
+    <names><name lang="it">Trasformatore di corrente SolarEdge per contatore 100A (vista frontale)</name>
         <name lang="en">SolarEdge tokovni transformator 100A (front view)</name>
         <name lang="sl">SolarEdge tokovni transformator 100A (pogled od spredaj)</name>
     </names>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="320" height="160" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{6b37deb9-c855-5d89-8d62-455eaa7795df}" />
-    <names><name lang="it">GoodWe ESA baterijski modul 8 kWh GW8.3-BAT-D-G20</name>
+    <names><name lang="it">Modulo batteria GoodWe ESA 8 kWh GW8.3-BAT-D-G20</name>
         <name lang="en">GoodWe ESA baterijski modul 8 kWh GW8.3-BAT-D-G20</name>
         <name lang="sl">GoodWe ESA baterijski modul 8 kWh GW8.3-BAT-D-G20</name>
     </names>

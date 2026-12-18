@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="280" height="340" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{a9e2edf1-d454-51e7-b963-577767a10e87}" />
-    <names><name lang="it">Ottimizzatore SolarEdge S500 optimizator (vista frontale)</name>
+    <names><name lang="it">Ottimizzatore SolarEdge S500 (vista frontale)</name>
         <name lang="en">SolarEdge S500 optimizator (front view)</name>
         <name lang="sl">SolarEdge S500 optimizator (pogled od spredaj)</name>
     </names>

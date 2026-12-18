@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="360" height="720" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{90c79f55-b9ab-5fa2-814a-b66c9a7d5379}" />
-    <names><name lang="it">Stazione di ricarica EV Teltonika TeltoCharge EV polnilnica 22 kW (vista frontale)</name>
+    <names><name lang="it">Stazione di ricarica EV Teltonika TeltoCharge 22 kW (vista frontale)</name>
         <name lang="en">Teltonika TeltoCharge EV polnilnica 22 kW (front view)</name>
         <name lang="sl">Teltonika TeltoCharge EV polnilnica 22 kW (pogled od spredaj)</name>
     </names>

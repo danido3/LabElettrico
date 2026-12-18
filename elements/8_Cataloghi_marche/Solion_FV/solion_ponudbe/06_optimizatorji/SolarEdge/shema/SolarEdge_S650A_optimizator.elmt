@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="140" height="290" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{17d8c82d-2712-5d01-ae79-a19eca454f74}" />
-    <names><name lang="it">Ottimizzatore SolarEdge S650A optimizator</name>
+    <names><name lang="it">Ottimizzatore SolarEdge S650A</name>
         <name lang="en">SolarEdge S650A optimizator</name>
         <name lang="sl">SolarEdge S650A optimizator</name>
     </names>

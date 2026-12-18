@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="520" height="280" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{4a6e1bc5-9676-53c8-86bd-e830a5ca2fd2}" />
-    <names><name lang="it">Sigen Battery Sub Base 1C</name>
+    <names><name lang="it">Base batteria secondaria Sigen 1C</name>
         <name lang="en">Sigen Battery Sub Base 1C</name>
         <name lang="sl">Sigen Battery Sub Base 1C</name>
     </names>

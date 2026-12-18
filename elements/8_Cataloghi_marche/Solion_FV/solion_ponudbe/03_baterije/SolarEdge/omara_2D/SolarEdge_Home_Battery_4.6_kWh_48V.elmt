@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="1100" height="1030" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{72017e61-6ce1-55f0-b631-e3aec2d1d821}" />
-    <names><name lang="it">SolarEdge Home Battery 4.6 kWh 48V (vista frontale)</name>
+    <names><name lang="it">Batteria SolarEdge Home Battery 4.6 kWh 48V (vista frontale)</name>
         <name lang="en">SolarEdge Home Battery 4.6 kWh 48V (front view)</name>
         <name lang="sl">SolarEdge Home Battery 4.6 kWh 48V (pogled od spredaj)</name>
     </names>

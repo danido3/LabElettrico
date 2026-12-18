@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="470" height="240" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{8f29f6f6-f803-50a7-872f-310d5c7c8d74}" />
-    <names><name lang="it">Contatore di energia Sigen Merilnik Energije TPX DH</name>
+    <names><name lang="it">Contatore di energia Sigen TPX DH</name>
         <name lang="en">Sigen Merilnik Energije TPX DH</name>
         <name lang="sl">Sigen Merilnik Energije TPX DH</name>
     </names>

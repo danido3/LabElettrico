@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="480" height="220" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{fe13bd70-edf4-535d-b8cc-8d756e7c6ad3}" />
-    <names><name lang="it">SolarEdge Home Battery 4.6 kWh 48V</name>
+    <names><name lang="it">Batteria SolarEdge Home Battery 4.6 kWh 48V</name>
         <name lang="en">SolarEdge Home Battery 4.6 kWh 48V</name>
         <name lang="sl">SolarEdge Home Battery 4.6 kWh 48V</name>
     </names>

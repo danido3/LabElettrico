@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="360" height="220" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{f1afa097-23d1-5644-acba-f947881e053e}" />
-    <names><name lang="it">SigenStor EV DC Polnilni Modul 25 kW / 7,5 m</name>
+    <names><name lang="it">Modulo di ricarica DC SigenStor EV 25 kW / 7,5 m</name>
         <name lang="en">SigenStor EV DC Polnilni Modul 25 kW / 7,5 m</name>
         <name lang="sl">SigenStor EV DC Polnilni Modul 25 kW / 7,5 m</name>
     </names>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition hotspot_y="25" type="element" width="40" link_type="simple" height="50" version="0.80" hotspot_x="20">
     <uuid uuid="{05dc9175-54c4-4d1a-b97a-2ac343e170b1}" />
-    <names><name lang="it">Quadro Legrand Clips écrou M6</name>
+    <names><name lang="it">Quadro Legrand dado a clip M6</name>
         <name lang="fr">Clips écrou M6</name>
     </names>
     <elementInformations>

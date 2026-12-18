@@ -6,11 +6,11 @@
         <name lang="cs">Ventil dvojitého signálu (logický ventil A (AND))</name>
         <name lang="nl">klep signaal (AND)</name>
         <name lang="fr">Soupape de signal double (valve logique ET)</name>
-        <name lang="it">Valvola di segnale doppia (ADN logico)</name>
+        <name lang="it">Valvola di segnale doppia (AND logico)</name>
         <name lang="ar">مكبس إشارة مزدوجة (صمّام منطقي كفاية AND )</name>
     </names>
     <elementInformations>
-        <elementInformation name="description" show="1">Valvola di segnale doppia (ADN logico)</elementInformation>
+        <elementInformation name="description" show="1">Valvola di segnale doppia (AND logico)</elementInformation>
         <elementInformation name="label" show="1" />
     </elementInformations>
     <informations>Author: The QElectroTech team

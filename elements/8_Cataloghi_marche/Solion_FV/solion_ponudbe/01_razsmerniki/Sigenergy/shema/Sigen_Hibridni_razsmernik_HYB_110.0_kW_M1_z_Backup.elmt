@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="730" height="570" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{1d838b49-ccb3-59fc-9372-c6f860fb0619}" />
-    <names><name lang="it">Inverter Sigen Hibridni razsmernik HYB 110.0 kW M1 z Backup</name>
+    <names><name lang="it">Inverter ibrido Sigen HYB 110.0 kW M1 con backup</name>
         <name lang="en">Sigen Hibridni razsmernik HYB 110.0 kW M1 z Backup</name>
         <name lang="sl">Sigen Hibridni razsmernik HYB 110.0 kW M1 z Backup</name>
     </names>

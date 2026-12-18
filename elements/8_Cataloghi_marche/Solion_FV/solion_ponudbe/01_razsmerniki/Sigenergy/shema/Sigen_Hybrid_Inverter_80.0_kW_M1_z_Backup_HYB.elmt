@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="570" height="570" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{d6303042-79f3-5e61-9691-bce4c8e62b81}" />
-    <names><name lang="it">Sigen inverter ibrido 80.0 kW M1 z Backup (HYB)</name>
+    <names><name lang="it">Sigen inverter ibrido 80.0 kW M1 con backup (HYB)</name>
         <name lang="en">Sigen Hybrid Inverter 80.0 kW M1 z Backup (HYB)</name>
         <name lang="sl">Sigen Hybrid Inverter 80.0 kW M1 z Backup (HYB)</name>
     </names>

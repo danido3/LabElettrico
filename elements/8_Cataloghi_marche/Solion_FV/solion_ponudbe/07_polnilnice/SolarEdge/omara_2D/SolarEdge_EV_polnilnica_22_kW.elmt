@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="500" height="1320" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{daa4008b-35b4-5b17-b03e-7dfa4df55f5d}" />
-    <names><name lang="it">Stazione di ricarica EV SolarEdge EV polnilnica 22 kW (vista frontale)</name>
+    <names><name lang="it">Stazione di ricarica EV SolarEdge 22 kW (vista frontale)</name>
         <name lang="en">SolarEdge EV polnilnica 22 kW (front view)</name>
         <name lang="sl">SolarEdge EV polnilnica 22 kW (pogled od spredaj)</name>
     </names>

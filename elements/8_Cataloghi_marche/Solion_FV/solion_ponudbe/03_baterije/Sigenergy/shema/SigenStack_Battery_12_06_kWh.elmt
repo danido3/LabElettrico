@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="330" height="160" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{96ad7195-3b4e-50c3-a21a-5883fc612445}" />
-    <names><name lang="it">SigenStack Battery 12,06 kWh</name>
+    <names><name lang="it">Batteria SigenStack 12,06 kWh</name>
         <name lang="en">SigenStack Battery 12,06 kWh</name>
         <name lang="sl">SigenStack Battery 12,06 kWh</name>
     </names>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="310" height="210" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{74604974-b502-572d-9d41-8487aa571581}" />
-    <names><name lang="it">Contatore di energia SolarEdge tokovni transformator 1000A</name>
+    <names><name lang="it">Trasformatore di corrente SolarEdge per contatore 1000A</name>
         <name lang="en">SolarEdge tokovni transformator 1000A</name>
         <name lang="sl">SolarEdge tokovni transformator 1000A</name>
     </names>

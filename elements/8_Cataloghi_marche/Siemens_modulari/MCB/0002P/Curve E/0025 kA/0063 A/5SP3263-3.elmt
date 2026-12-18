@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="76" height="184" link_type="thumbnail" type="element" hotspot_x="38" hotspot_y="92">
     <uuid uuid="{f5daef4b-b214-598a-9e89-3a1a9ecc5fb7}" />
-    <names><name lang="it">Magnetotermico Siemens 5SP3263-3 generale selettivo (SHU) (SHU), 2P, E 63, 400V</name>
+    <names><name lang="it">Magnetotermico Siemens 5SP3263-3 generale selettivo (SHU), 2P, E 63, 400V</name>
         <name lang="en">5SP3263-3 Hauptleitungsschutzschalter (SHU), 2-polig, E 63, 400V</name>
         <name lang="de">5SP3263-3 Hauptleitungsschutzschalter (SHU), 2-polig, E 63, 400V</name>
     </names>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="330" height="160" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{835dea54-9b75-54f3-97ae-56328eba266c}" />
-    <names><name lang="it">Sigenergy BATERIJSKI MODUL 9.0kWh</name>
+    <names><name lang="it">Modulo batteria Sigenergy 9.0kWh</name>
         <name lang="en">Sigenergy BATERIJSKI MODUL 9.0kWh</name>
         <name lang="sl">Sigenergy BATERIJSKI MODUL 9.0kWh</name>
     </names>

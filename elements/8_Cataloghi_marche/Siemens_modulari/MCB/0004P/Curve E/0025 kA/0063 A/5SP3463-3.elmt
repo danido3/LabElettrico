@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="148" height="184" link_type="thumbnail" type="element" hotspot_x="74" hotspot_y="92">
     <uuid uuid="{a0fd4088-3941-5c70-9ca4-02db5a756e67}" />
-    <names><name lang="it">Magnetotermico Siemens 5SP3463-3 generale selettivo (SHU) (SHU), 4P, E 63, 400V</name>
+    <names><name lang="it">Magnetotermico Siemens 5SP3463-3 generale selettivo (SHU), 4P, E 63, 400V</name>
         <name lang="en">5SP3463-3 Hauptleitungsschutzschalter (SHU), 4-polig, E 63, 400V</name>
         <name lang="de">5SP3463-3 Hauptleitungsschutzschalter (SHU), 4-polig, E 63, 400V</name>
     </names>

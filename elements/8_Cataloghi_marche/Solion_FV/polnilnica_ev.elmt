@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="60" height="70" hotspot_x="30" hotspot_y="40">
     <uuid uuid="{5f99ba80-83da-57de-9d2a-335940774cdf}" />
-    <names><name lang="it">Borne di recharge VE</name>
+    <names><name lang="it">Stazione di ricarica EV</name>
         <name lang="de">Ladestation Elektrofahrzeug</name>
         <name lang="en">EV charging station</name>
         <name lang="fr">Borne de recharge VE</name>

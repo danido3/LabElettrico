@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="310" height="190" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{f148d7fa-91cf-5402-b2b1-fa7d37519b99}" />
-    <names><name lang="it">Fotovoltaični modul Luxor 440 HJT</name>
+    <names><name lang="it">Modulo FV Luxor 440 HJT</name>
         <name lang="en">Fotovoltaični modul Luxor 440 HJT</name>
         <name lang="sl">Fotovoltaični modul Luxor 440 HJT</name>
     </names>

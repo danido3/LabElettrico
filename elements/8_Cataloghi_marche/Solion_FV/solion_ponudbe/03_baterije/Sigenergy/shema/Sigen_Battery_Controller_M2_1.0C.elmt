@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="520" height="160" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{453d3d30-a9df-5a43-8466-63e05894ecf3}" />
-    <names><name lang="it">Sigen Battery Controller M2 1.0C</name>
+    <names><name lang="it">Controllore batteria Sigen M2 1.0C</name>
         <name lang="en">Sigen Battery Controller M2 1.0C</name>
         <name lang="sl">Sigen Battery Controller M2 1.0C</name>
     </names>

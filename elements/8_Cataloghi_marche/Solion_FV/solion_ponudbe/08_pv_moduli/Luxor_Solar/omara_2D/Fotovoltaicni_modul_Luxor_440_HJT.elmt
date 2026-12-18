@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="2290" height="3480" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{0a59b2aa-6807-51d8-b5be-bf30e7afc5a0}" />
-    <names><name lang="it">Fotovoltaični modul Luxor 440 HJT (vista frontale)</name>
+    <names><name lang="it">Modulo FV Luxor 440 HJT (vista frontale)</name>
         <name lang="en">Fotovoltaični modul Luxor 440 HJT (front view)</name>
         <name lang="sl">Fotovoltaični modul Luxor 440 HJT (pogled od spredaj)</name>
     </names>

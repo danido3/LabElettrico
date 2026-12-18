@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="terminal" width="20" height="20" hotspot_x="10" hotspot_y="10">
     <uuid uuid="{4f9f9d70-e5bd-50c3-8e0b-26851cca8804}" />
-    <names><name lang="it">Borne continuité (orizzontale)</name>
+    <names><name lang="it">Morsetto passante (orizzontale)</name>
         <name lang="en">Terminal block (horizontal)</name>
         <name lang="fr">Borne continuité (horizontal)</name>
         <name lang="sl">Sponka (vodoravno)</name>

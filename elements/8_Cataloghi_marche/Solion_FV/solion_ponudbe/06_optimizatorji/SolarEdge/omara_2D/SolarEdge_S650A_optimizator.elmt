@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="280" height="360" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{a0cf1965-b334-5522-81ec-d5f4e73af209}" />
-    <names><name lang="it">Ottimizzatore SolarEdge S650A optimizator (vista frontale)</name>
+    <names><name lang="it">Ottimizzatore SolarEdge S650A (vista frontale)</name>
         <name lang="en">SolarEdge S650A optimizator (front view)</name>
         <name lang="sl">SolarEdge S650A optimizator (pogled od spredaj)</name>
     </names>

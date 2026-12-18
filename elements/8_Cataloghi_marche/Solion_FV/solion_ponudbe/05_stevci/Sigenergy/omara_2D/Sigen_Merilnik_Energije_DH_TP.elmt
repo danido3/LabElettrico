@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="170" height="230" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{d2160ea6-87f2-59a9-80ba-73884028232e}" />
-    <names><name lang="it">Contatore di energia Sigen Merilnik Energije DH TP (vista frontale)</name>
+    <names><name lang="it">Contatore di energia Sigen DH TP (vista frontale)</name>
         <name lang="en">Sigen Merilnik Energije DH TP (front view)</name>
         <name lang="sl">Sigen Merilnik Energije DH TP (pogled od spredaj)</name>
     </names>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="510" height="550" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{807ff8ac-3b0d-5882-9209-7bd6be6cceee}" />
-    <names><name lang="it">Inverter Sigen Hibridni razsmernik 10.0 kW TP</name>
+    <names><name lang="it">Inverter ibrido Sigen 10.0 kW TP</name>
         <name lang="en">Sigen Hibridni razsmernik 10.0 kW TP</name>
         <name lang="sl">Sigen Hibridni razsmernik 10.0 kW TP</name>
     </names>

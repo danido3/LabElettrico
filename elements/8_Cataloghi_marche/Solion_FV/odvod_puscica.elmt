@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="60" height="20" hotspot_x="30" hotspot_y="10">
     <uuid uuid="{7017de06-6a73-5cc2-90d9-d3d8e5f6a969}" />
-    <names><name lang="it">Départ (flèche)</name>
+    <names><name lang="it">Partenza linea (freccia)</name>
         <name lang="en">Outgoing feeder (arrow)</name>
         <name lang="fr">Départ (flèche)</name>
         <name lang="sl">Odvod (puščica)</name>

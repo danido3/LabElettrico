@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="90" height="70" hotspot_x="60" hotspot_y="30">
     <uuid uuid="{862e132c-88b3-5c62-b332-201e16a7dbb0}" />
-    <names><name lang="it">Générateur photovoltaïque (unifilaire)</name>
+    <names><name lang="it">Generatore fotovoltaico (unifilare)</name>
         <name lang="de">PV-Generator (einpolig)</name>
         <name lang="en">PV generator / string (single line)</name>
         <name lang="fr">Générateur photovoltaïque (unifilaire)</name>

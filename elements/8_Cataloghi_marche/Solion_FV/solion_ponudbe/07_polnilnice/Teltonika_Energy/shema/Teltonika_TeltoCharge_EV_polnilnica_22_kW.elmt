@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="760" height="210" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{a1e9b190-ef56-5108-b923-ab45bafd870f}" />
-    <names><name lang="it">Stazione di ricarica EV Teltonika TeltoCharge EV polnilnica 22 kW</name>
+    <names><name lang="it">Stazione di ricarica EV Teltonika TeltoCharge 22 kW</name>
         <name lang="en">Teltonika TeltoCharge EV polnilnica 22 kW</name>
         <name lang="sl">Teltonika TeltoCharge EV polnilnica 22 kW</name>
     </names>

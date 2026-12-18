@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="112" height="184" link_type="thumbnail" type="element" hotspot_x="56" hotspot_y="92">
     <uuid uuid="{103f164b-03f4-5823-8eb0-059329dd69c9}" />
-    <names><name lang="it">Magnetotermico differenziale Siemens 5SU1336-6FP20, 6 kA, 3P tipo A, 30 mA, curva B, In: 20A Un: 400V „classe di limitazione energia 1: normative Gebrauchseinschränkun beachten!“</name>
+    <names><name lang="it">Magnetotermico differenziale Siemens 5SU1336-6FP20, 6 kA, 3P tipo A, 30 mA, curva B, In: 20A Un: 400V (classe di limitazione dell'energia 1: rispettare le limitazioni d'uso previste dalle norme)</name>
         <name lang="en">5SU1336-6FP20 FI/LS-Schalter, 6 kA, 3P Typ A, 30 mA, B-Char, In: 20A Un: 400V „Energiebegrenzungsklasse 1: normative Gebrauchseinschränkun beachten!“</name>
         <name lang="de">5SU1336-6FP20 FI/LS-Schalter, 6 kA, 3P Typ A, 30 mA, B-Char, In: 20A Un: 400V „Energiebegrenzungsklasse 1: normative Gebrauchseinschränkun beachten!“</name>
     </names>

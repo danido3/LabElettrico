@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="370" height="280" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{d98150ac-98ba-5454-b178-18a506b1226b}" />
-    <names><name lang="it">Stazione di ricarica EV Sigen EV AC Charger 22 kW z vtičnico Tip 2</name>
+    <names><name lang="it">Stazione di ricarica EV Sigen EV AC Charger 22 kW con presa tipo 2</name>
         <name lang="en">Sigen EV AC Charger 22 kW z vtičnico Tip 2</name>
         <name lang="sl">Sigen EV AC Charger 22 kW z vtičnico Tip 2</name>
     </names>

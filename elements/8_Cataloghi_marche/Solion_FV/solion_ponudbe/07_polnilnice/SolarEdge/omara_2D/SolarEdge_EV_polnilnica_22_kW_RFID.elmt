@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="500" height="1320" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{958bb424-2685-5589-81af-f0ec72a9d450}" />
-    <names><name lang="it">Stazione di ricarica EV SolarEdge EV polnilnica 22 kW RFID (vista frontale)</name>
+    <names><name lang="it">Stazione di ricarica EV SolarEdge 22 kW RFID (vista frontale)</name>
         <name lang="en">SolarEdge EV polnilnica 22 kW RFID (front view)</name>
         <name lang="sl">SolarEdge EV polnilnica 22 kW RFID (pogled od spredaj)</name>
     </names>

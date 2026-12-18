@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="40" height="184" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
     <uuid uuid="{85bafef2-d726-5e1c-b65c-011ee9c9c989}" />
-    <names><name lang="it">AFDD + magnetotermico Siemens 5SV6016-6KP10 230V, 6kA, 1+N, B, 10A compatto (1TE) pigtail</name>
+    <names><name lang="it">AFDD + magnetotermico Siemens 5SV6016-6KP10 230V, 6kA, 1+N, B, 10A compatto (1TE) con cavetti di collegamento</name>
         <name lang="en">5SV6016-6KP10 Brandschutzschalter-LS-Kombi 230V, 6kA, 1+N, B, 10A kompakt (1TE) pigtail</name>
         <name lang="de">5SV6016-6KP10 Brandschutzschalter-LS-Kombi 230V, 6kA, 1+N, B, 10A kompakt (1TE) pigtail</name>
     </names>

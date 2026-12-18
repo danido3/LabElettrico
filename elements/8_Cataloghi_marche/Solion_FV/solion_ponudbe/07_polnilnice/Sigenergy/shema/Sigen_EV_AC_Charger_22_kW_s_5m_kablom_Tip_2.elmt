@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="360" height="280" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{ad4304fc-4a0e-55f9-9f08-e08518051931}" />
-    <names><name lang="it">Stazione di ricarica EV Sigen EV AC Charger 22 kW s 5m kablom Tip 2</name>
+    <names><name lang="it">Stazione di ricarica EV Sigen EV AC Charger 22 kW con cavo 5 m, tipo 2</name>
         <name lang="en">Sigen EV AC Charger 22 kW s 5m kablom Tip 2</name>
         <name lang="sl">Sigen EV AC Charger 22 kW s 5m kablom Tip 2</name>
     </names>

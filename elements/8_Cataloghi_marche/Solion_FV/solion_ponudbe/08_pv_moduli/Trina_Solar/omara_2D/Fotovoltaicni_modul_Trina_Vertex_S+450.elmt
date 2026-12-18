@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="2290" height="3560" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{d7f64565-a1cd-5c45-92a2-9a45af4dfdaa}" />
-    <names><name lang="it">Fotovoltaični modul Trina Vertex S+450 (vista frontale)</name>
+    <names><name lang="it">Modulo FV Trina Vertex S+450 (vista frontale)</name>
         <name lang="en">Fotovoltaični modul Trina Vertex S+450 (front view)</name>
         <name lang="sl">Fotovoltaični modul Trina Vertex S+450 (pogled od spredaj)</name>
     </names>

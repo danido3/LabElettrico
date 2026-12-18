@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition link_type="simple" hotspot_y="4" height="210" width="50" type="element" version="0.80" hotspot_x="5">
     <uuid uuid="{e175746e-6038-41e4-8efd-5704cbec34fd}" />
-    <names><name lang="it">Legrand 412408 - relè passo-passo temporisé 1P 16A 250V - 1F 230V</name>
+    <names><name lang="it">Legrand 412408 - relè passo-passo temporizzato 1P 16A 250V - 1F 230V</name>
         <name lang="fr">412408 - Télérupteur temporisé 1P 16A 250V - 1F 230V</name>
     </names>
     <elementInformations>

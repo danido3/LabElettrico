@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="1560" height="630" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{6eebe11e-c3e8-5fa4-9139-19908a040e66}" />
-    <names><name lang="it">SigenStack Battery 12,06 kWh (vista frontale)</name>
+    <names><name lang="it">Batteria SigenStack 12,06 kWh (vista frontale)</name>
         <name lang="en">SigenStack Battery 12,06 kWh (front view)</name>
         <name lang="sl">SigenStack Battery 12,06 kWh (pogled od spredaj)</name>
     </names>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="1560" height="420" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{d5664862-e37a-5e71-adb2-b6404e602ecd}" />
-    <names><name lang="it">Sigen Battery Main Base 1C (vista frontale)</name>
+    <names><name lang="it">Base batteria principale Sigen 1C (vista frontale)</name>
         <name lang="en">Sigen Battery Main Base 1C (front view)</name>
         <name lang="sl">Sigen Battery Main Base 1C (pogled od spredaj)</name>
     </names>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="130" height="290" hotspot_x="20" hotspot_y="20">
     <uuid uuid="{c6e61c3a-b615-527a-855b-84bbfb8a3055}" />
-    <names><name lang="it">Ottimizzatore SolarEdge S440 optimizator</name>
+    <names><name lang="it">Ottimizzatore SolarEdge S440</name>
         <name lang="en">SolarEdge S440 optimizator</name>
         <name lang="sl">SolarEdge S440 optimizator</name>
     </names>

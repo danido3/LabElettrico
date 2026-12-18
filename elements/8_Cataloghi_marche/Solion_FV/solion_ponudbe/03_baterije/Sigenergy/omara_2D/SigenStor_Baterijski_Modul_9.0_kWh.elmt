@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="thumbnail" width="1560" height="570" hotspot_x="10" hotspot_y="20">
     <uuid uuid="{ecdce025-9c4a-5e50-be02-920b68edcc01}" />
-    <names><name lang="it">SigenStor Baterijski Modul 9.0 kWh (vista frontale)</name>
+    <names><name lang="it">Modulo batteria SigenStor 9.0 kWh (vista frontale)</name>
         <name lang="en">SigenStor Baterijski Modul 9.0 kWh (front view)</name>
         <name lang="sl">SigenStor Baterijski Modul 9.0 kWh (pogled od spredaj)</name>
     </names>

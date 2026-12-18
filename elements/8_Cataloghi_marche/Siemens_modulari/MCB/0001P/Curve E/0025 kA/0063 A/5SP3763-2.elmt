@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="40" height="184" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
     <uuid uuid="{aa4359f0-a094-5d0c-a278-db18655db8f6}" />
-    <names><name lang="it">Magnetotermico Siemens 5SP3763-2 generale selettivo (SHU) (SHU), 1P, E 63A, 230/400V (Satz con L1, L2, L3)</name>
+    <names><name lang="it">Magnetotermico Siemens 5SP3763-2 generale selettivo (SHU), 1P, E 63A, 230/400V (set per L1, L2, L3)</name>
         <name lang="en">5SP3763-2 Hauptleitungsschutzschalter (SHU), 1-polig, E 63A, 230/400V (Satz mit L1, L2, L3)</name>
         <name lang="de">5SP3763-2 Hauptleitungsschutzschalter (SHU), 1-polig, E 63A, 230/400V (Satz mit L1, L2, L3)</name>
     </names>
