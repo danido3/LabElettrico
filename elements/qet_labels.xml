@@ -1,234 +1,473 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Sigle (prefissi) delle cartelle di LabElettrico. Ogni cartella ha la sua categoria;
+     una cartella senza <prefix> prende la sigla della cartella che la contiene. -->
 <labels>
-  <category name="1_LabElettrico">
-    <category name="01_Alimentazione_misura">
-      <category name="01_Trasformatori">
-        <prefix>T</prefix>
+  <category name="LabElettrico">
+    <category name="1_Schema_funzionale">
+      <category name="01_Alimentazione_misura">
+        <prefix />
+        <category name="01_Trasformatori">
+          <prefix>T</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="Delta" />
+        </category>
+        <category name="02_Alimentatori">
+          <prefix>T</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="WEG" />
+        </category>
+        <category name="03_Strumenti_misura">
+          <prefix>P</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="WEG" />
+        </category>
+        <category name="04_Componenti_elettronici">
+          <prefix />
+        </category>
+        <category name="05_Reti_sorgenti">
+          <prefix />
+          <category name="00_Generici" />
+        </category>
       </category>
-      <category name="02_Alimentatori">
-        <prefix>T</prefix>
+      <category name="02_Protezioni">
+        <category name="01_Fusibili">
+          <prefix>F</prefix>
+          <category name="00_Generici" />
+          <category name="WEG" />
+        </category>
+        <category name="02_Sezionatori">
+          <prefix>QS</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="Eaton" />
+          <category name="Legrand" />
+          <category name="WEG" />
+        </category>
+        <category name="03_Magnetotermici">
+          <prefix>QF</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="Eaton" />
+          <category name="Hager" />
+          <category name="Legrand" />
+          <category name="Schneider_Electric" />
+          <category name="Siemens" />
+          <category name="WEG" />
+        </category>
+        <category name="04_Differenziali">
+          <prefix>ID</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="Hager" />
+          <category name="Legrand" />
+          <category name="Siemens" />
+        </category>
+        <category name="05_Salvamotori">
+          <prefix>QM</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="Eaton" />
+          <category name="Schneider_Electric" />
+          <category name="WEG" />
+        </category>
+        <category name="06_Rele_termici">
+          <prefix>F</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+        </category>
+        <category name="07_SPD">
+          <prefix>F</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="Siemens" />
+          <category name="Wago" />
+        </category>
       </category>
+      <category name="03_Comandi_sensori">
+        <category name="01_Pulsanti">
+          <prefix>S</prefix>
+          <category name="00_Generici" />
+          <category name="WEG" />
+        </category>
+        <category name="02_Selettori">
+          <prefix>S</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="Schneider_Electric" />
+          <category name="WEG" />
+        </category>
+        <category name="03_Finecorsa">
+          <prefix>B</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+        </category>
+        <category name="04_Galleggianti">
+          <prefix>B</prefix>
+          <category name="00_Generici" />
+        </category>
+        <category name="05_Sensori">
+          <prefix>B</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="Balluff" />
+          <category name="WEG" />
+        </category>
+      </category>
+      <category name="04_Contattori_rele">
+        <category name="01_Contattori">
+          <prefix>Q</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="Schneider_Electric" />
+          <category name="WEG" />
+        </category>
+        <category name="02_Rele_ausiliari">
+          <prefix>KA</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="WEG" />
+        </category>
+        <category name="03_Temporizzatori">
+          <prefix>KT</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="COEL" />
+          <category name="Siemens" />
+          <category name="WEG" />
+        </category>
+        <category name="04_Contatti">
+          <prefix />
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+        </category>
+        <category name="05_Rele_a_zoccolo">
+          <prefix>KA</prefix>
+          <category name="00_Generici" />
+        </category>
+        <category name="06_Rele_controllo_sicurezza">
+          <prefix>K</prefix>
+          <category name="01_Altri_simboli" />
+          <category name="ABB" />
+          <category name="Siemens" />
+          <category name="WEG" />
+        </category>
+      </category>
+      <category name="05_Segnalazione">
+        <category name="01_Lampade_spia">
+          <prefix>P</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="Schneider_Electric" />
+          <category name="WEG" />
+        </category>
+        <category name="02_Segnalatori_acustici">
+          <prefix>P</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+        </category>
+      </category>
+      <category name="06_Utilizzatori">
+        <category name="01_Motori">
+          <prefix>M</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="WEG" />
+        </category>
+        <category name="02_Elettrovalvole">
+          <prefix>Q</prefix>
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+        </category>
+        <category name="03_Prese_industriali">
+          <prefix>X</prefix>
+          <category name="00_Generici" />
+          <category name="Hager" />
+          <category name="WEG" />
+        </category>
+        <category name="04_Resistenze">
+          <prefix>R</prefix>
+        </category>
+      </category>
+      <category name="07_Morsetti_connettori">
+        <category name="01_Morsetti">
+          <prefix>X</prefix>
+          <category name="00_Generici" />
+          <category name="Legrand" />
+          <category name="Siemens" />
+          <category name="Suntree" />
+          <category name="WEG" />
+          <category name="Wago" />
+        </category>
+        <category name="02_Connettori">
+          <prefix>X</prefix>
+          <category name="01_Altri_simboli" />
+          <category name="Siemens" />
+        </category>
+        <category name="03_Cavi_derivazioni">
+          <prefix>W</prefix>
+        </category>
+      </category>
+      <category name="08_Impianti_civili">
+        <category name="01_Comandi">
+          <prefix>S</prefix>
+          <category name="00_Generici" />
+        </category>
+        <category name="02_Rele_passo_passo">
+          <prefix>RP</prefix>
+          <category name="00_Generici" />
+        </category>
+        <category name="03_Punti_luce">
+          <prefix>P</prefix>
+          <category name="00_Generici" />
+        </category>
+        <category name="04_Prese">
+          <prefix>X</prefix>
+          <category name="00_Generici" />
+        </category>
+      </category>
+      <category name="09_Domotica">
+        <category name="01_Moduli_rele">
+          <prefix>K</prefix>
+          <category name="00_Generici" />
+        </category>
+      </category>
+      <category name="10_Fotovoltaico_EV">
+        <category name="01_Moduli_FV">
+          <prefix>G</prefix>
+          <category name="00_Generici" />
+          <category name="AIKO" />
+          <category name="Jolywood" />
+          <category name="LONGi" />
+          <category name="Luxor_Solar" />
+          <category name="Trina_Solar" />
+        </category>
+        <category name="02_Inverter">
+          <prefix>T</prefix>
+          <category name="00_Generici" />
+          <category name="GoodWe" />
+          <category name="Sigenergy" />
+          <category name="SolarEdge" />
+          <category name="Victron_Energy" />
+        </category>
+        <category name="03_Accumulo">
+          <prefix>G</prefix>
+          <category name="00_Generici" />
+          <category name="Dyness" />
+          <category name="FoxESS" />
+          <category name="GoodWe" />
+          <category name="Pylontech" />
+          <category name="Sigenergy" />
+          <category name="SolarEdge" />
+          <category name="Sungrow" />
+          <category name="Victron_Energy" />
+        </category>
+        <category name="04_Sezionatori_DC">
+          <prefix>QS</prefix>
+          <category name="00_Generici" />
+        </category>
+        <category name="05_Ricarica_EV">
+          <prefix>EV</prefix>
+          <category name="00_Generici" />
+          <category name="GoodWe" />
+          <category name="Sigenergy" />
+          <category name="SolarEdge" />
+          <category name="Teltonika_Energy" />
+        </category>
+        <category name="06_Regolatori_ottimizzatori">
+          <prefix>T</prefix>
+          <category name="AndSolar" />
+          <category name="Sigenergy" />
+          <category name="SolarEdge" />
+          <category name="Tigo_Energy" />
+          <category name="Victron_Energy" />
+        </category>
+        <category name="07_Contatori_gateway">
+          <prefix>P</prefix>
+          <category name="AndSolar" />
+          <category name="Sigenergy" />
+          <category name="SolarEdge" />
+        </category>
+      </category>
+      <category name="11_PLC_automazione">
+        <category name="01_Moduli_logici">
+          <prefix>A</prefix>
+          <category name="00_Generici" />
+        </category>
+        <category name="02_Ingressi_uscite">
+          <prefix>A</prefix>
+          <category name="00_Generici" />
+          <category name="BWO" />
+          <category name="Phoenix_Contact" />
+          <category name="Wago" />
+        </category>
+        <category name="03_PLC">
+          <prefix>A</prefix>
+          <category name="00_Generici" />
+          <category name="Allen_Bradley" />
+          <category name="Delta" />
+          <category name="Siemens" />
+          <category name="WEG" />
+          <category name="Wago" />
+        </category>
+        <category name="04_Inverter_avviatori">
+          <prefix>U</prefix>
+          <category name="01_Altri_simboli" />
+          <category name="Delta" />
+          <category name="Schneider_Electric" />
+          <category name="WEG" />
+        </category>
+        <category name="05_Azionamenti_servo">
+          <prefix>U</prefix>
+          <category name="01_Altri_simboli" />
+          <category name="Delta" />
+          <category name="Siemens" />
+        </category>
+      </category>
+    </category>
+    <category name="2_Schema_topografico_unifilare">
       <prefix />
+      <category name="00_Generici" />
+      <category name="10_Fotovoltaico_EV" />
     </category>
-    <category name="02_Protezioni">
-      <category name="01_Fusibili">
-        <prefix>F</prefix>
-      </category>
-      <category name="02_Sezionatori">
-        <prefix>QS</prefix>
-      </category>
-      <category name="03_Magnetotermici">
-        <prefix>QF</prefix>
-      </category>
-      <category name="04_Differenziali">
-        <prefix>ID</prefix>
-      </category>
-      <category name="05_Salvamotori">
-        <prefix>QM</prefix>
-      </category>
-      <category name="06_Rele_termici">
-        <prefix>F</prefix>
-      </category>
-      <category name="07_SPD">
-        <prefix>F</prefix>
-      </category>
-    </category>
-    <category name="03_Comandi">
-      <category name="01_Pulsanti">
-        <prefix>S</prefix>
-      </category>
-      <category name="02_Selettori">
-        <prefix>S</prefix>
-      </category>
-      <category name="03_Finecorsa">
-        <prefix>B</prefix>
-      </category>
-      <category name="04_Galleggianti">
-        <prefix>B</prefix>
-      </category>
-    </category>
-    <category name="04_Contattori_rele">
-      <category name="01_Bobine_contattori">
-        <prefix>Q</prefix>
-      </category>
-      <category name="02_Bobine_rele_ausiliari">
-        <prefix>KA</prefix>
-      </category>
-      <category name="03_Bobine_temporizzatori">
-        <prefix>KT</prefix>
-      </category>
-      <category name="04_Contatti">
-        <prefix />
-      </category>
-      <category name="05_Rele_a_zoccolo">
-        <prefix>KA</prefix>
-      </category>
-    </category>
-    <category name="05_Segnalazione">
-      <category name="01_Lampade_spia">
-        <prefix>P</prefix>
-      </category>
-      <category name="02_Segnalatori_acustici">
-        <prefix>P</prefix>
-      </category>
-    </category>
-    <category name="06_Utilizzatori">
-      <category name="01_Motori">
-        <prefix>M</prefix>
-      </category>
-      <category name="02_Elettrovalvole">
-        <prefix>Q</prefix>
-      </category>
-      <category name="03_Prese_industriali">
-        <prefix>X</prefix>
-      </category>
-    </category>
-    <category name="07_Morsetti">
-      <prefix>X</prefix>
-    </category>
-    <category name="08_Impianti_civili">
-      <category name="01_Comandi">
-        <prefix>S</prefix>
-      </category>
-      <category name="02_Rele_passo_passo">
-        <prefix>RP</prefix>
-      </category>
-      <category name="03_Punti_luce">
-        <prefix>P</prefix>
-      </category>
-      <category name="04_Prese">
-        <prefix>X</prefix>
-      </category>
-    </category>
-    <category name="09_Domotica">
-      <category name="01_Moduli_rele_Shelly">
-        <prefix>K</prefix>
-      </category>
-    </category>
-    <category name="10_Fotovoltaico_EV">
-      <category name="01_Moduli_FV">
-        <prefix>G</prefix>
-      </category>
-      <category name="02_Inverter">
-        <prefix>T</prefix>
-      </category>
-      <category name="03_Accumulo">
-        <prefix>G</prefix>
-      </category>
-      <category name="04_Sezionatori_DC">
-        <prefix>QS</prefix>
-      </category>
-      <category name="05_Ricarica_EV">
-        <prefix>EV</prefix>
-      </category>
-    </category>
-    <category name="11_Fronte_quadro">
-      <category name="01_Protezioni">
-        <prefix />
-      </category>
-      <category name="02_Comando_misura">
-        <prefix />
-      </category>
-      <category name="03_Centralini">
-        <prefix />
-      </category>
-    </category>
-    <category name="12_Montaggio">
-      <category name="01_Cassette_scatole">
-        <prefix />
-      </category>
-      <category name="02_Morsetti_a_leva">
-        <prefix>X</prefix>
-      </category>
-    </category>
-    <category name="13_PLC">
-      <category name="01_Moduli_logici">
-        <prefix>A</prefix>
-      </category>
-      <category name="02_Ingressi_uscite">
-        <prefix>A</prefix>
-      </category>
-      <category name="03_Sensori">
-        <prefix>B</prefix>
-      </category>
-      <category name="04_PLC_Siemens">
-        <prefix>A</prefix>
-      </category>
-    </category>
-    <category name="14_Unifilari">
+    <category name="3_Schema_di_montaggio">
       <prefix />
+      <category name="01_Alimentazione_misura">
+        <category name="00_Generici" />
+        <category name="01_Altri_simboli" />
+        <category name="JNG" />
+        <category name="MSI" />
+        <category name="Mean_Well" />
+        <category name="WEG" />
+      </category>
+      <category name="02_Protezioni">
+        <category name="01_Fusibili">
+          <category name="Legrand" />
+        </category>
+        <category name="02_Sezionatori">
+          <category name="00_Generici" />
+          <category name="ABB" />
+          <category name="Legrand" />
+          <category name="WEG" />
+        </category>
+        <category name="03_Magnetotermici">
+          <category name="00_Generici" />
+          <category name="01_Altri_simboli" />
+          <category name="ABB" />
+          <category name="General_Electric" />
+          <category name="Hager" />
+          <category name="Legrand" />
+          <category name="Schneider_Electric" />
+          <category name="WEG" />
+        </category>
+        <category name="04_Differenziali">
+          <category name="Hager" />
+          <category name="Legrand" />
+        </category>
+        <category name="05_Salvamotori">
+          <category name="Schneider_Electric" />
+          <category name="WEG" />
+        </category>
+        <category name="06_Rele_termici" />
+        <category name="07_SPD">
+          <category name="00_Generici" />
+          <category name="Clamper" />
+          <category name="Legrand" />
+        </category>
+      </category>
+      <category name="03_Comandi_segnalazione">
+        <category name="00_Generici" />
+        <category name="01_Altri_simboli" />
+        <category name="WEG" />
+      </category>
+      <category name="04_Contattori_rele">
+        <category name="00_Generici" />
+        <category name="01_Altri_simboli" />
+        <category name="Finder" />
+        <category name="Legrand" />
+        <category name="Schneider_Electric" />
+        <category name="Siemens" />
+        <category name="WEG" />
+      </category>
+      <category name="07_Morsetti">
+        <category name="00_Generici" />
+        <category name="Hager" />
+        <category name="Hensel" />
+        <category name="Legrand" />
+        <category name="Schneider_Electric" />
+        <category name="WEG" />
+        <category name="Wago" />
+      </category>
+      <category name="08_Impianti_civili">
+        <category name="00_Generici" />
+        <category name="01_Altri_simboli" />
+        <category name="Legrand" />
+      </category>
+      <category name="09_Domotica">
+        <category name="00_Generici" />
+        <category name="BTicino" />
+        <category name="Shelly" />
+      </category>
+      <category name="10_Fotovoltaico_EV">
+        <category name="AIKO" />
+        <category name="AndSolar" />
+        <category name="Dyness" />
+        <category name="FoxESS" />
+        <category name="GoodWe" />
+        <category name="Jolywood" />
+        <category name="LONGi" />
+        <category name="Luxor_Solar" />
+        <category name="Pylontech" />
+        <category name="Sigenergy" />
+        <category name="SolarEdge" />
+        <category name="Sungrow" />
+        <category name="Teltonika_Energy" />
+        <category name="Tigo_Energy" />
+        <category name="Trina_Solar" />
+        <category name="Victron_Energy" />
+      </category>
+      <category name="11_PLC_automazione">
+        <category name="00_Generici" />
+        <category name="01_Altri_simboli" />
+        <category name="Delta" />
+        <category name="WEG" />
+        <category name="Wago" />
+      </category>
+      <category name="12_Canaline_guide_DIN" />
+      <category name="13_Cassette_centralini">
+        <category name="00_Generici" />
+        <category name="01_Altri_simboli" />
+        <category name="Hager" />
+        <category name="Legrand" />
+        <category name="WEG" />
+      </category>
     </category>
-    <category name="15_Esercitazioni">
-      <category name="Trainer_EV">
-        <prefix />
-      </category>
-      <category name="Varie">
-        <prefix />
-      </category>
+    <category name="4_Pneumatica">
       <prefix />
+      <category name="01_Compressori_serbatoi" />
+      <category name="02_Valvole_distributrici" />
+      <category name="03_Valvole_regolazione_logiche" />
+      <category name="04_Cilindri_attuatori" />
+      <category name="05_Trattamento_aria" />
+      <category name="06_Vuoto">
+        <category name="01_Altri_simboli" />
+        <category name="Vac_tech" />
+      </category>
+      <category name="07_Linee_raccordi" />
     </category>
-  </category>
-  <category name="2_Componenti">
-    <category name="01_Alimentazione_terra">
+    <category name="5_Trainer_laboratorio">
       <prefix />
+      <category name="00_Generici" />
+      <category name="Elettronica_Veneta" />
     </category>
-    <category name="02_Sezionamento_protezione">
-      <prefix>Q</prefix>
-    </category>
-    <category name="03_Comando_manuale">
-      <prefix>S</prefix>
-    </category>
-    <category name="04_Contattori_rele">
-      <prefix>K</prefix>
-    </category>
-    <category name="05_Utilizzatori">
-      <prefix>M</prefix>
-    </category>
-    <category name="06_Segnalazione">
-      <prefix>P</prefix>
-    </category>
-    <category name="07_Sensori_strumenti">
-      <prefix>B</prefix>
-    </category>
-    <category name="08_Alimentatori_trasformatori">
-      <prefix>T</prefix>
-    </category>
-    <category name="09_Automazione">
-      <prefix>A</prefix>
-    </category>
-    <category name="10_Morsetti_cavi_connettori">
-      <prefix>X</prefix>
-    </category>
-    <category name="11_Cartiglio_riferimenti">
+    <category name="6_Accessori_disegno">
       <prefix />
-    </category>
-  </category>
-  <category name="8_Cataloghi_marche">
-    <category name="Siemens_modulari">
-      <category name="MCB">
-        <prefix>QF</prefix>
-      </category>
-      <category name="RCBO">
-        <prefix>QF</prefix>
-      </category>
-      <category name="AFDD">
-        <prefix>QF</prefix>
-      </category>
-      <category name="AFDD+MCB">
-        <prefix>QF</prefix>
-      </category>
-      <category name="RCCB">
-        <prefix>ID</prefix>
-      </category>
-      <category name="SPD">
-        <prefix>F</prefix>
-      </category>
-      <category name="TERM">
-        <prefix />
-      </category>
-    </category>
-    <category name="Solion_FV">
-      <prefix />
+      <category name="01_Cartiglio_riferimenti" />
+      <category name="02_Quote_righelli" />
+      <category name="03_Cartelli_adesivi" />
+      <category name="04_Targhette" />
     </category>
   </category>
 </labels>

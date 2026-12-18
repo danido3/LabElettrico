@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Controllo leggero delle raccolte aggiuntive (2_Componenti, 3_Fronte_quadro,
-5_Pneumatica, 8_Cataloghi_marche...): sono simboli presi da altre librerie, quindi
-non si pretendono i dati della libreria LabElettrico, ma devono aprirsi in QElectroTech.
+"""Controllo dei simboli di marca e di quelli presi da altre librerie (tutto tranne
+le cartelle 00_Generici e i trainer, che controlla_libreria.py controlla con le regole
+complete): non si pretendono i dati didattici, ma devono aprirsi bene in QElectroTech.
+Su tutta la collezione, simboli didattici compresi, cerca anche i doppioni.
 
 Uso: python controlla_raccolte.py <cartella elements> [qet_labels.xml]
 ERRORI (uscita 1): XML non leggibile, file .elmt che non e' un elemento, cartella
@@ -20,7 +21,7 @@ import os, re, sys, hashlib, collections, xml.etree.ElementTree as ET
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import controlla_libreria as CL
 
-ESCLUSE = {'1_LabElettrico'}          # ha il suo controllo completo
+ESCLUSE = set()
 # %APPDATA%\QElectroTech\QElectroTech\elements\ con un nome utente di 20 caratteri (errore)
 # e di 40 caratteri (nota)
 def prefisso(n):
@@ -48,6 +49,7 @@ def main():
     conteggio = {}
     lunghi = [0]
     stessi_nomi, copie = collections.defaultdict(list), collections.defaultdict(list)
+    per_vista = collections.Counter()
     for rac in raccolte:
         n = senza_it = 0
         for cart, dirs, files in os.walk(os.path.join(base, rac), onerror=lambda e: err.append('cartella illeggibile: %s' % e)):
@@ -75,6 +77,14 @@ def main():
                     err.append('%s: XML non valido (%s)' % (rel, e)); continue
                 if r.tag != 'definition' or r.get('type') != 'element':
                     err.append('%s: non e\' un elemento di QElectroTech' % rel); continue
+                vista = '/'.join(rel.replace(os.sep, '/').split('/')[:2])
+                per_vista[vista] += 1
+                if CL.didattico(rel):
+                    it = [x.text or '' for x in r.iter('name') if x.get('lang') == 'it']
+                    if it:
+                        stessi_nomi[(rel_c, it[0].strip().lower())].append(f)
+                    copie[hashlib.md5(impronta(r).encode()).hexdigest()].append(rel)
+                    continue
                 # difetti di disegno, con le stesse regole della libreria
                 prima = len(CL.errori)
                 try:
@@ -105,19 +115,6 @@ def main():
     for (c, _), v in stessi_nomi.items():
         if len(v) > 1:
             err.append('%s: %s hanno lo stesso nome italiano (usa strumenti/distingui_nomi.py)' % (c, ', '.join(sorted(v))))
-    # i simboli tolti come doppioni non devono essere di nuovo nel pacchetto, perche'
-    # INSTALLA li sposta via dalla collezione dell'utente
-    rimossi = os.path.join(os.path.dirname(os.path.abspath(base)), 'elementi_rimossi.txt')
-    if os.path.exists(rimossi):
-        for riga in open(rimossi, encoding='utf-8'):
-            riga = riga.split('#')[0].strip()
-            if not riga:
-                continue
-            tolto, _, resta = [x.strip() for x in riga.partition('=>')]
-            if os.path.exists(os.path.join(base, tolto)):
-                err.append('elementi_rimossi.txt: %s e\' ancora nel pacchetto' % tolto)
-            if resta and not os.path.exists(os.path.join(base, resta)):
-                err.append('elementi_rimossi.txt: manca %s, il simbolo che lo sostituisce' % resta)
     if lunghi[0]:
         note.append('%d percorsi superano i 259 caratteri se il nome utente di Windows e\' piu\' lungo di 20 caratteri' % lunghi[0])
     if labels:
@@ -131,8 +128,8 @@ def main():
                     err.append('qet_labels.xml: categoria %s senza cartella' % nome)
         except ET.ParseError as e:
             err.append('qet_labels.xml: XML non valido (%s)' % e)
-    for r_, n in conteggio.items():
-        print('%-22s %5d simboli' % (r_, n))
+    for r_, n in sorted(per_vista.items()):
+        print('%-45s %5d simboli' % (r_, n))
     if err:
         print('\nERRORI (%d):' % len(err)); [print('  ' + e) for e in err]
     if note:

@@ -1,6 +1,7 @@
 Laboratorio elettrico (IT) - libreria di simboli per QElectroTech
 
-SIMBOLI DELLA LIBRERIA (cartella elements/1_LabElettrico e catalogo in docs)
+SIMBOLI DIDATTICI DELLA LIBRERIA (cartelle 00_Generici e 5_Trainer_laboratorio
+dentro elements/LabElettrico, e catalogo in docs)
 I simboli sono distribuiti con licenza Creative Commons Attribuzione 3.0
 (CC BY 3.0): https://creativecommons.org/licenses/by/3.0/deed.it
 Puoi copiarli, modificarli e ridistribuirli, anche per uso commerciale,
@@ -11,16 +12,16 @@ Molti simboli derivano dalla collezione ufficiale di QElectroTech
 "informazioni" del file .elmt indica l'elemento di origine: questa
 attribuzione va mantenuta.
 
-RACCOLTE AGGIUNTIVE (elements/2_Componenti, 3_Fronte_quadro, 5_Pneumatica,
-8_Cataloghi_marche)
+SIMBOLI DI ALTRE LIBRERIE (tutti gli altri simboli in elements/LabElettrico:
+cartelle delle marche e "01_Altri_simboli", pneumatica, accessori di disegno)
 Simboli raccolti da altre librerie, ridistribuiti con la licenza indicata
 dai loro autori, che va rispettata:
 - collezione ufficiale di QElectroTech: (c) The QElectroTech team e autori
   della comunita' indicati nel file, licenza CC BY 3.0;
 - Siemens modulari: dichiarati di pubblico dominio nel file;
 - Solion FV: (c) SOLION d.o.o. / Elektro David Podlesnik s.p., CC BY 3.0
-  per i simboli di base (vedi il readme.md della cartella); licenza non
-  indicata per i simboli dei prodotti (cartella solion_ponudbe);
+  per i simboli di base (vedi docs/licenze/Solion_FV_readme.md); licenza non
+  indicata per i simboli dei prodotti;
 - WEG: autore e licenza non indicati.
 Per i simboli con licenza non indicata non viene concesso alcun diritto
 ulteriore rispetto a quelli dei rispettivi titolari; su loro richiesta

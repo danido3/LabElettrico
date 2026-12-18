@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<qet-directory>
-  <names>
-    <name lang="de">Brandschutzschalter</name>
-    <name lang="en">Arc Fault Detection Devices</name>
-    <name lang="fr">Détecteurs d'arc</name>
-    <name lang="it">AFDD - rilevatori d'arco</name>
-  </names>
-</qet-directory>

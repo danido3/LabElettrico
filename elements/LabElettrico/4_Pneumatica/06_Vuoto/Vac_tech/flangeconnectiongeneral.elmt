@@ -1,0 +1,25 @@
+<definition hotspot_x="24" height="40" type="element" hotspot_y="20" version="0.80" link_type="simple" width="50">
+    <uuid uuid="{6dee696e-92fc-5d68-a3fb-934cf9400f54}" />
+    <names>
+        <name lang="en">Baffle, general</name>
+        <name lang="fr">Baffle, symbole général</name>
+        <name lang="it">Deflettore (generico) (Raccordi e tubazioni)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Deflettore (generico)</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <dynamic_text y="12" Valignment="AlignTop" z="2" frame="false" text_from="ElementInfo" Halignment="AlignLeft" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" x="19">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="4" end1="none" length2="1.5" y1="-18" x1="4" antialias="false" length1="1.5" end2="none" y2="18" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-4" end1="none" length2="1.5" y1="-18" x1="-4" antialias="false" length1="1.5" end2="none" y2="18" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="20" end1="none" length2="1.5" y1="0" x1="-20" antialias="false" length1="1.5" end2="none" y2="0" />
+        <terminal y="0" orientation="e" x="20" uuid="{537e36d0-273c-5bbb-b0ae-a11d5878c7d7}" />
+        <terminal y="0" orientation="w" x="-20" uuid="{9349c3f5-e84d-5f42-8c31-e3b8dc317fc6}" />
+    </description>
+</definition>

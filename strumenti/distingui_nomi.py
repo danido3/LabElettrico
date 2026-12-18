@@ -11,12 +11,10 @@ Cambia solo il nome italiano; disegno, morsetti e informazioni restano uguali.
 Lo script e' idempotente: lanciato una seconda volta non cambia nulla.
 
 Uso:  python distingui_nomi.py <cartella elements> [--prova]
-La cartella 1_LabElettrico viene saltata.
 """
 import os, re, sys, glob, collections, itertools
 import xml.etree.ElementTree as ET
 
-LIB = '1_LabElettrico'
 LATI = {'n': 'in alto', 's': 'in basso', 'e': 'a destra', 'w': 'a sinistra'}
 
 def info(r, k):
@@ -67,7 +65,7 @@ def suffissi(gruppo):
 def main(cartella, prova):
     G = collections.defaultdict(list)
     for p in sorted(glob.glob(os.path.join(cartella, '**', '*.elmt'), recursive=True)):
-        if os.path.relpath(p, cartella).split(os.sep)[0] == LIB:
+        if False:
             continue
         albero = ET.parse(p)
         n = nome_it(albero.getroot())

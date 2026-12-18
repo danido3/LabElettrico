@@ -1,0 +1,51 @@
+<definition hotspot_y="35" version="0.80" type="element" height="70" width="30" link_type="master" hotspot_x="20">
+    <uuid uuid="{ba6284e6-0a3c-5b66-8fa2-e19c3d356bac}" />
+    <names>
+        <name lang="pt">DISJUNTOR MONOFÁSICO</name>
+        <name lang="it">Interruttore automatico unipolare (Magnetotermico)</name>
+    </names>
+    <kindInformations>
+        <kindInformation show="1" name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="description">Interruttore automatico unipolare</elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="manufacturer" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="comment">_A</elementInformation>
+    </elementInformations>
+    <informations />
+    <description>
+        <line x1="2" x2="-2" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" end2="none" y1="-19.5" length1="1.5" y2="-15.5" length2="1.5" antialias="false" />
+        <line x1="-2" x2="2" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" end2="none" y1="-19.5" length1="1.5" y2="-15.5" length2="1.5" antialias="false" />
+        <text text="2&#10;" x="3" color="#000000" y="19" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="1&#10;" x="3" color="#000000" y="-21" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" />
+        <line x1="0" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" end2="none" y1="-18" length1="1.5" y2="-30" length2="1.5" antialias="false" />
+        <polygon x1="-7" x2="0" x3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" closed="false" y1="-15" y2="4" antialias="false" y3="30" />
+        <polygon antialias="false" y1="2" y2="0" y3="-3" style="line-style:normal;line-weight:normal;filling:none;color:black" y4="-5" closed="false" y5="-2" y6="-7" x1="-18" y7="4" x2="-15" y8="7" x3="-17" x4="-14" x5="-12" x6="-4" x7="0" x8="0" />
+        <polygon x1="-16" x2="-14" x3="-12" style="line-style:normal;line-weight:thin;filling:black;color:black" y1="5" y2="1" antialias="false" y3="5" />
+        <polygon x1="-14" x2="-13" x3="-3" style="line-style:normal;line-weight:normal;filling:none;color:black" closed="false" y1="3" y2="3" antialias="false" y3="-3" />
+        <dynamic_text text_from="CompositeText" Valignment="AlignTop" x="-47" Halignment="AlignLeft" y="-17" z="13" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" frame="false" text_width="-1" rotation="0" uuid="{2bd6ca45-d299-41ad-9f7d-a462715d7ed1}">
+            <text />
+            <info_name>label</info_name>
+            <composite_text>%{label}</composite_text>
+        </dynamic_text>
+        <dynamic_text text_from="CompositeText" Valignment="AlignTop" x="-49" Halignment="AlignLeft" y="0" z="14" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" frame="false" text_width="-1" rotation="0" uuid="{08fc1ab8-6af6-461f-9285-84d06042a535}">
+            <text>_A</text>
+            <composite_text>%{comment}</composite_text>
+        </dynamic_text>
+        <terminal orientation="n" x="0" y="-30" name="" uuid="{c9553fad-e58b-5e55-8226-8d9ea29af322}" />
+        <line x1="0" y1="25" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="0" y="30" name="" uuid="{c5b3fd85-4526-5c0f-827a-43270146e0c2}" />
+        <dynamic_text x="5" y="-30" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{26e9aea9-af44-5639-9b4f-83f4bd0bcfe3}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

@@ -1,7 +1,12 @@
 """Controllo automatico della libreria "Laboratorio elettrico (IT)" per QElectroTech.
 
 Uso:
-    python controlla_libreria.py <cartella 1_LabElettrico> [qet_labels.xml]
+    python controlla_libreria.py <cartella elements/LabElettrico> [qet_labels.xml]
+
+Controlla tutte le cartelle (qet_directory e sigle in qet_labels.xml) e, con le regole
+complete, i simboli didattici della libreria: quelli nelle cartelle 00_Generici e nei
+trainer di laboratorio. I simboli di marca e delle altre librerie li controlla
+controlla_raccolte.py.
 
 Le segnalazioni sono divise in ERRORI (bloccanti: codice di uscita 1) e NOTE
 (informative: per esempio testi fuori dal riquadro, che QElectroTech accetta).
@@ -18,7 +23,13 @@ import xml.etree.ElementTree as ET
 LINK_TYPES = {'simple', 'master', 'slave', 'terminal', 'thumbnail', 'next_report', 'previous_report'}
 RE_UUID = re.compile(r'^(\{[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\}|[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$')
 # simboli senza sigla/morsetti per natura (viste frontali, montaggio, unifilari)
-SENZA_SIGLA = re.compile(r'Fronte_quadro|Montaggio|14_Unifilari|Centralini')
+SENZA_SIGLA = re.compile(r'3_Schema_di_montaggio|2_Schema_topografico_unifilare')
+
+
+def didattico(rel):
+    """True per i simboli della libreria didattica (controllo completo)."""
+    parti = rel.replace(os.sep, '/').split('/')
+    return '00_Generici' in parti or '5_Trainer_laboratorio' in parti
 TESTI = ('text', 'dynamic_text', 'input')
 
 errori, note = [], []
@@ -192,7 +203,7 @@ def controlla_sigle(labels, root):
         err('qet_labels.xml', '%d categorie %r (ne serve una)' % (len(top), nome))
         return
 
-    def visita(cat, d, rel):
+    def visita(cat, d, rel, ereditata=False):
         figli = cat.findall('category')
         nomi = [c.get('name') for c in figli]
         for n, k in collections.Counter(nomi).items():
@@ -205,12 +216,12 @@ def controlla_sigle(labels, root):
             pf = c.findall('prefix')
             if len(pf) > 1:
                 err('qet_labels.xml', 'categoria %s/%s con %d prefissi' % (rel, n, len(pf)))
-            if not c.findall('category') and not pf:
+            if not c.findall('category') and not pf and not ereditata:
                 err('qet_labels.xml', 'categoria %s/%s senza <prefix> (usa <prefix /> se la sigla e\' vuota)' % (rel, n))
             if n not in sotto:
                 err('qet_labels.xml', 'categoria %s/%s senza cartella' % (rel, n))
             else:
-                visita(c, os.path.join(d, n), rel + '/' + n)
+                visita(c, os.path.join(d, n), rel + '/' + n, ereditata or bool(pf))
     visita(top[0], root, nome)
 
 
@@ -224,8 +235,10 @@ def main():
     uuids = {}
     controlla_cartelle(root)
     for f in sorted(glob.glob(os.path.join(root, '**', '*.elmt'), recursive=True)):
-        stats['elementi'] += 1
         rel = os.path.relpath(f, root)
+        if not didattico(rel):
+            continue
+        stats['elementi'] += 1
         try:
             controlla_elemento(f, rel, uuids, stats)
         except ET.ParseError as e:

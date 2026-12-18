@@ -1,4 +1,6 @@
-"""Catalogo PDF dei simboli della libreria (cartelle in ordine, nome, file, sigla)."""
+"""Catalogo PDF dei simboli didattici della libreria (cartelle 00_Generici e trainer):
+cartelle in ordine, nome, file, sigla.
+Uso: python genera_catalogo.py elements/LabElettrico elements/qet_labels.xml <file.pdf>"""
 import os, sys, io, xml.etree.ElementTree as ET, cairosvg
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from render_elmt import svg
 from reportlab.lib.pagesizes import A4
@@ -45,11 +47,14 @@ base = os.path.dirname(LIB.rstrip('/'))
 for d, subs, files in os.walk(LIB):
     subs.sort()
     el = sorted(f for f in files if f.endswith('.elmt'))
-    if el:
+    parti = os.path.relpath(d, LIB).replace(os.sep, '/').split('/')
+    if el and ('00_Generici' in parti or '5_Trainer_laboratorio' in parti):
         rel = os.path.relpath(d, base).replace(os.sep, '/')
         chain = []; p = d
         while os.path.abspath(p) != os.path.abspath(LIB):
-            chain.insert(0, dname(p)); p = os.path.dirname(p)
+            if os.path.basename(p) != '00_Generici':
+                chain.insert(0, dname(p))
+            p = os.path.dirname(p)
         secs.append((' › '.join(chain), rel, [os.path.join(d, f) for f in el]))
 
 c = canvas.Canvas(OUT, pagesize=A4); PW, PH = A4
@@ -59,10 +64,10 @@ tot = sum(len(s[2]) for s in secs)
 c.setFont('B', 22); c.drawString(M, PH - 120, 'Laboratorio elettrico (IT)')
 c.setFont('S', 13); c.drawString(M, PH - 145, 'Catalogo dei simboli per QElectroTech 0.200')
 c.setFont('S', 10)
-y = PH - 185; c.drawString(M, y, f'{tot} simboli in {len(secs)} gruppi. Tra parentesi quadre la sigla assegnata in automatico.'); y -= 24
+y = PH - 175; c.drawString(M, y, f'{tot} simboli didattici (cartelle 00 - Generici) in {len(secs)} gruppi. Tra parentesi quadre la sigla assegnata in automatico.'); y -= 20
 for t, rel, fs in secs:
     c.setFont('S', 8.5); c.drawString(M + 10, y, f'{t}  ({len(fs)})'); y -= 11
-    if y < 60: c.showPage(); c.setFont('S', 10); y = PH - 60
+    if y < 30: c.showPage(); c.setFont('S', 10); y = PH - 60
 c.showPage()
 page = 2
 y = PH - M

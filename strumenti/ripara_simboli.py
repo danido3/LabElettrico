@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ripara i difetti tipici dei simboli presi da altre librerie (raccolte aggiuntive).
 
-Uso: python ripara_simboli.py <cartella elements> [--prova]   (1_LabElettrico non viene toccata)
+Uso: python ripara_simboli.py <cartella elements> [--prova]   (i simboli didattici di 00_Generici e dei trainer non vengono toccati)
      --prova  non scrive nulla, dice solo cosa cambierebbe
 
 Per ogni file .elmt:
@@ -24,7 +24,10 @@ import xml.etree.ElementTree as ET
 NS = uuid.UUID('5d7c6a0e-4f3b-5b8e-9c1d-2a6b8e4f0c11')
 STILE_LINEA = 'line-style:normal;line-weight:normal;filling:none;color:black'
 RE_UUID = re.compile(r'^\{?[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\}?$')
-ESCLUSE = {'1_LabElettrico'}
+def CL_didattico(rel):
+    """simboli didattici (cartelle 00_Generici e trainer): hanno il loro controllo e non si toccano"""
+    parti = rel.replace(os.sep, '/').split('/')
+    return '00_Generici' in parti or '5_Trainer_laboratorio' in parti
 DIREZ = {'n': (0, -1), 's': (0, 1), 'e': (1, 0), 'w': (-1, 0)}
 
 
@@ -246,7 +249,7 @@ def main():
         for nome in sorted(files):
             if nome.endswith('.elmt'):
                 p = os.path.join(cart, nome)
-                if os.path.relpath(p, base).split(os.sep)[0] in ESCLUSE:   # la libreria non si tocca
+                if CL_didattico(os.path.relpath(p, base)):   # i simboli didattici non si toccano
                     u = ET.parse(p).getroot().find('uuid')
                     if u is not None and u.get('uuid'): visti[u.get('uuid').strip('{}').lower()] = p
                     continue
