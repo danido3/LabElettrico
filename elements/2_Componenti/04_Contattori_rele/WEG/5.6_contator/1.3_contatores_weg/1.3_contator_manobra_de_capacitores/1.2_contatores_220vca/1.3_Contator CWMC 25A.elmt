@@ -1,0 +1,41 @@
+<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="41">
+    <uuid uuid="{bf1f07f3-820d-53b9-b217-fc724a942291}" />
+    <names>
+        <name lang="pt">CONTATOR CWMC25-10-30X26  25 A / (AC-6b - T = 55°C) 30 A</name>
+        <name lang="it">Contattore CWMC 25A</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">coil</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="manufacturer">WEG</elementInformation>
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="label">K</elementInformation>
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="comment">25A</elementInformation>
+        <elementInformation show="1" name="description">Contator Manobra de Capacitores CWMC25-10-30X26  220vca 25 A / (AC-6b - T = 55°C) 30 A</elementInformation>
+        <elementInformation show="1" name="manufacturer_reference">11471428</elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference">K11471428</elementInformation>
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+    </elementInformations>
+    <informations />
+    <description>
+        <text x="6" y="12" text="A2" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <rect rx="0" ry="0" x="-15" y="-9.5" height="14" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="30" />
+        <line length1="1.5" end1="none" length2="1.5" end2="none" antialias="false" y1="20" y2="5" x1="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" />
+        <dynamic_text Valignment="AlignTop" x="-47" frame="false" y="-14" z="5" Halignment="AlignLeft" rotation="0" text_width="-1" font="Sans Serif,8,-1,5,50,0,0,0,0,0" keep_visual_rotation="true" uuid="{dcea7def-d258-45cb-a8df-dce06e3fd2f9}" text_from="ElementInfo">
+            <text>K</text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line length1="1.5" end1="none" length2="1.5" end2="none" antialias="false" y1="-20" y2="-10" x1="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" />
+        <text x="7" y="-12" text="A1" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <dynamic_text Valignment="AlignTop" x="-50" frame="false" y="0" z="8" Halignment="AlignLeft" rotation="0" text_width="-1" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" keep_visual_rotation="true" uuid="{c52087f9-aafb-4240-830e-4a886991f3ad}" text_from="UserText">
+            <text>220Vca</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal x="0" y="-20" type="Generic" orientation="n" name="" uuid="{5fbfc37d-eb74-5a8e-8ba5-4f0e6ddf613c}" />
+        <terminal x="0" y="20" type="Generic" orientation="s" name="" uuid="{e0aa1d5c-2d32-52c8-a158-feee9099ffa0}" />
+    </description>
+</definition>

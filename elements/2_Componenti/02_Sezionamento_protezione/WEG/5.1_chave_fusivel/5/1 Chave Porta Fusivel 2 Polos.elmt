@@ -1,0 +1,56 @@
+<definition type="element" version="0.80" height="80" width="50" link_type="master" hotspot_x="35" hotspot_y="37">
+    <uuid uuid="{c08f3558-63ed-5a5c-9e8b-319388210b2c}" />
+    <names>
+        <name lang="pt">Chave Porta Fusível</name>
+        <name lang="it">Sezionatore portafusibili 2 poli</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type" show="1">coil</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="description" show="1">Chave Porta Fusível 2 Polos  _A</elementInformation>
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="label" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="comment" show="1">_A</elementInformation>
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="designation" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <polygon y3="40" x1="-30" x2="-20" x3="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" closed="false" antialias="false" y1="-10" y2="15" />
+        <polygon y3="40" x1="-10" x2="0" x3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" closed="false" antialias="false" y1="-10" y2="15" />
+        <polygon y3="9" x1="-10" y4="11" x2="-6" y5="-4" x3="0" y6="-5" x4="-4" x5="-10" x6="-8" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y1="-4" y2="-6" />
+        <line length2="1.5" x1="-11" x2="-9" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y1="0" y2="0" length1="1.5" />
+        <line length2="1.5" x1="-19" x2="-17" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y1="0" y2="0" length1="1.5" />
+        <line length2="1.5" x1="-23" x2="-21" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y1="0" y2="0" length1="1.5" />
+        <line length2="1.5" x1="-15" x2="-13" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y1="0" y2="0" length1="1.5" />
+        <text x="-17" y="30" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="1" />
+        <text x="3" y="30" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="3" />
+        <text x="3" y="-16" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="4" />
+        <text x="-17" y="-16" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="2" />
+        <line length2="1.5" x1="-20" x2="-20" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y1="-30" y2="-10" length1="1.5" />
+        <line length2="1.5" x1="0" x2="0" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y1="-30" y2="-10" length1="1.5" />
+        <line length2="1.5" x1="-22" x2="-18" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y1="-10" y2="-10" length1="1.5" />
+        <line length2="1.5" x1="-2" x2="2" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y1="-10" y2="-10" length1="1.5" />
+        <polygon y3="9" x1="-30" y4="11" x2="-26" y5="-4" x3="-20" y6="-5" x4="-24" x5="-30" x6="-28" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y1="-4" y2="-6" />
+        <dynamic_text Valignment="AlignTop" x="-56" text_from="ElementInfo" y="8" Halignment="AlignLeft" z="37" font="Sans Serif,7,-1,5,0,0,0,0,0,0,normal" rotation="0" text_width="-1" uuid="{cd4c2803-0626-4673-a92c-4ab0752bcc6e}" frame="false">
+            <text>_A</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" x="-56.75" text_from="ElementInfo" y="-10" Halignment="AlignLeft" z="38" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal" rotation="0" text_width="-1" uuid="{789e6c6f-9e57-4d4c-9b1c-155aca2381ed}" frame="false">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="0" y1="35" x2="0" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="0" y="40" name="" orientation="s" uuid="{933bfc72-d5fd-58f1-b267-750e2e4454b2}" />
+        <terminal x="0" y="-30" name="" orientation="n" uuid="{35122d48-981b-59e8-aba5-f69ebbe3eccd}" />
+        <terminal x="-20" y="-30" name="" orientation="n" uuid="{a66a9333-d189-5db8-a081-083b177ff620}" />
+        <line x1="-20" y1="35" x2="-20" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-20" y="40" name="" orientation="s" uuid="{5d1b6e76-5e6d-50eb-adc8-6d5f271946e9}" />
+    </description>
+</definition>

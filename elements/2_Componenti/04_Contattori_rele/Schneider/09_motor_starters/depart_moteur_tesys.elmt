@@ -1,0 +1,63 @@
+<definition width="130" version="0.3" hotspot_x="10" hotspot_y="10" height="60" type="element" link_type="master">
+    <uuid uuid="{564be7bf-d4b9-594f-b5e8-56b544d7abe5}" />
+    <names>
+        <name lang="ar">انطلاق محرك</name>
+        <name lang="el">Εκκίνηση μοτέρ</name>
+        <name lang="en">Start motor</name>
+        <name lang="it">Partenza motore</name>
+        <name lang="fr">Depart moteur</name>
+        <name lang="pl">Rozruch silnika</name>
+        <name lang="cs">Spuštění motoru</name>
+        <name lang="nl">Overstroomschakelaar</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type" show="1">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="description" show="1">Partenza motore</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <rect width="70" x="9" y="22" antialias="false" height="15" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <input x="10" y="32" size="5" rotate="true" text="unité de controle" />
+        <rect width="18" x="81" y="3" antialias="false" height="7" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <input x="91" y="34.5" size="9" rotate="true" text="_" tagg="label" />
+        <line length1="1.5" length2="1.5" antialias="true" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="10" x1="81" y2="3" x2="99" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="37" x1="60" y2="50" x2="60" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="37" x1="40" y2="50" x2="40" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="37" x1="20" y2="50" x2="20" />
+        <arc width="2" x="59" y="0" antialias="true" height="2" style="line-style:normal;line-weight:normal;filling:none;color:black" start="-90" angle="-180" />
+        <arc width="2" x="19" y="0" antialias="true" height="2" style="line-style:normal;line-weight:normal;filling:none;color:black" start="-90" angle="-180" />
+        <arc width="2" x="39" y="0" antialias="true" height="2" style="line-style:normal;line-weight:normal;filling:none;color:black" start="-90" angle="-180" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" x1="20" y2="2" x2="20" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="9" x1="-6" y2="9" x2="-4" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="3" x1="-6" y2="9" x2="-6" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="3" x1="-8" y2="3" x2="-6" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="6" x1="-1" y2="6" x2="-6" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="2" x1="2" y2="10" x2="2" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="6" x1="5" y2="6" x2="-1" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="2" x1="-1" y2="2" x2="5" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="10" x1="-1" y2="2" x2="-1" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="10" x1="5" y2="10" x2="-1" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="2" x1="5" y2="10" x2="5" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:dashed;line-weight:thin;filling:none;color:black" y1="6" x1="81" y2="6" x2="5" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:dashed;line-weight:thin;filling:none;color:black" y1="11" x1="90" y2="28" x2="90" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:dashed;line-weight:thin;filling:none;color:black" y1="29" x1="79" y2="29" x2="90" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="13" x1="60" y2="22" x2="60" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="12" x1="40" y2="22" x2="40" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="12" x1="20" y2="22" x2="20" />
+        <line length1="1.5" length2="1.5" antialias="true" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="12" x1="60" y2="2" x2="56" />
+        <line length1="1.5" length2="1.5" antialias="true" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="12" x1="40" y2="2" x2="36" />
+        <line length1="1.5" length2="1.5" antialias="true" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="12" x1="20" y2="2" x2="16" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" x1="60" y2="2" x2="60" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" x1="40" y2="2" x2="40" />
+        <terminal x="20" y="-10" orientation="n" uuid="{674aa2c3-3c1b-5d5f-a4f3-ae678265c434}" />
+        <terminal x="40" y="-10" orientation="n" uuid="{fb62eac6-393b-5087-8d63-5c83c0f71025}" />
+        <terminal x="60" y="-10" orientation="n" uuid="{8edcf3f7-ffe0-50f6-8346-30a55c422f33}" />
+        <terminal x="20" y="50" orientation="s" uuid="{60e6c596-4a12-5cbd-893f-7bf83d775571}" />
+        <terminal x="40" y="50" orientation="s" uuid="{75ff6937-1584-52c0-a492-94fe1800d0d3}" />
+        <terminal x="60" y="50" orientation="s" uuid="{91da9f32-6edc-57f5-be34-0fd8df3d3a96}" />
+    </description>
+</definition>

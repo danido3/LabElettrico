@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><definition type="element" hotspot_y="51" link_type="master" version="0.5" width="123" height="100" hotspot_x="60">
+    <uuid uuid="{8d35d7d4-471e-5185-aa43-3b38964e8f67}" />
+    <names><name lang="it">Magnetotermico Eaton PKZM0-4 (072737)</name>
+        <name lang="en">PKZM0-4 (072737)</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type" show="1">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="description" show="1">PKZM0-4 (072737)</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <polygon x1="20" y6="-6" x7="13" style="line-style:normal;line-weight:normal;filling:none;color:black" y3="10" y1="14" y5="4" y7="-25" x2="20" y4="4" x4="25" x5="20" y2="10" closed="false" x6="20" antialias="true" x3="25" />
+        <polygon x1="0" y6="-6" x7="-7" style="line-style:normal;line-weight:normal;filling:none;color:black" y3="10" y1="14" y5="4" y7="-25" x2="0" y4="4" x4="5" x5="0" y2="10" closed="false" x6="0" antialias="true" x3="5" />
+        <text y="25" size="9" x="16" text="I&gt;" />
+        <text y="-35" size="6" x="22" text="5" />
+        <text y="-35" size="6" x="2" text="3" />
+        <text y="39" size="6" x="2" text="4" />
+        <rect y="0" style="line-style:normal;line-weight:normal;filling:none;color:black" width="60" height="28" x="-30" antialias="false" />
+        <text y="39" size="6" x="22" text="6" />
+        <text y="39" size="6" x="-18" text="2" />
+        <text y="25" size="9" x="-4" text="I&gt;" />
+        <line x1="-18" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-29" x2="-22" end2="none" y2="-25" length1="1.5" end1="none" antialias="false" />
+        <line x1="-22" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-29" x2="-18" end2="none" y2="-25" length1="1.5" end1="none" antialias="false" />
+        <line x1="2" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-29" x2="-2" end2="none" y2="-25" length1="1.5" end1="none" antialias="false" />
+        <line x1="-2" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-29" x2="2" end2="none" y2="-25" length1="1.5" end1="none" antialias="false" />
+        <line x1="22" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-29" x2="18" end2="none" y2="-25" length1="1.5" end1="none" antialias="false" />
+        <line x1="18" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-29" x2="22" end2="none" y2="-25" length1="1.5" end1="none" antialias="false" />
+        <input y="-0.5" size="9" tagg="label" rotate="true" x="-92" text="-Q" />
+        <line x1="-30" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="14" x2="30" end2="none" y2="14" length1="1.5" end1="none" antialias="false" />
+        <line x1="-10" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" x2="-10" end2="none" y2="27" length1="1.5" end1="none" antialias="false" />
+        <line x1="10" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" x2="10" end2="none" y2="28" length1="1.5" end1="none" antialias="false" />
+        <text y="25" size="9" x="-24" text="I&gt;" />
+        <line x1="-20" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="40" x2="-20" end2="none" y2="29" length1="1.5" end1="none" antialias="false" />
+        <line x1="0" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="40" x2="0" end2="none" y2="29" length1="1.5" end1="none" antialias="false" />
+        <line x1="20" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="40" x2="20" end2="none" y2="29" length1="1.5" end1="none" antialias="false" />
+        <text y="-35" size="6" x="-18" text="1" />
+        <polygon x1="-20" y6="-6" x7="-27" style="line-style:normal;line-weight:normal;filling:none;color:black" y3="10" y1="14" y5="4" y7="-25" x2="-20" y4="4" x4="-15" x5="-20" y2="10" closed="false" x6="-20" antialias="true" x3="-15" />
+        <line x1="-20" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-27" x2="-20" end2="none" y2="-40" length1="1.5" end1="none" antialias="false" />
+        <line x1="0" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-27" x2="0" end2="none" y2="-40" length1="1.5" end1="none" antialias="false" />
+        <line x1="20" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-27" x2="20" end2="none" y2="-40" length1="1.5" end1="none" antialias="false" />
+        <rect y="-22" style="line-style:normal;line-weight:thin;filling:none;color:black" width="12" height="12" x="-46" antialias="false" />
+        <line x1="-34" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-16" x2="-53" end2="none" y2="-16" length1="1.5" end1="none" antialias="false" />
+        <line x1="-53" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-20" x2="-53" end2="none" y2="-12" length1="1.5" end1="none" antialias="false" />
+        <line x1="-40" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-10" x2="-40" end2="none" y2="-22" length1="1.5" end1="none" antialias="false" />
+        <line x1="-34" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" y1="-16" x2="16" end2="none" y2="-16" length1="1.5" end1="none" antialias="false" />
+        <polygon x1="-30" style="line-style:dashed;line-weight:thin;filling:none;color:black" y3="-10" y1="21" x2="-40" y2="21" closed="false" antialias="false" x3="-40" />
+        <line x1="-30" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" y1="7" x2="-40" end2="none" y2="7" length1="1.5" end1="none" antialias="false" />
+        <text y="10" size="6" x="32" text="2,5-4A" />
+        <terminal y="-40" x="-20" orientation="n" uuid="{a53f92d4-bd12-5547-ab66-b7846099b410}" />
+        <terminal y="-40" x="0" orientation="n" uuid="{64068fb9-ea17-5726-9f1e-f2a7dbbccd35}" />
+        <terminal y="40" x="-20" orientation="s" uuid="{5b53be9e-345c-5e48-bbb1-7988f9b359ca}" />
+        <terminal y="-40" x="20" orientation="n" uuid="{c573c3c5-87c5-5334-872e-3e3f7877af2e}" />
+        <terminal y="40" x="0" orientation="s" uuid="{07f540b8-9c5c-53ab-8a2d-5ba7cc47270a}" />
+        <terminal y="40" x="20" orientation="s" uuid="{e6ddb9da-d2e6-5727-a8d8-12388c371547}" />
+    </description>
+</definition>

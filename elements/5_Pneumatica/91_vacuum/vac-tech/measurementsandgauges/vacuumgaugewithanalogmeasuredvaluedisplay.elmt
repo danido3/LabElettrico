@@ -1,0 +1,32 @@
+<definition hotspot_x="34" height="41" type="element" hotspot_y="20" version="0.80" link_type="simple" width="70">
+    <uuid uuid="{5b817d3b-ff34-50c2-b5a3-d54e85011eb8}" />
+    <names>
+        <name lang="en">Vacuum gauge with analog measured-value display</name>
+        <name lang="fr">Jauge de vide avec affichage analogique</name>
+        <name lang="it">Vacuometro con indicazione analogica</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Vacuometro con indicazione analogica</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-3" end1="none" length2="1.5" y1="0" x1="-23" antialias="false" length1="1.5" end2="none" y2="0" />
+        <dynamic_text y="12" Valignment="AlignTop" z="2" frame="false" text_from="ElementInfo" Halignment="AlignLeft" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" x="19">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <polygon x3="-3" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-13" y1="-9" x1="-23" y3="-9" antialias="false" closed="false" y2="10" />
+        <rect y="-11" height="22" style="line-style:normal;line-weight:normal;filling:none;color:black" ry="0" rx="0" antialias="false" width="54" x="-27" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" end1="none" length2="1.5" y1="-10" x1="0" antialias="false" length1="1.5" end2="none" y2="10" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="27" end1="none" length2="1.5" y1="5" x1="4" antialias="false" length1="1.5" end2="none" y2="10" />
+        <polygon y1="5" x7="20" x6="17" y7="-7" y8="-8" x4="11" y6="-6" y5="-5" style="line-style:normal;line-weight:normal;filling:none;color:black" x9="26" x5="14" x1="4" x10="27" x8="24" y10="-8" x3="7" antialias="false" y3="0" y4="-3" y2="2" x2="5" closed="false" y9="-8" />
+        <line x1="-27" y1="0" x2="-30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="0" orientation="w" x="-30" uuid="{a74b9d18-56b2-5ec5-858a-66eb05e1fac8}" />
+        <line x1="27" y1="0" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="0" orientation="e" x="30" uuid="{1b847334-4009-5b9d-981c-646952061afe}" />
+        <terminal y="-10" orientation="n" x="0" uuid="{495f1ce2-382b-5ba4-a116-7e7a9dca630c}" />
+        <terminal y="10" orientation="s" x="0" uuid="{62482253-2189-534b-b78d-f12265547f47}" />
+    </description>
+</definition>

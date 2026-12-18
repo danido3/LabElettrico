@@ -1,0 +1,43 @@
+<definition width="22" hotspot_y="37" version="0.80" height="80" link_type="master" type="element" hotspot_x="10">
+    <uuid uuid="{ffc3a3ea-cc34-5d3e-b027-24194e694049}" />
+    <names>
+        <name lang="pt">Fusível</name>
+        <name lang="it">Fusibile</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type" show="1">coil</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="label" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="designation" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="manufacturer" show="1">WEG</elementInformation>
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="description" show="1">Fusível  _A</elementInformation>
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="supplier" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <text font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" x="3" y="30" text="2" color="#000000" />
+        <text font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" x="3" y="-15" text="1" color="#000000" />
+        <line end1="none" x1="0" end2="none" x2="0" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="true" y2="-10" />
+        <line end1="none" x1="0" end2="none" x2="0" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" antialias="true" y2="40" />
+        <line end1="none" x1="-4" end2="none" x2="4" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-11" antialias="true" y2="-11" />
+        <polygon y3="19" x1="-5" y4="19" x2="5" x3="5" x4="-5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" antialias="false" y2="-10" />
+        <line end1="none" x1="-4" end2="none" x2="4" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="20" antialias="false" y2="20" />
+        <dynamic_text font="Sans Serif,7,-1,5,0,0,0,0,0,0,normal" Valignment="AlignTop" frame="false" text_from="ElementInfo" Halignment="AlignLeft" rotation="0" uuid="{cd4c2803-0626-4673-a92c-4ab0752bcc6e}" x="-32.75" y="3" text_width="-1" z="37">
+            <text />
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal" Valignment="AlignTop" frame="false" text_from="ElementInfo" Halignment="AlignLeft" rotation="0" uuid="{789e6c6f-9e57-4d4c-9b1c-155aca2381ed}" x="-31.75" y="-14" text_width="-1" z="38">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <terminal name="" uuid="{6af0de06-19f3-5b20-abf4-508a9811b977}" x="0" y="40" orientation="s" />
+        <terminal name="" uuid="{a97bad52-7a04-52bb-8eab-dcc951b62885}" x="0" y="-30" orientation="n" />
+    </description>
+</definition>

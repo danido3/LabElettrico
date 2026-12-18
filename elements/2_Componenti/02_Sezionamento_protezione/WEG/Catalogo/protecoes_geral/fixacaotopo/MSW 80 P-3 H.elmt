@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><definition height="60" version="0.70" width="83" orientation="dyyy" link_type="master" hotspot_x="40" hotspot_y="25" type="element">
+    <uuid uuid="{816c1423-15a4-5a94-b857-60558cd9d1f0}" />
+    <names><name lang="it">Sezionatore WEG MSW 80 P-3 H</name>
+        <name lang="pt">MSW 80 P-3 H</name>
+    </names>
+    <kindInformations>
+        <kindInformation show="1" name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer">WEG</elementInformation>
+        <elementInformation show="1" name="designation">MSW 80 P-3 H</elementInformation>
+        <elementInformation show="1" name="description">CHAVE SECCIONADORA TRIPOLAR 80A - FIXAÇÃO TOPO</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <text y="19" x="32" size="4" text="5&#xA;L3" />
+        <text y="19" x="12" size="4" text="3&#xA;L2" />
+        <text y="-12" x="-8" size="4" text="2&#xA;T1" />
+        <text y="-12" x="32" size="4" text="6&#xA;T3" />
+        <text y="-12" x="12" size="4" text="4&#xA;T2" />
+        <text y="20" x="-8" size="4" text="1&#xA;L1" />
+        <circle y="-4" diameter="4" x="28" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <polygon y2="-1" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-5" x4="-25" closed="false" y4="-5" x2="-28" antialias="true" x3="-24" y3="-1" x1="-27" />
+        <circle y="-4" diameter="4" x="8" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <circle y="-9.2361" diameter="4.4721" x="-28.2361" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" />
+        <circle y="-4" diameter="4" x="-12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <polygon y2="18" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-2" closed="false" x2="-10" antialias="true" x3="-10" y3="30" x1="-18" />
+        <polygon y2="18" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-2" closed="false" x2="30" antialias="true" x3="30" y3="30" x1="22" />
+        <polygon y2="18" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-2" closed="false" x2="10" antialias="true" x3="10" y3="30" x1="2" />
+        <input y="2" x="46" size="9" tagg="label" text="_" />
+        <line end2="none" y2="-5.11429" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-19.9714" end1="none" x2="-10" antialias="false" x1="-10" />
+        <line end2="none" y2="-4" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-4" end1="none" x2="-12" antialias="false" x1="-8" />
+        <line end2="none" y2="-4.99048" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-19.0857" end1="none" x2="10" antialias="false" x1="10" />
+        <line end2="none" y2="-4" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-4" end1="none" x2="8" antialias="false" x1="12" />
+        <line end2="none" y2="-4.86667" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-18.2" end1="none" x2="30" antialias="false" x1="30" />
+        <line end2="none" y2="-4" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-4" end1="none" x2="28" antialias="false" x1="32" />
+        <line end2="none" y2="8" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" y1="8" end1="none" x2="26.9628" antialias="false" x1="-28.9656" />
+        <polygon y2="13.5249" x5="-23" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="13.5249" x4="-23" y5="1.42309" closed="false" y4="1.42309" x2="-29" antialias="false" x3="-29" y3="1.42309" x1="-35" />
+        <line x1="-10" y1="28" x2="-10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="30" x="-10" orientation="s" uuid="{18bd3867-a3db-5520-8427-547201eafa4c}" />
+        <terminal y="-20" x="30" orientation="n" uuid="{a0f59fca-9661-58b6-bb28-193b63c0f17e}" />
+        <line x1="30" y1="28" x2="30" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="30" x="30" orientation="s" uuid="{cec938e3-9a6d-5b72-a3fc-941cbbb2a268}" />
+        <terminal y="-20" x="10" orientation="n" uuid="{da80f83e-ace3-5d4f-80f2-0a3a925c249a}" />
+        <line x1="10" y1="28" x2="10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="30" x="10" orientation="s" uuid="{5a7c71da-af7f-5a4e-8c4b-ab2881bf40d2}" />
+        <terminal y="-20" x="-10" orientation="n" uuid="{5ea5be29-33f2-59c2-95ea-8df38bf5e856}" />
+    </description>
+</definition>

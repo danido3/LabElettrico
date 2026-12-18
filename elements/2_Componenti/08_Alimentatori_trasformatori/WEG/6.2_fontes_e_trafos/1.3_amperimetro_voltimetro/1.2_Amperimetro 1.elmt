@@ -1,0 +1,34 @@
+<definition type="element" version="0.80" width="53" link_type="simple" hotspot_x="10" height="40" hotspot_y="10">
+    <uuid uuid="{3f09fc0b-50c5-5c5f-9cd2-7b82251e18be}" />
+    <names>
+        <name lang="pt">Amperimetro A</name>
+        <name lang="it">Amperometro 1</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="designation" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="label" show="1">AMP</elementInformation>
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="comment" show="1">_A</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="description" show="1">Amperometro 1</elementInformation>
+    </elementInformations>
+    <informations />
+    <description>
+        <rect style="line-style:normal;line-weight:normal;filling:none;color:black" width="40" rx="2" ry="0" antialias="false" x="0" y="-3" height="26" />
+        <line end1="none" end2="none" y1="10" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="10" x1="-10" x2="0" antialias="false" length1="1.5" length2="1.5" />
+        <dynamic_text Valignment="AlignTop" text_from="ElementInfo" Halignment="AlignLeft" font="Sans Serif,7,-1,5,0,0,0,0,0,0,normal" uuid="{d466f2f4-a3dc-4b9c-be4c-e9f10f6c22a1}" text_width="-1" frame="false" rotation="0" x="0" y="1" z="12">
+            <text>_A</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" text_from="ElementInfo" Halignment="AlignLeft" font="Sans Serif,7,-1,5,0,0,0,0,0,0,normal" uuid="{97c2b0be-46f8-43ed-8443-ba19864478c5}" text_width="-1" frame="false" rotation="0" x="-3" y="-21" z="13">
+            <text>AMP</text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <terminal name="" uuid="{c6c9b8f8-4293-5087-bbd8-555a05ad29a7}" x="-10" y="10" orientation="w" />
+    </description>
+</definition>

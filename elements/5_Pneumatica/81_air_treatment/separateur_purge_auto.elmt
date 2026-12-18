@@ -1,0 +1,30 @@
+<definition height="60" version="0.5" width="70" hotspot_x="14" type="element" link_type="simple" hotspot_y="34">
+    <uuid uuid="{737544bd-3f0d-579a-b99d-5c61c108d32b}" />
+    <names>
+        <name lang="en">Separator drain valve with an automatic trigger</name>
+        <name lang="pl">Zawór spustowy oddzielacza, ze spustem automatycznym</name>
+        <name lang="cs">Vypouštěcí ventil oddělovače s automatickým spouštěním</name>
+        <name lang="nl">afscheider automatische aftap</name>
+        <name lang="fr">Separateur avec purge automatique</name>
+        <name lang="it">Separatore con spurgo automatico</name>
+        <name lang="ar">فاصل بصرف آلي</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Separatore con spurgo automatico</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <input x="33" tagg="label" y="10.55" rotate="true" text="_" size="9" />
+        <polygon y1="-1" x3="28" y4="-1" x1="12" y3="-1" x4="12" x2="20" y2="7" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="10" end2="none" length2="1.5" x1="20" end1="none" x2="20" length1="1.5" y2="20" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="-10" y5="-10" x5="0" x3="40" y4="10" x1="0" y3="-10" x4="20" x2="20" y2="-30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-1" end2="circle" length2="0.1" x1="9" end1="circle" x2="31" length1="0.1" y2="-1" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-10" end2="none" length2="1.5" x1="40" end1="none" x2="50" length1="1.5" y2="-10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-10" end2="none" length2="1.5" x1="-10" end1="none" x2="0" length1="1.5" y2="-10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="-10" y="-10" orientation="w" uuid="{d92f9228-311c-5ea3-823e-d30a707a7b8e}" />
+        <terminal x="50" y="-10" orientation="e" uuid="{c9c5dfe2-ce77-5acf-94ed-9f053fc5489e}" />
+        <terminal x="20" y="20" orientation="s" uuid="{d7682680-02e2-56e6-87b5-329db0558210}" />
+    </description>
+</definition>

@@ -1,0 +1,28 @@
+<definition type="element" hotspot_x="12" width="40" link_type="simple" height="40" version="0.80" hotspot_y="23">
+    <uuid uuid="{84e0842c-0582-5e35-9c0a-88653d0e8a88}" />
+    <names>
+        <name lang="fr">Piège à froid, symbole général</name>
+        <name lang="en">Cooled trap, general</name>
+        <name lang="it">Trappola refrigerata (generica)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Trappola refrigerata (generica)</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <arc start="180" antialias="true" angle="179.5" x="-6" width="12" y="2" height="12" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <dynamic_text x="19" z="2" y="11" text_width="-1" text_from="ElementInfo" Halignment="AlignLeft" font="Sans Serif,9,-1,5,50,0,0,0,0,0" Valignment="AlignTop" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" frame="false">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line antialias="false" y2="-20" end2="none" length2="1.5" x1="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="4" length1="1.5" end1="none" x2="0" />
+        <line antialias="false" y2="-10" end2="none" length2="1.5" x1="6" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" length1="1.5" end1="none" x2="20" />
+        <arc start="0.6875" antialias="true" angle="179.688" x="-6" width="12" y="-16" height="12" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line antialias="false" y2="8" end2="none" length2="1.5" x1="-6" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" length1="1.5" end1="none" x2="-6" />
+        <line antialias="false" y2="8" end2="none" length2="1.5" x1="6" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" length1="1.5" end1="none" x2="6" />
+        <terminal x="20" y="-10" orientation="e" uuid="{b6df3c5f-5d4c-5959-a7f0-9b65ddb138cb}" />
+        <terminal x="0" y="-20" orientation="n" uuid="{e3f786bd-8f5e-567d-a905-e0c91ad70ef3}" />
+    </description>
+</definition>

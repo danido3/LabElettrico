@@ -1,0 +1,226 @@
+<definition type="element" link_type="simple" hotspot_x="10" width="692" hotspot_y="7" version="0.90" height="200">
+    <uuid uuid="{50684f22-97f0-59c6-9fa3-f9031b2add4e}" />
+    <names>
+        <name lang="pt">CLP Micrologix 2880-LC20-20QBB</name>
+        <name lang="it">PLC 2880 LC20 20QBB</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="description">CLP Micrologix 2880-LC20-20QBB</elementInformation>
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="manufacturer">Allen Bradley</elementInformation>
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="manufacturer_reference" />
+    </elementInformations>
+    <informations />
+    <description>
+        <polygon x9="528" antialias="false" y10="179" x10="527" y11="179" x11="8" y12="183" x12="8" y13="183" x13="3" y14="183" x14="3" style="line-style:normal;line-weight:normal;filling:HTMLWhiteWhiteSmoke;color:black" y1="183" y2="1" y3="1" y4="5" y5="5" y6="5" y7="5" x1="-2" y8="179" x2="-2" x3="8" y9="179" x4="8" x5="527" x6="675" x7="675" x8="675" />
+        <rect rx="1" ry="1" style="line-style:normal;line-weight:thin;filling:HTMLGreenMediumSeaGreen;color:black" x="18" antialias="false" y="5" width="175" height="18" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="450" x2="450" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="50" antialias="false" y="6" width="20" height="14" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="480" x2="480" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="130" x2="130" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="510" x2="510" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="21" antialias="false" y="6" width="20" height="14" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="300" x2="300" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="330" x2="330" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="60" x2="60" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="390" x2="390" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="420" x2="420" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="360" x2="360" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="200" x2="200" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="270" x2="270" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="90" x2="90" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="230" x2="230" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="140" antialias="false" y="6" width="20" height="14" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="160" x2="160" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="110" antialias="false" y="6" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="80" antialias="false" y="6" width="20" height="14" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="180" y2="190" x1="30" x2="30" />
+        <rect rx="1" ry="1" style="line-style:normal;line-weight:thin;filling:HTMLGreenMediumSeaGreen;color:black" x="15" antialias="false" y="160" width="509" height="19" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="500" antialias="false" y="164" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="470" antialias="false" y="164" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="290" antialias="false" y="164" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="440" antialias="false" y="164" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="410" antialias="false" y="164" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="351" antialias="false" y="164" width="20" height="14" />
+        <text text="RX" x="114" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="380" antialias="false" y="164" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="321" antialias="false" y="164" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="260" antialias="false" y="164" width="20" height="14" />
+        <text text="TX" x="145" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="220" antialias="false" y="164" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="151" antialias="false" y="164" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="190" antialias="false" y="164" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="121" antialias="false" y="164" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="81" antialias="false" y="164" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="50" antialias="false" y="164" width="22" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="20" antialias="false" y="164" width="22" height="14" />
+        <rect rx="1" ry="1" style="line-style:normal;line-weight:thin;filling:HTMLGreenMediumSeaGreen;color:black" x="198" antialias="false" y="5" width="475" height="18" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="120" x2="120" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="230" antialias="false" y="6" width="20" height="14" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="60" x2="60" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="560" antialias="false" y="6" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="201" antialias="false" y="6" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="590" antialias="false" y="6" width="20" height="14" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="90" x2="90" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="530" antialias="false" y="6" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="500" antialias="false" y="6" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="470" antialias="false" y="6" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="650" antialias="false" y="6" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="620" antialias="false" y="6" width="20" height="14" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="150" x2="150" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="410" antialias="false" y="6" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="440" antialias="false" y="6" width="20" height="14" />
+        <text text="D-" x="55" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="D+" x="25" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="380" antialias="false" y="6" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="350" antialias="false" y="6" width="20" height="14" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="30" x2="30" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="320" antialias="false" y="6" width="20" height="14" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="290" antialias="false" y="6" width="20" height="14" />
+        <text text="G" x="86" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="260" antialias="false" y="6" width="20" height="14" />
+        <text text="I-07" x="502" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="I-08" x="532" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="I-04" x="412" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="CM2" x="323" color="#000000" y="175" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="CM0" x="192" color="#000000" y="175" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="I-10" x="593" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="V0-0" x="123" color="#000000" y="175" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="-DC24" x="51" color="#000000" y="174" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="CM1" x="262" color="#000000" y="175" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="NU" x="155" color="#000000" y="175" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="COM0" x="381" color="#000000" y="16" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="I-02" x="323" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="0-02" x="352" color="#000000" y="175" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="I-09" x="563" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="I-11" x="622" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="I-03" x="352" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="I-05" x="442" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="0-05" x="471" color="#000000" y="175" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="0-04" x="441" color="#000000" y="175" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="CM3" x="412" color="#000000" y="175" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="0-03" x="381" color="#000000" y="175" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="480" x2="480" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="540" x2="540" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="270" x2="270" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="510" x2="510" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="330" x2="330" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="240" x2="240" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="600" x2="600" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="660" x2="660" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="300" x2="300" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="570" x2="570" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="390" x2="390" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="630" x2="630" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="450" x2="450" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="360" x2="360" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="420" x2="420" />
+        <text text="+DC24" x="20" color="#000000" y="174" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="+DC24" x="202" color="#000000" y="15" font="Arial Narrow,5,-1,5,50,0,0,0,0,0,Normal" rotation="0" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="210" x2="210" />
+        <text text="I-00" x="262" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="I-01" x="292" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="10" antialias="false" y="32" width="83" height="120" />
+        <text text="6    7    8    9   10   11" x="21" color="#000000" y="51" font="Arial Narrow,4,-1,5,50,0,0,0,0,0,Normal" rotation="0" />
+        <text text=" IN" x="56" color="#000000" y="47" font="Arial Narrow,4,-1,5,50,0,0,0,0,0,Normal" rotation="0" />
+        <text text="  4    5    6    7  " x="19" color="#000000" y="101" font="Arial Narrow,4,-1,5,50,0,0,0,0,0,Normal" rotation="0" />
+        <text text="Micro820" x="33" color="#191970" y="130" font="Arial,6,-1,5,75,1,0,0,0,0,Negrito Itálico" rotation="0" />
+        <text text="0    1    2    3 " x="21" color="#000000" y="93" font="Arial Narrow,4,-1,5,50,0,0,0,0,0,Normal" rotation="0" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:HTMLGrayLightSlateGray;color:black" x="19" antialias="false" y="77" width="7" height="3" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:HTMLGrayLightSlateGray;color:black" x="29" antialias="false" y="69" width="7" height="3" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:HTMLGrayLightSlateGray;color:black" x="19" antialias="false" y="61" width="7" height="3" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:HTMLGrayLightSlateGray;color:black" x="19" antialias="false" y="69" width="7" height="3" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:HTMLGrayLightSlateGray;color:black" x="29" antialias="false" y="61" width="7" height="3" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:HTMLGrayLightSlateGray;color:black" x="29" antialias="false" y="77" width="7" height="3" />
+        <text text="0    1    2    3    4    5" x="21" color="#000000" y="43" font="Arial Narrow,4,-1,5,50,0,0,0,0,0,Normal" rotation="0" />
+        <text text="NU" x="654" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:none;color:black" x="112" antialias="false" y="32" width="125" height="120" />
+        <dynamic_text Halignment="AlignLeft" x="-40" y="0" text_width="-1" z="124" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" frame="false" text_from="ElementInfo" uuid="{d70b8c84-1979-4b06-8fcf-5b2e20c6dd3a}" rotation="0" Valignment="AlignTop" keep_visual_rotation="true">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <text text="TM" x="67" color="#000000" y="125" font="Arial,2,-1,5,75,1,0,0,0,0,Negrito Itálico" rotation="0" />
+        <text text="0-01" x="292" color="#000000" y="175" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="OUT" x="44" color="#000000" y="97" font="Arial Narrow,4,-1,5,50,0,0,0,0,0,Normal" rotation="0" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:none;color:black" x="247" antialias="false" y="32" width="125" height="120" />
+        <text text="SD" x="59" color="#000000" y="80" font="Arial Narrow,3,-1,5,50,1,0,0,0,0,Itálico" rotation="0" />
+        <text text="ENET" x="42" color="#000000" y="80" font="Arial Narrow,3,-1,5,50,1,0,0,0,0,Itálico" rotation="0" />
+        <text text="COMM" x="57" color="#000000" y="72" font="Arial Narrow,3,-1,5,50,1,0,0,0,0,Itálico" rotation="0" />
+        <text text="FAULT" x="57" color="#000000" y="64" font="Arial Narrow,3,-1,5,50,1,0,0,0,0,Itálico" rotation="0" />
+        <text text="RUN" x="42" color="#000000" y="64" font="Arial Narrow,3,-1,5,50,1,0,0,0,0,Itálico" rotation="0" />
+        <text text="FORCE" x="42" color="#000000" y="72" font="Arial Narrow,3,-1,5,50,1,0,0,0,0,Itálico" rotation="0" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:none;color:black" x="40" antialias="false" y="59" width="30" height="23" />
+        <line style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="66" y2="66" x1="40" x2="70" />
+        <line style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="76" y2="76" x1="40" x2="70" />
+        <line style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="59" y2="82" x1="55" x2="55" />
+        <text text="2880-LC20-20QBB" x="23" color="#939496" y="138" font="BankGothic Md BT,4,-1,5,50,0,0,0,0,0,Medium" rotation="0" />
+        <text text="Allen-Bradley" x="31" color="#000000" y="117" font="MS Shell Dlg 2,5,-1,5,75,0,0,0,0,0,Negrito" rotation="0" />
+        <polygon x4="28" x5="30" x6="30" style="line-style:normal;line-weight:thin;filling:black;color:black" antialias="false" y1="115" y2="117" y3="119" x1="22" y4="119" x2="22" y5="117" x3="24" y6="115" />
+        <polygon x4="28" x5="30" x6="30" style="line-style:normal;line-weight:thin;filling:black;color:black" antialias="false" y1="116" y2="113" y3="111" x1="22" y4="111" x2="22" y5="113" x3="24" y6="116" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:white" x="22" antialias="false" y="116" width="8" height="1" />
+        <text text="AB" x="23.0614" color="#ffffff" y="115.334" font="MS Shell Dlg 2,3,-1,5,75,0,0,0,0,0,Negrito" rotation="0" />
+        <text text="Allen-Bradley" x="123" color="#a0a0a4" y="43" font="MS Shell Dlg 2,5,-1,5,75,0,0,0,0,0,Negrito" rotation="0" />
+        <polygon x4="120" x5="122" x6="122" style="line-style:normal;line-weight:thin;filling:gray;color:gray" antialias="false" y1="41" y2="43" y3="45" x1="114" y4="45" x2="114" y5="43" x3="116" y6="41" />
+        <polygon x4="120" x5="122" x6="122" style="line-style:normal;line-weight:thin;filling:gray;color:gray" antialias="false" y1="42" y2="39" y3="37" x1="114" y4="37" x2="114" y5="39" x3="116" y6="42" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:HTMLWhiteWhiteSmoke;color:HTMLWhiteWhiteSmoke" x="114" antialias="false" y="42" width="8" height="1" />
+        <text text="AB" x="115.061" color="#ffffff" y="41.3344" font="MS Shell Dlg 2,3,-1,5,75,0,0,0,0,0,Negrito" rotation="0" />
+        <text text="Allen-Bradley" x="258" color="#a0a0a4" y="43" font="MS Shell Dlg 2,5,-1,5,75,0,0,0,0,0,Negrito" rotation="0" />
+        <polygon x4="255" x5="257" x6="257" style="line-style:normal;line-weight:thin;filling:gray;color:gray" antialias="false" y1="41" y2="43" y3="45" x1="249" y4="45" x2="249" y5="43" x3="251" y6="41" />
+        <polygon x4="255" x5="257" x6="257" style="line-style:normal;line-weight:thin;filling:gray;color:gray" antialias="false" y1="42" y2="39" y3="37" x1="249" y4="37" x2="249" y5="39" x3="251" y6="42" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:HTMLWhiteWhiteSmoke;color:HTMLWhiteWhiteSmoke" x="249" antialias="false" y="42" width="8" height="1" />
+        <text text="AB" x="250.061" color="#ffffff" y="41.3344" font="MS Shell Dlg 2,3,-1,5,75,0,0,0,0,0,Negrito" rotation="0" />
+        <text text="-DC24" x="81" color="#000000" y="174" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="0-00" x="221" color="#000000" y="175" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="0-06" x="501" color="#000000" y="175" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <rect rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:white;color:black" x="170" antialias="false" y="6" width="20" height="14" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" antialias="false" length1="1.5" end2="none" length2="1.5" y1="4" y2="0" x1="180" x2="180" />
+        <text text="G" x="176" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="-DC24" x="231" color="#000000" y="15" font="Arial Narrow,5,-1,5,50,0,0,0,0,0,Normal" rotation="0" />
+        <text text="I-06" x="472" color="#000000" y="16" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" />
+        <terminal orientation="s" type="Generic" x="230" y="190" name="" uuid="{835f7aed-4190-53bb-8643-7dada36f79db}" />
+        <terminal orientation="n" type="Generic" x="660" y="0" name="" uuid="{8dc858e1-08a1-5263-bc19-7f64b97b9ec3}" />
+        <terminal orientation="s" type="Generic" x="90" y="190" name="" uuid="{db868e41-f143-5c55-ad72-bb76d8ecde0d}" />
+        <terminal orientation="s" type="Generic" x="450" y="190" name="" uuid="{70c0063f-1281-56b3-842d-0569ba864c7b}" />
+        <terminal orientation="s" type="Generic" x="160" y="190" name="" uuid="{c75f1f37-a5d0-5fc3-96ad-0199dfd0d3a3}" />
+        <terminal orientation="n" type="Generic" x="210" y="0" name="" uuid="{dd144932-19e7-5906-b438-f83a82edc2d6}" />
+        <terminal orientation="n" type="Generic" x="630" y="0" name="" uuid="{85b24f6c-d68c-5a27-9ae8-2275a9c621fe}" />
+        <terminal orientation="n" type="Generic" x="30" y="0" name="" uuid="{71274f30-a38f-5180-b58b-bfc4457c6ec3}" />
+        <terminal orientation="n" type="Generic" x="300" y="0" name="" uuid="{3db8d80e-470b-52e4-a75c-d5702765f086}" />
+        <terminal orientation="s" type="Generic" x="390" y="190" name="" uuid="{10ece2b3-ffc1-552c-aa04-d7d888040edd}" />
+        <terminal orientation="n" type="Generic" x="330" y="0" name="" uuid="{cc711827-ec1f-5a48-8633-f989e7bc17ad}" />
+        <terminal orientation="n" type="Generic" x="240" y="0" name="" uuid="{ec1d7563-048a-5fcc-818d-01b24dbcf17e}" />
+        <terminal orientation="s" type="Generic" x="330" y="190" name="" uuid="{49794793-793b-5d98-a6e9-b928270e4141}" />
+        <terminal orientation="n" type="Generic" x="600" y="0" name="" uuid="{0b675009-d5a3-5520-bbec-0b78d47b1dbd}" />
+        <terminal orientation="s" type="Generic" x="200" y="190" name="" uuid="{fd48da59-a22d-5775-ba1c-30fa39477cdb}" />
+        <terminal orientation="s" type="Generic" x="60" y="190" name="" uuid="{06a5f666-c72a-567e-bf28-c1d70ca5ddf9}" />
+        <terminal orientation="n" type="Generic" x="420" y="0" name="" uuid="{8f7dbed3-3307-5de3-b9a4-c2a84bfa51ca}" />
+        <terminal orientation="s" type="Generic" x="360" y="190" name="" uuid="{7ee86c5f-96a7-5211-a2a7-3c875bdee8f9}" />
+        <terminal orientation="s" type="Generic" x="130" y="190" name="" uuid="{53620dd8-ece3-51f2-8fdc-47555400064d}" />
+        <terminal orientation="s" type="Generic" x="420" y="190" name="" uuid="{6fbb4579-fbb1-5c30-b72f-1296db74c112}" />
+        <terminal orientation="n" type="Generic" x="360" y="0" name="" uuid="{6f11a59b-18f2-5743-86c4-0a97ff79c739}" />
+        <terminal orientation="n" type="Generic" x="150" y="0" name="" uuid="{2c44cb2f-a834-576d-a332-e3a14755398a}" />
+        <terminal orientation="n" type="Generic" x="450" y="0" name="" uuid="{954fd00c-ef3d-5ad0-b5ad-86e4f7883157}" />
+        <terminal orientation="n" type="Generic" x="570" y="0" name="" uuid="{6b734757-f138-587a-a05a-cd395337add1}" />
+        <terminal orientation="s" type="Generic" x="300" y="190" name="" uuid="{3c098b96-d12a-5382-bb1b-bbab83ad8ed5}" />
+        <terminal orientation="n" type="Generic" x="480" y="0" name="" uuid="{712af9cf-35fb-5d64-95e1-d15302221ce2}" />
+        <terminal orientation="n" type="Generic" x="390" y="0" name="" uuid="{2f4a1ba7-13ca-51d4-9be4-cad294a7897d}" />
+        <terminal orientation="n" type="Generic" x="90" y="0" name="" uuid="{5da2cf46-7ad1-5af8-a059-14e36c75b308}" />
+        <terminal orientation="s" type="Generic" x="30" y="190" name="" uuid="{281f79f5-4c66-5986-b12c-64f123a268be}" />
+        <terminal orientation="n" type="Generic" x="510" y="0" name="" uuid="{9017e9a1-f7f7-58f3-9fa3-5cf5f62218ca}" />
+        <terminal orientation="s" type="Generic" x="270" y="190" name="" uuid="{220019db-457c-5b45-8f74-4ac939c3a928}" />
+        <terminal orientation="n" type="Generic" x="270" y="0" name="" uuid="{e217b59b-baa8-51f7-9ba7-150ce5dd0bc3}" />
+        <terminal orientation="n" type="Generic" x="540" y="0" name="" uuid="{96c531f4-7c12-5493-a027-8582f6bd23ac}" />
+        <terminal orientation="s" type="Generic" x="510" y="190" name="" uuid="{98c1f9ff-e997-5a52-a111-55c5b2501c68}" />
+        <terminal orientation="n" type="Generic" x="180" y="0" name="" uuid="{6f131b13-9e9b-54df-9d9d-5e7d87edaec1}" />
+        <terminal orientation="s" type="Generic" x="480" y="190" name="" uuid="{2e80c352-a367-5d23-8a52-aa503de11ebc}" />
+        <terminal orientation="n" type="Generic" x="120" y="0" name="" uuid="{ab8e8e1a-12d8-506c-9826-d39308014567}" />
+        <terminal orientation="n" type="Generic" x="60" y="0" name="" uuid="{af4301e5-d38f-5076-a646-638e5ae6d601}" />
+    </description>
+</definition>

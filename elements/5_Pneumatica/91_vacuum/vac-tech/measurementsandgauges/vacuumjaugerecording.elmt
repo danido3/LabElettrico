@@ -1,0 +1,34 @@
+<definition type="element" hotspot_x="34" width="70" link_type="simple" height="41" version="0.80" hotspot_y="20">
+    <uuid uuid="{c7e22186-1a32-5f7e-bf54-58f6699e34fa}" />
+    <names>
+        <name lang="fr">Jauge de vide avec enregistreur</name>
+        <name lang="en">Vacuum gauge recording</name>
+        <name lang="it">Vacuometro registratore</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Vacuometro registratore</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line antialias="false" y2="0" end2="none" length2="1.5" x1="-23" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" length1="1.5" end1="none" x2="-3" />
+        <arc start="80.75" antialias="true" angle="197.688" x="7" width="4" y="1.9" height="3" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <dynamic_text x="19" z="2" y="12" text_width="-1" text_from="ElementInfo" Halignment="AlignLeft" font="Sans Serif,9,-1,5,50,0,0,0,0,0" Valignment="AlignTop" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" frame="false">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <arc start="341.188" antialias="true" angle="110.75" x="5" width="10" y="4.85" height="4.4" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon antialias="false" x3="-3" y2="10" closed="false" x1="-23" style="line-style:normal;line-weight:normal;filling:none;color:black" y3="-9" y1="-9" x2="-13" />
+        <rect rx="0" antialias="false" x="-27" width="54" ry="0" y="-11" height="22" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line antialias="false" y2="10" end2="none" length2="1.5" x1="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" length1="1.5" end1="none" x2="0" />
+        <arc start="80.75" antialias="true" angle="162.563" x="9" width="12" y="-9" height="7" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <arc start="257.063" antialias="true" angle="170.25" x="6" width="10" y="-2.4" height="4.4" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="0" y="-10" orientation="n" uuid="{18126646-c54a-5bdb-8789-98eed75b0546}" />
+        <line x1="-27" y1="0" x2="-30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-30" y="0" orientation="w" uuid="{01da7c63-9b75-54d1-bc57-9dc6bae7feca}" />
+        <terminal x="0" y="10" orientation="s" uuid="{dfafcdfd-7380-5908-9c01-3044e4a9e782}" />
+        <line x1="27" y1="0" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="30" y="0" orientation="e" uuid="{9bd93b3f-d245-58c8-a110-b3e29e30f151}" />
+    </description>
+</definition>

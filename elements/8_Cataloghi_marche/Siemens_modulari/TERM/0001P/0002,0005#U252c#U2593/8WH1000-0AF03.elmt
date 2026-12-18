@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="14" height="100" link_type="thumbnail" type="element" hotspot_x="6" hotspot_y="50">
+    <uuid uuid="{d2355648-a661-5593-bdeb-65116a4476f7}" />
+    <names><name lang="it">Morsetto Siemens 8WH1000-0AF03, connessione a vite, morsetto passante, 2,5mm², grün</name>
+        <name lang="en">8WH1000-0AF03 Klemme, Schraubanschluss, Durchgangsklemme, 2,5mm², grün</name>
+        <name lang="de">8WH1000-0AF03 Klemme, Schraubanschluss, Durchgangsklemme, 2,5mm², grün</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="manufacturer" show="1">Siemens</elementInformation>
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="label" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="description" show="1">Klemme, Schraubanschluss, Durchgangsklemme, 2,5mm², grün</elementInformation>
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="designation" show="1">8WH1000-0AF03</elementInformation>
+        <elementInformation name="section" show="1">2,5</elementInformation>
+        <elementInformation name="units" show="1">1</elementInformation>
+        <elementInformation name="unit_width" show="1">5</elementInformation>
+        <elementInformation name="height" show="1">48</elementInformation>
+        <elementInformation name="width" show="1">5</elementInformation>
+        <elementInformation name="poles" show="1">1P</elementInformation>
+        <elementInformation name="terminals" show="1">['1', '2']</elementInformation>
+        <elementInformation name="terminal_offset" show="1">10</elementInformation>
+        <elementInformation name="color" show="1">green</elementInformation>
+        <elementInformation name="function" show="1">term</elementInformation>
+    </elementInformations>
+    <informations>Public Domain. No warranty for the accuracy of the content.</informations>
+    <description>
+        <rect x="-5" y="-48" width="10" height="96" style="line-style:normal;line-weight:normal;color:black;filling:none" antialias="false" rx="0" ry="0" />
+        <rect x="-5" y="-48" width="10" height="96" style="line-style:normal;line-weight:none;color:none;filling:green" antialias="false" rx="0" ry="0" />
+        <terminal x="0" y="-48" type="Generic" name="1" uuid="{3d3f5fae-97bd-4ac7-827e-a2be9741f1a9}" orientation="n" />
+        <circle x="-4" y="-32" diameter="8" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="-2.319" y1="-30.319" x2="2.319" y2="-25.681" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-1.414" y1="-26.586" x2="1.414" y2="-29.414" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-2" y1="-28" x2="2" y2="-28" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="0" y1="-30" x2="0" y2="-26" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="1" x="-2" y="-9" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <terminal x="0" y="48" type="Generic" name="2" uuid="{4ac554c5-f823-4a7f-86c7-02e9099196e3}" orientation="s" />
+        <circle x="-4" y="24" diameter="8" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="-2.319" y1="25.681" x2="2.319" y2="30.319" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-1.414" y1="29.414" x2="1.414" y2="26.586" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-2" y1="28" x2="2" y2="28" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="0" y1="26" x2="0" y2="30" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="2" x="-2.5" y="18" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <text text="2,5²" x="-4" y="2.5" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+    </description>
+</definition>

@@ -1,0 +1,32 @@
+<definition version="0.80" type="element" height="30" link_type="terminal" hotspot_x="10" hotspot_y="12" width="20">
+    <uuid uuid="{62f6e1b9-90ef-5625-b925-6456a5aa0099}" />
+    <names>
+        <name lang="pt">CONECTOR FEMEA</name>
+        <name lang="it">Pin femmina</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="label" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="description" show="1">Pin femmina</elementInformation>
+        <elementInformation name="designation" show="1" />
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <dynamic_text frame="false" font="Sans Serif,8,-1,5,50,0,0,0,0,0" Valignment="AlignTop" rotation="0" text_from="ElementInfo" Halignment="AlignLeft" x="4" uuid="{92ca97c4-381f-4022-bfea-5d192d6e5d44}" y="-12.5" z="1" text_width="-1">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line y2="6.5" x1="0" x2="0" end1="none" antialias="false" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" y1="-3.5" />
+        <arc angle="-84" height="6" antialias="true" x="-3" y="6.5" style="line-style:normal;line-weight:normal;filling:none;color:black" start="-180" width="6" />
+        <arc angle="-84" height="6" antialias="true" x="-3" y="6.5" style="line-style:normal;line-weight:normal;filling:none;color:black" start="83" width="6" />
+        <line x1="0" y1="-4.5" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" name="" x="0" uuid="{e4e85582-f5fb-5030-8ebe-cb49ddf48e8b}" y="-10" />
+    </description>
+</definition>

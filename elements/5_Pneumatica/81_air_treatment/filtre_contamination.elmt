@@ -1,0 +1,35 @@
+<definition height="60" version="0.5" width="70" hotspot_x="14" type="element" link_type="simple" hotspot_y="35">
+    <uuid uuid="{ca7a542c-71f9-5e4d-849b-8c7fc657a3bb}" />
+    <names>
+        <name lang="en">Filter contamination indicator</name>
+        <name lang="pl">Filtr ze wskaźnikiem zanieczyszczeń</name>
+        <name lang="cs">Filtr s ukazatelem znečištění</name>
+        <name lang="nl">Filter met vervuilingsindicator</name>
+        <name lang="fr">Filtre avec indicateur de contamination</name>
+        <name lang="it">Filtro con indicatore di contaminazione</name>
+        <name lang="ar">مُرشّح بمُؤشّر تلوّث</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Filtro con indicatore di contaminazione</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line y1="-28" end2="none" length2="1.5" x1="17" end1="none" x2="23" length1="1.5" y2="-22" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <input x="-7" tagg="label" y="-19.45" rotate="true" text="_" size="9" />
+        <line y1="-28" end2="none" length2="1.5" x1="23" end1="none" x2="17" length1="1.5" y2="-22" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <circle x="15" y="-30" diameter="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="14" end2="none" length2="1.5" x1="20" end1="none" x2="20" length1="1.5" y2="19" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="7" end2="none" length2="1.5" x1="20" end1="none" x2="20" length1="1.5" y2="12" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="1" end2="none" length2="1.5" x1="20" end1="none" x2="20" length1="1.5" y2="5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-5" end2="none" length2="1.5" x1="20" end1="none" x2="20" length1="1.5" y2="-1" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-12" end2="none" length2="1.5" x1="20" end1="none" x2="20" length1="1.5" y2="-7" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-19" end2="none" length2="1.5" x1="20" end1="none" x2="20" length1="1.5" y2="-14" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="0" end2="none" length2="1.5" x1="40" end1="none" x2="50" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="0" end2="none" length2="1.5" x1="-10" end1="none" x2="0" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="0" y5="0" x5="0" x3="40" y4="20" x1="0" y3="0" x4="20" x2="20" y2="-20" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="-10" y="0" orientation="w" uuid="{516b3418-964b-53df-8f6f-4f01339c6ecf}" />
+        <terminal x="50" y="0" orientation="e" uuid="{1effa3c6-895c-5f88-849a-515fea30b354}" />
+    </description>
+</definition>

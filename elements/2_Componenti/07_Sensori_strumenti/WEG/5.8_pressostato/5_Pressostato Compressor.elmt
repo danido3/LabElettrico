@@ -1,0 +1,80 @@
+<definition height="76" link_type="simple" type="element" hotspot_x="30" hotspot_y="40" version="0.80" width="74">
+    <uuid uuid="{86155e01-481a-55d5-bd4d-774e3047a618}" />
+    <names>
+        <name lang="pt">Pressostato</name>
+        <name lang="it">Pressostato compressore</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="description">Pressostato compressore</elementInformation>
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="manufacturer" />
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+    </elementInformations>
+    <informations />
+    <description>
+        <polygon y1="-9" y2="8" y3="30" antialias="false" x1="37" x2="30" closed="false" x3="30" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-8" y2="-8" length1="1.5" length2="1.5" antialias="false" x1="-8" end1="none" x2="-7" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="-6" y2="-5" length1="1.5" length2="1.5" antialias="false" x1="-3" end1="none" x2="-3" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <dynamic_text x="-42" y="-11" z="10" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text_from="ElementInfo" Valignment="AlignTop" uuid="{fec36e90-9775-4d6d-b45d-5f9804ba73c2}" Halignment="AlignLeft" frame="false" text_width="-1">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-11" y="32" z="11" font="Arial,4,-1,5,50,1,0,0,0,0,Itálico" rotation="270" text_from="UserText" Valignment="AlignTop" uuid="{ac97e5e4-8328-46a8-b350-6283d32b1d64}" Halignment="AlignLeft" frame="false" text_width="-1">
+            <text>Motor</text>
+        </dynamic_text>
+        <dynamic_text x="19" y="-12" z="11" font="Arial,4,-1,5,50,1,0,0,0,0,Itálico" rotation="270" text_from="UserText" Valignment="AlignTop" uuid="{ac97e5e4-8328-46a8-b350-6283d32b1d64}" Halignment="AlignLeft" frame="false" text_width="-1">
+            <text>Line</text>
+        </dynamic_text>
+        <line y1="-8" y2="-7" length1="1.5" length2="1.5" antialias="false" x1="-3" end1="none" x2="-3" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <dynamic_text x="-11" y="-12" z="11" font="Arial,4,-1,5,50,1,0,0,0,0,Itálico" rotation="270" text_from="UserText" Valignment="AlignTop" uuid="{ac97e5e4-8328-46a8-b350-6283d32b1d64}" Halignment="AlignLeft" frame="false" text_width="-1">
+            <text>Line</text>
+        </dynamic_text>
+        <dynamic_text x="19" y="32" z="11" font="Arial,4,-1,5,50,1,0,0,0,0,Itálico" rotation="270" text_from="UserText" Valignment="AlignTop" uuid="{ac97e5e4-8328-46a8-b350-6283d32b1d64}" Halignment="AlignLeft" frame="false" text_width="-1">
+            <text>Motor</text>
+        </dynamic_text>
+        <line y1="-8" y2="-8" length1="1.5" length2="1.5" antialias="false" x1="-4" end1="none" x2="-3" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="-2" y2="2" length1="1.5" length2="1.5" antialias="false" x1="-3" end1="none" x2="-3" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="-8" y2="-8" length1="1.5" length2="1.5" antialias="false" x1="-10" end1="none" x2="-9" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="0" y2="0" length1="1.5" length2="1.5" antialias="false" x1="28" end1="none" x2="30" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text text="2" x="33" y="16" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <line y1="-8" y2="-8" length1="1.5" length2="1.5" antialias="false" x1="-6" end1="none" x2="-5" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="-4" y2="-3" length1="1.5" length2="1.5" antialias="false" x1="-3" end1="none" x2="-3" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="0" y2="0" length1="1.5" length2="1.5" antialias="false" x1="32" end1="none" x2="33" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text text="2" x="3" y="16" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <text text="1" x="33" y="-11.05" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <line y1="0" y2="0" length1="1.5" length2="1.5" antialias="false" x1="-5.75" end1="none" x2="3.25" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="0" y2="0" length1="1.5" length2="1.5" antialias="false" x1="3" end1="none" x2="5" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text text="P" x="-16" y="5" font="Sans Serif,8,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <rect height="15" antialias="false" x="-21" y="-7" rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:none;color:black" width="15" />
+        <text text="1" x="3" y="-11.05" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <line y1="-7" y2="-7" length1="1.5" length2="1.5" antialias="true" x1="30" end1="none" x2="38" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="0" y2="0" length1="1.5" length2="1.5" antialias="false" x1="4" end1="none" x2="6" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <polygon y1="-30.05" y2="-7.05" y3="-7.05" antialias="false" x1="0" x2="0" closed="false" x3="8" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="-30.05" y2="-7.05" y3="-7.05" antialias="false" x1="30" x2="30" closed="false" x3="38" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="0" y2="0" length1="1.5" length2="1.5" antialias="false" x1="8" end1="none" x2="10" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="0" y2="0" length1="1.5" length2="1.5" antialias="false" x1="12" end1="none" x2="14" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="0" y2="0" length1="1.5" length2="1.5" antialias="false" x1="16" end1="none" x2="18" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="0" y2="0" length1="1.5" length2="1.5" antialias="false" x1="20" end1="none" x2="22" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="0" y2="0" length1="1.5" length2="1.5" antialias="false" x1="24" end1="none" x2="26" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="-7" y2="-7" length1="1.5" length2="1.5" antialias="true" x1="0" end1="none" x2="8" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <rect height="2" antialias="false" x="-17" y="-11" rx="0.5" ry="0.5" style="line-style:normal;line-weight:thin;filling:red;color:black" width="6" />
+        <line y1="-8" y2="-8" length1="1.5" length2="1.5" antialias="false" x1="-12" end1="none" x2="-11" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <rect height="2" antialias="false" x="-15" y="-9" rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:gray;color:black" width="2" />
+        <line y1="-8" y2="-9" length1="1.5" length2="1.5" antialias="false" x1="-15" end1="none" x2="-14" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="-7" y2="-9" length1="1.5" length2="1.5" antialias="false" x1="-15" end1="none" x2="-13" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="-8" y2="-7" length1="1.5" length2="1.5" antialias="false" x1="-13" end1="none" x2="-14" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <rect height="4" antialias="false" x="-5" y="-2" rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:none;color:black" width="4" />
+        <polygon y1="-9" y2="8" y3="30" antialias="false" x1="7" x2="0" closed="false" x3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal orientation="n" x="30" y="-30" name="" uuid="{ab3263dd-020c-5f64-994f-22c947091ca5}" />
+        <terminal orientation="s" x="0" y="30" name="" uuid="{ebc197e1-c3f0-52a0-9e42-5ad3ca679c5c}" />
+        <terminal orientation="n" x="0" y="-30" name="" uuid="{dd43d7b8-b897-5929-8b6a-fc489094c8ca}" />
+        <terminal orientation="s" x="30" y="30" name="" uuid="{82a515b9-9508-5713-b3e6-8a0d3af14e95}" />
+    </description>
+</definition>

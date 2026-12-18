@@ -49,6 +49,30 @@ CASI = [
 ]
 
 
+RACCOLTE = os.path.join(BASE, 'strumenti', 'controlla_raccolte.py')
+
+
+def raccolte():
+    """Controllo leggero delle raccolte aggiuntive: quelle attuali passano, un file rotto no."""
+    ris = []
+    p = subprocess.run([sys.executable, RACCOLTE, os.path.join(BASE, 'elements'), LAB], capture_output=True, text=True)
+    ris.append(p.returncode == 0); print('%-4s %s' % ('OK' if ris[-1] else 'NO', 'raccolte attuali senza errori'))
+    if not ris[-1]: print(p.stdout[-800:])
+    tmp = tempfile.mkdtemp()
+    try:
+        r = os.path.join(tmp, '9_Prova', 'sotto'); os.makedirs(r)
+        for d in (os.path.join(tmp, '9_Prova'), r):
+            open(os.path.join(d, 'qet_directory'), 'w').write('<qet-directory><names><name lang="it">x</name></names></qet-directory>')
+        open(os.path.join(r, 'rotto.elmt'), 'w').write('<definition type="element"><names>')
+        os.makedirs(os.path.join(tmp, '9_Prova', 'senza_nome'))
+        p = subprocess.run([sys.executable, RACCOLTE, tmp], capture_output=True, text=True)
+        ris.append(p.returncode == 1 and 'XML non valido' in p.stdout and 'manca qet_directory' in p.stdout)
+        print('%-4s %s' % ('OK' if ris[-1] else 'NO', 'raccolta con file rotto e cartella senza qet_directory'))
+    finally:
+        shutil.rmtree(tmp)
+    return ris
+
+
 def main():
     rc, out = esegui(LIB, LAB)
     ok = [rc == 0]
@@ -59,6 +83,7 @@ def main():
     rc, out = esegui(vuota, LAB)
     ok.append(rc == 1 and 'nessun simbolo trovato' in out); print('%-4s %s' % ('OK' if ok[-1] else 'NO', 'cartella vuota'))
     shutil.rmtree(vuota)
+    ok += raccolte()
     print('\n%d test su %d superati' % (sum(ok), len(ok)))
     sys.exit(0 if all(ok) else 1)
 

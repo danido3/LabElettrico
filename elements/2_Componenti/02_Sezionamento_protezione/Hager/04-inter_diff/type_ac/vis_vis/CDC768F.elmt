@@ -1,0 +1,63 @@
+<definition height="90" hotspot_x="46" width="120" link_type="master" version="0.80" type="element" hotspot_y="37">
+    <uuid uuid="{26f7ca14-1c43-5a19-97d6-af95d3b08a42}" />
+    <names>
+        <name lang="fr">CDC768F-Interrupteur différentiel 2P 63A 30mA type AC</name>
+        <name lang="it">CDC768F-Interruttore differenziale 2P 63A 30mA tipo AC</name>
+    </names>
+    <kindInformations>
+        <kindInformation show="1" name="state">NO</kindInformation>
+        <kindInformation show="1" name="type">protection</kindInformation>
+        <kindInformation show="1" name="number">1</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="description">Interrupteur différentiel 2P 63A 30mA type AC</elementInformation>
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="manufacturer">Hager</elementInformation>
+        <elementInformation show="1" name="designation">CDC768F</elementInformation>
+        <elementInformation show="1" name="supplier" />
+    </elementInformations>
+    <informations>S.DEFFAUX
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line x1="10" antialias="false" end1="none" length2="1.5" length1="1.5" y1="4" y2="40" end2="none" x2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="-30" x3="-35" antialias="true" y1="3" y2="0" closed="false" x2="-30" y3="-20" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <polygon x1="-20" x3="-25" antialias="true" y1="5" y2="0" closed="false" x2="-20" y3="-20" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="-10" antialias="false" end1="none" length2="1.5" length1="1.5" y1="4" y2="40" end2="none" x2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <dynamic_text font="Sans Serif,9,-1,5,50,0,0,0,0,0" Halignment="AlignLeft" z="6" text_width="-1" rotation="0" frame="false" uuid="{7c189aba-a86c-4286-964d-b437612ed744}" text_from="ElementInfo" x="20" y="-18" Valignment="AlignTop">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="-22" antialias="false" end1="none" length2="1.5" length1="1.5" y1="-10" y2="-10" end2="none" x2="8" style="line-style:dashed;line-weight:thin;filling:none;color:black" />
+        <polygon x1="-10" x3="-15" antialias="true" y1="3" y2="0" closed="false" x2="-10" y3="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="10" x3="5" antialias="true" y1="3" y2="0" closed="false" x2="10" y3="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="-10" antialias="false" end1="none" length2="1.5" length1="1.5" y1="-30" y2="-20" end2="none" x2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="-8" antialias="true" end1="none" length2="1.5" length1="1.5" y1="-22" y2="-18" end2="none" x2="-12" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="-12" antialias="true" end1="none" length2="1.5" length1="1.5" y1="-22" y2="-18" end2="none" x2="-8" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="10" antialias="false" end1="none" length2="1.5" length1="1.5" y1="-30" y2="-20" end2="none" x2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="12" antialias="true" end1="none" length2="1.5" length1="1.5" y1="-22" y2="-18" end2="none" x2="8" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="8" antialias="true" end1="none" length2="1.5" length1="1.5" y1="-22" y2="-18" end2="none" x2="12" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text font="Sans Serif,9,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" text="63A" x="22" y="20" />
+        <text font="Sans Serif,9,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" text="30mA" x="22" y="34" />
+        <line x1="-10" antialias="false" end1="none" length2="1.5" length1="1.5" y1="35" y2="35" end2="none" x2="-30" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="-30" antialias="false" end1="none" length2="1.5" length1="1.5" y1="35" y2="20" end2="none" x2="-30" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <rect rx="0" ry="0" antialias="false" height="10" width="4" style="line-style:normal;line-weight:thin;filling:none;color:black" x="-32" y="10" />
+        <line x1="-30" antialias="false" end1="none" length2="1.5" length1="1.5" y1="10" y2="3" end2="none" x2="-30" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <polygon x1="-30" y5="-20" x3="-20" y4="-20" antialias="false" y1="-20" y2="-25" closed="false" x2="-30" x4="-20" y3="-25" style="line-style:normal;line-weight:thin;filling:none;color:black" x5="-20" />
+        <line x1="-20" antialias="false" end1="none" length2="1.5" length1="1.5" y1="5" y2="5" end2="none" x2="10" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="-40" antialias="false" end1="none" length2="1.5" length1="1.5" y1="-10" y2="-10" end2="none" x2="-35" style="line-style:dashdotted;line-weight:thin;filling:none;color:black" />
+        <polygon x1="-38" y5="-7" x3="-40" y4="-7" antialias="false" y1="-13" y2="-13" closed="false" x2="-40" x4="-38" y3="-7" style="line-style:normal;line-weight:thin;filling:none;color:black" x5="-38" />
+        <rect rx="5" ry="5" antialias="false" height="10" width="40" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-20" y="20" />
+        <text font="Sans Serif,9,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" text="Type AC" x="22" y="44" />
+        <terminal name="" uuid="{487ff578-372d-5cef-90c7-44ede9f24856}" orientation="s" x="10" y="40" />
+        <terminal name="" uuid="{f13cd4b4-ca26-558e-bd6a-e03bb50c9e63}" orientation="s" x="-10" y="40" />
+        <terminal name="" uuid="{226ecdc1-488b-5fff-a21a-f8d9db9003b0}" orientation="n" x="-10" y="-30" />
+        <terminal name="" uuid="{70e35752-3ed8-54d6-9931-fd5b5d623434}" orientation="n" x="10" y="-30" />
+    </description>
+</definition>

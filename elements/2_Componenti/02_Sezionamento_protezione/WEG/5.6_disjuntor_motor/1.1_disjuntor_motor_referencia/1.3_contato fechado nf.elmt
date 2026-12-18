@@ -1,0 +1,29 @@
+<definition version="0.90" type="element" link_type="slave" height="50" hotspot_x="5" hotspot_y="24" width="20">
+    <uuid uuid="{33c5d830-88ea-5091-b8bf-a7e2de1f4a0f}" />
+    <names>
+        <name lang="pt">CONTATO FECHADO NF</name>
+        <name lang="it">Contatto chiuso NC</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">simple</kindInformation>
+        <kindInformation name="state">NC</kindInformation>
+        <kindInformation name="number">1</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="description" show="1">Contatto chiuso NC</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <text text="NF" rotation="0" x="4" y="14" font="Sans Serif,4,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text text="C" rotation="0" x="4" y="-10" font="Sans Serif,4,-1,5,50,0,0,0,0,0" color="#000000" />
+        <polygon x4="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" closed="false" y1="-8" y2="8" y3="14" x1="6" y4="20" x2="0" x3="0" />
+        <dynamic_text rotation="0" x="-29" y="-12" Valignment="AlignTop" z="6" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal" Halignment="AlignLeft" keep_visual_rotation="true" text_from="ElementInfo" uuid="{9f7c906e-0056-4fa9-a189-12afcd4b9852}" frame="false" text_width="-1">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <polygon antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" closed="false" y1="-20" y2="-5" y3="-5" x1="0" x2="0" x3="8" />
+        <terminal x="0" y="-20" type="Generic" name="" uuid="{1db4f086-1ca4-5470-9bcc-02d826cf4f97}" orientation="n" />
+        <terminal x="0" y="20" type="Generic" name="" uuid="{65c1601a-8556-5013-a9e3-1300158fceb9}" orientation="s" />
+    </description>
+</definition>

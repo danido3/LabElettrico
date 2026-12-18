@@ -1,0 +1,33 @@
+<definition hotspot_x="24" version="0.80" width="50" height="50" link_type="simple" type="element" hotspot_y="24">
+    <uuid uuid="{ad1e7840-3e25-5b05-9baa-8ef83ef6ab8b}" />
+    <names>
+        <name lang="en">Piston vacuum pump</name>
+        <name lang="fr">Pompe à piston</name>
+        <name lang="it">Pompa per vuoto a pistone</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Pompa per vuoto a pistone</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <circle style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" diameter="30" x="-15" y="-15" />
+        <dynamic_text rotation="0" Valignment="AlignTop" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" text_width="-1" frame="false" x="-7" z="2" font="Sans Serif,9,-1,5,50,0,0,0,0,0" Halignment="AlignLeft" y="5.55" text_from="ElementInfo">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line length1="1.5" x2="15" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="0" y2="0" x1="20" end2="none" length2="1.5" />
+        <line length1="1.5" x2="-15" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="0" y2="0" x1="-20" end2="none" length2="1.5" />
+        <line length1="1.5" x2="7" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="-7" y2="13" x1="13" end2="none" length2="1.5" />
+        <line length1="1.5" x2="-13" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="13" y2="-7" x1="-7" end2="none" length2="1.5" />
+        <line length1="1.5" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="-20" y2="-15" x1="0" end2="none" length2="1.5" />
+        <line length1="1.5" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="20" y2="15" x1="0" end2="none" length2="1.5" />
+        <line length1="1.5" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="-8" y2="7" x1="0" end2="none" length2="1.5" />
+        <line length1="1.5" x2="6" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="-8" y2="-8" x1="-6" end2="none" length2="1.5" />
+        <terminal x="0" y="-20" orientation="n" uuid="{d5a7b923-ea40-5c40-9866-e0c617d352b1}" />
+        <terminal x="20" y="0" orientation="e" uuid="{c2a72a9d-9695-5ca8-800f-70d503eeaa79}" />
+        <terminal x="-20" y="0" orientation="w" uuid="{bfa78eb6-cfd8-5071-ac38-84a4f80fb461}" />
+        <terminal x="0" y="20" orientation="s" uuid="{2b81df54-b5c5-5b3a-b840-c209adcd409c}" />
+    </description>
+</definition>

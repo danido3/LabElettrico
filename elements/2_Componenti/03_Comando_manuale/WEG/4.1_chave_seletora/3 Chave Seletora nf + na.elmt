@@ -1,0 +1,51 @@
+<definition height="70" link_type="simple" type="element" hotspot_x="10" hotspot_y="34" version="0.80" width="62">
+    <uuid uuid="{9cfafe38-89b2-58f1-a631-6d9616438114}" />
+    <names>
+        <name lang="pt">Chave Seletora 1nf + 1na</name>
+        <name lang="it">Selettore NC + NA</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="description">Chave Seletora 1nf + 1na</elementInformation>
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="manufacturer">WEG</elementInformation>
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="supplier" />
+    </elementInformations>
+    <informations />
+    <description>
+        <line y1="1" y2="1" length1="1.5" length2="1.5" antialias="false" x1="31" end1="none" x2="28" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text text="4" x="43" y="25" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <line y1="1" y2="1" length1="1.5" length2="1.5" antialias="false" x1="10.25" end1="none" x2="7.25" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="1" y2="1" length1="1.5" length2="1.5" antialias="false" x1="35" end1="none" x2="33" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="7" y2="7" length1="1.5" length2="1.5" antialias="false" x1="-2.15" end1="none" x2="0" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="1" y2="1" length1="1.5" length2="1.5" antialias="false" x1="20" end1="none" x2="17" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="1" y2="1" length1="1.5" length2="1.5" antialias="false" x1="15" end1="none" x2="12.25" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="1" y2="1" length1="1.5" length2="1.5" antialias="false" x1="25" end1="none" x2="22" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="-5" y2="-5" length1="1.5" length2="1.5" antialias="true" x1="15" end1="none" x2="20" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text text="3" x="43" y="-19" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <line y1="-30" y2="-6" length1="1.5" length2="1.5" antialias="true" x1="40" end1="none" x2="40" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="1" y2="1" length1="1.5" length2="1.5" antialias="false" x1="5.25" end1="none" x2="2.25" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text text="2" x="13.25" y="25" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <polygon y1="-5" y2="10" y3="30" antialias="false" x1="31" x2="40" closed="false" x3="40" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="30" y2="15" y3="-5" antialias="false" x1="10" y4="-5" x2="10" y5="-30" closed="false" x3="18" x4="10" x5="10" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text text="1" x="13.25" y="-19" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <line y1="10" y2="-7" length1="1.5" length2="1.5" antialias="false" x1="12" end1="none" x2="19" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="1" y2="1" length1="1.5" length2="1.5" antialias="false" x1="0.25" end1="none" x2="-2.75" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="-4" y2="7" length1="1.5" length2="1.5" antialias="false" x1="-2.9" end1="none" x2="-2.9" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-4" y2="-4" length1="1.5" length2="1.5" antialias="false" x1="-5.75" end1="none" x2="-2.9" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <dynamic_text x="-26.75" y="-8" z="38" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal" rotation="0" text_from="ElementInfo" Valignment="AlignTop" uuid="{789e6c6f-9e57-4d4c-9b1c-155aca2381ed}" Halignment="AlignLeft" frame="false" text_width="-1">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <terminal orientation="n" x="40" y="-30" name="" uuid="{a9e6a085-3bd0-5322-95ec-f7fdab421458}" />
+        <terminal orientation="s" x="40" y="30" name="" uuid="{a9f67dd8-6542-553c-b4b6-c3dfd27f2755}" />
+        <terminal orientation="n" x="10" y="-30" name="" uuid="{952971c0-e7da-5fef-bd8b-af5f194966eb}" />
+        <terminal orientation="s" x="10" y="30" name="" uuid="{aba37649-37e7-562e-9b2b-cab5bafb2b51}" />
+    </description>
+</definition>

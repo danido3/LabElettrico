@@ -1,0 +1,26 @@
+<definition height="20" version="0.5" width="30" hotspot_x="14" type="element" link_type="simple" hotspot_y="10">
+    <uuid uuid="{49dfce29-0048-53f4-b8a3-2039eb3e5d9a}" />
+    <names>
+        <name lang="en">Cable Connection - 1</name>
+        <name lang="pl">Połączenie przewodu - 1</name>
+        <name lang="nl">Verbinding 1</name>
+        <name lang="cs">Spojení vedení - 1</name>
+        <name lang="el">Σύνδεσμος</name>
+        <name lang="it">Connessione cavo - 1</name>
+        <name lang="fr">Câble de connection - 1</name>
+        <name lang="ar">كابل ربط - 1</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Connessione cavo - 1</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <circle x="-1.15" y="-1.15" diameter="2.3" antialias="true" style="line-style:normal;line-weight:normal;filling:black;color:black" />
+        <input x="-14" tagg="label" y="-11.5" rotate="true" text="_" size="9" />
+        <line y1="0" end2="none" length2="1.5" x1="-10" end1="none" x2="10" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="-10" y="0" orientation="w" uuid="{c13a844d-709b-5676-827a-82d448d9f479}" />
+        <terminal x="10" y="0" orientation="e" uuid="{74df1678-5a96-5e4a-8e21-efd962ad7575}" />
+    </description>
+</definition>

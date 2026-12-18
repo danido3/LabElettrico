@@ -1,0 +1,86 @@
+<definition width="510" version="0.4" hotspot_x="36" hotspot_y="50" height="100" type="element" ic="true" link_type="master">
+    <uuid uuid="{26a6bb5d-0a92-583e-9ddb-b2c84ff79466}" />
+    <names>
+        <name lang="ar">Wago 750-430</name>
+        <name lang="de">Wago 750-430</name>
+        <name lang="ru">Wago 750-430</name>
+        <name lang="pt">Wago 750-430</name>
+        <name lang="el">Wago 750-430</name>
+        <name lang="en">Wago 750-430</name>
+        <name lang="it">Wago 750-430</name>
+        <name lang="fr">Wago 750-430</name>
+        <name lang="pl">Wago 750-430</name>
+        <name lang="es">Wago 750-430</name>
+        <name lang="nl">Wago 750-430</name>
+        <name lang="cs">Wago 750-430</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Wago 750-430</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>
+		Author: RDS for QelectroTech
+		Ref: K750-430
+    </informations>
+    <description>
+        <text x="375" y="27" size="4" text="DI8" />
+        <text x="74" y="28" size="4" text="DI 3" />
+        <rect width="480" x="-30" y="-40" antialias="false" height="80" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="335" y="27" size="4" text="DI6" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:green" y1="-38.9694" x1="210" y2="38.9669" x2="210" />
+        <text x="35" y="27" size="4" text="DI 1" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:green" y1="-39.9694" x1="260" y2="37.9669" x2="260" />
+        <text x="275" y="27" size="4" text="DI4" />
+        <rect width="53" x="-14.25" y="-36.917" antialias="false" height="13.9673" style="line-style:normal;line-weight:normal;filling:green;color:green" />
+        <text x="235" y="28" size="4" text="DI2" />
+        <text x="175" y="27" size="4" text="DI7" />
+        <arc width="6" x="207" y="41" antialias="true" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" start="-180" angle="-180" />
+        <text x="135" y="27" size="4" text="DI5" />
+        <text x="-6" y="-26" size="6" text="750-430" />
+        <arc width="6" x="257" y="41" antialias="true" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" start="-180" angle="-180" />
+        <arc width="6" x="157" y="41" antialias="true" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" start="-180" angle="-84" />
+        <arc width="6" x="157" y="41" antialias="true" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" start="-180" angle="-180" />
+        <rect width="12" x="436.75" y="-38.95" antialias="false" height="78" style="line-style:normal;line-weight:normal;filling:green;color:green" />
+        <rect width="12" x="-29.25" y="-38.95" antialias="false" height="78" style="line-style:normal;line-weight:normal;filling:green;color:green" />
+        <text x="446.75" y="12.05" size="6" rotation="270" text="K-BUS" />
+        <text x="-19.25" y="12.05" size="6" rotation="270" text="K-BUS" />
+        <text x="377" y="37" size="4" text="8" />
+        <text x="338" y="37" size="4" text="7" />
+        <text x="278" y="37" size="4" text="6" />
+        <text x="238" y="37" size="4" text="5" />
+        <text x="177" y="37" size="4" text="4" />
+        <text x="138" y="37" size="4" text="3" />
+        <text x="78" y="37" size="4" text="2" />
+        <text x="38" y="37" size="4" text="1" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:green" y1="-39.9694" x1="160" y2="37.9669" x2="160" />
+        <input x="451" y="-27.5" size="9" rotate="true" text="_" tagg="label" />
+        <line x1="260" y1="-45" x2="260" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="260" y="-50" orientation="n" uuid="{8264883f-dfea-5ceb-b34c-0bdc0e71e27d}" />
+        <line x1="210" y1="-45" x2="210" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="210" y="-50" orientation="n" uuid="{d384b2be-7793-5528-bed7-381ae49064a4}" />
+        <line x1="40" y1="45" x2="40" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" y="50" orientation="s" uuid="{d877d1e6-c544-5c55-9c11-35a356f09e35}" />
+        <line x1="80" y1="45" x2="80" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="80" y="50" orientation="s" uuid="{aa265f75-754a-5ecc-a19a-cf0d5796c50b}" />
+        <line x1="140" y1="45" x2="140" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="140" y="50" orientation="s" uuid="{3822c5b7-a256-59b1-bd5a-77787566ff22}" />
+        <line x1="180" y1="45" x2="180" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="180" y="50" orientation="s" uuid="{a723e25f-4e87-514c-b11b-f5f5ca00dcc2}" />
+        <line x1="240" y1="45" x2="240" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="240" y="50" orientation="s" uuid="{28158b81-2382-5a13-b15b-d8965598cb2f}" />
+        <line x1="280" y1="45" x2="280" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="280" y="50" orientation="s" uuid="{f85b20a6-e99c-52b0-b5b0-fdda3c10ee22}" />
+        <line x1="340" y1="45" x2="340" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="340" y="50" orientation="s" uuid="{9796bb92-cfb5-56f2-ba46-ff64febada74}" />
+        <line x1="380" y1="45" x2="380" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="380" y="50" orientation="s" uuid="{ccd381a7-df94-5546-9f30-1e5a42e5b696}" />
+        <line x1="160" y1="-45" x2="160" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="160" y="-50" orientation="n" uuid="{97087470-cb16-53c6-bb65-5dbfe3ebdb5f}" />
+        <line x1="160" y1="41" x2="160" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="160" y="40" orientation="s" uuid="{86583195-3b47-5859-a5e8-c73597c38c0c}" />
+        <line x1="210" y1="41" x2="210" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="210" y="40" orientation="s" uuid="{33e709c7-bb47-5ccc-9f8a-a0092a3b8e44}" />
+        <line x1="260" y1="41" x2="260" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="260" y="40" orientation="s" uuid="{94a020cd-c555-549c-82d2-70818620d02e}" />
+    </description>
+</definition>

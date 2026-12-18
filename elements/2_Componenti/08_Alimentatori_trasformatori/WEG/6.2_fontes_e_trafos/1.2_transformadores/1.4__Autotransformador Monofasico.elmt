@@ -1,0 +1,49 @@
+<definition width="120" link_type="simple" type="element" hotspot_x="101" hotspot_y="44" version="0.80" height="100">
+    <uuid uuid="{d85286bf-91b4-5a36-ab98-d3c3eafce502}" />
+    <names>
+        <name lang="pr">Autotranformador Monofasico</name>
+        <name lang="it">Autotrasformatore monofase</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Autotrasformatore monofase</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <text rotation="0" color="#000000" x="-91" y="-20" text="Tensão de Entrada" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="0" x="5" width="5" y="-7.5" angle="-180" antialias="true" height="5" />
+        <text rotation="0" color="#000000" x="-92" y="10" text="Tensão de Saida" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-93" width="45" y="14" rx="0" ry="0" antialias="false" height="12" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="0" x="0" width="5" y="-7.5" angle="-180" antialias="true" height="5" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-93" width="45" y="-16" rx="0" ry="0" antialias="false" height="12" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-93" width="45" y="41" rx="0" ry="0" antialias="false" height="12" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="0" x="-5" width="5" y="-7.5" angle="-180" antialias="true" height="5" />
+        <text rotation="0" color="#000000" x="-93" y="38" text="Potência" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="0" x="-10" width="5" y="-7.5" angle="-180" antialias="true" height="5" />
+        <line y1="-40" y2="-6" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" x2="-10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <line y1="-40" y2="-5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="10" x2="10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <line y1="40" y2="-5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="10" x2="10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <line y1="40" y2="-5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" x2="0" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <dynamic_text rotation="0" text_from="ElementInfo" uuid="{26a3d40a-7c5a-4c2e-aef8-5b6358b6603e}" Valignment="AlignTop" x="-63" y="-51" Halignment="AlignLeft" z="39" frame="false" text_width="-1" font="Sans Serif,8,-1,5,50,0,0,0,0,0">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-91" y="36" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_VA</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-94" y="-21" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_Vca</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-93" y="9" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_Vca</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal orientation="s" name="" uuid="{2b4456ca-21e7-579a-98b7-d0feede3ab64}" x="10" y="40" />
+        <terminal orientation="n" name="" uuid="{68b6fa8f-6578-5c68-9379-aba61574fa13}" x="-10" y="-40" />
+        <terminal orientation="n" name="" uuid="{2b5854af-bcd4-5b71-916b-caaded1c9c0e}" x="10" y="-40" />
+        <terminal orientation="s" name="" uuid="{bcce0cac-db36-52b2-a913-ec9114367443}" x="0" y="40" />
+    </description>
+</definition>

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="490" height="570" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{c466284e-27e5-571d-a903-388596b61e4e}" />
+    <names><name lang="it">Inverter SolarEdge Home Hub SE3000H 3.0 kW 1F</name>
+        <name lang="en">SolarEdge Home Hub SE3000H 3.0 kW 1F</name>
+        <name lang="sl">SolarEdge Home Hub SE3000H 3.0 kW 1F</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="manufacturer" show="1">SolarEdge</elementInformation>
+        <elementInformation name="manufacturer_reference" show="1">SLESE3000H-RWBMNBF54</elementInformation>
+        <elementInformation name="designation" show="1">SolarEdge Home Hub SE3000H 3.0 kW 1F</elementInformation>
+        <elementInformation name="description" show="1">hibridni razsmernik; 1 MPPT, nizov na MPPT [2], U_dc max 480 V, MPPT - V, I max - A; komunikacija: RS485-1 (B, A, G) – števec SolarEdge ali tuji (Modbus); terminacija s stikali, RS485-2 (B, A, G) – veriga leader/follower, vtič 'Backup Interface': 12V +/-, RSD -/+, RS485 G/A/B (do Home Backup Interface), vtič '2nd Inv. / Battery': RSD -/+ (RSD več razsmernikov), Battery G/En/A/B, Ethernet RJ45 (LAN, CAT5e/6), SolarEdge Home Network (vgrajen plug-in + antena; Inline Meter, Smart Energy Hot Water, Home Battery 400V), Wi-Fi (opcijska antena), LTE (opcija), SetApp (vgrajena Wi-Fi dostopna točka)</elementInformation>
+        <elementInformation name="notes" show="1">Viri: SolarEdge Home Hub Inverter Single Phase, for Europe – datasheet DS-000198-EU (22. 8. 2023); kopija uradnega SolarEdge dokumenta (vir: portal.segen.co.uk) str. 2; SolarEdge Home Hub-Wechselrichter Einphasig – Datenblatt DS-000198-DE (24. 8. 2023); kopija uradnega SolarEdge dokumenta (vir: vpsolar.com) str. 2; Home Hub Inverter – Single Phase Quick Installation Guide for Europe models SEXXXXH-RWMBNBF54, Rev 1.2 (julij 2023); kopija uradnega SolarEdge dokumenta (vir: cdn.shopify.com) str. 1 (A montaža, B ožičenje AC/PV/baterija, zaščita 28/50 A), 2 (C LAN, D baterija G En A B, E Home Network, F Backup Interface 12V/RSD/RS485, G več razsmernikov RS485-2, H števec RS485-1 in RSD); Home Hub Inverter – Single Phase Quick Installation Guide For Europe (marec 2023); kopija uradnega SolarEdge dokumenta (vir: portal.segen.co.uk) str. 1 (masa 12,6 kg na sliki montaže), 2; teh_iz_ponudb (skupine/A5_solaredge.json) – vir v zapisu: goodenergy.co.uk SolarEdge-inverter-datasheet.pdf; vrednosti tokov/napetosti potrjene z DS-000198-EU str. -</elementInformation>
+        <elementInformation name="mass_kg" show="1">12</elementInformation>
+        <elementInformation name="width" show="1">370</elementInformation>
+        <elementInformation name="height" show="1">459</elementInformation>
+        <elementInformation name="depth" show="1">154</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Viri: SolarEdge Home Hub Inverter Single Phase, for Europe – datasheet DS-000198-EU (22. 8. 2023); kopija uradnega SolarEdge dokumenta (vir: portal.segen.co.uk) str. 2; SolarEdge Home Hub-Wechselrichter Einphasig – Datenblatt DS-000198-DE (24. 8. 2023); kopija uradnega SolarEdge dokumenta (vir: vpsolar.com) str. 2; Home Hub Inverter – Single Phase Quick Installation Guide for Europe models SEXXXXH-RWMBNBF54, Rev 1.2 (julij 2023); kopija uradnega SolarEdge dokumenta (vir: cdn.shopify.com) str. 1 (A montaža, B ožičenje AC/PV/baterija, zaščita 28/50 A), 2 (C LAN, D baterija G En A B, E Home Network, F Backup Interface 12V/RSD/RS485, G več razsmernikov RS485-2, H števec RS485-1 in RSD); Home Hub Inverter – Single Phase Quick Installation Guide For Europe (marec 2023); kopija uradnega SolarEdge dokumenta (vir: portal.segen.co.uk) str. 1 (masa 12,6 kg na sliki montaže), 2; teh_iz_ponudb (skupine/A5_solaredge.json) – vir v zapisu: goodenergy.co.uk SolarEdge-inverter-datasheet.pdf; vrednosti tokov/napetosti potrjene z DS-000198-EU str. -
+Drawn with terminals2qet 0.2.0 from the terminal table</informations>
+    <description>
+        <rect x="0" y="0" width="440" height="530" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="190" y1="0" x2="190" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="193" y="26.79" text="PV1+" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="210" y1="0" x2="210" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="213" y="26.79" text="PV1-" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="230" y1="0" x2="230" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="233" y="26.79" text="PV2+" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="250" y1="0" x2="250" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="253" y="26.79" text="PV2-" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="182" y="2" width="76" height="37.79" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="182" y1="27.79" x2="258" y2="27.79" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="200" y1="2" x2="200" y2="27.79" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="220" y1="2" x2="220" y2="27.79" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="240" y1="2" x2="240" y2="27.79" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="215.05" y="36.79" text="PV" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="200" y1="530" x2="200" y2="540" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="203" y="527" text="L" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="220" y1="530" x2="220" y2="540" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="223" y="527" text="N" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="240" y1="530" x2="240" y2="540" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="243" y="527" text="PE" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="192" y="500.1" width="56" height="27.9" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="192" y1="512.1" x2="248" y2="512.1" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="210" y1="512.1" x2="210" y2="528" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="230" y1="512.1" x2="230" y2="528" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="210.1" y="509.1" text="GRID" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <rect x="2" y="62" width="30" height="56" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="2" y1="80" x2="32" y2="80" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="9.58" y="73" text="BAT" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="2" y1="100" x2="32" y2="100" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="0" y1="90" x2="-10" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="4" y="93" text="BAT+" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="36" y="93" text="Home Battery 400V + (MC4)" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="0" y1="110" x2="-10" y2="110" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="4" y="113" text="BAT-" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="36" y="113" text="Home Battery 400V - (MC4)" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="378" y="62" width="60" height="416" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="80" x2="438" y2="80" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="400.58" y="73" text="COM" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="378" y1="100" x2="438" y2="100" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="120" x2="438" y2="120" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="140" x2="438" y2="140" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="160" x2="438" y2="160" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="180" x2="438" y2="180" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="200" x2="438" y2="200" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="220" x2="438" y2="220" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="240" x2="438" y2="240" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="260" x2="438" y2="260" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="280" x2="438" y2="280" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="300" x2="438" y2="300" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="320" x2="438" y2="320" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="340" x2="438" y2="340" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="360" x2="438" y2="360" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="380" x2="438" y2="380" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="400" x2="438" y2="400" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="420" x2="438" y2="420" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="440" x2="438" y2="440" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="378" y1="460" x2="438" y2="460" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="440" y1="90" x2="450" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="93" text="RS485-1 B" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="260.68" y="93" text="RS485-1 B – števec (Modbus)" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="110" x2="450" y2="110" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="113" text="RS485-1 A" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="297.79" y="113" text="RS485-1 A – števec" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="130" x2="450" y2="130" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="133" text="RS485-1 G" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="297.79" y="133" text="RS485-1 G – števec" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="150" x2="450" y2="150" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="153" text="RS485-2 B" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="260.68" y="153" text="RS485-2 B – leader/follower" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="170" x2="450" y2="170" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="173" text="RS485-2 A" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="260.68" y="173" text="RS485-2 A – leader/follower" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="190" x2="450" y2="190" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="193" text="RS485-2 G" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="260.68" y="193" text="RS485-2 G – leader/follower" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="210" x2="450" y2="210" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="213" text="BI 12V+" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="252.43" y="213" text="vtič 'Backup Interface' 12V +" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="230" x2="450" y2="230" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="233" text="BI 12V-" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="252.43" y="233" text="vtič 'Backup Interface' 12V -" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="250" x2="450" y2="250" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="253" text="BI RSD-" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="256.56" y="253" text="vtič 'Backup Interface' RSD…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="270" x2="450" y2="270" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="273" text="BI RSD+" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="252.43" y="273" text="vtič 'Backup Interface' RSD +" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="290" x2="450" y2="290" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="293" text="BI G" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="248.31" y="293" text="vtič 'Backup Interface' RS485…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="310" x2="450" y2="310" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="313" text="BI A" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="248.31" y="313" text="vtič 'Backup Interface' RS485…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="330" x2="450" y2="330" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="333" text="BI B" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="248.31" y="333" text="vtič 'Backup Interface' RS485…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="350" x2="450" y2="350" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="353" text="2INV RSD-" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="248.31" y="353" text="vtič '2nd Inv.' RSD - (RSD ve…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="370" x2="450" y2="370" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="373" text="2INV RSD+" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="285.42" y="373" text="vtič '2nd Inv.' RSD +" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="390" x2="450" y2="390" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="393" text="BAT G" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="248.31" y="393" text="vtič 'Battery' G – kom. do Ho…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="410" x2="450" y2="410" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="413" text="BAT En" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="264.8" y="413" text="vtič 'Battery' En (enable)" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="430" x2="450" y2="430" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="433" text="BAT A" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="306.03" y="433" text="vtič 'Battery' A" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="450" x2="450" y2="450" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="453" text="BAT B" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="306.03" y="453" text="vtič 'Battery' B" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="440" y1="470" x2="450" y2="470" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="382" y="473" text="ETH" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="293.66" y="473" text="RJ45 Ethernet (LAN)" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="162.13" y="254" text="SolarEdge" rotation="0" font="Liberation Sans,8,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <text x="152.64" y="268" text="SE3000H-RWBMNBF54" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="150.16" y="282" text="3 kW · 1 MPPT · 1F" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="147.07" y="54" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{cc725193-d726-53d6-9610-eb4f42c13417}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="147.07" y="67" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{37be6e55-9bbe-52b7-880f-b04f37a92cbb}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal uuid="{303dd339-f74f-554a-bc67-ef4cffd832d0}" x="190" y="-10" orientation="n" type="Generic" name="PV:PV1+" />
+        <terminal uuid="{c05e052f-a120-5c22-9f1c-7ee7697a0a14}" x="210" y="-10" orientation="n" type="Generic" name="PV:PV1-" />
+        <terminal uuid="{97e084d9-81ff-5fa3-801d-04e300fe074c}" x="230" y="-10" orientation="n" type="Generic" name="PV:PV2+" />
+        <terminal uuid="{a3922c8a-5077-5adf-b9bc-8332d16ea481}" x="250" y="-10" orientation="n" type="Generic" name="PV:PV2-" />
+        <terminal uuid="{014800a0-6191-5e38-b001-8edcab07962f}" x="200" y="540" orientation="s" type="Generic" name="GRID:L" />
+        <terminal uuid="{ff78c983-ef13-5bae-ade6-1627ed16a9cb}" x="220" y="540" orientation="s" type="Generic" name="GRID:N" />
+        <terminal uuid="{ce74e3ec-4539-52ef-88be-e8c4074cde83}" x="240" y="540" orientation="s" type="Generic" name="GRID:PE" />
+        <terminal uuid="{dde0f1dd-326f-54b0-b934-e2526a3758fe}" x="-10" y="90" orientation="w" type="Generic" name="BAT:BAT+" />
+        <terminal uuid="{9fc5d580-fe8d-553f-b205-a1af9d4b4e0a}" x="-10" y="110" orientation="w" type="Generic" name="BAT:BAT-" />
+        <terminal uuid="{b1cdf541-50f7-574b-8180-9d354b3a4617}" x="450" y="90" orientation="e" type="Generic" name="COM:RS485-1 B" />
+        <terminal uuid="{525e902e-4ff3-52d6-9a66-9b186b1bf8cf}" x="450" y="110" orientation="e" type="Generic" name="COM:RS485-1 A" />
+        <terminal uuid="{bad2ecb0-78d9-5299-9fa1-e06970d0b1fc}" x="450" y="130" orientation="e" type="Generic" name="COM:RS485-1 G" />
+        <terminal uuid="{9f963515-d008-5ca9-a7c7-e6e7071a3845}" x="450" y="150" orientation="e" type="Generic" name="COM:RS485-2 B" />
+        <terminal uuid="{87bd2db4-b917-55ab-b7e7-219406c16013}" x="450" y="170" orientation="e" type="Generic" name="COM:RS485-2 A" />
+        <terminal uuid="{de27d775-e7cc-51bf-9d9a-07155b2cda43}" x="450" y="190" orientation="e" type="Generic" name="COM:RS485-2 G" />
+        <terminal uuid="{2aacfab1-3a6c-5fed-91e7-0bd3621551cf}" x="450" y="210" orientation="e" type="Generic" name="COM:BI 12V+" />
+        <terminal uuid="{c8d6b408-9feb-5b7d-8377-69e993a4f394}" x="450" y="230" orientation="e" type="Generic" name="COM:BI 12V-" />
+        <terminal uuid="{9b03143a-2712-5485-8a71-8107411acb74}" x="450" y="250" orientation="e" type="Generic" name="COM:BI RSD-" />
+        <terminal uuid="{4464d655-e3e0-5965-987c-a05a4dd8fcf7}" x="450" y="270" orientation="e" type="Generic" name="COM:BI RSD+" />
+        <terminal uuid="{95dfcaf9-e061-5bfc-8305-8f9d58cda648}" x="450" y="290" orientation="e" type="Generic" name="COM:BI G" />
+        <terminal uuid="{750f2bca-8683-5224-bff2-c4914e8e8cc6}" x="450" y="310" orientation="e" type="Generic" name="COM:BI A" />
+        <terminal uuid="{6b0023b0-f801-55c3-9a1c-22f9729e91f1}" x="450" y="330" orientation="e" type="Generic" name="COM:BI B" />
+        <terminal uuid="{97bd9516-6f3e-5473-92ee-76519bbc71d3}" x="450" y="350" orientation="e" type="Generic" name="COM:2INV RSD-" />
+        <terminal uuid="{224d8428-2274-5846-b0cc-b770067965c1}" x="450" y="370" orientation="e" type="Generic" name="COM:2INV RSD+" />
+        <terminal uuid="{52ee094f-93ea-56c8-b81f-c5e677108035}" x="450" y="390" orientation="e" type="Generic" name="COM:BAT G" />
+        <terminal uuid="{a6251cd5-c624-5789-98b3-fcf9d02292fa}" x="450" y="410" orientation="e" type="Generic" name="COM:BAT En" />
+        <terminal uuid="{f3d3cc2d-9a43-52da-9cef-88f9bb9ca7be}" x="450" y="430" orientation="e" type="Generic" name="COM:BAT A" />
+        <terminal uuid="{cd1769a3-56a2-5e46-af44-70c251c15116}" x="450" y="450" orientation="e" type="Generic" name="COM:BAT B" />
+        <terminal uuid="{fcef3113-3b63-5c0c-b22f-7450a41d3687}" x="450" y="470" orientation="e" type="Generic" name="COM:ETH" />
+    </description>
+</definition>

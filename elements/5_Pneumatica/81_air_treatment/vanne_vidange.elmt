@@ -1,0 +1,30 @@
+<definition height="60" version="0.5" width="70" hotspot_x="14" type="element" link_type="simple" hotspot_y="34">
+    <uuid uuid="{5dc3db59-f93b-5b96-9dc1-973ffffb8a8b}" />
+    <names>
+        <name lang="en">Separator drain valve</name>
+        <name lang="pl">Zawór spustowy oddzielacza, ze spustem siłą mięśni</name>
+        <name lang="cs">Vypouštěcí ventil oddělovače</name>
+        <name lang="de">Abscheider mit Ventil</name>
+        <name lang="nl">Afscheider met aftap</name>
+        <name lang="fr">Vanne de vidange</name>
+        <name lang="it">Valvola di scarico</name>
+        <name lang="ar">صمّام تصريف</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Valvola di scarico</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line y1="10" end2="none" length2="1.5" x1="20" end1="none" x2="20" length1="1.5" y2="20" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <input x="28" tagg="label" y="5.55" rotate="true" text="_" size="9" />
+        <polygon y1="-10" y5="-10" x5="0" x3="40" y4="10" x1="0" y3="-10" x4="20" x2="20" y2="-30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-1" end2="circle" length2="0.1" x1="9" end1="circle" x2="31" length1="0.1" y2="-1" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-10" end2="none" length2="1.5" x1="40" end1="none" x2="50" length1="1.5" y2="-10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-10" end2="none" length2="1.5" x1="-10" end1="none" x2="0" length1="1.5" y2="-10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="-10" y="-10" orientation="w" uuid="{10cc9238-d7ab-5a59-ab71-3965abd11b3a}" />
+        <terminal x="20" y="20" orientation="s" uuid="{e8b40020-aa83-5144-8b5c-4f338a894226}" />
+        <terminal x="50" y="-10" orientation="e" uuid="{f5615bea-5ce6-5cd7-8655-61329e895d17}" />
+    </description>
+</definition>

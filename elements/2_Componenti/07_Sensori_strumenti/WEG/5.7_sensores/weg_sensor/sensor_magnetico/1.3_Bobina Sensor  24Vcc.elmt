@@ -1,0 +1,42 @@
+<definition hotspot_x="20" height="50" hotspot_y="27" type="element" version="0.80" width="42" link_type="master">
+    <uuid uuid="{0ae5ff0a-d2a7-5938-aae2-ce203fc11629}" />
+    <names>
+        <name lang="pt">Sensor Magnético SSH5-30R1PD2A</name>
+        <name lang="it">Bobina sensore 24 Vcc</name>
+    </names>
+    <kindInformations>
+        <kindInformation show="1" name="type">coil</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation show="1" name="comment">24Vcc</elementInformation>
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="manufacturer">WEG</elementInformation>
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="description">Sensor Magnético SSH5-30R1PD2A</elementInformation>
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="manufacturer_reference" />
+    </elementInformations>
+    <informations />
+    <description>
+        <text text="AZ" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" x="6" y="12" />
+        <rect rx="0" height="14" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-15" y="-9.5" width="30" antialias="false" />
+        <line length1="1.5" length2="1.5" end1="none" end2="none" y1="4" y2="-9" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-14" x2="14" antialias="true" />
+        <dynamic_text frame="false" rotation="0" text_width="-1" text_from="ElementInfo" font="Sans Serif,8,-1,5,50,0,0,0,0,0" x="-47" uuid="{dcea7def-d258-45cb-a8df-dce06e3fd2f9}" y="-14" Valignment="AlignTop" z="5" Halignment="AlignLeft">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line length1="1.5" length2="1.5" end1="none" end2="none" y1="20" y2="5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" x2="0" antialias="false" />
+        <line length1="1.5" length2="1.5" end1="none" end2="none" y1="-20" y2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" x2="0" antialias="false" />
+        <text text="MR" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" x="7" y="-12" />
+        <dynamic_text frame="false" rotation="0" text_width="-1" text_from="ElementInfo" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" x="-48" uuid="{c52087f9-aafb-4240-830e-4a886991f3ad}" y="-1" Valignment="AlignTop" z="8" Halignment="AlignLeft">
+            <text>24Vcc</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal name="" x="0" uuid="{32960887-cae3-5a19-a08b-9602b33b2789}" y="-20" orientation="n" />
+        <terminal name="" x="0" uuid="{01769e4b-b1b1-59dd-9174-391233c54abb}" y="20" orientation="s" />
+    </description>
+</definition>

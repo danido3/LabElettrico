@@ -1,0 +1,37 @@
+<definition hotspot_x="10" hotspot_y="14" type="element" height="30" width="20" version="0.90" link_type="terminal">
+    <uuid uuid="{d7df6908-ceaf-5e92-a5bd-c9a86b3f93ea}" />
+    <names>
+        <name lang="pt">Borne  Azul</name>
+        <name lang="it">Morsetto 10mm (blu)</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">generic</kindInformation>
+        <kindInformation name="function">generic</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation show="1" name="machine_manufacturer_reference">X10289150</elementInformation>
+        <elementInformation show="1" name="manufacturer">WEG</elementInformation>
+        <elementInformation show="1" name="comment">X1:</elementInformation>
+        <elementInformation show="1" name="description">Borne Azul 10mm²</elementInformation>
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="manufacturer_reference">10289150</elementInformation>
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="unity" />
+    </elementInformations>
+    <informations />
+    <description>
+        <rect antialias="false" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:blue" x="-3" y="-3" height="6" width="6" />
+        <line x2="0" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:blue" length1="1.5" length2="1.5" y1="-3" y2="-10" x1="0" />
+        <line x2="0" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:blue" length1="1.5" length2="1.5" y1="10" y2="3" x1="0" />
+        <dynamic_text rotation="0" Halignment="AlignLeft" font="MS Shell Dlg 2,6,-1,5,50,0,0,0,0,0,Normal" text_width="-1" text_from="ElementInfo" keep_visual_rotation="true" x="1" uuid="{da80e0e4-cd1c-4718-a03c-2c40d2ae9720}" y="-9" z="4" frame="false" Valignment="AlignTop">
+            <text />
+            <info_name>label</info_name>
+            <composite_text>%{label}</composite_text>
+        </dynamic_text>
+        <terminal type="Generic" orientation="s" name="" x="0" uuid="{6d9514cc-33b8-5ddd-8707-ff1479733921}" y="10" />
+        <terminal type="Generic" orientation="n" name="" x="0" uuid="{a27cb0b0-5e97-5551-9f7f-48f446840021}" y="-10" />
+    </description>
+</definition>

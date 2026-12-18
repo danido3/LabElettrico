@@ -1,0 +1,32 @@
+<definition width="41" version="0.80" type="element" link_type="master" height="50" hotspot_x="20" hotspot_y="23">
+    <uuid uuid="{c5801693-9ee9-5d3e-bb5b-ec02f0f7e232}" />
+    <names>
+        <name lang="pt">BOBINA RETARDO NA  ENERGIZAÇÃO</name>
+        <name lang="it">Bobina ritardo all'eccitazione</name>
+    </names>
+    <kindInformations>
+        <kindInformation show="1" name="type">coil</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="description" show="1">Bobina ritardo all'eccitazione</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <text text="A2" x="6" y="12" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <line x2="-4" end1="none" end2="none" y1="-9" y2="4" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x1="-4" />
+        <line x2="0" end1="none" end2="none" y1="-20" y2="-9.5" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" x1="0" />
+        <text text="A1" x="7" y="-12" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <line x2="0" end1="none" end2="none" y1="20" y2="4.5" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" x1="0" />
+        <dynamic_text text_width="-1" frame="false" text_from="ElementInfo" x="-43" y="-14" Valignment="AlignTop" z="6" font="Sans Serif,8,-1,5,50,0,0,0,0,0" Halignment="AlignLeft" rotation="0" uuid="{1af097bb-8bf0-46af-8cfc-0bf569f6284b}">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <rect width="30" rx="0" ry="0" x="-15" y="-9.5" height="14" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <polygon x2="-15" x3="-4" x4="-4" closed="false" y1="-9" y2="-9" y3="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x1="-5" y4="3" />
+        <polygon x2="-4" x3="-15" x4="-15" closed="false" y1="-9" y2="-9" y3="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x1="-7" y4="3" />
+        <line x2="-4" end1="none" end2="none" y1="4" y2="4" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x1="-15" />
+        <terminal orientation="n" x="0" y="-20" name="" uuid="{cc376ea6-9736-591a-9523-c925c3c97bfd}" />
+        <terminal orientation="s" x="0" y="20" name="" uuid="{df355f4d-0dd5-537f-974a-4c39a378ea19}" />
+    </description>
+</definition>

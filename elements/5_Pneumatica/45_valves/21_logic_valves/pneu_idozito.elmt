@@ -1,0 +1,41 @@
+<definition type="element" width="60" version="0.70" link_type="simple" hotspot_y="45" hotspot_x="30" height="80">
+    <uuid uuid="{83edcef2-df4b-54c0-ba00-b103f1757a32}" />
+    <names>
+        <name lang="hu">pneu időzítő</name>
+        <name lang="en">pneumatic timer</name>
+        <name lang="it">Temporizzatore pneumatico</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Temporizzatore pneumatico</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <dynamic_text y="-47" font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Normál" z="1" Halignment="AlignLeft" text_width="-1" frame="false" x="8" text_from="ElementInfo" rotation="0" uuid="{c7fe176a-401d-4fd6-ab54-84b1ec282477}" Valignment="AlignTop">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <text y="23" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" x="15" text="1" rotation="0" />
+        <line x1="10" y1="24" length2="1.5" x2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" end1="none" length1="1.5" y2="10" antialias="false" />
+        <text y="23" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" x="-19" text="2" rotation="0" />
+        <text y="-4" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" x="13" text="t1" rotation="0" />
+        <text y="-26" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" x="-7" text="3" rotation="0" />
+        <line x1="0" y1="-36" length2="1.5" x2="0" style="line-style:normal;line-weight:normal;filling:black;color:black" end2="none" end1="none" length1="1.5" y2="-24" antialias="false" />
+        <line x1="24" y1="10" length2="1.5" x2="-24" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" end1="none" length1="1.5" y2="10" antialias="false" />
+        <line x1="-24" y1="-24" length2="1.5" x2="24" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" end1="none" length1="1.5" y2="-24" antialias="false" />
+        <line x1="-24" y1="10" length2="1.5" x2="-24" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" end1="none" length1="1.5" y2="-23.55" antialias="false" />
+        <line x1="24" y1="-23.55" length2="1.5" x2="24" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" end1="none" length1="1.5" y2="10" antialias="false" />
+        <line x1="16" y1="2" length2="1.5" x2="-17" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" end1="none" length1="1.5" y2="2" antialias="false" />
+        <line x1="-10" y1="24" length2="1.5" x2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" end1="none" length1="1.5" y2="10" antialias="false" />
+        <line x1="-17" y1="-1" length2="1.5" x2="-17" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" end1="none" length1="1.5" y2="5" antialias="false" />
+        <line x1="17" y1="-1" length2="1.5" x2="17" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" end1="none" length1="1.5" y2="5" antialias="false" />
+        <line x1="-10" y1="6" length2="1.5" x2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="simple" end1="none" length1="1.5" y2="-4" antialias="false" />
+        <text y="-4" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" x="-20" text="t0" rotation="0" />
+        <line x1="10" y1="25" x2="10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="30" orientation="s" x="10" uuid="{cc8f28a6-3f93-53e6-8425-61b0b0a39738}" />
+        <line x1="0" y1="-37" x2="0" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="-40" orientation="n" x="0" uuid="{9bf99f36-b06e-5e09-9bb6-1b68daf42979}" />
+        <line x1="-10" y1="25" x2="-10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="30" orientation="s" x="-10" uuid="{3fc46387-51bc-531a-881b-e59bf9c672f8}" />
+    </description>
+</definition>

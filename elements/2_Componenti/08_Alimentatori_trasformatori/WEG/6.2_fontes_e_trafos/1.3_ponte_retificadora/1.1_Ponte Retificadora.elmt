@@ -1,0 +1,61 @@
+<definition link_type="simple" hotspot_x="64" hotspot_y="65" version="0.80" width="130" height="130" type="element">
+    <uuid uuid="{ea95ee40-1cbb-5fb3-93f9-3b9e43e85b19}" />
+    <names>
+        <name lang="pt">Ponte Retificadora</name>
+        <name lang="it">Ponte raddrizzatore</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer" />
+        <elementInformation show="1" name="description">Ponte Retificadora</elementInformation>
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="comment" />
+    </elementInformations>
+    <informations />
+    <description>
+        <text rotation="0" color="#000000" x="-7" text="~" y="-27" font="Sans Serif,14,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" color="#000000" x="-7" text="~" y="40" font="Sans Serif,14,-1,5,50,0,0,0,0,0" />
+        <polygon y1="0" y2="-50" y3="0" antialias="false" x1="-50" y4="50" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" y5="0" x3="50" x4="0" x5="-50" />
+        <polygon y1="-30" y2="-20" y3="-30" antialias="false" x1="-30" y4="-30" style="line-style:normal;line-weight:normal;filling:black;color:black" x2="-20" x3="-20" x4="-30" />
+        <line y1="-35" length1="1.5" y2="-25" length2="1.5" antialias="false" x1="-25" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-15" end1="none" end2="none" />
+        <polygon y1="-25" y2="-35" y3="-25" antialias="false" x1="15" y4="-25" style="line-style:normal;line-weight:normal;filling:black;color:black" x2="25" y5="-25" x3="25" x4="15" x5="15" />
+        <line y1="-20" length1="1.5" y2="-30" length2="1.5" antialias="false" x1="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="30" end1="none" end2="none" />
+        <polygon y1="25" y2="15" y3="25" antialias="false" x1="-35" y4="25" style="line-style:normal;line-weight:normal;filling:black;color:black" x2="-25" x3="-25" x4="-35" />
+        <line y1="30" length1="1.5" y2="20" length2="1.5" antialias="false" x1="-30" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-20" end1="none" end2="none" />
+        <dynamic_text uuid="{db33dd07-99d7-4cbc-8c88-e3d12e1fabe0}" rotation="0" Valignment="AlignTop" Halignment="AlignLeft" x="-94" text_from="CompositeText" y="-32" frame="false" z="11" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_width="-1">
+            <text />
+            <composite_text>%{label}</composite_text>
+        </dynamic_text>
+        <polygon y1="20" y2="30" y3="20" antialias="false" x1="20" y4="20" style="line-style:normal;line-weight:normal;filling:black;color:black" x2="30" x3="30" x4="20" />
+        <dynamic_text uuid="{7fbb6c11-3d8e-46de-b617-12569e3da30a}" rotation="0" Valignment="AlignTop" Halignment="AlignLeft" x="-100" text_from="CompositeText" y="-12" frame="false" z="12" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_width="-1">
+            <text />
+            <composite_text>%{comment}</composite_text>
+        </dynamic_text>
+        <line y1="15" length1="1.5" y2="25" length2="1.5" antialias="false" x1="25" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="35" end1="none" end2="none" />
+        <line y1="-4.69656" length1="1.5" y2="3.5" length2="1.5" antialias="false" x1="35.7817" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="35.7817" end1="none" end2="none" />
+        <line y1="-0.59828" length1="1.5" y2="-0.59828" length2="1.5" antialias="false" x1="31.5635" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="40" end1="none" end2="none" />
+        <line y1="0" length1="1.5" y2="0" length2="1.5" antialias="false" x1="-37" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-29" end1="none" end2="none" />
+        <circle antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black" x="-2" y="-52" diameter="4" />
+        <circle antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black" x="48" y="-2" diameter="4" />
+        <circle antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black" x="-2" y="47" diameter="4" />
+        <circle antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black" x="-52" y="-2" diameter="4" />
+        <line y1="-51" length1="1.5" y2="-60" length2="1.5" antialias="false" x1="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" end1="none" end2="none" />
+        <line y1="60" length1="1.5" y2="50" length2="1.5" antialias="false" x1="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" end1="none" end2="none" />
+        <line y1="0" length1="1.5" y2="0" length2="1.5" antialias="false" x1="-60" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-51" end1="none" end2="none" />
+        <line y1="0" length1="1.5" y2="0" length2="1.5" antialias="false" x1="60" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="52" end1="none" end2="none" />
+        <terminal uuid="{7bc99981-ad4e-5567-8001-76f5a9bb2e3b}" orientation="n" x="0" y="-60" name="" />
+        <terminal uuid="{5e9d4f3a-e0dc-5056-990d-05a005d0acd1}" orientation="w" x="-60" y="0" name="" />
+        <terminal uuid="{3c6e0441-9595-5fed-aa88-bf5930942b9d}" orientation="e" x="60" y="0" name="" />
+        <terminal uuid="{a2e530ed-adea-5238-95dd-c3a8e7aeaa09}" orientation="s" x="0" y="60" name="" />
+        <dynamic_text x="68" y="-65" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2a8a04d8-75fc-559a-8eab-0c091b2feadd}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

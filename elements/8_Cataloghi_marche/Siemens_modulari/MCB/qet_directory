@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<qet-directory>
+  <names>
+    <name lang="cs">Jističe</name>
+    <name lang="de">Leitungsschutzschalter</name>
+    <name lang="en">Miniature Circuit Breakers</name>
+    <name lang="fr">Disjoncteurs modulaires</name>
+    <name lang="it">MCB - magnetotermici</name>
+  </names>
+</qet-directory>

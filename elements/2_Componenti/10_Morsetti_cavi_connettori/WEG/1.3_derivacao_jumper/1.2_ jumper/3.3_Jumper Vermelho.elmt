@@ -1,0 +1,28 @@
+<definition height="30" type="element" width="21" link_type="terminal" hotspot_x="10" hotspot_y="14" version="0.80">
+    <uuid uuid="{b95355ca-b4ff-507e-8bfd-a724782efa0c}" />
+    <names>
+        <name lang="pt">Jumper</name>
+        <name lang="it">Jumper rosso</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="description">Jumper rosso</elementInformation>
+        <elementInformation show="1" name="manufacturer" />
+        <elementInformation show="1" name="designation" />
+    </elementInformations>
+    <informations />
+    <description>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:red" y1="-10" end1="none" y2="-4" length1="1.5" end2="none" length2="1.5" antialias="false" x1="0" x2="0" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:red" height="8" start="275.188" x="-4" width="8" y="-4" angle="169.938" antialias="true" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:red" y1="4" end1="none" y2="10" length1="1.5" end2="none" length2="1.5" antialias="false" x1="0" x2="0" />
+        <terminal x="0" y="-10" orientation="n" name="" uuid="{eb978a23-8fe8-596c-9893-ecc41eaf7828}" />
+        <terminal x="0" y="10" orientation="s" name="" uuid="{7f5b6cf4-5ab2-53f5-8628-2d58aeaee96e}" />
+    </description>
+</definition>

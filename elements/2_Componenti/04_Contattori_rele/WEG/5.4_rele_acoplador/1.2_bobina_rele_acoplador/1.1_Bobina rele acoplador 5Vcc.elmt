@@ -1,0 +1,42 @@
+<definition width="41" height="50" link_type="master" hotspot_x="20" hotspot_y="27" version="0.80" type="element">
+    <uuid uuid="{912fceb0-5a88-5cd9-bb24-bf3d3443d1a6}" />
+    <names>
+        <name lang="pt">Borne Relé Interface 5vca/vcc 6A 1NAF</name>
+        <name lang="it">Bobina relè di interfaccia 5 Vcc</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type" show="1">coil</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="comment" show="1">5Vcc</elementInformation>
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="designation" show="1" />
+        <elementInformation name="label" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="description" show="1">Relé  Interface  5vcc  6A 1NAF</elementInformation>
+    </elementInformations>
+    <informations />
+    <description>
+        <text y="12" color="#000000" text="A2" rotation="0" x="6" font="Sans Serif,5,-1,5,50,0,0,0,0,0" />
+        <rect y="-9.5" width="30" height="14" rx="0" antialias="false" ry="0" x="-15" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y2="-9" x1="-14" x2="14" length1="1.5" length2="1.5" antialias="true" end1="none" end2="none" y1="4" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <dynamic_text y="-14" Valignment="AlignTop" z="5" Halignment="AlignLeft" uuid="{dcea7def-d258-45cb-a8df-dce06e3fd2f9}" frame="false" text_width="-1" text_from="ElementInfo" rotation="0" x="-47" font="Sans Serif,8,-1,5,50,0,0,0,0,0">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line y2="5" x1="0" x2="0" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" y1="20" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y2="-10" x1="0" x2="0" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" y1="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text y="-12" color="#000000" text="A1" rotation="0" x="7" font="Sans Serif,5,-1,5,50,0,0,0,0,0" />
+        <dynamic_text y="-1" Valignment="AlignTop" z="8" Halignment="AlignLeft" uuid="{c52087f9-aafb-4240-830e-4a886991f3ad}" frame="false" text_width="-1" text_from="ElementInfo" rotation="0" x="-48" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal">
+            <text>5Vcc</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal y="-20" name="" uuid="{a61f1498-c434-5e32-a2b4-7db0d40536b2}" orientation="n" x="0" />
+        <terminal y="20" name="" uuid="{3af7f1f7-2fdc-5f04-ac6f-4e6c6ed18043}" orientation="s" x="0" />
+    </description>
+</definition>

@@ -1,0 +1,30 @@
+<definition width="21" type="element" link_type="terminal" height="21" hotspot_x="10" hotspot_y="10" version="0.80">
+    <uuid uuid="{acf93061-4fa3-5fa6-9f9e-ddebfe7eb7cc}" />
+    <names>
+        <name lang="pt">Derivação</name>
+        <name lang="it">Derivazione nero</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="description">Derivazione nero</elementInformation>
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="manufacturer" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+    </elementInformations>
+    <informations />
+    <description>
+        <line y1="-10" y2="10" end1="none" end2="none" x1="0" antialias="false" x2="0" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <circle x="-2" y="-2" antialias="false" diameter="4" style="line-style:normal;line-weight:thin;filling:black;color:black" />
+        <line y1="0" y2="0" end1="none" end2="none" x1="-10" antialias="false" x2="10" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal orientation="w" x="-10" y="0" name="" uuid="{310a266d-6e65-52fb-8e13-40211b1cacec}" />
+        <terminal orientation="e" x="10" y="0" name="" uuid="{f619804c-8147-590a-ad0e-5052feb7d079}" />
+        <terminal orientation="n" x="0" y="-10" name="" uuid="{8ddd0f39-edd5-577e-a4a1-62e9d2522d8e}" />
+        <terminal orientation="s" x="0" y="10" name="" uuid="{69d23dd5-2a55-5dbf-ab5f-9b23148c5493}" />
+    </description>
+</definition>

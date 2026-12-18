@@ -1,0 +1,29 @@
+<definition height="40" hotspot_y="4" type="element" version="0.90" width="20" link_type="simple" hotspot_x="10">
+    <uuid uuid="{3c54ce51-a000-55c2-92d7-e707547f0c9f}" />
+    <names>
+        <name lang="pt">CONECTOR PROFINET P1 P2</name>
+        <name lang="it">Connettore P1 P2</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Connettore P1 P2</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="2" y2="0" x1="0" x2="0" antialias="false" />
+        <rect height="4" rx="0" ry="0" x="-3" y="28" style="line-style:normal;line-weight:thin;filling:black;color:black" width="6" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="21" y2="21" x1="-5" x2="5" antialias="false" />
+        <rect height="3" rx="0" ry="0" x="-4" y="21" style="line-style:normal;line-weight:thin;filling:none;color:black" width="8" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="20" y2="20" x1="-5" x2="5" antialias="false" />
+        <polygon style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y10="23" y1="2" x10="5" y11="5" y2="2" x11="5" y12="5" y3="5" x12="4" y4="5" y5="23" y6="23" x1="4" y7="32" y8="32" x2="-4" x3="-4" y9="23" x4="-5" x5="-5" x6="-4" x7="-4" x8="4" x9="4" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="24" y2="24" x1="-4" x2="4" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="21" y2="21" x1="-5" x2="5" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="5" y2="5" x1="-4" x2="4" antialias="false" />
+        <terminal type="Generic" x="0" orientation="n" y="0" name="" uuid="{6c2fd040-1079-5a21-a742-fc118594b13a}" />
+        <terminal type="Generic" x="0" orientation="s" y="30" name="" uuid="{4e1b4c8a-3dfa-583c-bef1-c26aeea0868f}" />
+        <dynamic_text x="12" y="-4" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4132fe4f-8af5-5254-a813-66e217056f20}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

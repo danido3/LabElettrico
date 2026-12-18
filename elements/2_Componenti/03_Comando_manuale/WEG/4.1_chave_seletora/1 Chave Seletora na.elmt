@@ -1,0 +1,43 @@
+<definition height="70" link_type="master" type="element" hotspot_x="30" hotspot_y="34" version="0.80" width="44">
+    <uuid uuid="{ce4307b3-4996-5754-91f7-fe99b3689959}" />
+    <names>
+        <name lang="pt">Chave Seletora</name>
+        <name lang="it">Selettore NA</name>
+    </names>
+    <kindInformations>
+        <kindInformation show="1" name="type">coil</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="description">Chave Seletora 1na</elementInformation>
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="manufacturer">WEG</elementInformation>
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="supplier" />
+    </elementInformations>
+    <informations />
+    <description>
+        <text text="4" x="3" y="25" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <line y1="1" y2="1" length1="1.5" length2="1.5" antialias="false" x1="-10" end1="none" x2="-13" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="1" y2="1" length1="1.5" length2="1.5" antialias="false" x1="-5" end1="none" x2="-8" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text text="3" x="3" y="-19" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" />
+        <line y1="-30" y2="-10" length1="1.5" length2="1.5" antialias="true" x1="0" end1="none" x2="0" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="1" y2="1" length1="1.5" length2="1.5" antialias="false" x1="-15" end1="none" x2="-18" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="7" y2="7" length1="1.5" length2="1.5" antialias="false" x1="-18.15" end1="none" x2="-15.3" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-4" y2="7" length1="1.5" length2="1.5" antialias="false" x1="-18.15" end1="none" x2="-18.15" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-4" y2="-4" length1="1.5" length2="1.5" antialias="false" x1="-21" end1="none" x2="-18.15" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-4" y2="-4" length1="1.5" length2="1.5" antialias="false" x1="-21" end1="none" x2="-18.15" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="-8" y2="10" y3="30" antialias="false" x1="-10" x2="0" closed="false" x3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <dynamic_text x="-41.75" y="-8" z="38" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal" rotation="0" text_from="ElementInfo" Valignment="AlignTop" uuid="{789e6c6f-9e57-4d4c-9b1c-155aca2381ed}" Halignment="AlignLeft" frame="false" text_width="-1">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <terminal orientation="s" x="0" y="30" name="" uuid="{df992b72-a48e-5c93-bff2-c5e26888d93a}" />
+        <terminal orientation="n" x="0" y="-30" name="" uuid="{f4adaa20-d0c5-58d0-9d06-3a307a595493}" />
+    </description>
+</definition>

@@ -1,0 +1,33 @@
+<definition height="40" version="0.5" width="70" hotspot_x="14" type="element" link_type="simple" hotspot_y="35">
+    <uuid uuid="{c45bc09e-8ca4-5eda-97d9-894318d972d4}" />
+    <names>
+        <name lang="en">Tachometer</name>
+        <name lang="pl">Obrotomierz do pomiaru częstości obrotów</name>
+        <name lang="cs">Otáčkoměr</name>
+        <name lang="nl">Rotatiemeter</name>
+        <name lang="fr">Tachymètre</name>
+        <name lang="it">Tachimetro</name>
+        <name lang="ar">مقياس سرعة تاكومتر</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Tachimetro</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <circle x="8" y="-27" diameter="24" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <input x="-7" tagg="label" y="-34.45" rotate="true" text="_" size="9" />
+        <polygon y1="-29" x3="23" y4="-29" x1="18" y3="-27" x4="18" x2="18" y2="-25" antialias="true" style="line-style:normal;line-weight:thin;filling:black;color:black" />
+        <circle x="5" y="-30" diameter="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-14" end2="none" length2="1.5" x1="-10" end1="none" x2="5" length1="1.5" y2="-14" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-14" end2="none" length2="1.5" x1="35" end1="none" x2="50" length1="1.5" y2="-14" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-16" end2="none" length2="1.5" x1="-10" end1="none" x2="5" length1="1.5" y2="-16" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-16" end2="none" length2="1.5" x1="35" end1="none" x2="50" length1="1.5" y2="-16" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="-10" y="-16" orientation="w" uuid="{3369d901-7852-507d-a4c0-113a03165094}" />
+        <terminal x="50" y="-16" orientation="e" uuid="{213376ca-b15d-5087-86c6-5ac399dcd376}" />
+        <terminal x="50" y="-14" orientation="e" uuid="{4ae5596c-0a80-5a37-b694-d0a44957b214}" />
+        <terminal x="-10" y="-14" orientation="w" uuid="{7174b6f9-70ea-58d9-a722-e581ec5fe577}" />
+        <terminal x="50" y="-14" orientation="e" uuid="{b8bcbb51-4e7d-53cb-9a45-29591196878a}" />
+    </description>
+</definition>

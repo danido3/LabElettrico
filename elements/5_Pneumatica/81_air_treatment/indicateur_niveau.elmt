@@ -1,0 +1,25 @@
+<definition height="70" version="0.5" width="40" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
+    <uuid uuid="{f3671a31-00d3-5aa8-8202-6320c9061f76}" />
+    <names>
+        <name lang="en">Liquid Level Indicator</name>
+        <name lang="pl">Wskaźnik poziomu cieczy</name>
+        <name lang="cs">Ukazatel hladiny kapaliny</name>
+        <name lang="nl">Vloeistofniveau aanwijzer</name>
+        <name lang="fr">Indicateur de niveau de liquide</name>
+        <name lang="it">Indicatore del livello del liquido</name>
+        <name lang="ar">مُؤشّر مستوى سائل</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Indicatore del livello del liquido</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <input x="18" tagg="label" y="20.55" rotate="true" text="_" size="9" />
+        <circle x="-5" y="-10" diameter="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <arc x="-5" height="30" width="30" start="-45" y="-30" angle="-90" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="20" end2="none" length2="1.5" x1="10" end1="none" x2="10" length1="1.5" y2="30" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="10" y="30" orientation="s" uuid="{f9cae067-3411-536d-b119-c434831f8ac8}" />
+    </description>
+</definition>

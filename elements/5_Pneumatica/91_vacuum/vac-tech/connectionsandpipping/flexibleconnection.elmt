@@ -1,0 +1,29 @@
+<definition hotspot_x="24" height="30" type="element" hotspot_y="15" version="0.80" link_type="simple" width="50">
+    <uuid uuid="{c5ed616f-84f5-5012-8026-e4cb4fb222f4}" />
+    <names>
+        <name lang="en">Flexible connection</name>
+        <name lang="fr">Connexion flexible</name>
+        <name lang="it">Collegamento flessibile</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Collegamento flessibile</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="6" end1="none" length2="1.5" y1="-10" x1="6" antialias="false" length1="1.5" end2="none" y2="10" />
+        <dynamic_text y="12" Valignment="AlignTop" z="2" frame="false" text_from="ElementInfo" Halignment="AlignLeft" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" x="19">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="20" end1="none" length2="1.5" y1="0" x1="13" antialias="false" length1="1.5" end2="none" y2="0" />
+        <polygon style="line-style:normal;line-weight:normal;filling:none;color:black" x2="12" y1="-10" x1="12" antialias="false" closed="false" y2="10" />
+        <polygon style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-12" y1="-10" x1="-12" antialias="false" closed="false" y2="10" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-13" end1="none" length2="1.5" y1="0" x1="-20" antialias="false" length1="1.5" end2="none" y2="0" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" end1="none" length2="1.5" y1="-10" x1="0" antialias="false" length1="1.5" end2="none" y2="10" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-6" end1="none" length2="1.5" y1="-10" x1="-6" antialias="false" length1="1.5" end2="none" y2="10" />
+        <terminal y="0" orientation="w" x="-20" uuid="{628a8199-4368-5b3e-bc51-a2aa37f6cdb1}" />
+        <terminal y="0" orientation="e" x="20" uuid="{89a74114-50a9-51d7-8b09-7d4960af283f}" />
+    </description>
+</definition>

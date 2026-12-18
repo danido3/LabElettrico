@@ -1,0 +1,26 @@
+<definition hotspot_x="24" height="40" type="element" hotspot_y="20" version="0.80" link_type="simple" width="50">
+    <uuid uuid="{1ee69c4d-3521-5e01-9fb3-c63e64c440b2}" />
+    <names>
+        <name lang="en">Bolted flange connection</name>
+        <name lang="fr">Bride vérrouillée</name>
+        <name lang="it">Collegamento a flangia bullonata</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Collegamento a flangia bullonata</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <dynamic_text y="12" Valignment="AlignTop" z="2" frame="false" text_from="ElementInfo" Halignment="AlignLeft" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" x="19">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="4" end1="none" length2="1.5" y1="-18" x1="4" antialias="false" length1="1.5" end2="none" y2="18" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-4" end1="none" length2="1.5" y1="-18" x1="-4" antialias="false" length1="1.5" end2="none" y2="18" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="20" end1="none" length2="1.5" y1="0" x1="-20" antialias="false" length1="1.5" end2="none" y2="0" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="9" end1="none" length2="1.5" y1="-18" x1="-9" antialias="false" length1="1.5" end2="none" y2="-18" />
+        <terminal y="0" orientation="e" x="20" uuid="{6a42af33-4329-5dba-a12a-fe50a76ec5fb}" />
+        <terminal y="0" orientation="w" x="-20" uuid="{d5db1944-4df9-56e4-9d38-7142df789bb1}" />
+    </description>
+</definition>

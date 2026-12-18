@@ -1,0 +1,23 @@
+<definition link_type="simple" hotspot_x="30" hotspot_y="11" orientation="dyyy" version="0.70" width="61" type="element" height="40">
+    <uuid uuid="{c2d77450-562a-5f92-ab8e-fe2e97212959}" />
+    <names>
+        <name lang="pt">POTENCIOMETRO 2</name>
+        <name lang="it">Potenziometro</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Potenziometro</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <rect x="-20" y="-6.40004" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="40" height="13.0004" />
+        <input rotate="true" x="-11" y="-16" size="9" text="P" tagg="label" />
+        <polygon closed="false" y1="7.13455" y2="11.3134" antialias="true" y3="11.3134" x1="0" y4="7.13455" style="line-style:normal;line-weight:normal;filling:black;color:black" x2="-2" y5="7.13455" x3="2" x4="0" x5="0" />
+        <line end1="none" end2="none" y1="11.3134" y2="20" length1="1.5" antialias="false" length2="1.5" x1="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" />
+        <line end1="none" end2="none" y1="0" y2="0" length1="1.5" antialias="false" length2="1.5" x1="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-30" />
+        <line end1="none" end2="none" y1="0" y2="0" length1="1.5" antialias="false" length2="1.5" x1="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="30" />
+        <terminal x="0" y="20" orientation="s" uuid="{fbb1d603-b642-5e77-955b-b573142d9c41}" />
+        <terminal x="30" y="0" orientation="e" uuid="{025dd6f0-a4ea-5772-b0f6-87b0fb1b4ec8}" />
+        <terminal x="-30" y="0" orientation="w" uuid="{63f6b6e8-646d-5a8c-adcb-d0dca8146fbb}" />
+    </description>
+</definition>

@@ -1,0 +1,76 @@
+<definition version="0.80" height="110" type="element" width="81" link_type="simple" hotspot_x="40" hotspot_y="44">
+    <uuid uuid="{b9e8ae94-c5c4-5e07-b912-6615605c653c}" />
+    <names>
+        <name lang="pt">MOTOR TRIFÁSICO 1</name>
+        <name lang="it">Motore monofase 127-220 Vca</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer">WEG</elementInformation>
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="comment">_CV</elementInformation>
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="label">M</elementInformation>
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="description">Motor Trifásico 6 Terminais   _CV</elementInformation>
+    </elementInformations>
+    <informations />
+    <description>
+        <rect rx="0" height="9" ry="0" x="11" style="line-style:normal;line-weight:thin;filling:none;color:black" y="-27" width="17" antialias="false" />
+        <rect rx="0" height="9" ry="0" x="-9" style="line-style:normal;line-weight:thin;filling:none;color:black" y="-27" width="17" antialias="false" />
+        <rect rx="0" height="9" ry="0" x="-8" style="line-style:normal;line-weight:thin;filling:none;color:black" y="42" width="17" antialias="false" />
+        <rect rx="0" height="9" ry="0" x="-28" style="line-style:normal;line-weight:thin;filling:none;color:black" y="42" width="17" antialias="false" />
+        <rect rx="0" height="9" ry="0" x="12" style="line-style:normal;line-weight:thin;filling:none;color:black" y="42" width="17" antialias="false" />
+        <text text="1 ~" x="-20" y="22" rotation="0" color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" />
+        <text text="PE" x="15" y="4" rotation="0" color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <dynamic_text uuid="{50635e68-4060-49c2-af8f-4ef0630e28ed}" Valignment="AlignTop" text_from="ElementInfo" Halignment="AlignLeft" x="-80" text_width="-1" y="-15" rotation="0" z="9" font="Sans Serif,8,-1,5,50,0,0,0,0,0" frame="false">
+            <text>M</text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <circle diameter="50" x="-35" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-15" antialias="true" />
+        <line x1="10" x2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" end2="none" antialias="false" y1="50" length1="1.5" y2="40" length2="1.5" />
+        <line x1="-10" x2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" end2="none" antialias="false" y1="60" length1="1.5" y2="35" length2="1.5" />
+        <line x1="-30" x2="-30" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" end2="none" antialias="false" y1="50" length1="1.5" y2="40" length2="1.5" />
+        <text text="M" x="-15" y="5" rotation="0" color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" />
+        <line x1="30" x2="30" style="line-style:dashed;line-weight:normal;filling:none;color:green" end1="none" end2="none" antialias="false" y1="0" length1="1.5" y2="17.9838" length2="1.5" />
+        <line x1="36" x2="24" style="line-style:normal;line-weight:normal;filling:none;color:green" end1="none" end2="none" antialias="false" y1="16.9806" length1="1.5" y2="16.9806" length2="1.5" />
+        <line x1="34" x2="26" style="line-style:normal;line-weight:normal;filling:none;color:green" end1="none" end2="none" antialias="false" y1="19.9903" length1="1.5" y2="19.9903" length2="1.5" />
+        <line x1="31" x2="29" style="line-style:normal;line-weight:normal;filling:none;color:green" end1="none" end2="none" antialias="false" y1="23" length1="1.5" y2="23" length2="1.5" />
+        <line x1="30" x2="17" style="line-style:dashed;line-weight:normal;filling:none;color:green" end1="none" end2="none" antialias="false" y1="0" length1="1.5" y2="6" length2="1.5" />
+        <line x1="15" x2="16" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" end2="none" antialias="false" y1="6" length1="1.5" y2="6" length2="1.5" />
+        <line x1="-10" x2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" end2="none" antialias="false" y1="-15" length1="1.5" y2="-40" length2="1.5" />
+        <polygon x1="-30" y4="-8" x2="-30" x3="-28" x4="-28" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y1="-40" y2="-10" y3="-8" />
+        <polygon x1="10" x2="10" x3="8" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y1="-40" y2="-10" y3="-8" />
+        <rect rx="0" height="9" ry="0" x="-29" style="line-style:normal;line-weight:thin;filling:none;color:black" y="-27" width="17" antialias="false" />
+        <polygon x1="-30" x2="-30" x3="-28" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y1="60" y2="30" y3="28" />
+        <polygon x1="10" x2="10" x3="8" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y1="60" y2="30" y3="28" />
+        <dynamic_text uuid="{c068650a-dbd3-4bf4-8497-8c6165bf8f50}" Valignment="AlignTop" text_from="UserText" Halignment="AlignLeft" x="-27" text_width="-1" y="38" rotation="0" z="33" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" frame="false">
+            <text>T8</text>
+        </dynamic_text>
+        <dynamic_text uuid="{c068650a-dbd3-4bf4-8497-8c6165bf8f50}" Valignment="AlignTop" text_from="UserText" Halignment="AlignLeft" x="-8" text_width="-1" y="-31" rotation="0" z="33" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" frame="false">
+            <text>T1</text>
+        </dynamic_text>
+        <dynamic_text uuid="{c068650a-dbd3-4bf4-8497-8c6165bf8f50}" Valignment="AlignTop" text_from="UserText" Halignment="AlignLeft" x="-29" text_width="-1" y="-31" rotation="0" z="33" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" frame="false">
+            <text>T5</text>
+        </dynamic_text>
+        <dynamic_text uuid="{c068650a-dbd3-4bf4-8497-8c6165bf8f50}" Valignment="AlignTop" text_from="UserText" Halignment="AlignLeft" x="12" text_width="-1" y="-31" rotation="0" z="33" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" frame="false">
+            <text>T3</text>
+        </dynamic_text>
+        <dynamic_text uuid="{c068650a-dbd3-4bf4-8497-8c6165bf8f50}" Valignment="AlignTop" text_from="UserText" Halignment="AlignLeft" x="-7" text_width="-1" y="38" rotation="0" z="33" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" frame="false">
+            <text>T2</text>
+        </dynamic_text>
+        <dynamic_text uuid="{c068650a-dbd3-4bf4-8497-8c6165bf8f50}" Valignment="AlignTop" text_from="UserText" Halignment="AlignLeft" x="12" text_width="-1" y="38" rotation="0" z="33" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" frame="false">
+            <text>T4</text>
+        </dynamic_text>
+        <terminal uuid="{a0bbef0d-51c0-521f-8657-4742c9cd5142}" x="10" y="60" orientation="s" name="" />
+        <terminal uuid="{146e0ba4-da76-558f-8bca-3e7ee8a8bbae}" x="-10" y="-40" orientation="n" name="" />
+        <terminal uuid="{906f7839-7a8f-56d2-86b1-1fcce16a2286}" x="-30" y="60" orientation="s" name="" />
+        <terminal uuid="{a1690cab-4d67-59b3-8f4e-857e41f9e280}" x="-10" y="60" orientation="s" name="" />
+        <terminal uuid="{3b84298b-5753-54e7-b925-d3a5fe680138}" x="10" y="-40" orientation="n" name="" />
+        <terminal uuid="{1b79e776-946b-59ee-b788-18bbb46ac88a}" x="-30" y="-40" orientation="n" name="" />
+        <terminal uuid="{789a4f26-de29-5a64-95bd-02df0df352e6}" x="30" y="0" orientation="n" name="" />
+    </description>
+</definition>

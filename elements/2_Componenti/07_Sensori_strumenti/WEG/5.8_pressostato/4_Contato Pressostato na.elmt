@@ -1,0 +1,42 @@
+<definition type="element" width="53" height="70" link_type="simple" hotspot_x="30" hotspot_y="34" version="0.90">
+    <uuid uuid="{36bcca24-ba08-57e4-ac94-d0dd93197980}" />
+    <names>
+        <name lang="pt">PRESSOSTATO NA</name>
+        <name lang="it">Contatto pressostato NA</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="description">Pressostato</elementInformation>
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="manufacturer" />
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+    </elementInformations>
+    <informations />
+    <description>
+        <line x2="-17" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" y1="0" length2="1.5" y2="0" antialias="false" x1="-19" />
+        <line x2="-21" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" y1="0" length2="1.5" y2="0" antialias="false" x1="-23" />
+        <text rotation="0" x="13" text="4" y="16" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line x2="10" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" y1="-30" length2="1.5" y2="-6.5" antialias="true" x1="10" />
+        <text rotation="0" x="13" text="3" y="-14.05" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <polygon x2="10" closed="false" x3="10" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-7" y2="8" antialias="false" y3="30" x1="3" />
+        <line x2="3" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" y1="0" length2="1.5" y2="0" antialias="false" x1="1" />
+        <line x2="6" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" y1="0" length2="1.5" y2="0" antialias="false" x1="5" />
+        <line x2="-13" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" y1="0" length2="1.5" y2="0" antialias="false" x1="-15" />
+        <line x2="-9" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" y1="0" length2="1.5" y2="0" antialias="false" x1="-11" />
+        <line x2="-5" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" y1="0" length2="1.5" y2="0" antialias="false" x1="-7" />
+        <line x2="-1" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" y1="0" length2="1.5" y2="0" antialias="false" x1="-3" />
+        <terminal x="10" y="30" type="Generic" name="" uuid="{a9726cda-d7c6-543a-b6f7-097ef66cc6b4}" orientation="s" />
+        <terminal x="10" y="30" type="Generic" name="" uuid="{5f0b0b76-3ac2-5ed4-b4a8-aab34b65a108}" orientation="s" />
+        <terminal x="10" y="-30" type="Generic" name="" uuid="{6c0be074-ca28-5a9f-9e0c-8223438bb63a}" orientation="n" />
+        <dynamic_text x="25" y="-34" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{70111dd3-0c7e-533a-9279-13c6d2a2e98e}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

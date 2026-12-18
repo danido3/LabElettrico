@@ -1,0 +1,31 @@
+<definition version="0.90" link_type="terminal" hotspot_x="7" hotspot_y="7" width="20" type="element" height="20">
+    <uuid uuid="{6daafb54-30ad-583a-95ab-c9d832a23ffa}" />
+    <names>
+        <name lang="pt">Derivação</name>
+        <name lang="it">Derivazione nero</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">generic</kindInformation>
+        <kindInformation name="function">generic</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="description" show="1">Derivazione nero</elementInformation>
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="designation" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="label" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <line end2="none" y1="0" y2="0" x1="0" x2="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" end1="none" length2="1.5" />
+        <line end2="none" y1="0" y2="10" x1="0" x2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" end1="none" length2="1.5" />
+        <terminal name="" orientation="e" x="10" uuid="{42157bea-8737-5e58-a561-e601f538f790}" y="0" type="Generic" />
+        <terminal name="" orientation="s" x="0" uuid="{1277244a-ed05-5b31-8197-499919810854}" y="10" type="Generic" />
+    </description>
+</definition>

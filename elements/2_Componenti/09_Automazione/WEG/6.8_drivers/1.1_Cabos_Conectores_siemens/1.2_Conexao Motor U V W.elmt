@@ -1,0 +1,30 @@
+<definition height="70" hotspot_y="34" type="element" version="0.90" width="35" link_type="simple" hotspot_x="10">
+    <uuid uuid="{2f40001e-bd4f-5ad7-879e-5e99e2506871}" />
+    <names>
+        <name lang="pt">CONEXÃO MOTOR</name>
+        <name lang="it">Collegamento motore U V W</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Collegamento motore U V W</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <arc height="20" x="-6" y="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" start="270.688" width="20" angle="179.25" antialias="true" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" y2="-30" x1="0" x2="4" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" y2="-10" x1="0" x2="4" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="10" y2="10" x1="0" x2="4" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="30" y2="30" x1="0" x2="4" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" y2="0" x1="14" x2="20" antialias="false" />
+        <arc height="60" x="-6" y="-30" style="line-style:normal;line-weight:normal;filling:none;color:black" start="270.688" width="20" angle="179.25" antialias="true" />
+        <terminal type="Generic" x="0" orientation="w" y="10" name="" uuid="{f6558300-a96d-5b34-a33e-19f7c24d5f86}" />
+        <terminal type="Generic" x="0" orientation="w" y="30" name="" uuid="{63b9dd44-931e-54a5-a444-055e75102cd2}" />
+        <terminal type="Generic" x="20" orientation="e" y="0" name="" uuid="{c5058ca4-fb3a-5477-a652-31c5bfc945a5}" />
+        <terminal type="Generic" x="0" orientation="w" y="-30" name="" uuid="{01c539fe-adbb-564c-90a4-2a48cf13641e}" />
+        <terminal type="Generic" x="0" orientation="w" y="-10" name="" uuid="{79707af0-d513-5995-8027-7f64d383eb12}" />
+        <dynamic_text x="27" y="-34" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{5f81bb34-ed92-50c5-9f1a-f409dab6f76b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

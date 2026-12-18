@@ -1,0 +1,30 @@
+<definition height="80" version="0.5" width="50" hotspot_x="14" type="element" link_type="simple" hotspot_y="40">
+    <uuid uuid="{32d0a196-c0f0-536f-bf9a-931223dea25a}" />
+    <names>
+        <name lang="en">Adjustable throttle valve</name>
+        <name lang="pl">Zawór dławiący nastawialny</name>
+        <name lang="cs">Nastavitelná škrtící klapka</name>
+        <name lang="nl">Smoring regelbaar</name>
+        <name lang="fr">Réducteur de
+débit variable
+</name>
+        <name lang="it">Riduttore di flusso regolabile</name>
+        <name lang="ar">مُخفّض تدفّق قابل للتعديل</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Riduttore di flusso regolabile</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <input x="28" tagg="label" y="-14.45" rotate="true" text="_" size="9" />
+        <line y1="0" end2="none" length2="1.5" x1="-10" end1="none" x2="30" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="-8" x3="20" y4="-8" x1="16" y3="-10" x4="16" x2="18" y2="-6" antialias="false" style="line-style:normal;line-weight:thin;filling:black;color:black" />
+        <line y1="10" end2="none" length2="1.5" x1="0" end1="none" x2="17" length1="1.5" y2="-7" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <arc x="-5" height="30" width="30" start="-45" y="-32" angle="-90" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <arc x="-5" height="30" width="30" start="-225" y="2" angle="-90" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="30" y="0" orientation="e" uuid="{07fba374-b572-5f36-9f65-3c4b66c36e4b}" />
+        <terminal x="-10" y="0" orientation="w" uuid="{a586d4f4-3ecf-5af6-99eb-f8da66956153}" />
+    </description>
+</definition>

@@ -1,0 +1,42 @@
+<definition hotspot_x="20" hotspot_y="27" type="element" height="50" width="41" version="0.90" link_type="master">
+    <uuid uuid="{a98ea3f5-ecfc-51ad-b606-22918f8c439c}" />
+    <names>
+        <name lang="pt">Borne Relé Interface 110vca 6A 1NAF</name>
+        <name lang="it">Bobina relè di interfaccia 110 Vca</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">coil</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer">WEG</elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference">RL12604117</elementInformation>
+        <elementInformation show="1" name="comment">110Vca</elementInformation>
+        <elementInformation show="1" name="description">Relé  Interface  110vca  6A 1NAF</elementInformation>
+        <elementInformation show="1" name="manufacturer_reference">12604117</elementInformation>
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="unity" />
+    </elementInformations>
+    <informations />
+    <description>
+        <text text="A2" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="6" color="#000000" y="12" />
+        <rect antialias="false" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-15" y="-9.5" height="14" width="30" />
+        <line x2="14" antialias="true" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" y1="4" y2="-9" x1="-14" />
+        <dynamic_text rotation="0" Halignment="AlignLeft" font="Sans Serif,8,-1,5,50,0,0,0,0,0" text_width="-1" text_from="ElementInfo" keep_visual_rotation="true" x="-47" uuid="{dcea7def-d258-45cb-a8df-dce06e3fd2f9}" y="-14" z="5" frame="false" Valignment="AlignTop">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x2="0" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" y1="20" y2="5" x1="0" />
+        <line x2="0" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" y1="-20" y2="-10" x1="0" />
+        <text text="A1" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="7" color="#000000" y="-12" />
+        <dynamic_text rotation="0" Halignment="AlignLeft" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" text_width="-1" text_from="ElementInfo" keep_visual_rotation="true" x="-48" uuid="{c52087f9-aafb-4240-830e-4a886991f3ad}" y="0" z="8" frame="false" Valignment="AlignTop">
+            <text>110Vca</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal type="Generic" orientation="n" name="" x="0" uuid="{26364541-9f70-5ad9-ab3d-e0438b454f62}" y="-20" />
+        <terminal type="Generic" orientation="s" name="" x="0" uuid="{29339d71-8b40-53cc-90fb-28af8b316dad}" y="20" />
+    </description>
+</definition>

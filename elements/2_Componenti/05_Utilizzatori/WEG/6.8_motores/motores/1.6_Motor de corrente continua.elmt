@@ -1,0 +1,39 @@
+<definition link_type="simple" hotspot_x="20" hotspot_y="34" width="40" version="0.80" type="element" height="70">
+    <uuid uuid="{faaee180-0e80-5714-bc1b-bd6e6ea7b6fa}" />
+    <names>
+        <name lang="pt">Motor de corrente continua</name>
+        <name lang="it">Motore di corrente continua</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Motor de corrente continua </elementInformation>
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="designation" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="label" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <rect antialias="false" rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:black;color:black" x="-5" width="10" y="14" height="4" />
+        <text font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" x="3" y="26" text="A1" />
+        <rect antialias="false" rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:black;color:black" x="-5" width="10" y="-18" height="4" />
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-15" y="-15" diameter="30" />
+        <dynamic_text Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" Halignment="AlignLeft" rotation="0" x="-40" uuid="{8d2b92e0-cbee-4d03-ad6c-323e58c193e1}" text_from="ElementInfo" y="-12" text_width="-1" z="11" frame="false">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x2="0" end1="none" end2="none" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" y1="18" y2="30" x1="0" />
+        <text font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" x="-3.95" y="1" text="M" />
+        <line x2="0" end1="none" end2="none" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" y1="-30" y2="-18" x1="0" />
+        <line x2="3" end1="none" end2="none" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" length2="1.5" y1="4" y2="4" x1="-4" />
+        <text font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" x="3" y="-20" text="B2" />
+        <terminal name="" x="0" uuid="{9e319e47-69f3-5e10-a17e-9564e1817ac0}" y="30" orientation="s" />
+        <terminal name="" x="0" uuid="{2c763343-41fa-5176-ae70-4b01d1ee1025}" y="-30" orientation="n" />
+    </description>
+</definition>

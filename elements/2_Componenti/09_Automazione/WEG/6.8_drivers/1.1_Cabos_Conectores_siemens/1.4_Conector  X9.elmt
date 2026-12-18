@@ -1,0 +1,44 @@
+<definition height="40" hotspot_y="20" type="element" version="0.90" width="46" link_type="simple" hotspot_x="20">
+    <uuid uuid="{dcf9229e-22d7-5def-ae32-b6ae2f47c2cf}" />
+    <names>
+        <name lang="pt">CONECTOR X9</name>
+        <name lang="it">Connettore X9</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Connettore X9</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <circle diameter="2" x="4" y="8" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="9" y2="9" x1="4" x2="6" antialias="false" />
+        <polygon closed="false" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-8" y2="-8" y3="8" x1="-6" y4="8" x2="-10" x3="-10" x4="-6" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="8" y2="10" x1="5" x2="5" antialias="false" />
+        <polygon x5="7" x6="5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="8" y2="10" y3="11" x1="3" y4="10" x2="3" y5="8" x3="5" y6="7" x4="7" antialias="false" />
+        <rect height="2" rx="0" ry="0" x="-11" y="-12" style="line-style:normal;line-weight:thin;filling:none;color:black" width="5" antialias="false" />
+        <rect height="2" rx="0" ry="0" x="-11" y="10" style="line-style:normal;line-weight:thin;filling:none;color:black" width="5" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-12" y2="-10" x1="-10" x2="-10" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-12" y2="-10" x1="-9" x2="-9" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-12" y2="-10" x1="-8" x2="-8" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-12" y2="-10" x1="-7" x2="-7" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="10" y2="12" x1="-10" x2="-10" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="10" y2="12" x1="-9" x2="-9" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="10" y2="12" x1="-8" x2="-8" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="10" y2="12" x1="-7" x2="-7" antialias="false" />
+        <rect height="12" rx="0" ry="0" x="16" y="-6" style="line-style:normal;line-weight:normal;filling:none;color:black" width="4" antialias="false" />
+        <circle diameter="2" x="4" y="-10" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-7" y2="-7" x1="-10" x2="-6" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="7" y2="7" x1="-10" x2="-6" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" y2="0" x1="18" x2="20" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-9" y2="-9" x1="4" x2="6" antialias="false" />
+        <line end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-10" y2="-8" x1="5" x2="5" antialias="false" />
+        <polygon style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y10="-13" y1="-13" x10="10" y2="13" y3="13" y4="10" y5="6" y6="6" x1="-6" y7="-6" y8="-6" x2="-6" x3="10" y9="-10" x4="10" x5="13" x6="20" x7="20" x8="13" x9="10" />
+        <polygon x5="7" x6="5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-10" y2="-8" y3="-7" x1="3" y4="-8" x2="3" y5="-10" x3="5" y6="-11" x4="7" antialias="false" />
+        <terminal type="Generic" x="-10" orientation="w" y="0" name="" uuid="{9a38760c-4f49-5bc6-b713-875d8224692c}" />
+        <terminal type="Generic" x="20" orientation="e" y="0" name="" uuid="{55e217fb-9533-5b08-9b29-32466a467d3f}" />
+        <dynamic_text x="28" y="-15" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{013c2088-df09-55af-bfc7-069c34b937fd}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="148" height="184" link_type="thumbnail" type="element" hotspot_x="74" hotspot_y="92">
+    <uuid uuid="{09b1c8bd-7f4a-5fc6-8030-3505b5b443b5}" />
+    <names><name lang="it">Blocco differenziale Siemens 5SM2842-8, 4P, tipo A, selettivo, In: 40 A, 1000 mA, Un AC: 400 V, per 5SY</name>
+        <name lang="en">5SM2842-8 FI-Block , 4-polig, Typ A, selektiv, In: 40 A, 1000 mA, Un AC: 400 V, für 5SY</name>
+        <name lang="de">5SM2842-8 FI-Block , 4-polig, Typ A, selektiv, In: 40 A, 1000 mA, Un AC: 400 V, für 5SY</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="manufacturer" show="1">Siemens</elementInformation>
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="label" show="1">-F1</elementInformation>
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="description" show="1">FI-Block , 4-polig, Typ A, selektiv, In: 40 A, 1000 mA, Un AC: 400 V, für 5SY</elementInformation>
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="designation" show="1">5SM2842-8</elementInformation>
+        <elementInformation name="In" show="1">40.0</elementInformation>
+        <elementInformation name="Un" show="1">400</elementInformation>
+        <elementInformation name="rc_type" show="1">A</elementInformation>
+        <elementInformation name="Idn" show="1">1000</elementInformation>
+        <elementInformation name="poles" show="1">4P</elementInformation>
+        <elementInformation name="selective" show="1">True</elementInformation>
+        <elementInformation name="units" show="1">4</elementInformation>
+        <elementInformation name="terminals" show="1">['1', '2', '3', '4', '5', '6', '7', '8']</elementInformation>
+        <elementInformation name="unit_width" show="1">18</elementInformation>
+        <elementInformation name="width" show="1">72</elementInformation>
+        <elementInformation name="height" show="1">90</elementInformation>
+        <elementInformation name="function" show="1">rccb</elementInformation>
+    </elementInformations>
+    <informations>Public Domain. No warranty for the accuracy of the content.</informations>
+    <description>
+        <rect x="-72" y="-90" width="144" height="180" style="line-style:normal;line-weight:normal;color:black;filling:HTMLWhiteWhiteSmoke" antialias="false" rx="0" ry="0" />
+        <line x1="-72" x2="72" y1="-45" y2="-45" style="line-style:normal;line-weight:normal;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-72" x2="72" y1="45" y2="45" style="line-style:normal;line-weight:normal;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <terminal x="-54" y="-90" type="Generic" name="1" uuid="{f64df5aa-1957-4042-b389-cfc64ec22261}" orientation="n" />
+        <circle x="-61" y="-79" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="-58.059" y1="-76.059" x2="-49.941" y2="-67.941" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-56.475" y1="-69.525" x2="-51.525" y2="-74.475" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-57.5" y1="-72" x2="-50.5" y2="-72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-54" y1="-75.5" x2="-54" y2="-68.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="1" x="-56" y="-50" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <terminal x="-54" y="90" type="Generic" name="2" uuid="{a4b40520-c50b-45af-8202-ae5d27e2e8a0}" orientation="s" />
+        <circle x="-61" y="65" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="-58.059" y1="67.941" x2="-49.941" y2="76.059" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-56.475" y1="74.475" x2="-51.525" y2="69.525" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-57.5" y1="72" x2="-50.5" y2="72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-54" y1="68.5" x2="-54" y2="75.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="2" x="-56.5" y="59" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <terminal x="-18" y="-90" type="Generic" name="3" uuid="{c36d5c67-d373-46e7-81d4-c93f19ef7179}" orientation="n" />
+        <circle x="-25" y="-79" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="-22.059" y1="-76.059" x2="-13.941" y2="-67.941" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-20.475" y1="-69.525" x2="-15.525" y2="-74.475" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-21.5" y1="-72" x2="-14.5" y2="-72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-18" y1="-75.5" x2="-18" y2="-68.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="3" x="-21" y="-50" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <terminal x="-18" y="90" type="Generic" name="4" uuid="{7b8fc565-47c5-4233-8690-97a13f9ce36e}" orientation="s" />
+        <circle x="-25" y="65" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="-22.059" y1="67.941" x2="-13.941" y2="76.059" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-20.475" y1="74.475" x2="-15.525" y2="69.525" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-21.5" y1="72" x2="-14.5" y2="72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-18" y1="68.5" x2="-18" y2="75.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="4" x="-21" y="59" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <terminal x="18" y="-90" type="Generic" name="5" uuid="{097f21f8-10a3-4fc4-8914-4323b1c8cebf}" orientation="n" />
+        <circle x="11" y="-79" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="13.941" y1="-76.059" x2="22.059" y2="-67.941" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="15.525" y1="-69.525" x2="20.475" y2="-74.475" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="14.5" y1="-72" x2="21.5" y2="-72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="18" y1="-75.5" x2="18" y2="-68.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="5" x="15" y="-50" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <terminal x="18" y="90" type="Generic" name="6" uuid="{38ea643e-b273-451a-8230-fbd1fc3fb893}" orientation="s" />
+        <circle x="11" y="65" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="13.941" y1="67.941" x2="22.059" y2="76.059" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="15.525" y1="74.475" x2="20.475" y2="69.525" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="14.5" y1="72" x2="21.5" y2="72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="18" y1="68.5" x2="18" y2="75.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="6" x="15" y="59" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <terminal x="54" y="-90" type="Generic" name="7" uuid="{d2e8ebed-f143-461e-b34a-59a32a08bc1d}" orientation="n" />
+        <circle x="47" y="-79" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="49.941" y1="-76.059" x2="58.059" y2="-67.941" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="51.525" y1="-69.525" x2="56.475" y2="-74.475" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="50.5" y1="-72" x2="57.5" y2="-72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="54" y1="-75.5" x2="54" y2="-68.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="7" x="51.5" y="-50" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <terminal x="54" y="90" type="Generic" name="8" uuid="{9a713f63-07b9-4c6e-959d-d6ffa6d4eeb5}" orientation="s" />
+        <circle x="47" y="65" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="49.941" y1="67.941" x2="58.059" y2="76.059" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="51.525" y1="74.475" x2="56.475" y2="69.525" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="50.5" y1="72" x2="57.5" y2="72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="54" y1="68.5" x2="54" y2="75.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="8" x="51" y="59" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <rect x="46" y="9" width="16" height="36" style="line-style:normal;line-weight:thin;color:black;filling:HTMLGraySlateGray" antialias="false" rx="0" ry="0" />
+        <rect x="46" y="9" width="16" height="8" style="line-style:normal;line-weight:thin;color:black;filling:HTMLGreenYellowGreen" antialias="false" rx="0" ry="0" />
+        <rect x="38" y="35" width="32" height="10" style="line-style:normal;line-weight:thin;color:black;filling:HTMLGraySlateGray" antialias="false" rx="0" ry="0" />
+        <line x1="36" x2="72" y1="9" y2="9" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <rect x="41" y="-45" width="26" height="12" style="line-style:normal;line-weight:thin;color:black;filling:HTMLGraySlateGray" antialias="false" rx="0" ry="0" />
+        <text text="SIEMENS" x="-70" y="-39.4" color="#1abc9c" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <text text="5SM2842-8" x="-70" y="-32.12" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <text text="RCCB Type A" x="-70" y="-26.52" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <text text="1000 mA" x="-70" y="-20.92" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <text text="40 A" x="-70" y="-15.32" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <text text="400 V" x="-70" y="-9.72" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <text text="S" x="-55.5" y="3.98" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <rect x="-56.5" y="-1.02" width="5" height="7" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" rx="0" ry="0" />
+        <dynamic_text x="-72" y="-9" text_width="144" font="Arial,6,-1,5,75,0,0,0,0,0" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2a4d8931-d28f-46d3-b008-1c690a6924ec}">
+            <text>-F1</text>
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

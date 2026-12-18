@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="60" height="20" hotspot_x="40" hotspot_y="10">
+    <uuid uuid="{913c74ab-c1f3-5807-8e30-4e8bc04d958e}" />
+    <names><name lang="it">Interruttore-sezionatore (orizzontale)</name>
+        <name lang="en">Switch-disconnector; On-load isolating switch (horizontal)</name>
+        <name lang="fr">Interrupteur-sectionneur (horizontal)</name>
+        <name lang="sl">Bremensko ločilno stikalo (vodoravno)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Switch-disconnector; On-load isolating switch (horizontal)</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Avtor: SOLION d.o.o. / Elektro David Podlesnik s.p. (simboli za enopolne sheme, po vzoru IEC 60617)</informations>
+    <description>
+        <line x1="-24" y1="0" x2="-40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="0" x2="-23" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <ellipse x="-24" y="-2" width="4" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-24" y1="-2" x2="-24" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal uuid="{d336dc49-120c-518a-8f22-f17c6dfe0a21}" name="1" x="-40" y="0" orientation="w" type="Generic" />
+        <terminal uuid="{5e355917-a217-5639-8645-bd76491e2f09}" name="2" x="20" y="0" orientation="e" type="Generic" />
+        <dynamic_text x="-38" y="-38" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a4ffd5f8-f663-4093-a19e-3db2687007a4}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-38" y="-25" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b13b8b67-afdc-488c-b1da-d85abc62b89a}" font="Liberation Sans,8,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>comment</info_name>
+        </dynamic_text>
+    </description>
+</definition>

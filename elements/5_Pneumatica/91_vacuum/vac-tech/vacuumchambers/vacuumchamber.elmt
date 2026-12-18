@@ -1,0 +1,29 @@
+<definition hotspot_x="23" height="50" type="element" hotspot_y="21" version="0.80" link_type="simple" width="40">
+    <uuid uuid="{3a203b42-eb64-559e-834d-0ae51172f859}" />
+    <names>
+        <name lang="en">Vacuum chamber</name>
+        <name lang="fr">Enceinte sous vide</name>
+        <name lang="it">Camera a vuoto</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Camera a vuoto</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <arc y="3" height="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" start="180" angle="179.5" width="20" x="-10" />
+        <dynamic_text y="12" Valignment="AlignTop" z="2" frame="false" text_from="ElementInfo" Halignment="AlignLeft" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" x="19">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" end1="none" length2="1.5" y1="20" x1="0" antialias="false" length1="1.5" end2="none" y2="15" />
+        <arc y="-15" height="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" start="0.6875" angle="179.688" width="20" x="-10" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-10" end1="none" length2="1.5" y1="-9" x1="-10" antialias="false" length1="1.5" end2="none" y2="9" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="10" end1="none" length2="1.5" y1="-9" x1="10" antialias="false" length1="1.5" end2="none" y2="9" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-10" end1="none" length2="1.5" y1="-8" x1="-20" antialias="false" length1="1.5" end2="none" y2="-8" />
+        <line x1="-20" y1="-8" x2="-20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="-10" orientation="w" x="-20" uuid="{186f65ee-2afb-586e-a781-0455a9f7acde}" />
+        <terminal y="20" orientation="s" x="0" uuid="{dfc8cfa6-c67b-58b7-8809-5b3b9503df18}" />
+    </description>
+</definition>

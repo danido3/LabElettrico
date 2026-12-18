@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="76" height="184" link_type="thumbnail" type="element" hotspot_x="38" hotspot_y="92">
+    <uuid uuid="{78663ff3-b886-5414-9f6b-395f518695a4}" />
+    <names><name lang="it">Magnetotermico differenziale Siemens 5SU1354-7LB32, 10 kA, 1P+N, tipo A, ritardato breve G, superresistente K 30 mA, curva C, In: 32 A, Un AC: 230 V</name>
+        <name lang="en">5SU1354-7LB32 FI/LS-Schalter, 10 kA, 1P+N, Typ A, kurzzeitverzögert G, superresistent K 30 mA, C-Char, In: 32 A, Un AC: 230 V</name>
+        <name lang="de">5SU1354-7LB32 FI/LS-Schalter, 10 kA, 1P+N, Typ A, kurzzeitverzögert G, superresistent K 30 mA, C-Char, In: 32 A, Un AC: 230 V</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="manufacturer" show="1">Siemens</elementInformation>
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="label" show="1">-F1</elementInformation>
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="description" show="1">FI/LS-Schalter, 10 kA, 1P+N, Typ A, kurzzeitverzögert G, superresistent K 30 mA, C-Char, In: 32 A, Un AC: 230 V</elementInformation>
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="designation" show="1">5SU1354-7LB32</elementInformation>
+        <elementInformation name="curve" show="1">C</elementInformation>
+        <elementInformation name="In" show="1">32.0</elementInformation>
+        <elementInformation name="Inc" show="1">10.0</elementInformation>
+        <elementInformation name="Un" show="1">230</elementInformation>
+        <elementInformation name="rc_type" show="1">A</elementInformation>
+        <elementInformation name="Idn" show="1">30</elementInformation>
+        <elementInformation name="poles" show="1">1P+N</elementInformation>
+        <elementInformation name="delayed" show="1">True</elementInformation>
+        <elementInformation name="units" show="1">2</elementInformation>
+        <elementInformation name="terminals" show="1">['1', '2', 'N', 'N']</elementInformation>
+        <elementInformation name="unit_width" show="1">18</elementInformation>
+        <elementInformation name="width" show="1">36</elementInformation>
+        <elementInformation name="height" show="1">90</elementInformation>
+        <elementInformation name="function" show="1">rcbo</elementInformation>
+    </elementInformations>
+    <informations>Public Domain. No warranty for the accuracy of the content.</informations>
+    <description>
+        <rect x="-36" y="-90" width="72" height="180" style="line-style:normal;line-weight:normal;color:black;filling:HTMLWhiteWhiteSmoke" antialias="false" rx="0" ry="0" />
+        <line x1="-36" x2="36" y1="-45" y2="-45" style="line-style:normal;line-weight:normal;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-36" x2="36" y1="45" y2="45" style="line-style:normal;line-weight:normal;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <terminal x="-18" y="-90" type="Generic" name="1" uuid="{966c5f08-73bb-4bed-b876-a546bfea3ee9}" orientation="n" />
+        <circle x="-25" y="-79" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="-22.059" y1="-76.059" x2="-13.941" y2="-67.941" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-20.475" y1="-69.525" x2="-15.525" y2="-74.475" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-21.5" y1="-72" x2="-14.5" y2="-72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-18" y1="-75.5" x2="-18" y2="-68.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="1" x="-20" y="-50" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <terminal x="-18" y="90" type="Generic" name="2" uuid="{1f4bc652-9300-4b69-ab09-4a4ef1ab63ca}" orientation="s" />
+        <circle x="-25" y="65" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="-22.059" y1="67.941" x2="-13.941" y2="76.059" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-20.475" y1="74.475" x2="-15.525" y2="69.525" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-21.5" y1="72" x2="-14.5" y2="72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="-18" y1="68.5" x2="-18" y2="75.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="2" x="-20.5" y="59" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <terminal x="18" y="-90" type="Generic" name="N" uuid="{70c1f9ad-1f5f-4998-9841-e9902fe8b02f}" orientation="n" />
+        <circle x="11" y="-79" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="13.941" y1="-76.059" x2="22.059" y2="-67.941" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="15.525" y1="-69.525" x2="20.475" y2="-74.475" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="14.5" y1="-72" x2="21.5" y2="-72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="18" y1="-75.5" x2="18" y2="-68.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="N" x="14.5" y="-50" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <terminal x="18" y="90" type="Generic" name="N" uuid="{efbb936b-4372-4133-8538-1d8155164b1d}" orientation="s" />
+        <circle x="11" y="65" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
+        <line x1="13.941" y1="67.941" x2="22.059" y2="76.059" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="15.525" y1="74.475" x2="20.475" y2="69.525" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="14.5" y1="72" x2="21.5" y2="72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <line x1="18" y1="68.5" x2="18" y2="75.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <text text="N" x="14.5" y="59" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
+        <rect x="-26" y="9" width="16" height="36" style="line-style:normal;line-weight:thin;color:black;filling:HTMLGraySlateGray" antialias="false" rx="0" ry="0" />
+        <rect x="-26" y="9" width="16" height="8" style="line-style:normal;line-weight:thin;color:black;filling:HTMLGreenYellowGreen" antialias="false" rx="0" ry="0" />
+        <rect x="10" y="9" width="16" height="36" style="line-style:normal;line-weight:thin;color:black;filling:HTMLGraySlateGray" antialias="false" rx="0" ry="0" />
+        <rect x="10" y="9" width="16" height="8" style="line-style:normal;line-weight:thin;color:black;filling:HTMLGreenYellowGreen" antialias="false" rx="0" ry="0" />
+        <rect x="-34" y="35" width="68" height="10" style="line-style:normal;line-weight:thin;color:black;filling:HTMLGraySlateGray" antialias="false" rx="0" ry="0" />
+        <line x1="-36" x2="36" y1="9" y2="9" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
+        <rect x="5" y="-45" width="26" height="12" style="line-style:normal;line-weight:thin;color:black;filling:HTMLGraySlateGray" antialias="false" rx="0" ry="0" />
+        <text text="SIEMENS" x="-34" y="-39.4" color="#1abc9c" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <text text="5SU1354-7LB32" x="-34" y="-32.12" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <text text="RCBO Type A" x="-34" y="-26.52" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <text text="C32 30 mA" x="-34" y="-20.92" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <text text="10 kA" x="-34" y="-15.32" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <text text="230 V" x="-34" y="-9.72" font="Arial,2.8,-1,5,75,0,0,0,0,0" />
+        <dynamic_text x="-36" y="-9" text_width="72" font="Arial,6,-1,5,75,0,0,0,0,0" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2a4d8931-d28f-46d3-b008-1c690a6924ec}">
+            <text>-F1</text>
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

@@ -1,0 +1,36 @@
+<definition height="60" version="0.5" width="92" hotspot_x="20" type="element" link_type="simple" hotspot_y="34">
+    <uuid uuid="{9be3c5d5-aa94-5fd4-a934-5bfbe21eaa63}" />
+    <names>
+        <name lang="en">valve 2 / 2, with lever</name>
+        <name lang="pl">Zawór sterujący 2/2, sterowany dźwignią</name>
+        <name lang="cs">Elektromagnetický ventil (solenoid) 2/2, s pákou</name>
+        <name lang="nl">klep hefboom 2/2</name>
+        <name lang="fr">Electrovanne 2 / 2, à levier</name>
+        <name lang="it">Elettrovalvola 2/2</name>
+        <name lang="ar">صمّام بتحكم كهربائي 2/2 , برافعة</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Elettrovalvola 2/2</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <input x="-2" tagg="label" y="-34.45" rotate="true" text="_" size="9" />
+        <circle x="-12" y="-30" diameter="4" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-10" end2="none" length2="1.5" x1="-10" end1="none" x2="-10" length1="1.5" y2="-26" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-16" end2="none" length2="1.5" x1="-10" end1="none" x2="5" length1="1.5" y2="-16" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-20" end2="none" length2="1.5" x1="-10" end1="none" x2="5" length1="1.5" y2="-20" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="5" end2="none" length2="1.5" x1="48" end1="none" x2="52" length1="1.5" y2="5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="10.05" y5="10.05" x5="65.05" x3="5.05" y4="-19.95" x1="65.05" y3="-19.95" x4="65.05" x2="5.05" y2="10.05" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-15" end2="none" length2="1.5" x1="50" end1="none" x2="50" length1="1.5" y2="-30" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-14.95" end2="none" length2="1.5" x1="48.05" end1="none" x2="52.05" length1="1.5" y2="-14.95" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="20" end2="none" length2="1.5" x1="50" end1="none" x2="50" length1="1.5" y2="5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="-19.95" x3="22.05" y4="-19.95" x1="20.05" y3="-14.95" x4="20.05" x2="18.05" y2="-14.95" antialias="true" style="line-style:normal;line-weight:thin;filling:black;color:black" />
+        <polygon y1="10.05" x3="18.05" y4="10.05" x1="20.05" y3="5.05" x4="20.05" x2="22.05" y2="5.05" antialias="true" style="line-style:normal;line-weight:thin;filling:black;color:black" />
+        <line y1="-19.95" end2="none" length2="1.5" x1="35.05" end1="none" x2="35.05" length1="1.5" y2="10.05" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-14.95" end2="none" length2="1.5" x1="20.05" end1="none" x2="20.05" length1="1.5" y2="5.05" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="50" y="-30" orientation="n" uuid="{c8b29896-7429-50fa-a68e-d333eb9e5c89}" />
+        <terminal x="50" y="20" orientation="s" uuid="{71bfa073-0410-574f-8bc6-fb1a5301d5d1}" />
+    </description>
+</definition>

@@ -1,0 +1,19 @@
+<definition width="30" version="0.51" height="20" orientation="dyyy" link_type="previous_report" hotspot_x="17" type="element" hotspot_y="10">
+    <uuid uuid="{2de520dc-b504-56c6-9299-151572853de6}" />
+    <names>
+        <name lang="pt">SETA DIREITA</name>
+        <name lang="it">Freccia di riferimento punto iniziale A</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Freccia di riferimento punto iniziale A</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <polygon y1="-4" y2="4" y3="0" x1="-10" y4="-4" x2="-10" x3="0" x4="-10" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:black;color:black" />
+        <line y1="0" y2="0" x1="0" x2="3" antialias="false" end1="none" length1="1.5" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <input size="9" rotate="true" x="-53" text="/" y="0" tagg="none" />
+        <line x1="4" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="e" x="10" y="0" uuid="{640f4242-bb63-5468-a726-49749415cfbe}" />
+    </description>
+</definition>

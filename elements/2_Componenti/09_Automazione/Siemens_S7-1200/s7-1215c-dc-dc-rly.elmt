@@ -1,0 +1,214 @@
+<definition type="element" link_type="simple" hotspot_x="265" hotspot_y="124" width="550" height="250" version="0.100.0">
+    <uuid uuid="{3d3a3200-dbd1-5c96-bc71-4333b7d29433}" />
+    <names>
+        <name lang="it">1215C DC/DC/RLY</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">1215C DC/DC/RLY</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <description>
+        <line end1="none" end2="none" y1="88" antialias="false" y2="120" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="190" length1="1.5" x2="190" length2="1.5" />
+        <text x="201" y="58" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=" ANALOG&#10;OUTPUTS" />
+        <text x="214" y="78" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="AQ" />
+        <text x="196" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="2M" />
+        <text x="135" y="78" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="DQ  b" />
+        <circle x="-6" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="-26" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <polygon closed="false" y1="80" antialias="false" y2="70" y3="70" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="194" y4="80" x2="194" y5="80" x3="245.5" x4="245.5" x5="245.5" />
+        <circle x="-46" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <line end1="none" end2="none" y1="-120" antialias="false" y2="-88" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="190" length1="1.5" x2="190" length2="1.5" />
+        <text x="238" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="1" />
+        <circle x="194" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-24" length1="1.5" x2="-16" length2="1.5" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-44" length1="1.5" x2="-36" length2="1.5" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-4" length1="1.5" x2="4" length2="1.5" />
+        <text x="218" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="0" />
+        <circle x="214" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="234" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="214" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="194" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="54" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="134" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="234" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="-66" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="154" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <text x="37" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".7" />
+        <text x="157" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".5" />
+        <text x="117" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".7" />
+        <text x="57" y="-71" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="DI b" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="236" length1="1.5" x2="244" length2="1.5" />
+        <text x="97" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".6" />
+        <text x="137" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".4" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="136" length1="1.5" x2="144" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="56" length1="1.5" x2="64" length2="1.5" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="236" length1="1.5" x2="244" length2="1.5" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="216" length1="1.5" x2="224" length2="1.5" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-64" length1="1.5" x2="-56" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="196" length1="1.5" x2="204" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="156" length1="1.5" x2="164" length2="1.5" />
+        <text x="17" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".6" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="196" length1="1.5" x2="204" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="216" length1="1.5" x2="224" length2="1.5" />
+        <text x="37" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".4" />
+        <text x="57" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".0" />
+        <text x="137" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".0" />
+        <text x="157" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".1" />
+        <text x="77" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".1" />
+        <text x="77" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".5" />
+        <line end1="none" end2="none" y1="-86" antialias="false" y2="-80" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-180" length1="1.5" x2="-180" length2="1.5" />
+        <text x="97" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".2" />
+        <text x="117" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".3" />
+        <text x="-43" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".0" />
+        <line end1="none" end2="none" y1="-80" antialias="false" y2="-80" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-186" length1="1.5" x2="-174" length2="1.5" />
+        <circle x="-66" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <line end1="none" end2="none" y1="-78" antialias="false" y2="-78" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-184" length1="1.5" x2="-176" length2="1.5" />
+        <line end1="none" end2="none" y1="-76" antialias="false" y2="-76" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-182" length1="1.5" x2="-178" length2="1.5" />
+        <text x="196" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="3M" />
+        <text x="-3" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".5" />
+        <text x="238" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="1" />
+        <circle x="-26" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="94" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="14" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="34" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <text x="218" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="0" />
+        <circle x="114" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="-46" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="74" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <text x="204" y="-62" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="ANALOG&#10;INPUTS" />
+        <text x="216" y="-73" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="AI" />
+        <circle x="-6" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="154" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <text x="17" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".3" />
+        <circle x="-146" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="-126" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <polygon x6="-155" x7="-152" x8="-152" x9="-148" y10="-72" closed="false" x10="-148" y1="-72" y2="-72" y3="-78" y4="-78" y5="-82" y6="-78" x1="-152" y7="-78" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-148" y8="-72" antialias="false" x3="-148" y9="-72" x4="-145" x5="-150" />
+        <text x="-3" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".2" />
+        <text x="-103" y="-71" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="DI a" />
+        <text x="55" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="2L" />
+        <text x="-236" y="79" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="PN(LAN)" />
+        <text x="-222" y="-62" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="24VDC" />
+        <text x="-23" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".1" />
+        <text x="-4" y="-62" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="24VDC INPUTS" />
+        <text x="-164" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="L+" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-24" length1="1.5" x2="-16" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-4" length1="1.5" x2="4" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="96" length1="1.5" x2="104" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="16" length1="1.5" x2="24" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="76" length1="1.5" x2="84" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="116" length1="1.5" x2="124" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="36" length1="1.5" x2="44" length2="1.5" />
+        <rect ry="0" x="-260" y="-120" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="540" height="240" rx="0" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-204" length1="1.5" x2="-196" length2="1.5" />
+        <text x="-163" y="-62" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="24VDC" />
+        <text x="-23" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".4" />
+        <text x="-103" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".0" />
+        <text x="-83" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".1" />
+        <circle x="-106" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="-186" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="-166" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <text x="-124" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="1M" />
+        <circle x="-206" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="-86" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-104" length1="1.5" x2="-96" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-84" length1="1.5" x2="-76" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-44" length1="1.5" x2="-36" length2="1.5" />
+        <text x="-63" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".2" />
+        <text x="-43" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text=".3" />
+        <circle x="74" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="14" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="34" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="134" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="114" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="54" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <circle x="94" y="96" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-64" length1="1.5" x2="-56" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-124" length1="1.5" x2="-116" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-164" length1="1.5" x2="-156" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-144" length1="1.5" x2="-136" length2="1.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-184" length1="1.5" x2="-176" length2="1.5" />
+        <text x="-143" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="M" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="96" length1="1.5" x2="104" length2="1.5" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="76" length1="1.5" x2="84" length2="1.5" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="16" length1="1.5" x2="24" length2="1.5" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="56" length1="1.5" x2="64" length2="1.5" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="36" length1="1.5" x2="44" length2="1.5" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="136" length1="1.5" x2="144" length2="1.5" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="116" length1="1.5" x2="124" length2="1.5" />
+        <circle x="-226" y="-108" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="12" />
+        <line end1="none" end2="none" y1="106" antialias="false" y2="98" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="156" length1="1.5" x2="164" length2="1.5" />
+        <line end1="none" end2="none" y1="88" antialias="false" y2="120" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="170" length1="1.5" x2="170" length2="1.5" />
+        <line end1="none" end2="none" y1="-120" antialias="false" y2="-88" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="170" length1="1.5" x2="170" length2="1.5" />
+        <line end1="none" end2="none" y1="-120" antialias="false" y2="-96" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="250" length1="1.5" x2="250" length2="1.5" />
+        <line end1="none" end2="none" y1="-120" antialias="false" y2="-96" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-230" length1="1.5" x2="-230" length2="1.5" />
+        <arc x="-230" y="-104" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" start="180" width="20" height="16" angle="90" />
+        <line end1="none" end2="none" y1="-88" antialias="false" y2="-88" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-220" length1="1.5" x2="240" length2="1.5" />
+        <arc x="230" y="-104" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" start="270" width="20" height="16" angle="90" />
+        <polygon x6="-194" closed="false" y1="-80" antialias="false" y2="-70" y3="-70" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-226" y4="-80" x2="-226" y5="-80" x3="-194" y6="-80" x4="-194" x5="-194" />
+        <polygon closed="false" y1="-80" antialias="false" y2="-70" y3="-70" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="194" y4="-80" x2="194" y5="-80" x3="245.5" x4="245.5" x5="245.5" />
+        <line end1="none" end2="none" y1="-98" antialias="false" y2="-106" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-224" length1="1.5" x2="-216" length2="1.5" />
+        <text x="-224" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="L+" />
+        <text x="-203" y="-80" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="M" />
+        <polygon x6="-215" x7="-212" x8="-212" x9="-208" y10="-82" closed="false" x10="-208" y1="-82" y2="-82" y3="-76" y4="-76" y5="-72" y6="-76" x1="-212" y7="-76" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-208" y8="-82" antialias="false" x3="-208" y9="-82" x4="-205" x5="-210" />
+        <polygon closed="false" y1="-80" antialias="false" y2="-70" y3="-70" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-166" y4="-80" x2="-166" y5="-80" x3="-134" x4="-134" x5="-134" />
+        <polygon closed="false" y1="-80" antialias="false" y2="-70" y3="-70" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-126" y4="-80" x2="-126" x3="166" x4="166" />
+        <line end1="none" end2="none" y1="120" antialias="false" y2="96" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="250" length1="1.5" x2="250" length2="1.5" />
+        <line end1="none" end2="none" y1="120" antialias="false" y2="96" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-70" length1="1.5" x2="-70" length2="1.5" />
+        <arc x="230" y="88" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" start="0" width="20" height="16" angle="90" />
+        <arc x="-70" y="88" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" width="20" height="16" angle="90" />
+        <line end1="none" end2="none" y1="88" antialias="false" y2="88" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-60" length1="1.5" x2="240" length2="1.5" />
+        <polygon x6="166" closed="false" y1="80" antialias="false" y2="70" y3="70" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-66" y4="80" x2="-66" y5="80" x3="166" y6="80" x4="166" x5="166" />
+        <text x="-64" y="85" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="1L" />
+        <text x="-25" y="78" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="DQ  a" />
+        <text x="17" y="68" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="RELAY OUTPUTS" />
+        <text x="190" y="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="CPU 1215C&#10;DC/DC/RLY" />
+        <rect ry="0" x="-232.56" y="83" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="24.56" height="26" rx="0" />
+        <polygon x6="-211.68" x7="-211.68" x8="-214.75" x9="-214.75" y10="102.5" x10="-217.82" y11="105.75" x11="-217.82" y12="105.75" x12="-229.49" y1="86.25" y2="86.25" y3="89.5" y4="89.5" y5="92.1" y6="92.1" x1="-229.49" y7="99.9" style="line-style:normal;line-weight:normal;filling:none;color:HTMLGreenDarkGreen" x2="-217.82" y8="99.9" antialias="false" x3="-217.82" y9="102.5" x4="-214.75" x5="-214.75" />
+        <polygon x6="-224.58" x7="-224.58" x8="-229.49" x9="-229.49" y10="103.15" closed="false" x10="-224.58" y11="99.9" x11="-224.58" y12="92.1" x12="-224.58" y1="88.85" y2="88.85" y3="92.1" y4="92.1" y5="96" y6="96" x1="-229.49" y7="99.9" style="line-style:normal;line-weight:none;filling:none;color:HTMLGreenDarkGreen" x2="-224.58" y8="99.9" antialias="false" x3="-224.58" y9="103.15" x4="-229.49" x5="-229.49" />
+        <terminal type="Generic" x="-40" y="120" name="" uuid="{78f5d712-016f-5806-b233-fa2dd7ef41cf}" orientation="s" />
+        <terminal type="Generic" x="0" y="120" name="" uuid="{f6184fee-d3bb-5cb3-bded-49a1f78c00f9}" orientation="s" />
+        <terminal type="Generic" x="-20" y="120" name="" uuid="{94238b1e-b8a4-5472-9be9-1c9f422e589b}" orientation="s" />
+        <terminal type="Generic" x="20" y="120" name="" uuid="{6f32e9a3-258f-579f-b692-da987641dd26}" orientation="s" />
+        <terminal type="Generic" x="220" y="-120" name="" uuid="{81627b00-ed68-52fc-b532-867455e42cb5}" orientation="n" />
+        <terminal type="Generic" x="120" y="-120" name="" uuid="{c92ca877-afbd-543e-9795-f328230a1667}" orientation="n" />
+        <terminal type="Generic" x="80" y="120" name="" uuid="{9f975566-fe34-57a7-b22d-ae74847de8f2}" orientation="s" />
+        <terminal type="Generic" x="60" y="-120" name="" uuid="{4290d6e0-522f-51a2-a5b6-f87066ca9e09}" orientation="n" />
+        <terminal type="Generic" x="-80" y="-120" name="" uuid="{546a006b-1081-53ec-bc3d-6f1d0a1d26d0}" orientation="n" />
+        <terminal type="Generic" x="120" y="120" name="" uuid="{f7b0d198-d151-507c-aca4-343295f7cd8b}" orientation="s" />
+        <terminal type="Generic" x="60" y="-120" name="" uuid="{9cd3aee4-dc5b-5db7-b39c-13a906ce46e4}" orientation="n" />
+        <terminal type="Generic" x="20" y="-120" name="" uuid="{285578da-3ce4-505d-b43a-6bb221a750e3}" orientation="n" />
+        <terminal type="Generic" x="240" y="120" name="" uuid="{13f67369-9a26-5c90-bacd-a4934db9f5ca}" orientation="s" />
+        <terminal type="Generic" x="-220" y="-120" name="" uuid="{1748ef25-54b9-5d02-bc38-21f2814cf05f}" orientation="n" />
+        <terminal type="Generic" x="40" y="120" name="" uuid="{cc9feb77-3ad6-5984-b8bb-dfcc494dc964}" orientation="s" />
+        <terminal type="Generic" x="140" y="120" name="" uuid="{6426969d-0d51-5bed-8a43-5ca4c1deeb61}" orientation="s" />
+        <terminal type="Generic" x="-200" y="-120" name="" uuid="{cbde770e-a080-5b89-bfc0-07144a07ab4e}" orientation="n" />
+        <terminal type="Generic" x="-60" y="-120" name="" uuid="{15f91779-7033-5c1a-a418-59e91b10a8c6}" orientation="n" />
+        <terminal type="Generic" x="60" y="120" name="" uuid="{c1b6c774-2b53-5356-90bf-c28a4dfff71f}" orientation="s" />
+        <terminal type="Generic" x="40" y="-120" name="" uuid="{ded10f04-8cb2-570b-874a-73993c4c4518}" orientation="n" />
+        <terminal type="Generic" x="160" y="120" name="" uuid="{05a8cbad-114d-5a5f-bb43-17d51f2e0d8e}" orientation="s" />
+        <terminal type="Generic" x="-220" y="120" name="" uuid="{ac0c5e5d-8d4d-5991-b2d3-1bcd1681a6e1}" orientation="s" />
+        <terminal type="Generic" x="200" y="120" name="" uuid="{da0a35ef-36fb-575d-8ab8-daf631ba18ef}" orientation="s" />
+        <terminal type="Generic" x="160" y="-120" name="" uuid="{9b296205-daaf-5e93-b03f-697596af6246}" orientation="n" />
+        <terminal type="Generic" x="140" y="-120" name="" uuid="{0f451f41-27ab-5304-83fc-ad739096a02c}" orientation="n" />
+        <terminal type="Generic" x="-120" y="-120" name="" uuid="{7563a105-6a78-550c-9b40-19a92af9c16c}" orientation="n" />
+        <terminal type="Generic" x="0" y="-120" name="" uuid="{630693e1-c993-5b1f-b5d5-ad6947f1750c}" orientation="n" />
+        <terminal type="Generic" x="-140" y="-120" name="" uuid="{f56e8746-c916-5409-a0da-fcd428276d9f}" orientation="n" />
+        <terminal type="Generic" x="120" y="-120" name="" uuid="{b10716f1-e359-5d6d-9b18-20c33551ccbc}" orientation="n" />
+        <terminal type="Generic" x="80" y="-120" name="" uuid="{077915df-5629-51d1-ae82-c9a79954320f}" orientation="n" />
+        <terminal type="Generic" x="-40" y="-120" name="" uuid="{c53abe99-3859-53e5-af0a-62f82159973e}" orientation="n" />
+        <terminal type="Generic" x="-60" y="120" name="" uuid="{2abcd503-ef2c-5970-8a84-741f1c3e4c03}" orientation="s" />
+        <terminal type="Generic" x="240" y="-120" name="" uuid="{60364eea-0d4d-5f23-a2ba-db232522089b}" orientation="n" />
+        <terminal type="Generic" x="100" y="120" name="" uuid="{69bfb354-9623-553f-bd7e-0ee59be3b59c}" orientation="s" />
+        <terminal type="Generic" x="-100" y="-120" name="" uuid="{2806f0c4-e1f2-5a7a-8098-06fd340fe1e6}" orientation="n" />
+        <terminal type="Generic" x="200" y="-120" name="" uuid="{22fcd896-58c6-5ef7-a241-cf094365b625}" orientation="n" />
+        <terminal type="Generic" x="-20" y="-120" name="" uuid="{f67ed938-a2eb-566a-a235-21768d71bda3}" orientation="n" />
+        <terminal type="Generic" x="-180" y="-120" name="" uuid="{48ed35e1-d7ef-55a3-93d1-8b80cd4b91a7}" orientation="n" />
+        <terminal type="Generic" x="100" y="-120" name="" uuid="{289239c5-58d7-5c3b-a01d-36dfaa200c91}" orientation="n" />
+        <terminal type="Generic" x="220" y="120" name="" uuid="{87060776-e7c1-5b00-8ebc-957126355464}" orientation="s" />
+        <terminal type="Generic" x="-160" y="-120" name="" uuid="{9d45df0b-6c7d-5489-8388-963208713e37}" orientation="n" />
+        <dynamic_text x="287" y="-124" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c41dbc97-4503-5ff2-aed0-66216cdbe31b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

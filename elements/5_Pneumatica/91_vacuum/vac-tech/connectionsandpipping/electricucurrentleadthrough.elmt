@@ -1,0 +1,31 @@
+<definition hotspot_x="24" height="40" type="element" hotspot_y="20" version="0.80" link_type="simple" width="50">
+    <uuid uuid="{337f6c9e-02da-509a-955b-24acaa53847c}" />
+    <names>
+        <name lang="en">Electric current leadthrough</name>
+        <name lang="fr">Traversé à courant électrique</name>
+        <name lang="it">Passante per corrente elettrica</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Passante per corrente elettrica</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="20" end1="none" length2="1.5" y1="0" x1="10" antialias="false" length1="1.5" end2="none" y2="0" />
+        <dynamic_text y="12" Valignment="AlignTop" z="2" frame="false" text_from="ElementInfo" Halignment="AlignLeft" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" x="19">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-10" end1="none" length2="1.5" y1="0" x1="-20" antialias="false" length1="1.5" end2="none" y2="0" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" end1="none" length2="1.5" y1="-14" x1="0" antialias="false" length1="1.5" end2="none" y2="13.5" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="1" end1="none" length2="1.5" y1="-14" x1="1" antialias="false" length1="1.5" end2="none" y2="13.5" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-1" end1="none" length2="1.5" y1="-14" x1="-1" antialias="false" length1="1.5" end2="none" y2="13.5" />
+        <polygon x3="-7" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-7" y1="-12" x1="-12" y3="7" antialias="false" closed="false" y2="-12" />
+        <polygon x3="12" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="7" y1="7" x1="7" y3="-12" antialias="false" closed="false" y2="-12" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-4" end1="none" length2="1.5" y1="-12" x1="-4" antialias="false" length1="1.5" end2="none" y2="7" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="4" end1="none" length2="1.5" y1="-12" x1="4" antialias="false" length1="1.5" end2="none" y2="7" />
+        <terminal y="0" orientation="e" x="20" uuid="{8db9af55-fb76-59c8-bbef-5977322e7f91}" />
+        <terminal y="0" orientation="w" x="-20" uuid="{7dba3c6e-7ca9-5272-bf09-c96981c6ca76}" />
+    </description>
+</definition>

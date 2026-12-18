@@ -1,0 +1,32 @@
+<definition hotspot_x="24" version="0.80" width="50" height="50" link_type="simple" type="element" hotspot_y="24">
+    <uuid uuid="{edeaea80-98a0-589a-b462-62461a4cd220}" />
+    <names>
+        <name lang="en">Turbine vacuum pump, general</name>
+        <name lang="fr">Pompe à turbine, symbole général</name>
+        <name lang="it">Pompa per vuoto a turbina (generica)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Pompa per vuoto a turbina (generica)</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <circle style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" diameter="30" x="-15" y="-15" />
+        <dynamic_text rotation="0" Valignment="AlignTop" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" text_width="-1" frame="false" x="-7" z="2" font="Sans Serif,9,-1,5,50,0,0,0,0,0" Halignment="AlignLeft" y="5.55" text_from="ElementInfo">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line length1="1.5" x2="15" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="0" y2="0" x1="20" end2="none" length2="1.5" />
+        <line length1="1.5" x2="-15" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="0" y2="0" x1="-20" end2="none" length2="1.5" />
+        <line length1="1.5" x2="7" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="-7" y2="13" x1="13" end2="none" length2="1.5" />
+        <line length1="1.5" x2="-13" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="13" y2="-7" x1="-7" end2="none" length2="1.5" />
+        <line length1="1.5" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="-20" y2="-15" x1="0" end2="none" length2="1.5" />
+        <line length1="1.5" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="20" y2="15" x1="0" end2="none" length2="1.5" />
+        <circle style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="14" x="-7" y="-7" />
+        <terminal x="20" y="0" orientation="e" uuid="{f735c84b-4442-5b6e-a040-7546f3254406}" />
+        <terminal x="0" y="-20" orientation="n" uuid="{18601dc3-3fbd-5dce-83ee-ae6e5ff149f1}" />
+        <terminal x="-20" y="0" orientation="w" uuid="{a6f2832c-043e-5459-848e-316d07b1a688}" />
+        <terminal x="0" y="20" orientation="s" uuid="{c303654c-177c-58a0-8067-4ccd6e8b6cf0}" />
+    </description>
+</definition>

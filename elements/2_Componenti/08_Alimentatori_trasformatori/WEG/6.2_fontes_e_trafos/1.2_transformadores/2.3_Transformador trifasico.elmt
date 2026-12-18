@@ -1,0 +1,57 @@
+<definition width="143" link_type="simple" type="element" hotspot_x="120" hotspot_y="54" version="0.80" height="120">
+    <uuid uuid="{7dc3c50a-3f6c-55a5-bffd-37512dedb0f2}" />
+    <names>
+        <name lang="pr">Transformador trifasico</name>
+        <name lang="it">Trasformatore trifase</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Trasformatore trifase</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <text rotation="0" color="#000000" x="-111" y="-19" text="Tensão de Entrada" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <ellipse style="line-style:normal;line-weight:normal;filling:none;color:black" width="36" x="-28" y="0" antialias="true" height="33" />
+        <text rotation="0" color="#000000" x="-112" y="11" text="Tensão de Saida" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-113" width="45" y="15" rx="0" ry="0" antialias="false" height="12" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-113" width="45" y="-15" rx="0" ry="0" antialias="false" height="12" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-113" width="45" y="42" rx="0" ry="0" antialias="false" height="12" />
+        <text rotation="0" color="#000000" x="-28" y="-37" text="A1" font="Sans Serif,4,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" color="#000000" x="-113" y="39" text="Potência" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <polygon y1="26" y2="32" y3="60" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="5" closed="false" x2="10" x3="10" antialias="true" />
+        <polygon y1="26" y2="32" y3="60" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-25" closed="false" x2="-30" x3="-30" antialias="true" />
+        <polygon y1="-18" y2="-28" y3="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-24" closed="false" x2="-30" x3="-30" antialias="true" />
+        <ellipse style="line-style:normal;line-weight:normal;filling:none;color:black" width="36" x="-28" y="-24" antialias="true" height="33" />
+        <polygon y1="-18" y2="-28" y3="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="4" closed="false" x2="10" x3="10" antialias="true" />
+        <text rotation="0" color="#000000" x="-8" y="45" text="B2" font="Sans Serif,4,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" color="#000000" x="-28" y="45" text="A2" font="Sans Serif,4,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" color="#000000" x="12" y="-36.6667" text="C1" font="Sans Serif,4,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" color="#000000" x="-8" y="-37" text="B1" font="Sans Serif,4,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" color="#000000" x="12" y="45" text="C2" font="Sans Serif,4,-1,5,50,0,0,0,0,0" />
+        <line y1="33" y2="60" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" x2="-10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <line y1="-50" y2="-24" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" x2="-10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <dynamic_text rotation="0" text_from="ElementInfo" uuid="{26a3d40a-7c5a-4c2e-aef8-5b6358b6603e}" Valignment="AlignTop" x="-83" y="-50" Halignment="AlignLeft" z="39" frame="false" text_width="-1" font="Sans Serif,8,-1,5,50,0,0,0,0,0">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-114" y="-20" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_Vca</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-113" y="10" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_Vca</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-111" y="37" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_VA</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal orientation="s" name="" uuid="{faa100e4-d39c-5c6c-b094-4dcf32bbd9d0}" x="-30" y="60" />
+        <terminal orientation="s" name="" uuid="{cb2607b3-fa7a-5d01-8b10-1fbf0c8146c6}" x="10" y="60" />
+        <terminal orientation="s" name="" uuid="{7ef39965-0c56-5d90-82bb-083afedd6130}" x="-10" y="60" />
+        <terminal orientation="n" name="" uuid="{bd75eca6-a222-5a3e-a132-ef6cbfbeef93}" x="-30" y="-50" />
+        <terminal orientation="n" name="" uuid="{8b55075b-b83f-5791-953d-4d7313ab24ab}" x="10" y="-50" />
+        <terminal orientation="n" name="" uuid="{0dd4933f-8525-55ca-be99-6eadc5d4e839}" x="-10" y="-50" />
+    </description>
+</definition>

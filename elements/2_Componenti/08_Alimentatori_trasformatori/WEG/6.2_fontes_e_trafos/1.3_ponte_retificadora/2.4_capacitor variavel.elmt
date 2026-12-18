@@ -1,0 +1,47 @@
+<definition link_type="simple" hotspot_x="10" version="0.80" hotspot_y="10" type="element" height="33" width="20">
+    <uuid uuid="{b6a864e3-cf58-5efc-893f-03fded90d0ce}" />
+    <names>
+        <name lang="pt">Capacitor variavel</name>
+        <name lang="it">Condensatore variabile</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="description">Condensatore variabile</elementInformation>
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="manufacturer" />
+        <elementInformation show="1" name="plant" />
+    </elementInformations>
+    <informations />
+    <description>
+        <line antialias="false" y1="4" y2="4" end1="none" x1="-7" end2="none" x2="7" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" />
+        <line antialias="false" y1="13" y2="0" end1="none" x1="-7" end2="none" x2="6" style="line-style:normal;line-weight:thin;filling:black;color:black" length1="1.5" length2="1.5" />
+        <line antialias="false" y1="11" y2="11" end1="none" x1="-7" end2="none" x2="7" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" />
+        <polygon antialias="false" y1="1" y2="2" y3="-1" x1="5" y4="0" x2="6" x3="7" style="line-style:normal;line-weight:thin;filling:black;color:black" x4="4" />
+        <line antialias="false" y1="3" y2="0" end1="none" x1="0" end2="none" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" />
+        <line antialias="false" y1="12" y2="20" end1="none" x1="0" end2="none" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" />
+        <dynamic_text frame="false" text_width="-1" x="-30" rotation="0" y="-10" text_from="ElementInfo" z="6" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal" Valignment="AlignTop" Halignment="AlignLeft" uuid="{877d9b85-77c9-402f-ad01-4aa845339094}">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text frame="false" text_width="-1" x="-30" rotation="0" y="-10" text_from="ElementInfo" z="6" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal" Valignment="AlignTop" Halignment="AlignLeft" uuid="{877d9b85-77c9-402f-ad01-4aa845339094}">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text frame="false" text_width="-1" x="-31" rotation="0" y="8" text_from="ElementInfo" z="7" font="Sans Serif,7,-1,5,0,0,0,0,0,0,normal" Valignment="AlignTop" Halignment="AlignLeft" uuid="{37fbb55e-1384-4e4c-9ecc-71341703143e}">
+            <text />
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text frame="false" text_width="-1" x="-31" rotation="0" y="8" text_from="ElementInfo" z="7" font="Sans Serif,7,-1,5,0,0,0,0,0,0,normal" Valignment="AlignTop" Halignment="AlignLeft" uuid="{37fbb55e-1384-4e4c-9ecc-71341703143e}">
+            <text />
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal x="0" y="20" orientation="s" name="" uuid="{eb1a5776-7579-5c34-9f2d-1cae3e64455b}" />
+        <terminal x="0" y="0" orientation="n" name="" uuid="{8c1357f3-8421-5c29-8f27-ddfac2d0683d}" />
+    </description>
+</definition>

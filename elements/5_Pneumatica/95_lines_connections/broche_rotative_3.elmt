@@ -1,0 +1,33 @@
+<definition height="40" version="0.5" width="60" hotspot_x="14" type="element" link_type="simple" hotspot_y="31">
+    <uuid uuid="{3b36df50-bee1-5c93-a76a-c42b964d51b0}" />
+    <names>
+        <name lang="en">Rotating spindle with 3 cables</name>
+        <name lang="pl">Łącznik kątowy obrotowy z trzema przewodami współśrodkowymi</name>
+        <name lang="nl">Draaibare vrbinding met 3 leidingen</name>
+        <name lang="cs">Otáčející se hřídel se třemi kabely</name>
+        <name lang="el">Ανέμη με 3 σωλήνες</name>
+        <name lang="it">Mandrino rotante con 3 cavi</name>
+        <name lang="fr">Broche rotative avec 3 cables</name>
+        <name lang="ar">مغزل دوّار بثلاث كابلات</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Mandrino rotante con 3 cavi</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <input x="-5" tagg="label" y="-31.5" rotate="true" text="_" size="9" />
+        <line y1="-20" end2="none" length2="1.5" x1="-10" end1="none" x2="40" length1="1.5" y2="-20" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="0" end2="none" length2="1.5" x1="-10" end1="none" x2="40" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="-27" x3="18" y4="-27" x1="13" y3="-25" x4="13" x2="13" y2="-23" antialias="true" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line y1="-10" end2="none" length2="1.5" x1="-10" end1="none" x2="40" length1="1.5" y2="-10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <circle x="3.5527" y="-25" diameter="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="-10" y="-10" orientation="w" uuid="{a9da30d2-f55b-589a-adf3-6e2ea00a9405}" />
+        <terminal x="40" y="-10" orientation="e" uuid="{eb8a2022-9ead-5b35-b5f3-6412341aca2b}" />
+        <terminal x="-10" y="0" orientation="w" uuid="{a1f4e039-a4ac-56dd-9198-6a3d006fbd70}" />
+        <terminal x="40" y="0" orientation="e" uuid="{60beb96e-a093-59e0-b2d9-f03f259f8116}" />
+        <terminal x="-10" y="-20" orientation="w" uuid="{ce35d6da-595f-587d-9bdf-7c2b67a2f237}" />
+        <terminal x="40" y="-20" orientation="e" uuid="{c27111dd-8617-5941-aa0a-0ad19262af33}" />
+    </description>
+</definition>

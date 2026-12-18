@@ -1,0 +1,38 @@
+<definition link_type="simple" hotspot_x="20" version="0.80" hotspot_y="10" type="element" height="20" width="32">
+    <uuid uuid="{00401a20-4f49-5386-ab04-6654d1da9c70}" />
+    <names>
+        <name lang="pt">diodo</name>
+        <name lang="it">Diodo</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="description">Diodo</elementInformation>
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="manufacturer" />
+        <elementInformation show="1" name="plant" />
+    </elementInformations>
+    <informations />
+    <description>
+        <polygon antialias="false" y1="0" y2="-7" y3="0" x1="-7" y4="0" x2="-7" y5="7" x3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x4="0" x5="-7" />
+        <line antialias="false" y1="7" y2="-7" end1="none" x1="0" end2="none" x2="0" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" length2="1.5" />
+        <line antialias="false" y1="0" y2="0" end1="none" x1="-20" end2="none" x2="10" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" length2="1.5" />
+        <line antialias="false" y1="0" y2="0" end1="none" x1="-20" end2="none" x2="-7" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" />
+        <line antialias="false" y1="0" y2="0" end1="none" x1="10" end2="none" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" />
+        <dynamic_text frame="false" text_width="-1" x="-15" rotation="0" y="-30" text_from="ElementInfo" z="6" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal" Valignment="AlignTop" Halignment="AlignLeft" uuid="{877d9b85-77c9-402f-ad01-4aa845339094}">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text frame="false" text_width="-1" x="-14" rotation="0" y="7" text_from="ElementInfo" z="7" font="Sans Serif,7,-1,5,0,0,0,0,0,0,normal" Valignment="AlignTop" Halignment="AlignLeft" uuid="{37fbb55e-1384-4e4c-9ecc-71341703143e}">
+            <text />
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal x="10" y="0" orientation="e" name="" uuid="{17a46516-6340-54a1-aa05-cdf83d01f97c}" />
+        <terminal x="-20" y="0" orientation="w" name="" uuid="{bddd6030-8fa5-53d2-a2ef-38f6e70f191f}" />
+    </description>
+</definition>

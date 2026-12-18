@@ -1,0 +1,34 @@
+<definition hotspot_x="24" version="0.80" width="50" height="50" link_type="simple" type="element" hotspot_y="24">
+    <uuid uuid="{357ebd52-5b74-56fd-9dbb-441fe927e386}" />
+    <names>
+        <name lang="en">Evaporation pump</name>
+        <name lang="fr">Pompe à évaporation</name>
+        <name lang="it">Pompa a evaporazione</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Pompa a evaporazione</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <circle style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" diameter="30" x="-15" y="-15" />
+        <dynamic_text rotation="0" Valignment="AlignTop" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" text_width="-1" frame="false" x="-7" z="2" font="Sans Serif,9,-1,5,50,0,0,0,0,0" Halignment="AlignLeft" y="4" text_from="ElementInfo">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line length1="1.5" x2="15" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="0" y2="0" x1="20" end2="none" length2="1.5" />
+        <line length1="1.5" x2="-15" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="0" y2="0" x1="-20" end2="none" length2="1.5" />
+        <line length1="1.5" x2="7" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="-7" y2="13" x1="13" end2="none" length2="1.5" />
+        <line length1="1.5" x2="-13" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="13" y2="-7" x1="-7" end2="none" length2="1.5" />
+        <line length1="1.5" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="-20" y2="-15" x1="0" end2="none" length2="1.5" />
+        <line length1="1.5" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="20" y2="15" x1="0" end2="none" length2="1.5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" start="180" width="8" height="7" x="-4" angle="180.063" y="2" />
+        <line length1="1.5" x2="-4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="5" y2="-7" x1="-4" end2="none" length2="1.5" />
+        <line length1="1.5" x2="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" y1="5" y2="-7" x1="4" end2="none" length2="1.5" />
+        <terminal x="0" y="20" orientation="s" uuid="{51dbc18f-e00f-5614-86d4-66a99bda8bf7}" />
+        <terminal x="20" y="0" orientation="e" uuid="{f04e673a-663c-5764-b6a2-f2ab6d66ca92}" />
+        <terminal x="-20" y="0" orientation="w" uuid="{789583cd-7d29-5ac2-ab7d-b4154f8a2280}" />
+        <terminal x="0" y="-20" orientation="n" uuid="{07021fa0-8fcd-58d1-85f8-b6490bc36c9d}" />
+    </description>
+</definition>

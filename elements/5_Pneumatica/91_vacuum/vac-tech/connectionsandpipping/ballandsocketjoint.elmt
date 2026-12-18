@@ -1,0 +1,25 @@
+<definition hotspot_x="24" height="40" type="element" hotspot_y="20" version="0.80" link_type="simple" width="50">
+    <uuid uuid="{67440d77-c816-5288-bcb8-1d66b99d5d48}" />
+    <names>
+        <name lang="en">Ball-and-socket joint</name>
+        <name lang="fr">Joint à articulation sphérique</name>
+        <name lang="it">Giunto sferico</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Giunto sferico</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="20" end1="none" length2="1.5" y1="0" x1="-20" antialias="false" length1="1.5" end2="none" y2="0" />
+        <dynamic_text y="12" Valignment="AlignTop" z="2" frame="false" text_from="ElementInfo" Halignment="AlignLeft" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" x="19">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <circle y="-11" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false" diameter="22" x="-14" />
+        <arc y="-15" height="30" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" start="271.438" angle="178.5" width="30" x="-18" />
+        <terminal y="0" orientation="e" x="20" uuid="{0b2c6e3a-0c63-523c-8942-c1b89baf4c88}" />
+        <terminal y="0" orientation="w" x="-20" uuid="{ef21d4f1-bacc-505b-b46d-755cbe11f50a}" />
+    </description>
+</definition>

@@ -1,0 +1,29 @@
+<definition link_type="terminal" hotspot_x="10" version="0.80" hotspot_y="10" type="element" height="20" width="24">
+    <uuid uuid="{4c107b3c-d231-59af-96cb-216b98cb8455}" />
+    <names>
+        <name lang="pt">direita</name>
+        <name lang="it">Riferimento destra</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="description">Riferimento destra</elementInformation>
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="manufacturer" />
+    </elementInformations>
+    <informations />
+    <description>
+        <circle antialias="false" x="-3" y="-3" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="6" />
+        <line antialias="false" y1="0" y2="0" end1="none" x1="3" end2="none" x2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" />
+        <dynamic_text frame="false" text_width="-1" x="-19" rotation="0" y="-12" text_from="UserText" z="4" font="Sans Serif,7,-1,5,0,0,0,0,0,0,normal" Valignment="AlignTop" Halignment="AlignLeft" uuid="{6de21602-c2df-4efb-b424-54e839984ecb}">
+            <text>_</text>
+        </dynamic_text>
+        <terminal x="10" y="0" orientation="e" name="" uuid="{ed7a517d-6345-50a0-b1ba-8684022dbbd2}" />
+    </description>
+</definition>

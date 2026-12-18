@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><definition hotspot_x="20" link_type="master" height="70" type="element" width="51" version="0.80" hotspot_y="40">
+    <uuid uuid="{c771fa07-1ed8-55f5-b454-a71892634a06}" />
+    <names><name lang="it">Magnetotermico Hager MFS706 6A</name>
+        <name lang="fr">MFS706  6A</name>
+    </names>
+    <kindInformations>
+        <kindInformation show="1" name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation show="1" name="description">DISJONCTEUR UNI+N COURBE C6 A</elementInformation>
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="comment">6A</elementInformation>
+        <elementInformation show="1" name="designation">MFS706</elementInformation>
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="manufacturer">Hager</elementInformation>
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="plant" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line x1="-10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="20" x2="-10" length2="1.5" length1="1.5" end2="none" end1="none" y1="3" />
+        <line x1="-12" antialias="false" style="line-style:dashed;line-weight:thin;filling:none;color:black" y2="-10" x2="7" length2="1.5" length1="1.5" end2="none" end1="none" y1="-10" />
+        <polygon closed="false" x1="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="0" y3="-20" x2="-10" x3="-15" y1="3" />
+        <line x1="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="20" x2="10" length2="1.5" length1="1.5" end2="none" end1="none" y1="16" />
+        <polygon closed="false" x1="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="0" y3="-20" x2="10" x3="5" y1="3" />
+        <dynamic_text Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" text_from="ElementInfo" z="6" uuid="{0afdb394-69b7-48fe-b2ce-3abb444ef6b3}" Halignment="AlignLeft" y="-20" x="20" rotation="0" frame="false">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <arc angle="-180" antialias="true" height="5" style="line-style:normal;line-weight:normal;filling:none;color:black" y="10.5" width="8" x="6" start="90" />
+        <line x1="-10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-20" x2="-10" length2="1.5" length1="1.5" end2="none" end1="none" y1="-30" />
+        <line x1="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="10" x2="10" length2="1.5" length1="1.5" end2="none" end1="none" y1="8" />
+        <line x1="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="8" x2="15" length2="1.5" length1="1.5" end2="none" end1="none" y1="8" />
+        <line x1="15" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="8" x2="15" length2="1.5" length1="1.5" end2="none" end1="none" y1="3" />
+        <line x1="-8" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-18" x2="-12" length2="1.5" length1="1.5" end2="none" end1="none" y1="-22" />
+        <line x1="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="3" x2="15" length2="1.5" length1="1.5" end2="none" end1="none" y1="3" />
+        <line x1="-12" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-18" x2="-8" length2="1.5" length1="1.5" end2="none" end1="none" y1="-22" />
+        <line x1="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-20" x2="10" length2="1.5" length1="1.5" end2="none" end1="none" y1="-30" />
+        <line x1="12" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-18" x2="8" length2="1.5" length1="1.5" end2="none" end1="none" y1="-22" />
+        <line x1="8" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-18" x2="12" length2="1.5" length1="1.5" end2="none" end1="none" y1="-22" />
+        <dynamic_text Valignment="AlignTop" font="Arial,9,-1,5,50,0,0,0,0,0,Normal" text_width="-1" text_from="ElementInfo" z="18" uuid="{0e0653ea-01b2-48bb-8668-edd62f7eed33}" Halignment="AlignLeft" y="-5" x="15" rotation="0" frame="false">
+            <text>6A</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" y="22" x="12" text="2" rotation="0" />
+        <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" y="-25" x="12" text="1" rotation="0" />
+        <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" y="-25" x="-9" text="N" rotation="0" />
+        <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" y="21" x="19" text="C" rotation="0" />
+        <terminal orientation="n" y="-30" x="-10" uuid="{1dddd2a6-f657-51ad-9aa8-db0fec05c1f6}" />
+        <terminal orientation="n" y="-30" x="10" uuid="{1fa0c664-e5f7-5ec2-857e-a93f46c245ed}" />
+        <terminal orientation="s" y="20" x="10" uuid="{db308ae0-fe5b-536b-b572-d2c8ce31998f}" />
+        <terminal orientation="s" y="20" x="-10" uuid="{78d29a36-dd55-5188-b40a-c5322fd688cc}" />
+    </description>
+</definition>

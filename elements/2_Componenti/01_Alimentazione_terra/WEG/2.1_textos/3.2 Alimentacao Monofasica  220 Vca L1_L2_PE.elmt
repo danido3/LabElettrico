@@ -1,0 +1,62 @@
+<definition height="100" version="0.80" link_type="simple" type="element" hotspot_x="75" width="160" hotspot_y="42">
+    <uuid uuid="{5882cc90-bfbf-5a16-9dec-3bf483face44}" />
+    <names>
+        <name lang="pt">Monofasico L1 + L2 220vca</name>
+        <name lang="it">Alimentazione monofase 220 Vca L1 L2 PE</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Alimentazione monofase 220 Vca L1 L2 PE</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <dynamic_text x="-49" frame="false" y="11" text_from="UserText" z="1" text_width="-1" uuid="{16ad8054-f67b-4d6f-aa85-cee35145c139}" rotation="0" Valignment="AlignTop" Halignment="AlignLeft" font="Sans Serif,7,-1,5,0,0,0,0,0,0,normal">
+            <text>ALIMENTAÇÃO EXTERNA</text>
+        </dynamic_text>
+        <dynamic_text x="-45" frame="false" y="27" text_from="UserText" z="1" text_width="-1" uuid="{16ad8054-f67b-4d6f-aa85-cee35145c139}" rotation="0" Valignment="AlignTop" Halignment="AlignLeft" font="Sans Serif,7,-1,5,0,0,0,0,0,0,normal">
+            <text>MONOFÁSICA 220 Vca </text>
+        </dynamic_text>
+        <circle x="47" y="-23" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6" />
+        <text x="45" y="0" rotation="0" text="PE" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <circle x="-23" y="-23" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="30" antialias="false" y2="20" end1="none" x1="80" end2="none" x2="80" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="false" y2="-23" end1="none" x1="50" end2="none" x2="50" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="35" antialias="false" y2="25" end1="none" x1="-70" end2="none" x2="-70" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="false" y2="-23" end1="none" x1="-20" end2="none" x2="-20" />
+        <text x="-23.5" y="0" rotation="0" text="L2" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="54" antialias="false" y2="54" end1="none" x1="-70" end2="none" x2="-60" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="54" antialias="false" y2="54" end1="none" x1="-51" end2="none" x2="-41" />
+        <text x="-44" y="0" rotation="0" text="L1" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="54" antialias="false" y2="54" end1="none" x1="-31" end2="none" x2="-21" />
+        <circle x="-43" y="-23" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-38" antialias="false" y2="-38" end1="none" x1="-70" end2="none" x2="-60" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="54" antialias="false" y2="54" end1="none" x1="-11" end2="none" x2="-1" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-38" antialias="false" y2="-38" end1="none" x1="-50" end2="none" x2="-40" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-38" antialias="false" y2="-38" end1="none" x1="-30" end2="none" x2="-20" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="54" antialias="false" y2="54" end1="none" x1="9" end2="none" x2="19" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-38" antialias="false" y2="-38" end1="none" x1="-10" end2="none" x2="0" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="54" antialias="false" y2="54" end1="none" x1="29" end2="none" x2="39" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="54" antialias="false" y2="54" end1="none" x1="49" end2="none" x2="59" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-38" antialias="false" y2="-38" end1="none" x1="10" end2="none" x2="20" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-38" antialias="false" y2="-38" end1="none" x1="30" end2="none" x2="40" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="54" antialias="false" y2="54" end1="none" x1="70" end2="none" x2="80" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="39" antialias="false" y2="49" end1="none" x1="80" end2="none" x2="80" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-38" antialias="false" y2="-38" end1="none" x1="50" end2="none" x2="60" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="44" antialias="false" y2="54" end1="none" x1="-70" end2="none" x2="-70" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-38" antialias="false" y2="-38" end1="none" x1="70" end2="none" x2="80" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-15" antialias="false" y2="-5" end1="none" x1="-70" end2="none" x2="-70" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="15" antialias="false" y2="5" end1="none" x1="-70" end2="none" x2="-70" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="10" antialias="false" y2="0" end1="none" x1="80" end2="none" x2="80" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-23" antialias="false" y2="-33" end1="none" x1="-70" end2="none" x2="-70" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-28" antialias="false" y2="-38" end1="none" x1="80" end2="none" x2="80" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-10" antialias="false" y2="-20" end1="none" x1="80" end2="none" x2="80" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="false" y2="-23" end1="none" x1="-40" end2="none" x2="-40" />
+        <terminal x="-20" y="-30" name="" uuid="{ea67355e-cc91-5b6a-a895-486b7d583d4e}" orientation="n" />
+        <terminal x="-40" y="-30" name="" uuid="{459f06fc-8dd9-501f-929c-4be6333d49e4}" orientation="n" />
+        <terminal x="50" y="-30" name="" uuid="{9d713d5f-89cc-5a7e-9405-cd4df8c326eb}" orientation="n" />
+        <dynamic_text x="87" y="-42" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{73223c33-590b-5b26-9cbd-4ae773e1e476}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

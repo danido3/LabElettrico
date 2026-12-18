@@ -1,0 +1,53 @@
+<definition width="120" link_type="simple" type="element" hotspot_x="101" hotspot_y="52" version="0.80" height="100">
+    <uuid uuid="{130246b4-c5ca-5a78-929c-b2c1820728f7}" />
+    <names>
+        <name lang="pr">Transformador de Potencial</name>
+        <name lang="it">Trasformatore di potenziale</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Trasformatore di potenziale</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <text rotation="0" color="#000000" x="-92" y="-30" text="Tensão de Entrada" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" color="#000000" x="-93" y="0" text="Tensão de Saida" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="-180" x="-10" width="5" y="-1.5" angle="-180" antialias="true" height="5" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-94" width="45" y="4" rx="0" ry="0" antialias="false" height="12" />
+        <line y1="1" y2="30" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="10" x2="10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-94" width="45" y="-26" rx="0" ry="0" antialias="false" height="12" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-94" width="45" y="31" rx="0" ry="0" antialias="false" height="12" />
+        <line y1="1" y2="30" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" x2="-10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <text rotation="0" color="#000000" x="-94" y="28" text="Potência" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <line y1="-50" y2="-14" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="10" x2="10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <line y1="-50" y2="-14" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" x2="-10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="0" x="5" width="5" y="-15.5" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="0" x="0" width="5" y="-15.5" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="0" x="-5" width="5" y="-15.5" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="0" x="-10" width="5" y="-15.5" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="-180" x="5" width="5" y="-1.5" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="-180" x="0" width="5" y="-1.5" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="-180" x="-5" width="5" y="-1.5" angle="-180" antialias="true" height="5" />
+        <dynamic_text rotation="0" text_from="ElementInfo" uuid="{26a3d40a-7c5a-4c2e-aef8-5b6358b6603e}" Valignment="AlignTop" x="-64" y="-61" Halignment="AlignLeft" z="39" frame="false" text_width="-1" font="Sans Serif,8,-1,5,50,0,0,0,0,0">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-95" y="-31" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_Vca</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-92" y="26" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_VA</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-94" y="-1" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_Vca</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal orientation="s" name="" uuid="{2f01862a-3867-5a52-82e0-aca8861896ef}" x="-10" y="30" />
+        <terminal orientation="n" name="" uuid="{96ce6f87-cd12-5f3c-98ec-e38ca18fa2d2}" x="-10" y="-50" />
+        <terminal orientation="s" name="" uuid="{a8deb085-75e0-5366-99bb-a5422541d371}" x="10" y="30" />
+        <terminal orientation="n" name="" uuid="{7aefc09b-2c69-5b71-adf8-6932a990ea98}" x="10" y="-50" />
+    </description>
+</definition>

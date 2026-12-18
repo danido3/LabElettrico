@@ -1,0 +1,33 @@
+<definition type="element" version="0.70" width="21" link_type="simple" height="110" orientation="dyyy" hotspot_x="10" hotspot_y="54">
+    <uuid uuid="{52c6b6fa-ed06-52fd-83f7-3bdf8326b578}" />
+    <names>
+        <name lang="pt">CONECTOR ENCODER</name>
+        <name lang="it">Collegamento</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Collegamento</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <line y1="-49" y2="50" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" x1="0" x2="0" antialias="false" length1="1.5" length2="1.5" />
+        <line y1="-50" y2="-50" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" x1="-10" x2="0" antialias="false" length1="1.5" length2="1.5" />
+        <line y1="-30" y2="-30" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" x1="-10" x2="0" antialias="false" length1="1.5" length2="1.5" />
+        <line y1="-10" y2="-10" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" x1="-10" x2="0" antialias="false" length1="1.5" length2="1.5" />
+        <line y1="10" y2="10" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" x1="-10" x2="0" antialias="false" length1="1.5" length2="1.5" />
+        <line y1="30" y2="30" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" x1="-10" x2="0" antialias="false" length1="1.5" length2="1.5" />
+        <line y1="50" y2="50" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" x1="-10" x2="0" antialias="false" length1="1.5" length2="1.5" />
+        <line y1="0" y2="0" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" x1="0" x2="10" antialias="false" length1="1.5" length2="1.5" />
+        <terminal orientation="w" x="-10" y="30" uuid="{6ab7f064-0373-5d87-8490-5ac9e03c4330}" />
+        <terminal orientation="e" x="10" y="0" uuid="{280d54fb-cf29-5c02-9367-b36be1f7d5f8}" />
+        <terminal orientation="w" x="-10" y="10" uuid="{8b78ca51-24e0-5edd-88c8-5a17e673c608}" />
+        <terminal orientation="w" x="-10" y="50" uuid="{7cb473e2-f6da-5207-9e85-5ca890ca5056}" />
+        <terminal orientation="w" x="-10" y="-50" uuid="{45bf08f2-b575-585d-893c-44f2a8fe2035}" />
+        <terminal orientation="w" x="-10" y="-10" uuid="{12b858c7-3ff7-5b6c-8038-542ce4fd23da}" />
+        <terminal orientation="w" x="-10" y="-30" uuid="{a29324e5-cfb5-5f9c-9763-4679a46c2ee0}" />
+        <dynamic_text x="13" y="-54" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b92bb35f-b0f3-5cc8-8c3e-481afdff8a89}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

@@ -1,0 +1,34 @@
+<definition type="element" version="0.80" height="60" width="20" link_type="simple" hotspot_x="10" hotspot_y="25">
+    <uuid uuid="{6121795b-57b4-59e6-8eb3-9edcd471ee32}" />
+    <names>
+        <name lang="pt">Resistência</name>
+        <name lang="it">Bobina</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Bobina</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>EN 60617: 08-06-01</informations>
+    <description>
+        <arc x="-4" y="-8" height="6" style="line-style:normal;line-weight:thin;filling:none;color:black" start="89.6875" width="8" angle="179.188" antialias="true" />
+        <arc x="-4" y="-8" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" start="89.6875" width="8" angle="179.188" antialias="true" />
+        <arc x="-4" y="4" height="6" style="line-style:normal;line-weight:thin;filling:none;color:black" start="89.6875" width="8" angle="179.188" antialias="true" />
+        <dynamic_text Valignment="AlignTop" x="-36" text_from="ElementInfo" y="-19" Halignment="AlignLeft" z="6" font="Sans Serif,8,-1,5,50,0,0,0,0,0" rotation="0" text_width="-1" uuid="{caa14bd7-6b21-4acf-a4d3-0187f8f80a97}" frame="false">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <arc x="-4" y="4" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" start="89.6875" width="8" angle="179.188" antialias="true" />
+        <arc x="-4" y="-2" height="6" style="line-style:normal;line-weight:thin;filling:none;color:black" start="89.6875" width="8" angle="179.188" antialias="true" />
+        <arc x="-4" y="-2" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" start="89.6875" width="8" angle="179.188" antialias="true" />
+        <arc x="-4" y="16" height="6" style="line-style:normal;line-weight:thin;filling:none;color:black" start="89.6875" width="8" angle="179.188" antialias="true" />
+        <arc x="-4" y="16" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" start="89.6875" width="8" angle="179.188" antialias="true" />
+        <arc x="-4" y="10" height="6" style="line-style:normal;line-weight:thin;filling:none;color:black" start="89.6875" width="8" angle="179.188" antialias="true" />
+        <arc x="-4" y="10" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" start="89.6875" width="8" angle="179.188" antialias="true" />
+        <arc x="-4" y="-14" height="6" style="line-style:normal;line-weight:thin;filling:none;color:black" start="89.6875" width="8" angle="179.188" antialias="true" />
+        <arc x="-4" y="-14" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" start="91.25" width="8" angle="177.188" antialias="true" />
+        <line length2="1.5" x1="0" x2="0" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y1="-14" y2="-20" length1="1.5" />
+        <line length2="1.5" x1="0" x2="0" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y1="22" y2="30" length1="1.5" />
+        <terminal x="0" y="30" name="" orientation="s" uuid="{fc88cad9-c8c3-559f-8b61-9e0a0dbdafb7}" />
+        <terminal x="0" y="-20" name="" orientation="n" uuid="{6858ee4e-97cd-5742-bd1a-fae9683924c4}" />
+    </description>
+</definition>

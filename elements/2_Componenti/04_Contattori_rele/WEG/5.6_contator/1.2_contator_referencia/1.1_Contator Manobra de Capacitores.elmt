@@ -1,0 +1,107 @@
+<definition link_type="slave" type="element" width="70" hotspot_x="42" hotspot_y="35" height="70" version="0.80">
+    <uuid uuid="{61ddc81a-5f47-517a-b83a-33c421f9a448}" />
+    <names>
+        <name lang="pt">Contator de Potência</name>
+        <name lang="it">Contattore per manovra condensatori</name>
+    </names>
+    <kindInformations>
+        <kindInformation show="1" name="state">NO</kindInformation>
+        <kindInformation show="1" name="type">power</kindInformation>
+        <kindInformation show="1" name="number">3</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="description" show="1">Contattore per manovra condensatori</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="4" y="-19" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="4" y="17" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-36" y="-19" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-16" y="17" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-16" y="-19" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-36" y="17" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-36" y="21" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-36" y="-20" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-16" y="-20" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-16" y="21" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="4" y="-20" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="4" y="21" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-36" y="-22" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-36" y="-21" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-16" y="-22" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-36" y="19" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-16" y="19" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="4" y="19" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="4" y="-22" height="2" />
+        <dynamic_text Valignment="AlignTop" Halignment="AlignLeft" x="-68" y="-22" font="Arial,8,-1,5,50,0,0,0,0,0,Normal" frame="false" z="20" text_width="-1" text_from="CompositeText" rotation="0" uuid="{5f2c07d5-e0b0-49a1-9a1f-0e0a6b8bd7f5}">
+            <text />
+            <composite_text>%{label}</composite_text>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" Halignment="AlignLeft" x="-70" y="12" font="Arial,8,-1,5,50,0,0,0,0,0,Normal" frame="false" z="21" text_width="-1" text_from="CompositeText" rotation="0" uuid="{e3ab3139-9ec0-42f7-a0e1-d3007bdf41a2}">
+            <text />
+            <composite_text>%{comment}</composite_text>
+        </dynamic_text>
+        <polygon y2="17" y3="8" x1="-34" y4="8" x2="-34" style="line-style:normal;line-weight:thin;filling:none;color:black" x3="-34" x4="-30" antialias="false" closed="false" y1="11" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-36" y="20" height="2" />
+        <polygon y2="17" y3="8" x1="-14" y4="8" x2="-14" style="line-style:normal;line-weight:thin;filling:none;color:black" x3="-14" x4="-10" antialias="false" closed="false" y1="11" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="4" y="-21" height="2" />
+        <polygon y2="17" y3="8" x1="6" y4="8" x2="6" style="line-style:normal;line-weight:thin;filling:none;color:black" x3="6" x4="10" antialias="false" closed="false" y1="11" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-16" y="-21" height="2" />
+        <polygon y2="-23" y3="-26" x1="-34" y4="-26" x2="-34" style="line-style:normal;line-weight:thin;filling:none;color:black" x3="-34" x4="-30" antialias="false" closed="false" y1="-23" />
+        <polygon y2="-23" y3="-26" x1="6" y4="-26" x2="6" style="line-style:normal;line-weight:thin;filling:none;color:black" x3="6" x4="10" antialias="false" closed="false" y1="-23" />
+        <polygon y2="-23" y3="-26" x1="-14" y4="-26" x2="-14" style="line-style:normal;line-weight:thin;filling:none;color:black" x3="-14" x4="-10" antialias="false" closed="false" y1="-23" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-16" y="20" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="4" y="20" height="2" />
+        <polygon y2="-17" y3="-10" x1="-14" y4="-9" x2="-14" style="line-style:normal;line-weight:thin;filling:none;color:black" x3="-14" x4="-14" antialias="false" closed="false" y1="-10" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-16" y="18" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="4" y="18" height="2" />
+        <polygon y2="-17" y3="-10" x1="6" y4="-9" x2="6" style="line-style:normal;line-weight:thin;filling:none;color:black" x3="6" x4="6" antialias="false" closed="false" y1="-10" />
+        <text text="5&#10;L3" color="#000000" x="13" y="-24" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-16" y="-23" height="2" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="4" y="-23" height="2" />
+        <polygon y2="23" y3="26" x1="6" y4="26" x2="6" style="line-style:normal;line-weight:thin;filling:none;color:black" x3="6" x4="10" antialias="false" closed="false" y1="23" />
+        <polygon y2="23" y3="26" x1="-14" y4="26" x2="-14" style="line-style:normal;line-weight:thin;filling:none;color:black" x3="-14" x4="-10" antialias="false" closed="false" y1="23" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-36" y="18" height="2" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="98.125" antialias="true" width="4" angle="177.5" x="-32.25" y="-11.25" height="4.5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="98.125" antialias="true" width="4" angle="177.5" x="-12.25" y="-11.25" height="4.5" />
+        <line y2="-7" x1="-30" x2="-30" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" y1="-30" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="98.125" antialias="true" width="4" angle="177.5" x="7.75" y="-11.25" height="4.5" />
+        <polygon y2="23" y3="26" x1="-34" y4="26" x2="-34" style="line-style:normal;line-weight:thin;filling:none;color:black" x3="-34" x4="-30" antialias="false" closed="false" y1="23" />
+        <polygon y2="-17" y3="-9" x1="-34" y4="-9" x2="-34" style="line-style:normal;line-weight:thin;filling:none;color:black" x3="-34" x4="-34" antialias="false" closed="false" y1="-10" />
+        <ellipse style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" width="4" x="-36" y="-23" height="2" />
+        <line y2="-7" x1="-10" x2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" y1="-30" />
+        <polygon y2="8" y3="30" x1="-37" x2="-30" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="-30" antialias="false" closed="false" y1="-7" />
+        <polygon y2="8" y3="30" x1="-17" x2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="-10" antialias="false" closed="false" y1="-7" />
+        <line y2="-7" x1="10" x2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" y1="-30" />
+        <text text="3&#10;L2" color="#000000" x="-7" y="-24" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" />
+        <polygon y2="8" y3="30" x1="3" x2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="10" antialias="false" closed="false" y1="-7" />
+        <text text="4&#10;T2" color="#000000" x="-7" y="18" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="6&#10;T3" color="#000000" x="13" y="18" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="1&#10;L1" color="#000000" x="-27" y="-24" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" />
+        <text text="2&#10;T1" color="#000000" x="-27" y="19" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" />
+        <line y2="0" x1="-34" x2="6" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" y1="0" />
+        <polygon y2="-26" y3="-25" x1="-30" x2="-34" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="-34" antialias="false" closed="false" y1="-26" />
+        <polygon y2="-26" y3="-25" x1="-10" x2="-14" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="-14" antialias="false" closed="false" y1="-26" />
+        <polygon y2="-26" y3="-25" x1="10" x2="6" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="6" antialias="false" closed="false" y1="-26" />
+        <polygon y2="26" y3="25" x1="-31" x2="-34" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="-34" antialias="false" closed="false" y1="26" />
+        <polygon y2="26" y3="25" x1="-10" x2="-14" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="-14" antialias="false" closed="false" y1="26" />
+        <polygon y2="26" y3="25" x1="10" x2="6" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="6" antialias="false" closed="false" y1="26" />
+        <polygon y2="-9" y3="-9" x1="-34" x2="-34" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="-33" antialias="false" closed="false" y1="-10" />
+        <polygon y2="-9" y3="-9" x1="-14" x2="-14" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="-13" antialias="false" closed="false" y1="-10" />
+        <polygon y2="-9" y3="-9" x1="6" x2="6" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="7" antialias="false" closed="false" y1="-10" />
+        <polygon y2="8" y3="9" x1="9" x2="6" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="6" antialias="false" closed="false" y1="8" />
+        <polygon y2="8" y3="9" x1="-11" x2="-14" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="-14" antialias="false" closed="false" y1="8" />
+        <polygon y2="8" y3="9" x1="-31" x2="-34" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="-34" antialias="false" closed="false" y1="8" />
+        <terminal x="-10" y="-30" name="" orientation="n" uuid="{75998bea-d386-5ca5-8f9c-34eccb895385}" />
+        <terminal x="-30" y="30" name="" orientation="s" uuid="{9ad1de2f-f810-5082-a062-c5efd9e3e875}" />
+        <terminal x="10" y="-30" name="" orientation="n" uuid="{075495ca-5a3e-53a1-b1a5-758dfd5a0825}" />
+        <terminal x="-10" y="30" name="" orientation="s" uuid="{7dfaacc1-ffa2-56ba-a27c-9c4a35aed4d3}" />
+        <terminal x="10" y="30" name="" orientation="s" uuid="{d640739f-fafd-5b8f-93c0-ed5584661368}" />
+        <terminal x="-30" y="-30" name="" orientation="n" uuid="{47c0ba92-62d1-5326-9134-540067769c85}" />
+        <dynamic_text x="30" y="-35" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{75eccf8a-b9a9-5c82-ad6d-7b0adba1f499}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

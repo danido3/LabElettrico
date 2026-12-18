@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><definition height="60" version="0.90" hotspot_y="31" type="element" link_type="simple" width="80" hotspot_x="40">
+    <uuid uuid="{61bc13e2-3382-5883-b0db-c57b20eead16}" />
+    <names><name lang="it">Sezionatore Eaton P3-63/EA/SVB-SW (057857)</name>
+        <name lang="en">P3-63/EA/SVB-SW (057857)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="designation" show="1">057857</elementInformation>
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="manufacturer" show="1">Eaton Moeller</elementInformation>
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">P3-63/EA/SVB-SW </elementInformation>
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <text x="-37" color="#000000" text="63A" rotation="0" y="18" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <text x="12" color="#000000" text="3" rotation="0" y="-15" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <circle antialias="true" x="28" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="4" y="-12" />
+        <text x="32" color="#000000" text="5" rotation="0" y="-15" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <text x="12" color="#000000" text="4" rotation="0" y="18" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <circle antialias="true" x="8" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="4" y="-12" />
+        <text x="-8" color="#000000" text="2" rotation="0" y="18" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <text x="32" color="#000000" text="6" rotation="0" y="18" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <circle antialias="true" x="-12" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="4" y="-12" />
+        <polygon x1="-15" antialias="true" x3="-10" y1="-10" y3="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-10" closed="false" y2="10" />
+        <polygon x1="25" antialias="true" x3="30" y1="-10" y3="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="30" closed="false" y2="10" />
+        <polygon x1="5" antialias="true" x3="10" y1="-10" y3="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="10" closed="false" y2="10" />
+        <dynamic_text keep_visual_rotation="true" text_width="-1" x="-63" text_from="ElementInfo" Valignment="AlignTop" uuid="{f070527d-6f8d-4333-bf46-413eb7d32d03}" frame="false" rotation="0" y="-10.5" font="Sans Serif,9,-1,5,50,0,0,0,0,0" Halignment="AlignLeft" z="13">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="-10" antialias="false" length1="1.5" y1="-20" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="-10" end1="none" y2="-12" />
+        <line x1="-8" antialias="false" length1="1.5" y1="-12" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="-12" end1="none" y2="-12" />
+        <line x1="10" antialias="false" length1="1.5" y1="-20" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="10" end1="none" y2="-12" />
+        <line x1="12" antialias="false" length1="1.5" y1="-12" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="8" end1="none" y2="-12" />
+        <line x1="30" antialias="false" length1="1.5" y1="-20" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="30" end1="none" y2="-12" />
+        <line x1="32" antialias="false" length1="1.5" y1="-12" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="28" end1="none" y2="-12" />
+        <text x="-8" color="#000000" text="1" rotation="0" y="-15" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <line x1="-29" antialias="false" length1="1.5" y1="0" end2="none" style="line-style:dashed;line-weight:thin;filling:none;color:black" length2="1.5" x2="27" end1="none" y2="0" />
+        <polygon y5="-5" x1="-33" x6="-27" antialias="false" x3="-30" x4="-27" x5="-27" y1="5" y3="-5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-30" closed="false" y2="5" y4="-5" y6="-5" />
+        <terminal name="1" x="-10" type="Generic" uuid="{504fef32-102a-5be5-b8ec-be5ec4ea41e4}" orientation="n" y="-20" />
+        <terminal name="2" x="-10" type="Generic" uuid="{00af79ce-72ed-5d7a-8945-f2893a22d6ef}" orientation="s" y="20" />
+        <terminal name="5" x="30" type="Generic" uuid="{29995ae8-ec56-5b4f-8d86-dae796d69151}" orientation="n" y="-20" />
+        <terminal name="6" x="30" type="Generic" uuid="{0a025d8b-9c86-5f8c-b010-da7130ffcedc}" orientation="s" y="20" />
+        <terminal name="3" x="10" type="Generic" uuid="{7a713855-f63a-5825-a69d-a7e2f32d69a5}" orientation="n" y="-20" />
+        <terminal name="4" x="10" type="Generic" uuid="{5b43b274-f8bb-56cc-89c3-0baa96750709}" orientation="s" y="20" />
+    </description>
+</definition>

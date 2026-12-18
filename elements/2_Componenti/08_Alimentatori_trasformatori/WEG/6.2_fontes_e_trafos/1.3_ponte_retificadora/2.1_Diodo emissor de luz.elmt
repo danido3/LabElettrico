@@ -1,0 +1,42 @@
+<definition link_type="simple" hotspot_x="20" version="0.80" hotspot_y="20" type="element" height="33" width="32">
+    <uuid uuid="{b53f0aac-0a21-559f-9630-6b290e3c178c}" />
+    <names>
+        <name lang="pt">Diodo emissor de luz</name>
+        <name lang="it">Diodo emettitore di luce</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="description">Diodo emettitore di luce</elementInformation>
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="manufacturer" />
+        <elementInformation show="1" name="plant" />
+    </elementInformations>
+    <informations />
+    <description>
+        <polygon antialias="false" y1="0" y2="-7" y3="0" x1="-7" y4="0" x2="-7" y5="7" x3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x4="0" x5="-7" />
+        <line antialias="false" y1="-5" y2="-8" end1="none" x1="1" end2="none" x2="4" style="line-style:normal;line-weight:thin;filling:black;color:black" length1="1.5" length2="1.5" />
+        <polygon antialias="false" y1="-9" y2="-8" y3="-11" x1="0" y4="-10" x2="1" x3="2" style="line-style:normal;line-weight:thin;filling:black;color:black" x4="-1" />
+        <line antialias="false" y1="7" y2="-7" end1="none" x1="0" end2="none" x2="0" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" length2="1.5" />
+        <line antialias="false" y1="0" y2="0" end1="none" x1="-20" end2="none" x2="10" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" length2="1.5" />
+        <dynamic_text frame="false" text_width="-1" x="-15" rotation="0" y="-30" text_from="ElementInfo" z="6" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal" Valignment="AlignTop" Halignment="AlignLeft" uuid="{877d9b85-77c9-402f-ad01-4aa845339094}">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line antialias="false" y1="0" y2="0" end1="none" x1="-20" end2="none" x2="-7" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" />
+        <dynamic_text frame="false" text_width="-1" x="-14" rotation="0" y="7" text_from="ElementInfo" z="7" font="Sans Serif,7,-1,5,0,0,0,0,0,0,normal" Valignment="AlignTop" Halignment="AlignLeft" uuid="{37fbb55e-1384-4e4c-9ecc-71341703143e}">
+            <text />
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <line antialias="false" y1="0" y2="0" end1="none" x1="10" end2="none" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" length2="1.5" />
+        <polygon antialias="false" y1="-7" y2="-6" y3="-9" x1="3" y4="-8" x2="4" x3="5" style="line-style:normal;line-weight:thin;filling:black;color:black" x4="2" />
+        <line antialias="false" y1="-7" y2="-10" end1="none" x1="-2" end2="none" x2="1" style="line-style:normal;line-weight:thin;filling:black;color:black" length1="1.5" length2="1.5" />
+        <terminal x="10" y="0" orientation="e" name="" uuid="{6a4a5b39-7347-55fb-9b45-2e106f88b274}" />
+        <terminal x="-20" y="0" orientation="w" name="" uuid="{a62c6c0e-afd0-5af3-81f2-5f1ced7ae788}" />
+    </description>
+</definition>

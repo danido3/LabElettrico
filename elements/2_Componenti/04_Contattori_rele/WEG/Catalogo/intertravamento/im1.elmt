@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><definition link_type="simple" type="element" hotspot_x="0" hotspot_y="7" orientation="dyyy" width="20" version="0.70" height="20">
+    <uuid uuid="{a0287427-5cdd-5be0-a5bc-c0e7888eef64}" />
+    <names><name lang="it">Relè WEG IM1</name>
+        <name lang="pt">IM1</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="description">INTERTRAVAMENTO MECÂNICO ENTRE CONTATORAA</elementInformation>
+        <elementInformation show="1" name="designation">IM1</elementInformation>
+        <elementInformation show="1" name="manufacturer">WEG</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <input size="9" text="" rotate="true" y="-18" tagg="label" x="6" />
+        <polygon x1="5" x3="15" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" closed="false" y1="-5" x2="10" y2="10" y3="-5" x4="5" y4="-5" />
+    </description>
+</definition>

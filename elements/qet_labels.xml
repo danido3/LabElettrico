@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Sigle della libreria Laboratorio elettrico (IT): designazione CEI, con QF, ID, QM, QS, KA, KT, RP -->
+<?xml version="1.0" encoding="UTF-8"?>
 <labels>
   <category name="1_LabElettrico">
     <category name="01_Alimentazione_misura">
@@ -166,6 +165,69 @@
       <category name="Varie">
         <prefix />
       </category>
+      <prefix />
+    </category>
+  </category>
+  <category name="2_Componenti">
+    <category name="01_Alimentazione_terra">
+      <prefix />
+    </category>
+    <category name="02_Sezionamento_protezione">
+      <prefix>Q</prefix>
+    </category>
+    <category name="03_Comando_manuale">
+      <prefix>S</prefix>
+    </category>
+    <category name="04_Contattori_rele">
+      <prefix>K</prefix>
+    </category>
+    <category name="05_Utilizzatori">
+      <prefix>M</prefix>
+    </category>
+    <category name="06_Segnalazione">
+      <prefix>P</prefix>
+    </category>
+    <category name="07_Sensori_strumenti">
+      <prefix>B</prefix>
+    </category>
+    <category name="08_Alimentatori_trasformatori">
+      <prefix>T</prefix>
+    </category>
+    <category name="09_Automazione">
+      <prefix>A</prefix>
+    </category>
+    <category name="10_Morsetti_cavi_connettori">
+      <prefix>X</prefix>
+    </category>
+    <category name="11_Cartiglio_riferimenti">
+      <prefix />
+    </category>
+  </category>
+  <category name="8_Cataloghi_marche">
+    <category name="Siemens_modulari">
+      <category name="MCB">
+        <prefix>QF</prefix>
+      </category>
+      <category name="RCBO">
+        <prefix>QF</prefix>
+      </category>
+      <category name="AFDD">
+        <prefix>QF</prefix>
+      </category>
+      <category name="AFDD+MCB">
+        <prefix>QF</prefix>
+      </category>
+      <category name="RCCB">
+        <prefix>ID</prefix>
+      </category>
+      <category name="SPD">
+        <prefix>F</prefix>
+      </category>
+      <category name="TERM">
+        <prefix />
+      </category>
+    </category>
+    <category name="Solion_FV">
       <prefix />
     </category>
   </category>

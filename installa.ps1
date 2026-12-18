@@ -1,6 +1,8 @@
 ﻿# Installazione della libreria "Laboratorio elettrico (IT)" per QElectroTech
 # - copia elements\1_LabElettrico nella collezione utente
-# - aggiorna in qet_labels.xml SOLO le sigle di 1_LabElettrico, lasciando le altre
+# - a richiesta copia anche le raccolte aggiuntive (2_Componenti, 3_Fronte_quadro, ...)
+# - aggiorna in qet_labels.xml SOLO le sigle delle cartelle installate, lasciando le altre
+# - copia gli script nel menu Script di QElectroTech
 $ErrorActionPreference = 'Stop'
 $qui  = Split-Path -Parent $MyInvocation.MyCommand.Path
 $src  = Join-Path $qui 'elements'
@@ -23,20 +25,33 @@ try {
 } catch { Errore ('il qet_labels.xml del pacchetto non e'' leggibile: ' + $_.Exception.Message) }
 $cats = @($n.DocumentElement.SelectNodes("category[@name='$LIB']"))
 if ($n.DocumentElement.Name -cne 'labels' -or $cats.Count -ne 1 -or @($cats[0].SelectNodes('.//prefix')).Count -eq 0) { Errore 'il qet_labels.xml del pacchetto non contiene le sigle della libreria: pacchetto danneggiato.' }
-$catNuova = $cats[0]
+$raccolte = @(Get-ChildItem -LiteralPath $src -Directory | Where-Object { $_.Name -ne $LIB } | Sort-Object Name)
+$installa = @($LIB)
+if ($raccolte.Count -gt 0) {
+    Write-Host ''
+    Write-Host ' Raccolte aggiuntive nel pacchetto:'
+    foreach ($r in $raccolte) {
+        $nr = @(Get-ChildItem -LiteralPath $r.FullName -Recurse -Filter '*.elmt' -File).Count
+        Write-Host ('   ' + $r.Name + ' (' + $nr + ' simboli)')
+    }
+    $risp = Read-Host ' Installare anche le raccolte aggiuntive? [S/n]'
+    if ($risp -notmatch '^\s*[nN]') { $installa += @($raccolte | ForEach-Object { $_.Name }) }
+}
 while (Get-Process -Name 'qelectrotech' -ErrorAction SilentlyContinue) {
     Read-Host ' QElectroTech e'' aperto: chiudilo e premi Invio'
 }
 
 # 1) simboli
 New-Item -ItemType Directory -Force -Path $dest | Out-Null
-$out = robocopy (Join-Path $src $LIB) (Join-Path $dest $LIB) /E /R:2 /W:2 /NDL /NJH /NJS /NP
-$rc = $LASTEXITCODE
-if ($rc -ge 8) {
-    $out | Where-Object { $_ -match 'ERRORE|ERROR' } | ForEach-Object { Write-Host ('   ' + $_.Trim()) }
-    Errore ("copia dei simboli non riuscita (codice robocopy $rc). Le sigle non sono state modificate.")
+foreach ($cart in $installa) {
+    $out = robocopy (Join-Path $src $cart) (Join-Path $dest $cart) /E /R:2 /W:2 /NDL /NJH /NJS /NP
+    $rc = $LASTEXITCODE
+    if ($rc -ge 8) {
+        $out | Where-Object { $_ -match 'ERRORE|ERROR' } | ForEach-Object { Write-Host ('   ' + $_.Trim()) }
+        Errore ("copia di $cart non riuscita (codice robocopy $rc). Le sigle non sono state modificate.")
+    }
+    Write-Host (' - simboli copiati in ' + (Join-Path $dest $cart))
 }
-Write-Host (' - simboli copiati in ' + (Join-Path $dest $LIB))
 
 # 2) sigle: ogni scrittura passa da un file temporaneo, cosi' il file non resta mai a meta'
 $utente = Join-Path $dest 'qet_labels.xml'
@@ -62,8 +77,12 @@ try {
             Sostituisci $nuovo
             Write-Host ' - il tuo qet_labels.xml non era valido: e'' stato sostituito con quello della libreria' -ForegroundColor Yellow
         } else {
-            foreach ($v in @($u.DocumentElement.SelectNodes("category[@name='$LIB']"))) { [void]$u.DocumentElement.RemoveChild($v) }
-            [void]$u.DocumentElement.AppendChild($u.ImportNode($catNuova, $true))
+            foreach ($cart in $installa) {
+                $nuova = $n.DocumentElement.SelectSingleNode("category[@name='$cart']")
+                if ($nuova -eq $null) { continue }   # cartella senza sigle proprie: si lascia com'e'
+                foreach ($v in @($u.DocumentElement.SelectNodes("category[@name='$cart']"))) { [void]$u.DocumentElement.RemoveChild($v) }
+                [void]$u.DocumentElement.AppendChild($u.ImportNode($nuova, $true))
+            }
             $tmpx = $utente + '.nuovo'
             $set = New-Object System.Xml.XmlWriterSettings
             $set.Indent = $true; $set.IndentChars = '  '; $set.Encoding = New-Object System.Text.UTF8Encoding($false)
@@ -71,7 +90,7 @@ try {
             try { $u.Save($w) } finally { $w.Close() }
             Sostituisci $tmpx
             Remove-Item -LiteralPath $tmpx -ErrorAction SilentlyContinue
-            Write-Host ' - sigle di 1_LabElettrico aggiornate; le altre sigle sono rimaste come prima'
+            Write-Host (' - sigle aggiornate per: ' + ($installa -join ', ') + '; le altre sigle sono rimaste come prima')
         }
         Write-Host ('   copia di sicurezza del file precedente: ' + (Split-Path $backup -Leaf))
     }
@@ -79,7 +98,7 @@ try {
     Errore ('i simboli sono stati copiati, ma le sigle NON sono state aggiornate: ' + $_.Exception.Message + ' Il tuo qet_labels.xml non e'' stato modificato (oppure c''e'' la copia di sicurezza nella stessa cartella). Riprova chiudendo i programmi che usano la cartella di QElectroTech.')
 }
 # 3) script per QElectroTech (menu Script)
-$srcScript = Join-Path $src 'scripts'
+$srcScript = Join-Path $qui 'scripts'
 if (Test-Path -LiteralPath $srcScript) {
     $dstScript = Join-Path $env:APPDATA 'QElectroTech\QElectroTech\scripts'
     New-Item -ItemType Directory -Force -Path $dstScript | Out-Null

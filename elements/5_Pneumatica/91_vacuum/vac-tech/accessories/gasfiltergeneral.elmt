@@ -1,0 +1,28 @@
+<definition hotspot_x="20" height="61" type="element" hotspot_y="30" version="0.80" link_type="simple" width="40">
+    <uuid uuid="{1f9679da-58ef-5758-8d20-e7774c5b3a6d}" />
+    <names>
+        <name lang="en">Gas filter, general</name>
+        <name lang="fr">Filtre à gaz, symbole général</name>
+        <name lang="it">Filtro per gas (generico)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Filtro per gas (generico)</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" end1="none" length2="1.5" y1="-18" x1="0" antialias="false" length1="1.5" end2="none" y2="-30" />
+        <dynamic_text y="12" Valignment="AlignTop" z="2" frame="false" text_from="ElementInfo" Halignment="AlignLeft" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" x="19">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" end1="none" length2="1.5" y1="18" x1="0" antialias="false" length1="1.5" end2="none" y2="30" />
+        <rect y="-20" height="40" style="line-style:normal;line-weight:normal;filling:none;color:black" ry="0" rx="0" antialias="false" width="28" x="-14" />
+        <rect y="-17" height="34" style="line-style:normal;line-weight:normal;filling:none;color:black" ry="0" rx="0" antialias="false" width="18" x="-9" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="8.75" end1="none" length2="1.5" y1="17" x1="0" antialias="false" length1="1.5" end2="none" y2="7" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-8.75" end1="none" length2="1.5" y1="17" x1="0" antialias="false" length1="1.5" end2="none" y2="7" />
+        <terminal y="-30" orientation="n" x="0" uuid="{f2314fad-d3f5-50b3-895c-9b013f894cb1}" />
+        <terminal y="30" orientation="s" x="0" uuid="{ef79124a-6148-5865-9a4e-07dce2265dd8}" />
+    </description>
+</definition>

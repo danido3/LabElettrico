@@ -14,6 +14,9 @@ jobs:
           python-version: '3.12'
       - name: Controlla simboli, cartelle e sigle (qet_labels.xml)
         run: python strumenti/controlla_libreria.py elements/1_LabElettrico elements/qet_labels.xml
+      - name: Controlla le raccolte aggiuntive (2, 3, 5, 8)
+        if: always()
+        run: python strumenti/controlla_raccolte.py elements elements/qet_labels.xml
       - name: Test di regressione del controllo
         if: always()
         run: python tests/test_controllo.py

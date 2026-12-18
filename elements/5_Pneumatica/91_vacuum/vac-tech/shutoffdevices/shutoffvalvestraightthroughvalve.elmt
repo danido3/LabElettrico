@@ -1,0 +1,24 @@
+<definition hotspot_x="24" height="30" type="element" hotspot_y="15" version="0.80" link_type="simple" width="50">
+    <uuid uuid="{8cf367fe-6e9a-5939-8cb8-0e549c638e33}" />
+    <names>
+        <name lang="en">Shut-off valve, straight-through valve</name>
+        <name lang="fr">Vanne d'arrêt droite</name>
+        <name lang="it">Valvola di intercettazione a passaggio diritto</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Valvola di intercettazione a passaggio diritto</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <polygon x3="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="20" y1="10" x1="-20" y3="10" antialias="false" x4="-20" y4="-10" y2="-10" />
+        <dynamic_text y="12" Valignment="AlignTop" z="2" frame="false" text_from="ElementInfo" Halignment="AlignLeft" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" x="19">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <circle y="-3" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" diameter="6" x="-3" />
+        <terminal y="0" orientation="e" x="20" uuid="{fa52f6bb-f5a2-5f14-a3d6-2e6be7d4868a}" />
+        <terminal y="0" orientation="w" x="-20" uuid="{320f62fb-780c-5b15-bc51-a067cc21b57d}" />
+    </description>
+</definition>

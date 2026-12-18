@@ -1,0 +1,30 @@
+<definition type="element" hotspot_x="30" width="34" orientation="dyyy" hotspot_y="30" height="60" link_type="simple" version="0.70">
+    <uuid uuid="{ee89574f-bcb8-5219-b3e9-996aacab27ad}" />
+    <names>
+        <name lang="pt">CSW-BFI0 WH barnco</name>
+        <name lang="it">CSW-BFI0 WH bianco</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="designation">CSW-BFI0 WH + AF3F + BC10F-CSW + CSW-BIDLF-0E26</elementInformation>
+        <elementInformation show="1" name="description">BOTÃO DE PUSLO BRANCO + FLANGE + 1 CONT. NA + 1 BLOCO LED INCOLOR 24VCC</elementInformation>
+        <elementInformation show="1" name="manufacturer">WEG</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <text x="-10" text="14" size="5" y="22" />
+        <polygon closed="false" x1="-5" antialias="true" x3="0" y3="21" y1="-9" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" y2="11" />
+        <line x1="-22" length2="1.5" end2="none" antialias="false" y1="3" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="-18" end1="none" y2="-1" length1="1.5" />
+        <line x1="0" length2="1.5" end2="none" antialias="false" y1="-19" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" end1="none" y2="-9" length1="1.5" />
+        <line x1="-22" length2="1.5" end2="none" antialias="false" y1="-1" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="-18" end1="none" y2="3" length1="1.5" />
+        <input x="5" text="_" size="9" y="0" tagg="label" />
+        <line x1="-12" length2="1.5" end2="none" antialias="false" y1="1" style="line-style:dotted;line-weight:normal;filling:none;color:black" x2="-3" end1="none" y2="1" length1="1.5" />
+        <circle antialias="true" diameter="7.5" x="-23.75" style="line-style:normal;line-weight:thin;filling:none;color:black" y="-2.75" />
+        <polygon closed="false" x1="-10" antialias="false" x3="-13" y3="6" y4="6" y1="-4" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-13" y2="-4" x4="-10" />
+        <text x="-10" text="13" size="5" y="-17" />
+        <line x1="-14" length2="1.5" end2="none" antialias="false" y1="1" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="-16" end1="none" y2="1" length1="1.5" />
+        <line x1="0" y1="22" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="0" y="30" uuid="{9136bdb7-c212-579b-9d58-4de45694a5e0}" />
+        <terminal orientation="n" x="0" y="-20" uuid="{243f5c87-fa22-5335-ad66-ea444d434272}" />
+    </description>
+</definition>

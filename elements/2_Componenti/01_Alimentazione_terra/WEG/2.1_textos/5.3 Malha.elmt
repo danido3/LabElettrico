@@ -1,0 +1,19 @@
+<definition type="element" version="0.80" height="30" width="81" link_type="terminal" hotspot_x="40" hotspot_y="5">
+    <uuid uuid="{9585f58a-ba5b-580f-a9fd-304c5a383b25}" />
+    <names>
+        <name lang="pt"> PE</name>
+        <name lang="it">Maglia di terra</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Maglia di terra</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <ellipse x="-35" y="0" height="20" style="line-style:dashed;line-weight:normal;filling:none;color:black" width="70" antialias="false" />
+        <line x1="35" y1="10" x2="40" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" y="10" name="" orientation="e" uuid="{f9b05284-ebce-570a-ba3d-bb43c6f3036a}" />
+        <line x1="-35" y1="10" x2="-40" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-40" y="10" name="" orientation="w" uuid="{b7b20169-57a9-541c-873c-054f1e4e7e20}" />
+    </description>
+</definition>

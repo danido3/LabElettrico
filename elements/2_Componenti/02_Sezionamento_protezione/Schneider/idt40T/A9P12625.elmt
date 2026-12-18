@@ -1,0 +1,66 @@
+<definition width="51" type="element" link_type="master" height="70" version="0.80" hotspot_y="40" hotspot_x="20">
+    <uuid uuid="{fbd15cac-9fc7-5e76-96a0-b226cd18482f}" />
+    <names>
+        <name lang="cs">Dvojpólový jistič 1 pól chránící</name>
+        <name lang="nl">Lastscheider 1P+N</name>
+        <name lang="it">Int. Aut. Magneto-termico 1P+N</name>
+        <name lang="pl">Wyłącznik</name>
+        <name lang="en">Circuit-breaker</name>
+        <name lang="fr">ACTI9 iDT40T 25A</name>
+        <name lang="ar">قاطع ثنائي القطبية - 1 قطب محمي</name>
+        <name lang="es">Disyuntor termico magnetico en polo P+N</name>
+        <name lang="de">Leitungsschutzschalter 1P+N</name>
+    </names>
+    <kindInformations>
+        <kindInformation show="1" name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="designation">A9P12625</elementInformation>
+        <elementInformation show="1" name="manufacturer">SCHNEIDER</elementInformation>
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="comment">25A</elementInformation>
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="description">Int. Aut. Magneto-termico 1P+N</elementInformation>
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line y1="3" end1="none" y2="20" antialias="false" x1="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-10" length2="1.5" length1="1.5" end2="none" />
+        <line y1="-10" end1="none" y2="-10" antialias="false" x1="-12" style="line-style:dashed;line-weight:thin;filling:none;color:black" x2="7" length2="1.5" length1="1.5" end2="none" />
+        <polygon y1="3" y3="-20" closed="false" y2="0" x3="-15" antialias="true" x1="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-10" />
+        <line y1="16" end1="none" y2="20" antialias="false" x1="10" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="10" length2="1.5" length1="1.5" end2="none" />
+        <polygon y1="3" y3="-20" closed="false" y2="0" x3="5" antialias="true" x1="10" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="10" />
+        <dynamic_text Halignment="AlignLeft" text_from="ElementInfo" frame="false" Valignment="AlignTop" y="-20" rotation="0" x="20" text_width="-1" z="6" font="Sans Serif,9,-1,5,50,0,0,0,0,0" uuid="{0afdb394-69b7-48fe-b2ce-3abb444ef6b3}">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <arc width="8" height="5" y="10.5" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" x="6" angle="-180" start="90" />
+        <line y1="-30" end1="none" y2="-20" antialias="false" x1="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-10" length2="1.5" length1="1.5" end2="none" />
+        <line y1="8" end1="none" y2="10" antialias="false" x1="10" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="10" length2="1.5" length1="1.5" end2="none" />
+        <line y1="8" end1="none" y2="8" antialias="false" x1="10" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="15" length2="1.5" length1="1.5" end2="none" />
+        <line y1="3" end1="none" y2="8" antialias="false" x1="15" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="15" length2="1.5" length1="1.5" end2="none" />
+        <line y1="-22" end1="none" y2="-18" antialias="true" x1="-8" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-12" length2="1.5" length1="1.5" end2="none" />
+        <line y1="3" end1="none" y2="3" antialias="false" x1="10" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="15" length2="1.5" length1="1.5" end2="none" />
+        <line y1="-22" end1="none" y2="-18" antialias="true" x1="-12" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-8" length2="1.5" length1="1.5" end2="none" />
+        <line y1="-30" end1="none" y2="-20" antialias="false" x1="10" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="10" length2="1.5" length1="1.5" end2="none" />
+        <line y1="-22" end1="none" y2="-18" antialias="true" x1="12" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="8" length2="1.5" length1="1.5" end2="none" />
+        <line y1="-22" end1="none" y2="-18" antialias="true" x1="8" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="12" length2="1.5" length1="1.5" end2="none" />
+        <dynamic_text Halignment="AlignLeft" text_from="ElementInfo" frame="false" Valignment="AlignTop" y="-5" rotation="0" x="15" text_width="-1" z="18" font="Arial,9,-1,5,50,0,0,0,0,0,Normal" uuid="{0e0653ea-01b2-48bb-8668-edd62f7eed33}">
+            <text>25A</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <text y="22" color="#000000" rotation="0" x="12" text="2" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <text y="-25" color="#000000" rotation="0" x="12" text="1" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <text y="-25" color="#000000" rotation="0" x="-9" text="N" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <text y="21" color="#000000" rotation="0" x="19" text="C" font="Sans Serif,9,-1,5,50,0,0,0,0,0" />
+        <terminal y="-30" orientation="n" x="-10" uuid="{2ae59c30-50bb-5fbc-9a04-7399aa4fc85f}" />
+        <terminal y="-30" orientation="n" x="10" uuid="{60c60226-9d70-5dd4-8d7f-50ea174a2ea3}" />
+        <terminal y="20" orientation="s" x="10" uuid="{8fb99721-2473-5edf-baee-9e8ba4034b68}" />
+        <terminal y="20" orientation="s" x="-10" uuid="{286833bf-435c-593a-b1f4-853431b72bef}" />
+    </description>
+</definition>

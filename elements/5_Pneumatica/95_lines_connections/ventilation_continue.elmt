@@ -1,0 +1,29 @@
+<definition height="40" version="0.5" width="50" hotspot_x="10" type="element" link_type="simple" hotspot_y="32">
+    <uuid uuid="{b1435d4b-b916-5cf4-826d-35df262e6d11}" />
+    <names>
+        <name lang="en">Continuous vent</name>
+        <name lang="pl">Odpowietrznik ciągły</name>
+        <name lang="cs">Stálé větrání</name>
+        <name lang="nl">Uitlaat</name>
+        <name lang="fr">Ventilation continue</name>
+        <name lang="it">Ventilazione continua</name>
+        <name lang="ar">تهوئة مسنمرة</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Ventilazione continua</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <input x="22" tagg="label" y="-14.45" rotate="true" text="_" size="9" />
+        <circle x="13.85" y="-1.15" diameter="2.3" antialias="true" style="line-style:normal;line-weight:normal;filling:black;color:black" />
+        <arc x="-7" height="20" width="20" start="45" y="-20" angle="-90" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="0" end2="none" length2="1.5" x1="0" end1="none" x2="30" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="0" end2="none" length2="1.5" x1="15" end1="none" x2="15" length1="1.5" y2="-20" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="-20" x3="15" x1="8" y3="-26" x2="22" y2="-20" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <arc x="17" height="20" width="20" start="-135" y="-20" angle="-90" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="0" y="0" orientation="w" uuid="{0ba99fcb-6c9c-540c-985c-a89f4ced41c1}" />
+        <terminal x="30" y="0" orientation="e" uuid="{f75c3de8-442a-59ae-afed-0165a7e5451c}" />
+    </description>
+</definition>

@@ -1,0 +1,46 @@
+<definition height="40" version="0.5" width="140" hotspot_x="20" type="element" link_type="simple" hotspot_y="24">
+    <uuid uuid="{0a54a1de-e861-57aa-b1c3-4800e2ebf5d3}" />
+    <names>
+        <name lang="en">Pneumatic actuator</name>
+        <name lang="pl">Siłownik pneumatyczny czteropołożeniowy i bezstykową sygnalizacją położenia tłoka</name>
+        <name lang="cs">Dvojitý zdvihák, dvojité vzduchové poháněcí zařízení</name>
+        <name lang="nl">Cilnder tandem</name>
+        <name lang="fr">Verin tandem</name>
+        <name lang="it">Cilindro tandem</name>
+        <name lang="ar">اسطوانة جنب إلى جنب</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Cilindro tandem</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <input x="-2" tagg="label" y="-29.45" rotate="true" text="_" size="9" />
+        <line y1="-8" end2="none" length2="1.5" x1="-10" end1="none" x2="34" length1="1.5" y2="-8" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="-8" closed="false" x3="106" y4="-7" x1="-2" y3="0" x4="106" x2="-2" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="-12" closed="false" x3="106" y4="-12" x1="-2" y3="-20" x4="106" x2="-2" y2="-20" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-12.05" end2="none" length2="1.5" x1="-10.05" end1="none" x2="33.95" length1="1.5" y2="-12.05" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <rect x="36.95" height="20" width="2" y="-20" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black" />
+        <line y1="-20" end2="none" length2="1.5" x1="40.95" end1="none" x2="40.95" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="0" end2="none" length2="1.5" x1="50" end1="none" x2="50" length1="1.5" y2="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-20" end2="none" length2="1.5" x1="34.95" end1="none" x2="34.95" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="0" end2="none" length2="1.5" x1="0" end1="none" x2="0" length1="1.5" y2="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="0" x3="50" y4="0" x1="48" y3="-4" x4="48" x2="52" y2="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="0" x3="0" y4="0" x1="-2" y3="-4" x4="-2" x2="2" y2="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <rect x="65" height="20" width="2" y="-20" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black" />
+        <line y1="0" end2="none" length2="1.5" x1="104" end1="none" x2="104" length1="1.5" y2="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="0" x3="104" y4="0" x1="102" y3="-4" x4="102" x2="106" y2="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="0" end2="none" length2="1.5" x1="54" end1="none" x2="54" length1="1.5" y2="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="0" x3="54" y4="0" x1="52" y3="-4" x4="52" x2="56" y2="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-8" end2="none" length2="1.5" x1="69" end1="none" x2="114" length1="1.5" y2="-8" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-12" end2="none" length2="1.5" x1="69" end1="none" x2="114" length1="1.5" y2="-12" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-20" end2="none" length2="1.5" x1="69" end1="none" x2="69" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-20" end2="none" length2="1.5" x1="63" end1="none" x2="63" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-20" end2="none" length2="1.5" x1="52" end1="none" x2="52" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="50" y="10" orientation="s" uuid="{9932a8ec-23f0-5fea-8851-a693b747c36c}" />
+        <terminal x="0" y="10" orientation="s" uuid="{dcd9589f-6b1f-5403-9c72-ab7fc6c7f090}" />
+        <terminal x="104" y="10" orientation="s" uuid="{fe75902a-a349-59b5-ac80-696880fd699c}" />
+        <terminal x="54" y="10" orientation="s" uuid="{b1a2b9d6-a972-541c-899b-43e016cb9e1e}" />
+    </description>
+</definition>

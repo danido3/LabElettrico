@@ -1,0 +1,70 @@
+<definition width="192" link_type="simple" type="element" hotspot_x="140" hotspot_y="56" version="0.80" height="120">
+    <uuid uuid="{ff0f9586-75a9-50e6-a765-2e1cd5d1f9b5}" />
+    <names>
+        <name lang="pt"> TRANSFORMADOR TRIFÁSICO</name>
+        <name lang="it">Trasformatore</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Trasformatore</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <text rotation="0" color="#000000" x="-133" y="-13" text="Tensão de Entrada" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" color="#000000" x="-134" y="17" text="Tensão de Saida" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <line y1="-50" y2="-42" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" x2="0" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-135" width="45" y="21" rx="0" ry="0" antialias="false" height="12" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-135" width="45" y="-9" rx="0" ry="0" antialias="false" height="12" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-135" width="45" y="48" rx="0" ry="0" antialias="false" height="12" />
+        <line y1="39" y2="50" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" x2="0" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <text rotation="0" color="#000000" x="-135" y="45" text="Potência" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <rect style="line-style:normal;line-weight:thin;filling:black;color:black" x="-2" width="4" y="-42" rx="0" ry="0" antialias="false" height="4" />
+        <rect style="line-style:normal;line-weight:thin;filling:black;color:black" x="-2" width="4" y="37" rx="0" ry="0" antialias="false" height="4" />
+        <line y1="39" y2="50" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="30" x2="30" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <line y1="-50" y2="-42" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="30" x2="30" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <rect style="line-style:normal;line-weight:thin;filling:black;color:black" x="28" width="4" y="37" rx="0" ry="0" antialias="false" height="4" />
+        <line y1="39" y2="50" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-30" x2="-30" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <rect style="line-style:normal;line-weight:thin;filling:HTMLGrayBlack;color:black" x="-50" width="100" y="-8" rx="0" ry="0" antialias="false" height="5" />
+        <rect style="line-style:normal;line-weight:thin;filling:black;color:black" x="-32" width="4" y="37" rx="0" ry="0" antialias="false" height="4" />
+        <rect style="line-style:normal;line-weight:thin;filling:black;color:black" x="28" width="4" y="-42" rx="0" ry="0" antialias="false" height="4" />
+        <rect style="line-style:normal;line-weight:normal;filling:none;color:black" x="-50" width="100" y="14" rx="0" ry="0" antialias="false" height="25" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-36" width="12" y="23" rx="2" ry="2" antialias="false" height="10" />
+        <line y1="-50" y2="-42" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-30" x2="-30" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="24" width="12" y="23" rx="2" ry="2" antialias="false" height="10" />
+        <text rotation="0" color="#000000" x="-33" y="31" text="L1" font="Sans Serif,5,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" color="#000000" x="27" y="31" text="L3" font="Sans Serif,5,-1,5,50,0,0,0,0,0" />
+        <rect style="line-style:normal;line-weight:thin;filling:black;color:black" x="-32" width="4" y="-42" rx="0" ry="0" antialias="false" height="4" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-6" width="12" y="23" rx="2" ry="2" antialias="false" height="10" />
+        <text rotation="0" color="#000000" x="-3" y="31" text="L2" font="Sans Serif,5,-1,5,50,0,0,0,0,0" />
+        <rect style="line-style:normal;line-weight:normal;filling:none;color:black" x="-50" width="100" y="-40" rx="0" ry="0" antialias="false" height="25" />
+        <rect style="line-style:normal;line-weight:thin;filling:HTMLGrayBlack;color:black" x="-50" width="100" y="2" rx="0" ry="0" antialias="false" height="5" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-36" width="12" y="-34" rx="2" ry="2" antialias="false" height="10" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="24" width="12" y="-34" rx="2" ry="2" antialias="false" height="10" />
+        <text rotation="0" color="#000000" x="-33" y="-26" text="L1" font="Sans Serif,5,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" color="#000000" x="27" y="-26" text="L3" font="Sans Serif,5,-1,5,50,0,0,0,0,0" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-6" width="12" y="-34" rx="2" ry="2" antialias="false" height="10" />
+        <text rotation="0" color="#000000" x="-3" y="-26" text="L2" font="Sans Serif,5,-1,5,50,0,0,0,0,0" />
+        <dynamic_text rotation="0" text_from="ElementInfo" uuid="{26a3d40a-7c5a-4c2e-aef8-5b6358b6603e}" Valignment="AlignTop" x="-105" y="-44" Halignment="AlignLeft" z="39" frame="false" text_width="-1" font="Sans Serif,8,-1,5,50,0,0,0,0,0">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-133" y="43" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_VA</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-135" y="16" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_Vca</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-136" y="-14" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_Vca</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal orientation="n" name="" uuid="{1a6644ea-e87c-5a82-b04f-551f5ee69b3d}" x="30" y="-50" />
+        <terminal orientation="n" name="" uuid="{1a39e055-e090-5fed-850a-65920054ee1f}" x="-30" y="-50" />
+        <terminal orientation="s" name="" uuid="{ba7dcf8b-59b7-5283-acc5-7584dc12acbe}" x="0" y="50" />
+        <terminal orientation="s" name="" uuid="{77082484-c0d3-599d-8a42-e7e441bae984}" x="30" y="50" />
+        <terminal orientation="s" name="" uuid="{ef34f614-39da-5190-bc3d-db5c790060f0}" x="-30" y="50" />
+        <terminal orientation="n" name="" uuid="{3bbe05dd-e473-5ef9-87aa-67ba16bf8679}" x="0" y="-50" />
+    </description>
+</definition>

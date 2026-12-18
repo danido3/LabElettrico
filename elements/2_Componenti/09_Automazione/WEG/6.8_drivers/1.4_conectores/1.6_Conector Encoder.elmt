@@ -1,0 +1,30 @@
+<definition link_type="simple" hotspot_x="10" hotspot_y="14" orientation="dyyy" version="0.70" width="20" height="30" type="element">
+    <uuid uuid="{b302e08e-5c89-59f5-a0c1-658bfd8a9c9a}" />
+    <names>
+        <name lang="pt">CONECTOR ENCODER</name>
+        <name lang="it">Connettore encoder</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Connettore encoder</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <line length1="1.5" antialias="true" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-6" y2="0" end1="none" x1="7" end2="none" x2="6" />
+        <line length1="1.5" antialias="true" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="0" y2="4" end1="none" x1="6" end2="none" x2="6" />
+        <line length1="1.5" antialias="true" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="4" y2="10" end1="none" x1="6" end2="none" x2="8" />
+        <rect rx="0" ry="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" width="16" height="20" x="-8" y="-10" />
+        <line length1="1.5" antialias="true" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-6" y2="-6" end1="none" x1="-8" end2="none" x2="-7" />
+        <line length1="1.5" antialias="true" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-6" y2="-1" end1="none" x1="-7" end2="none" x2="-6" />
+        <line length1="1.5" antialias="true" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-1" y2="3" end1="none" x1="-6" end2="none" x2="-6" />
+        <line length1="1.5" antialias="true" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="3" y2="10" end1="none" x1="-6" end2="none" x2="-8" />
+        <line length1="1.5" antialias="true" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-6" y2="-6" end1="none" x1="7" end2="none" x2="8" />
+        <rect rx="0" ry="0" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" width="10" height="17" x="-5" y="-10" />
+        <terminal orientation="n" x="0" y="-10" uuid="{7f33686a-1301-5cca-80a2-271288ad711a}" />
+        <terminal orientation="s" x="0" y="10" uuid="{32f8a12e-3812-565f-a7c5-48d0cdebcbbb}" />
+        <dynamic_text x="12" y="-14" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{395e4ed5-ad0a-5eb0-9ef0-32cc2db50e09}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

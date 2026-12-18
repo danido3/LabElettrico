@@ -1,0 +1,25 @@
+<definition hotspot_x="24" height="45" type="element" hotspot_y="20" version="0.80" link_type="simple" width="40">
+    <uuid uuid="{f4c597f3-bd72-5281-8017-f629b7494f71}" />
+    <names>
+        <name lang="en">Right-angle stop cock</name>
+        <name lang="fr">Valve à angle droit</name>
+        <name lang="it">Rubinetto di arresto ad angolo</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Rubinetto di arresto ad angolo</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <dynamic_text y="12" Valignment="AlignTop" z="2" frame="false" text_from="ElementInfo" Halignment="AlignLeft" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" x="19">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <circle y="-9" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="18" x="-9" />
+        <polygon x3="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-20" y1="-5" x1="-8" y3="13" antialias="false" x4="-8" y4="5" closed="false" y2="-13" />
+        <polygon x3="13" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-13" y1="8" x1="-5" y3="20" antialias="false" x4="5" y4="8" closed="false" y2="20" />
+        <terminal y="0" orientation="w" x="-20" uuid="{bd868246-4746-5627-a23d-26ea8d26eca2}" />
+        <terminal y="20" orientation="s" x="0" uuid="{4a39097e-f848-57ba-b2dc-cd37f7ca4b7d}" />
+    </description>
+</definition>

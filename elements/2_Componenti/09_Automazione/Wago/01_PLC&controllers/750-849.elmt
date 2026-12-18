@@ -1,0 +1,83 @@
+<definition width="290" version="0.4" hotspot_x="82" hotspot_y="50" height="100" type="element" ic="true" link_type="master">
+    <uuid uuid="{f7a2b6c5-ac32-53d9-82d6-183111e8de31}" />
+    <names>
+        <name lang="ar">Wago 750-849</name>
+        <name lang="de">Wago 750-849</name>
+        <name lang="ru">Wago 750-849</name>
+        <name lang="pt">Wago 750-849</name>
+        <name lang="el">Wago 750-849</name>
+        <name lang="en">Wago 750-849</name>
+        <name lang="it">Wago 750-849</name>
+        <name lang="fr">Wago 750-849</name>
+        <name lang="pl">Wago 750-849</name>
+        <name lang="es">Wago 750-849</name>
+        <name lang="nl">Wago 750-849</name>
+        <name lang="cs">Wago 750-849</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Wago 750-849</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>
+		Author: RDS for QelectroTech
+		Ref: 750-849
+    </informations>
+    <description>
+        <text x="39" y="30" size="4" text="-" />
+        <rect width="220" x="-30" y="-40" antialias="false" height="80" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="19" y="30" size="4" text="+" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-9.0647" x1="150" y2="40.07" x2="150" />
+        <text x="-4" y="30" size="4" text="24V" />
+        <text x="98" y="30" size="4" text="+" />
+        <rect width="50" x="-80" y="-40" antialias="false" height="80" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="-79" y="17" size="4" text="X2" />
+        <text x="79" y="30" size="4" text="0V" />
+        <text x="-79" y="-12" size="4" text="X1" />
+        <text x="138" y="30" size="4" text="PE" />
+        <text x="58" y="30" size="4" text="PE" />
+        <rect width="12" x="177" y="-39" antialias="false" height="78" style="line-style:normal;line-weight:normal;filling:green;color:green" />
+        <text x="119" y="30" size="4" text="-" />
+        <rect width="46" x="-26" y="-33.9673" antialias="false" height="13.9673" style="line-style:normal;line-weight:normal;filling:green;color:green" />
+        <rect width="30" x="-70" y="-30" antialias="false" height="30" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <rect width="30" x="-70" y="0" antialias="false" height="30" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <rect width="4" x="-68" y="-9" antialias="false" height="7" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <rect width="20" x="-62" y="-28" antialias="false" height="26" style="line-style:normal;line-weight:normal;filling:black;color:black" />
+        <text x="39" y="38" size="4" text="3" />
+        <text x="-58" y="-12" size="4" color="white" text="RJ45" />
+        <rect width="4" x="-68" y="-28" antialias="false" height="7" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <rect width="5" x="-68" y="-19" antialias="false" height="8" style="line-style:normal;line-weight:normal;filling:black;color:black" />
+        <rect width="4" x="-68" y="21" antialias="false" height="7" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="19" y="38" size="4" text="2" />
+        <text x="-1" y="38" size="4" text="1" />
+        <text x="98" y="38" size="4" text="6" />
+        <text x="79" y="38" size="4" text="5" />
+        <text x="138" y="38" size="4" text="8" />
+        <text x="58" y="38" size="4" text="4" />
+        <text x="119" y="38" size="4" text="7" />
+        <text x="-19" y="-23" size="6" text="750-849" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10.0647" x1="-10" y2="39.07" x2="-10" />
+        <rect width="20" x="-62" y="2" antialias="false" height="26" style="line-style:normal;line-weight:normal;filling:black;color:black" />
+        <input x="190" y="-34.5" size="9" rotate="true" text="_" tagg="label" />
+        <text x="-58" y="18" size="4" color="white" text="RJ45" />
+        <rect width="4" x="-68" y="2" antialias="false" height="7" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <rect width="5" x="-68" y="11" antialias="false" height="8" style="line-style:normal;line-weight:normal;filling:black;color:black" />
+        <text x="188" y="12" size="6" rotation="270" text="K-BUS" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" x1="-10" y2="-10" x2="150" />
+        <line x1="60" y1="45" x2="60" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="60" y="50" orientation="s" uuid="{857c3b83-3d49-576b-a182-ff3a43782a23}" />
+        <line x1="100" y1="45" x2="100" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="100" y="50" orientation="s" uuid="{746bee68-063e-5eef-9e66-8ead4c68b7db}" />
+        <line x1="80" y1="45" x2="80" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="80" y="50" orientation="s" uuid="{3f33deb6-8ca3-5833-8a9c-9aab806e9e1b}" />
+        <line x1="120" y1="45" x2="120" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="120" y="50" orientation="s" uuid="{4c5837ce-5034-54dc-9aac-32db2bfa740f}" />
+        <line x1="140" y1="45" x2="140" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="140" y="50" orientation="s" uuid="{051eb5a6-8412-5e38-b9d5-e3c73a540e2d}" />
+        <line x1="0" y1="45" x2="0" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="0" y="50" orientation="s" uuid="{1636e53a-a69b-55b9-a4f7-517d221da484}" />
+        <line x1="40" y1="45" x2="40" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" y="50" orientation="s" uuid="{08a94663-7b88-517d-aaa4-edb8075bd1eb}" />
+        <line x1="20" y1="45" x2="20" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="20" y="50" orientation="s" uuid="{664a542f-0567-5954-9359-57daf5a57431}" />
+    </description>
+</definition>

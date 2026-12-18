@@ -1,0 +1,29 @@
+<definition link_type="terminal" type="element" hotspot_x="10" hotspot_y="10" width="23" height="21" version="0.80">
+    <uuid uuid="{699574a3-a50f-5589-9954-574fe892cca7}" />
+    <names>
+        <name lang="pt">Derivação</name>
+        <name lang="it">Derivazione verde</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="designation" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="label" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="description" show="1">Derivazione verde</elementInformation>
+    </elementInformations>
+    <informations />
+    <description>
+        <line y1="-10" end1="none" antialias="false" y2="10" end2="none" x1="0" style="line-style:normal;line-weight:normal;filling:HTMLGreenLime;color:HTMLGreenLime" x2="0" length1="1.5" length2="1.5" />
+        <circle x="-2" y="-2" antialias="false" style="line-style:normal;line-weight:thin;filling:HTMLGreenLime;color:HTMLGreenLime" diameter="4" />
+        <line y1="0" end1="none" antialias="false" y2="0" end2="none" x1="0" style="line-style:normal;line-weight:normal;filling:HTMLGreenLime;color:HTMLGreenLime" x2="10" length1="1.5" length2="1.5" />
+        <terminal x="0" y="10" name="" uuid="{c07c8625-2239-5af2-8382-80ffe5741307}" orientation="s" />
+        <terminal x="10" y="0" name="" uuid="{bcf41a39-7de8-5109-9af2-0d001dfa6357}" orientation="e" />
+        <terminal x="0" y="-10" name="" uuid="{cb43d2cb-2043-5ed0-8cde-53b407b71e57}" orientation="n" />
+    </description>
+</definition>

@@ -1,0 +1,23 @@
+<definition link_type="simple" hotspot_x="30" hotspot_y="42" width="60" height="60" type="element" version="0.5">
+    <uuid uuid="{62f1bff7-edd5-5eae-9ae9-4e40dde727c3}" />
+    <names>
+        <name lang="fr">Canal borne</name>
+        <name lang="de">Kanal Anschluss</name>
+        <name lang="en">Channel terminal</name>
+        <name lang="it">Morsetto di canale</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Morsetto di canale</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <input tagg="label" rotate="true" x="-20" size="9" text="_" y="-29" />
+        <circle style="line-style:normal;line-weight:normal;filling:none;color:black" x="-2.5" antialias="false" diameter="5" y="-2.5" />
+        <polygon x3="-3" y2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x2="-25" y3="0" closed="false" x5="-3" y1="-39" x4="-3" y5="0" x1="-25" y4="0" />
+        <polygon x3="25" y2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x2="25" y3="-39" closed="false" x5="25" y1="0" x4="25" y5="-39" x1="3" y4="-39" />
+        <line x1="0" y1="3" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="0" orientation="s" y="10" uuid="{8b7ab780-be6b-558b-b39a-8cca36cb9459}" />
+    </description>
+</definition>

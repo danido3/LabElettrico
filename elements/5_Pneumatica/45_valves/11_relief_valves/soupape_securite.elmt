@@ -1,0 +1,38 @@
+<definition height="70" version="0.5" width="61" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
+    <uuid uuid="{f9f1e484-3124-5b5a-a351-17cf0bcca6b6}" />
+    <names>
+        <name lang="en">Pressure relief valve</name>
+        <name lang="pl">Zawór ograniczający cisnienie, maksymalny, jednostopniowy</name>
+        <name lang="cs">Pojistný tlakový ventil</name>
+        <name lang="nl">klep overdruk</name>
+        <name lang="fr">Soupape de securité</name>
+        <name lang="it">Valvola di sicurezza</name>
+        <name lang="ar">صمّام أمان</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Valvola di sicurezza</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <input x="38" tagg="label" y="10.55" rotate="true" text="_" size="9" />
+        <line y1="10" end2="none" length2="1.5" x1="10" end1="none" x2="10" length1="1.5" y2="-15" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <rect x="5" height="30" width="30" y="-15" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-25" end2="none" length2="1.5" x1="-1" end1="none" x2="-5" length1="1.5" y2="-25" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-30" end2="none" length2="1.5" x1="20" end1="none" x2="20" length1="1.5" y2="-15" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="9.5" x3="10" y4="9.5" x1="8" y3="14.5" x4="8" x2="12" y2="9.5" antialias="true" style="line-style:normal;line-weight:thin;filling:black;color:black" />
+        <polygon y1="-10" x7="47" y5="-7" y7="-10" x5="43" y6="-15" closed="false" x3="39" y4="-15" x1="35" x6="45" y3="-7" x4="41" x2="37" y2="-15" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="15" end2="none" length2="1.5" x1="20" end1="none" x2="20" length1="1.5" y2="30" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-8" end2="none" length2="1.5" x1="1" end1="none" x2="5" length1="1.5" y2="-8" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-21" end2="none" length2="1.5" x1="-5" end1="none" x2="-5" length1="1.5" y2="-25" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-13" end2="none" length2="1.5" x1="-5" end1="none" x2="-5" length1="1.5" y2="-18" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-8" end2="none" length2="1.5" x1="-5" end1="none" x2="-5" length1="1.5" y2="-10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-8" end2="none" length2="1.5" x1="-2" end1="none" x2="-5" length1="1.5" y2="-8" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-25" end2="none" length2="1.5" x1="7" end1="none" x2="2" length1="1.5" y2="-25" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-21" end2="none" length2="1.5" x1="14" end1="none" x2="10" length1="1.5" y2="-25" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-15" end2="none" length2="1.5" x1="20" end1="none" x2="16" length1="1.5" y2="-19" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="20" y="-30" orientation="n" uuid="{0387a58a-8d9d-5a64-95b9-589b077c77c1}" />
+        <terminal x="20" y="30" orientation="s" uuid="{6a5e0f69-5622-52d4-a67f-5b6a7120ee81}" />
+    </description>
+</definition>

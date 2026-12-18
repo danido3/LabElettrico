@@ -1,0 +1,59 @@
+<definition width="110" hotspot_x="44" hotspot_y="41" link_type="master" version="0.80" type="element" height="90">
+    <uuid uuid="{1a49d918-1e82-5de7-837f-57a80b3f6ca4}" />
+    <names>
+        <name lang="fr">411554 - Interrupteur différentiel A 25A 30mA Haut-Vis/Bas-Vis</name>
+        <name lang="it">411554 - Interruttore differenziale A 25A 30mA morsetti a vite alto/basso</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type" show="1">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="description" show="1">Interrupteur différentiel DX³-ID arrivée haute et départ bas à vis - 2P 230V~ 25A type A 30mA - 2 modules</elementInformation>
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
+        <elementInformation name="designation" show="1">4115 54</elementInformation>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Arnaud VALMARY</informations>
+    <description>
+        <text font="Sans Serif,9,-1,5,50,0,0,0,0,0" y="40" rotation="0" text="Type A" color="#000000" x="22" />
+        <circle diameter="3" y="-24.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-11.5" />
+        <line length1="1.5" end1="none" length2="1.5" y1="-1" antialias="false" x2="10" x1="10" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="40" end2="none" />
+        <polygon closed="false" y3="-25" y1="-2" antialias="true" x2="-30" x1="-30" style="line-style:normal;line-weight:thin;filling:none;color:black" y2="-5" x3="-35" />
+        <polygon closed="false" y3="-25" y1="0" antialias="true" x2="-20" x1="-20" style="line-style:normal;line-weight:thin;filling:none;color:black" y2="-5" x3="-25" />
+        <line length1="1.5" end1="none" length2="1.5" y1="-1" antialias="false" x2="-10" x1="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="40" end2="none" />
+        <dynamic_text Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" y="-23" uuid="{7c189aba-a86c-4286-964d-b437612ed744}" frame="false" z="6" rotation="0" text_from="ElementInfo" Halignment="AlignLeft" text_width="-1" x="20">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line length1="1.5" end1="none" length2="1.5" y1="-15" antialias="false" x2="8" x1="-22" style="line-style:dashed;line-weight:thin;filling:none;color:black" y2="-15" end2="none" />
+        <polygon closed="false" y3="-25" y1="-2" antialias="true" x2="-10" x1="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-5" x3="-15" />
+        <polygon closed="false" y3="-25" y1="-2" antialias="true" x2="10" x1="10" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-5" x3="5" />
+        <line length1="1.5" end1="none" length2="1.5" y1="-40" antialias="false" x2="-10" x1="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-25" end2="none" />
+        <line length1="1.5" end1="none" length2="1.5" y1="-40" antialias="false" x2="10" x1="10" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-25" end2="none" />
+        <text font="Sans Serif,9,-1,5,50,0,0,0,0,0" y="15" rotation="0" text="25A" color="#000000" x="22" />
+        <text font="Sans Serif,9,-1,5,50,0,0,0,0,0" y="29" rotation="0" text="30mA" color="#000000" x="22" />
+        <line length1="1.5" end1="none" length2="1.5" y1="30" antialias="false" x2="-30" x1="-10" style="line-style:normal;line-weight:thin;filling:none;color:black" y2="30" end2="none" />
+        <line length1="1.5" end1="none" length2="1.5" y1="30" antialias="false" x2="-30" x1="-30" style="line-style:normal;line-weight:thin;filling:none;color:black" y2="15" end2="none" />
+        <rect width="4" y="5" antialias="false" ry="0" style="line-style:normal;line-weight:thin;filling:none;color:black" rx="0" x="-32" height="10" />
+        <line length1="1.5" end1="none" length2="1.5" y1="5" antialias="false" x2="-30" x1="-30" style="line-style:normal;line-weight:thin;filling:none;color:black" y2="-2" end2="none" />
+        <polygon closed="false" x5="-20" y3="-30" x4="-20" y1="-25" antialias="false" x2="-30" x1="-30" style="line-style:normal;line-weight:thin;filling:none;color:black" y2="-30" y4="-25" x3="-20" y5="-25" />
+        <line length1="1.5" end1="none" length2="1.5" y1="0" antialias="false" x2="10" x1="-20" style="line-style:normal;line-weight:thin;filling:none;color:black" y2="0" end2="none" />
+        <line length1="1.5" end1="none" length2="1.5" y1="-15" antialias="false" x2="-35" x1="-40" style="line-style:dashdotted;line-weight:thin;filling:none;color:black" y2="-15" end2="none" />
+        <polygon closed="false" x5="-38" y3="-12" x4="-38" y1="-18" antialias="false" x2="-40" x1="-38" style="line-style:normal;line-weight:thin;filling:none;color:black" y2="-18" y4="-12" x3="-40" y5="-12" />
+        <rect width="40" y="15" antialias="false" ry="5" style="line-style:normal;line-weight:normal;filling:none;color:black" rx="5" x="-20" height="10" />
+        <line length1="1.5" end1="none" length2="1.5" y1="-25" antialias="false" x2="13" x1="7" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-25" end2="none" />
+        <line length1="1.5" end1="none" length2="1.5" y1="-25" antialias="false" x2="-7" x1="-13" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-25" end2="none" />
+        <circle diameter="3" y="-24.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" x="8.5" />
+        <terminal name="" y="40" orientation="s" uuid="{a78479e4-f9fe-5926-a6aa-018a1a0ac775}" x="10" />
+        <terminal name="" y="40" orientation="s" uuid="{f1fdf34b-6c9a-5b8d-89ec-ee0d2008bc6e}" x="-10" />
+        <terminal name="" y="-40" orientation="n" uuid="{bead17b2-bbd7-59dd-a067-8691a988afe2}" x="-10" />
+        <terminal name="" y="-40" orientation="n" uuid="{d06d0b98-f1d4-55dc-8911-58bff5749b42}" x="10" />
+    </description>
+</definition>

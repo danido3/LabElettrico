@@ -1,0 +1,69 @@
+<definition hotspot_y="23" version="0.80" hotspot_x="61" link_type="master" height="50" type="element" width="100">
+    <uuid uuid="{53f4217c-d549-5976-b9f2-e1884ca6527d}" />
+    <names>
+        <name lang="en">Four pole switch disconnector</name>
+        <name lang="fr">Interrupteur sectionneur 20A</name>
+        <name lang="it">Interruttore di manovra-sezionatore quadripolare</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type" show="1">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="description" show="1">Interrupteur sectionneur 20A</elementInformation>
+        <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
+        <elementInformation name="comment" show="1">20A</elementInformation>
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="designation" show="1">LEG022118</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <polygon x2="-10" x3="-10" antialias="true" y2="11" y1="-9" y3="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-15" closed="false" />
+        <circle antialias="true" x="28" diameter="4" y="-11" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <circle antialias="true" x="-52" diameter="4" y="11" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x2="30" x3="30" antialias="true" y2="11" y1="-9" y3="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="25" closed="false" />
+        <circle antialias="true" x="8" diameter="4" y="-11" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x2="30" antialias="false" length2="1.5" y2="-11" end2="none" y1="-20" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="30" length1="1.5" />
+        <circle antialias="true" x="-32" diameter="4" y="-11" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x2="28" antialias="false" length2="1.5" y2="-11" end2="none" y1="-11" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="32" length1="1.5" />
+        <dynamic_text rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" text_from="ElementInfo" x="32.75" z="9" Valignment="AlignTop" frame="false" y="-7" uuid="{951a9adc-1e0f-4e24-8137-16b3e55dd9ab}" Halignment="AlignLeft">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <circle antialias="true" x="-12" diameter="4" y="-11" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x2="-50" antialias="false" length2="1.5" y2="1" end2="none" y1="1" end1="none" style="line-style:dashed;line-weight:normal;filling:none;color:black" x1="25" length1="1.5" />
+        <polygon x2="-10" x3="-10" antialias="true" y2="11" y1="-9" y3="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-15" closed="false" />
+        <polygon x2="10" x3="10" antialias="true" y2="11" y1="-9" y3="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="5" closed="false" />
+        <polygon x2="-30" x3="-30" antialias="true" y2="11" y1="-9" y3="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-35" closed="false" />
+        <line x2="-10" antialias="false" length2="1.5" y2="-11" end2="none" y1="-20" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" length1="1.5" />
+        <line x2="-12" antialias="false" length2="1.5" y2="-11" end2="none" y1="-11" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-8" length1="1.5" />
+        <line x2="-30" antialias="false" length2="1.5" y2="-11" end2="none" y1="-20" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-30" length1="1.5" />
+        <line x2="-32" antialias="false" length2="1.5" y2="-11" end2="none" y1="-11" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-28" length1="1.5" />
+        <line x2="10" antialias="false" length2="1.5" y2="-11" end2="none" y1="-20" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="10" length1="1.5" />
+        <line x2="8" antialias="false" length2="1.5" y2="-11" end2="none" y1="-11" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="12" length1="1.5" />
+        <line x2="-55" antialias="false" length2="1.5" y2="-9" end2="none" y1="11" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-50" length1="1.5" />
+        <dynamic_text rotation="0" font="MS Shell Dlg 2,8,-1,5,50,0,0,0,0,0,Normal" text_width="-1" text_from="ElementInfo" x="30" z="22" Valignment="AlignTop" frame="false" y="10" uuid="{61d3f7ab-43c6-4706-9904-39d8b176a08f}" Halignment="AlignLeft">
+            <text>20A</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal orientation="n" x="-10" y="-20" uuid="{6904e1e0-18b7-540a-8a51-28629a3f2f23}" />
+        <line x1="30" y1="21" x2="30" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="30" y="20" uuid="{235f84dc-2ba4-5f9c-b978-2d37beb86130}" />
+        <terminal orientation="n" x="30" y="-20" uuid="{a810c3d0-b7dc-56b5-94df-7cab9c6dac30}" />
+        <terminal orientation="n" x="-30" y="-20" uuid="{a5d22c2c-4eec-5fcd-b473-a981f67b2658}" />
+        <line x1="-30" y1="21" x2="-30" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="-30" y="20" uuid="{347ca0cb-2a79-5292-88b7-0a271a703ba1}" />
+        <line x1="10" y1="21" x2="10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="10" y="20" uuid="{a33a83b9-9cf4-56fa-abc3-3099dd20a6a8}" />
+        <terminal orientation="n" x="10" y="-20" uuid="{c056a7c8-3e91-5d4b-bb21-a9f7a169b651}" />
+        <line x1="-10" y1="21" x2="-10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="-10" y="20" uuid="{4392588b-f9cb-5c41-b959-3a082fa3529a}" />
+    </description>
+</definition>

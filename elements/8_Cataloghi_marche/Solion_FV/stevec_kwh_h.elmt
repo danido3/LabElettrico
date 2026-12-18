@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="60" height="40" hotspot_x="30" hotspot_y="20">
+    <uuid uuid="{c6cfa567-bcae-5d39-b759-5a51dbff13f7}" />
+    <names><name lang="it">Compteur kWh (orizzontale)</name>
+        <name lang="en">Energy meter kWh (horizontal)</name>
+        <name lang="fr">Compteur kWh (horizontal)</name>
+        <name lang="sl">Števec električne energije kWh (vodoravno)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Energy meter kWh (horizontal)</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Avtor: SOLION d.o.o. / Elektro David Podlesnik s.p. (simboli za enopolne sheme, po vzoru IEC 60617)</informations>
+    <description>
+        <circle x="-20" y="-20" diameter="40" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="kWh" x="-12" y="4" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="-30" y1="0" x2="-20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="0" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="-20" y="-52" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2568ec92-7ec4-42aa-8631-ee89220fcc26}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-20" y="-39" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{f7649c5b-cc29-4f59-a9b9-ad49cd304b78}" font="Liberation Sans,8,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal uuid="{3f7b62b4-7e3c-5127-8428-002551d12af6}" name="1" x="-30" y="0" orientation="w" type="Generic" />
+        <terminal uuid="{a453fd9f-2bd4-54a4-8ad9-733276b0dc54}" name="2" x="30" y="0" orientation="e" type="Generic" />
+    </description>
+</definition>

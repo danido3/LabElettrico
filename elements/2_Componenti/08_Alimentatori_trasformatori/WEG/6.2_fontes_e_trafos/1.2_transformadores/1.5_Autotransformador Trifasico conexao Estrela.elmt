@@ -1,0 +1,66 @@
+<definition width="140" link_type="simple" type="element" hotspot_x="124" hotspot_y="44" version="0.80" height="100">
+    <uuid uuid="{1dada63c-d3d0-5b20-9312-0a568a92ed6b}" />
+    <names>
+        <name lang="pr">Autotransformador Trifasico conexao Estrela</name>
+        <name lang="it">Autotrasformatore trifase collegamento stella</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Autotrasformatore trifase collegamento stella</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <text rotation="0" color="#000000" x="-118" y="-20" text="Tensão de Entrada" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" x="-12.5" width="5" y="-10" angle="-180" antialias="true" height="5" />
+        <text rotation="0" color="#000000" x="-119" y="10" text="Tensão de Saida" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-120" width="45" y="14" rx="0" ry="0" antialias="false" height="12" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-120" width="45" y="-16" rx="0" ry="0" antialias="false" height="12" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" x="-32.5" width="5" y="-10" angle="-180" antialias="true" height="5" />
+        <rect style="line-style:normal;line-weight:thin;filling:none;color:black" x="-120" width="45" y="41" rx="0" ry="0" antialias="false" height="12" />
+        <text rotation="0" color="#000000" x="-120" y="38" text="Potência" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <polygon y1="40" y2="0" y3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-40" closed="false" x2="-40" x3="-30" antialias="false" />
+        <polygon y1="40" y2="0" y3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-20" closed="false" x2="-20" x3="-10" antialias="false" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" x="-12.5" width="5" y="-15" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" x="-32.5" width="5" y="-15" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" x="-12.5" width="5" y="-5" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" x="-32.5" width="5" y="-5" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" x="7.5" width="5" y="-10" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" x="-32.5" width="5" y="0" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" x="-12.5" width="5" y="0" angle="-180" antialias="true" height="5" />
+        <line y1="10" y2="5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" x2="-10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <line y1="10" y2="5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-30" x2="-30" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <line y1="-15" y2="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" x2="-10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <line y1="-15" y2="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-30" x2="-30" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" x="7.5" width="5" y="-15" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" x="7.5" width="5" y="-5" angle="-180" antialias="true" height="5" />
+        <arc style="line-style:normal;line-weight:normal;filling:none;color:black" start="90" x="7.5" width="5" y="0" angle="-180" antialias="true" height="5" />
+        <line y1="10" y2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-30" x2="10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <line y1="10" y2="5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="10" x2="10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <line y1="-15" y2="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="10" x2="10" length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" />
+        <polygon y1="40" y2="0" y3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" closed="false" x2="0" x3="10" antialias="false" />
+        <circle style="line-style:normal;line-weight:normal;filling:black;color:black" x="-11" y="9" diameter="2" antialias="false" />
+        <dynamic_text rotation="0" text_from="ElementInfo" uuid="{26a3d40a-7c5a-4c2e-aef8-5b6358b6603e}" Valignment="AlignTop" x="-90" y="-51" Halignment="AlignLeft" z="39" frame="false" text_width="-1" font="Sans Serif,8,-1,5,50,0,0,0,0,0">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-121" y="-21" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_Vca</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-118" y="36" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_VA</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" text_from="UserText" uuid="{bb043b72-92b5-480e-b4ac-0ae26d78f9f2}" Valignment="AlignTop" x="-120" y="9" Halignment="AlignLeft" z="41" frame="false" text_width="-1" font="Sans Serif,8,-1,5,0,0,0,0,0,0,normal">
+            <text>_Vca</text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal orientation="n" name="" uuid="{de7d5656-2b54-5707-9b48-7b26511af4e9}" x="-30" y="-40" />
+        <terminal orientation="s" name="" uuid="{8ae93529-c6d1-574f-a81b-b5da159bd5f1}" x="0" y="40" />
+        <terminal orientation="n" name="" uuid="{355b75df-6b19-56f7-a7ab-a5105aea7b59}" x="10" y="-40" />
+        <terminal orientation="s" name="" uuid="{1e0f5a8a-e92c-57e6-9878-20d0b896c91c}" x="-20" y="40" />
+        <terminal orientation="n" name="" uuid="{349c59c0-e6dd-5c68-9c65-0a4de17020ce}" x="-10" y="-40" />
+        <terminal orientation="s" name="" uuid="{633a8363-893d-5e4c-8b67-6eba9f0a6486}" x="-40" y="40" />
+    </description>
+</definition>

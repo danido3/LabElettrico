@@ -1,0 +1,27 @@
+<definition hotspot_x="30" height="34" type="element" hotspot_y="20" version="0.80" link_type="simple" width="61">
+    <uuid uuid="{de4ba5c0-0d8d-5fe3-a18b-b52713f97708}" />
+    <names>
+        <name lang="en">Nonreturn valve</name>
+        <name lang="fr">Valve non-retour</name>
+        <name lang="it">Valvola di non ritorno</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Valvola di non ritorno</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="19.75" end1="none" length2="1.5" y1="-9.75" x1="-19.75" antialias="false" length1="1.5" end2="none" y2="9.75" />
+        <dynamic_text y="12" Valignment="AlignTop" z="2" frame="false" text_from="ElementInfo" Halignment="AlignLeft" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" x="19">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <rect y="-10" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black" ry="0" rx="0" antialias="false" width="40" x="-20" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-30" end1="none" length2="1.5" y1="0" x1="-20" antialias="false" length1="1.5" end2="none" y2="0" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="30" end1="none" length2="1.5" y1="0" x1="20" antialias="false" length1="1.5" end2="none" y2="0" />
+        <circle y="-12" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" diameter="4" x="-22" />
+        <terminal y="0" orientation="e" x="30" uuid="{0b2ce59f-7da3-5c1b-ad7b-3dff14edfa22}" />
+        <terminal y="0" orientation="w" x="-30" uuid="{04ef9656-1f22-5332-b5fd-2873e7810a2d}" />
+    </description>
+</definition>

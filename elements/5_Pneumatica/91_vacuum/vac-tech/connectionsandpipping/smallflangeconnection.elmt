@@ -1,0 +1,26 @@
+<definition hotspot_x="24" height="50" type="element" hotspot_y="26" version="0.80" link_type="simple" width="50">
+    <uuid uuid="{9d87d5d3-ca00-53aa-a15a-3f7f7c60b0b4}" />
+    <names>
+        <name lang="en">Small flange connection</name>
+        <name lang="fr">Bride réductrice</name>
+        <name lang="it">Collegamento a flangia piccola</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Collegamento a flangia piccola</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: Eudes Grosjean, S.Deffaux
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <dynamic_text y="12" Valignment="AlignTop" z="2" frame="false" text_from="ElementInfo" Halignment="AlignLeft" uuid="{dd55bb10-a3fa-47b6-9eea-fc0ccfc2493b}" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" x="19">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="4" end1="none" length2="1.5" y1="-18" x1="4" antialias="false" length1="1.5" end2="none" y2="18" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-4" end1="none" length2="1.5" y1="-18" x1="-4" antialias="false" length1="1.5" end2="none" y2="18" />
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="20" end1="none" length2="1.5" y1="0" x1="-20" antialias="false" length1="1.5" end2="none" y2="0" />
+        <polygon x3="10" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" y1="-16" x1="-10" y3="-16" antialias="false" closed="false" y2="-20" />
+        <terminal y="0" orientation="w" x="-20" uuid="{6fd1e905-c3a7-5003-bb20-5fbcd3d9a8a4}" />
+        <terminal y="0" orientation="e" x="20" uuid="{8504b546-2c1e-530d-9de8-6148882b73c9}" />
+    </description>
+</definition>

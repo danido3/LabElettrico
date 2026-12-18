@@ -1,0 +1,41 @@
+<definition version="0.90" type="element" width="90" hotspot_x="44" hotspot_y="34" height="60" link_type="simple">
+    <uuid uuid="{9cbbd960-555b-575a-9ca8-571fa859a84a}" />
+    <names>
+        <name lang="en">OR logic pneumatic valve</name>
+        <name lang="hu">OR logikai szelep</name>
+        <name lang="it">Valvola pneumatica logica OR</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Valvola pneumatica logica OR</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <dynamic_text rotation="0" Valignment="AlignVCenter" keep_visual_rotation="true" uuid="{3b5a8513-892f-44ea-bbe4-18d2d1eb8aa8}" frame="false" text_width="-1" text_from="ElementInfo" x="8" Halignment="AlignHCenter" y="-36" z="1" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="0" y2="3" end2="circle" length1="1.5" x2="0" end1="none" y1="-30" length2="1.5" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <circle x="-15.8284" y="-0.8284" diameter="5.6568" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="24" y2="15.45" end2="none" length1="1.5" x2="-24" end1="none" y1="15.45" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-24" y2="-12.55" end2="none" length1="1.5" x2="24" end1="none" y1="-12.55" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-18" y2="8" end2="none" length1="1.5" x2="-12" end1="none" y1="2" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-12" y2="2" end2="none" length1="1.5" x2="-18" end1="none" y1="-4" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="-24" y2="-12.55" end2="none" length1="1.5" x2="-24" end1="none" y1="15" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="13" y2="2" end2="none" length1="1.5" x2="18" end1="none" y1="8" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="18" y2="-4" end2="none" length1="1.5" x2="13" end1="none" y1="1.45" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="24" y2="15" end2="none" length1="1.5" x2="24" end1="none" y1="-12.55" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="32" y2="2" end2="none" length1="1.5" x2="-10" end1="none" y1="2" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-18" y2="2" end2="none" length1="1.5" x2="-40" end1="none" y1="2" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text rotation="0" x="-34" y="15" text="1" color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" x="27" y="15" text="1" color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" x="-10" y="-14" text="2" color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" x="-8" y="13" text="≥1" color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" />
+        <line x1="37" y1="2" x2="40" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="40" y1="2" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal type="Generic" uuid="{1d916428-5e9f-5d83-990c-dbbcede69afc}" x="40" name="" y="0" orientation="e" />
+        <terminal type="Generic" uuid="{a800b6c1-8f4c-50fc-8505-d51a9fc1ac18}" x="0" name="" y="-30" orientation="n" />
+        <line x1="-40" y1="2" x2="-40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal type="Generic" uuid="{becace76-bf09-5d8c-bd18-3d0fa5e37a97}" x="-40" name="" y="0" orientation="w" />
+    </description>
+</definition>

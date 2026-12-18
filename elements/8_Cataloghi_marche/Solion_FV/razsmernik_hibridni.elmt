@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="100" height="110" hotspot_x="50" hotspot_y="50">
+    <uuid uuid="{4552562d-15f1-5363-ae36-787b76bc39e8}" />
+    <names><name lang="it">Onduleur hybride (DC, GRID, BACK-UP, BAT, BMS)</name>
+        <name lang="en">Hybrid inverter (DC, GRID, BACK-UP, BAT, BMS)</name>
+        <name lang="fr">Onduleur hybride (DC, GRID, BACK-UP, BAT, BMS)</name>
+        <name lang="sl">Hibridni razsmernik (DC, GRID, BACK-UP, BAT, BMS)</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Hybrid inverter (DC, GRID, BACK-UP, BAT, BMS)</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Avtor: SOLION d.o.o. / Elektro David Podlesnik s.p. (simboli za enopolne sheme, po vzoru IEC 60617)</informations>
+    <description>
+        <rect x="-40" y="-50" width="80" height="100" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-40" y1="50" x2="40" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-32" y1="-36" x2="-14" y2="-36" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-32" y1="-30" x2="-14" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <arc x="10" y="26" width="9" height="6" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <arc x="19" y="26" width="9" height="6" start="180" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-50" y1="0" x2="-40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="40" y1="-30" x2="50" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="40" y1="30" x2="50" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-20" y1="50" x2="-20" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="50" x2="20" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <text text="GRID" x="42" y="-34" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="BACK-UP" x="42" y="26" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="BAT" x="-36" y="59" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="BMS" x="23" y="59" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="-40" y="-80" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{5219b775-9b90-4319-8f76-3ad4f0bcdeda}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-40" y="-67" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{43bf1267-4e79-4b1d-94b2-d1a81c16afde}" font="Liberation Sans,8,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal uuid="{5a4b56c1-31ea-5a37-b45f-c92d1d3a522e}" name="DC" x="-50" y="0" orientation="w" type="Generic" />
+        <terminal uuid="{371de064-cd52-5244-8cb1-4d81cfa7da67}" name="GRID" x="50" y="-30" orientation="e" type="Generic" />
+        <terminal uuid="{cd8765b4-63cf-54f7-86e2-1a1c4c157dc6}" name="BACKUP" x="50" y="30" orientation="e" type="Generic" />
+        <terminal uuid="{ac11f060-c3d2-51ef-a0e8-3efae2216225}" name="BAT" x="-20" y="60" orientation="s" type="Generic" />
+        <terminal uuid="{16a9580f-99e9-57e8-9bd5-2e4ff8f28264}" name="BMS" x="20" y="60" orientation="s" type="Generic" />
+    </description>
+</definition>

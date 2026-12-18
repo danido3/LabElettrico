@@ -1,0 +1,41 @@
+<definition height="55" version="0.5" width="120" hotspot_x="15" type="element" link_type="simple" hotspot_y="30">
+    <uuid uuid="{f7ea950c-76a9-5db2-8a25-195466bc35d7}" />
+    <names>
+        <name lang="en">Pneumatic actuator cable</name>
+        <name lang="pl">Siłownik cięgnowy pneumatyczny z hamowaniem dwustronnym o stałej wartości</name>
+        <name lang="cs">Vzduchové kabelové poháněcí zařízení</name>
+        <name lang="nl">Cilinder met kabel</name>
+        <name lang="fr">Verin a cable</name>
+        <name lang="it">Cilindro a cavo</name>
+        <name lang="ar">اسطوانة بكايبل</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Cilindro a cavo</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line y1="-22" end2="none" length2="1.5" x1="50" end1="none" x2="50" length1="1.5" y2="-18" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <input x="3" tagg="label" y="-34.45" rotate="true" text="_" size="9" />
+        <line y1="-22" end2="none" length2="1.5" x1="40" end1="none" x2="40" length1="1.5" y2="-18" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-22" end2="none" length2="1.5" x1="40" end1="none" x2="50" length1="1.5" y2="-22" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-20" end2="none" length2="1.5" x1="0" end1="none" x2="90" length1="1.5" y2="-20" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="0" end2="none" length2="1.5" x1="0" end1="none" x2="90" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <circle x="88" y="-12" diameter="4" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <circle x="80" y="-20" diameter="20" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="6" closed="false" x3="53" y4="-6" x1="47" y3="-6" x4="47" x2="53" y2="6" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="6" closed="false" x3="37" y4="-6" x1="43" y3="-6" x4="43" x2="37" y2="6" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <circle x="-2" y="-12" diameter="4" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="10" y5="10" x5="72" x3="18" y4="-10" x1="72" y3="-10" x4="72" x2="18" y2="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <circle x="-10" y="-20" diameter="20" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="10" end2="none" length2="1.5" x1="70" end1="none" x2="70" length1="1.5" y2="20" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="10" end2="none" length2="1.5" x1="20" end1="none" x2="20" length1="1.5" y2="20" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="10" x3="70" y4="10" x1="68" y3="6" x4="68" x2="72" y2="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon y1="10" x3="20" y4="10" x1="18" y3="6" x4="18" x2="22" y2="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-10" end2="none" length2="1.5" x1="47" end1="none" x2="47" length1="1.5" y2="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line y1="-10" end2="none" length2="1.5" x1="43" end1="none" x2="43" length1="1.5" y2="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="20" y="20" orientation="s" uuid="{284d00f3-8b99-53b5-b8f8-7e44146711e9}" />
+        <terminal x="70" y="20" orientation="s" uuid="{f75ee356-7875-5a75-bd8e-b87793acc76f}" />
+    </description>
+</definition>

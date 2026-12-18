@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="430" height="600" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{289c1fc9-92c6-5f1e-8845-e7057a5e54ca}" />
+    <names><name lang="it">Sigen Gateway HomeMax TP</name>
+        <name lang="en">Sigen Gateway HomeMax TP</name>
+        <name lang="sl">Sigen Gateway HomeMax TP</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="manufacturer" show="1">Sigenergy</elementInformation>
+        <elementInformation name="manufacturer_reference" show="1">11110002</elementInformation>
+        <elementInformation name="designation" show="1">Sigen Gateway HomeMax TP</elementInformation>
+        <elementInformation name="description" show="1">gateway/backup; komunikacija: 2x FE (RJ45), RS485 (rezervirano), DI1 (bypass), DI2 (ATS), DO1 (omrežni kontaktor), DO2 (kontaktor agregata), DO3 (2-žilni zagon agregata)</elementInformation>
+        <elementInformation name="notes" show="1">Viri: Datasheet - Sigen Energy Gateway HomeMax TP (Preliminary, 2024), Sigenergy - uradni CDN str. 2; Datasheet Sigen Energy Gateway HomeMax SP 12K / HomeMax TP (nizozemski, uradna predloga Sigenergy) - VIR PRODAJALEC: gostuje GPC Europe (res.cloudinary.com), ker ga Sigenergy Download Center nima str. 1; Sigen Gateway HomeMax TP Installation Guide, v04 (2025-08-19); iz ZIP Sigen Gateway HomeMax TP Installer Manual_EN.zip str. 2 (Port Description), 3 (notranjost), 5 (kabli), 14-15 (komunikacija, 2 izvedbi), 17 (vklop); Sigen Energy Gateway Home Series User Manual, v08 (2026-06-05) str. 25-27 (HomePro SP), 33-35 (HomeMax SP), 36-38 (HomeMax SP 12K), 55-57 (HomePro TP), 59-61 (HomeMax TP) - risbe mer; Application Note - How to connect the Generator to Sigen Energy Gateway</elementInformation>
+        <elementInformation name="mass_kg" show="1">23</elementInformation>
+        <elementInformation name="width" show="1">510</elementInformation>
+        <elementInformation name="height" show="1">750</elementInformation>
+        <elementInformation name="depth" show="1">179</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Viri: Datasheet - Sigen Energy Gateway HomeMax TP (Preliminary, 2024), Sigenergy - uradni CDN str. 2; Datasheet Sigen Energy Gateway HomeMax SP 12K / HomeMax TP (nizozemski, uradna predloga Sigenergy) - VIR PRODAJALEC: gostuje GPC Europe (res.cloudinary.com), ker ga Sigenergy Download Center nima str. 1; Sigen Gateway HomeMax TP Installation Guide, v04 (2025-08-19); iz ZIP Sigen Gateway HomeMax TP Installer Manual_EN.zip str. 2 (Port Description), 3 (notranjost), 5 (kabli), 14-15 (komunikacija, 2 izvedbi), 17 (vklop); Sigen Energy Gateway Home Series User Manual, v08 (2026-06-05) str. 25-27 (HomePro SP), 33-35 (HomeMax SP), 36-38 (HomeMax SP 12K), 55-57 (HomePro TP), 59-61 (HomeMax TP) - risbe mer; Application Note - How to connect the Generator to Sigen Energy Gateway
+Drawn with terminals2qet 0.2.0 from the terminal table</informations>
+    <description>
+        <rect x="0" y="0" width="380" height="560" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="30" y1="0" x2="30" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="33" y="16.9" text="L1" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="50" y1="0" x2="50" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="53" y="16.9" text="L2" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="70" y1="0" x2="70" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="73" y="16.9" text="L3" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="90" y1="0" x2="90" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="93" y="16.9" text="N" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="110" y1="0" x2="110" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="113" y="16.9" text="PE" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="150" y1="0" x2="150" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="153" y="16.9" text="L1" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="170" y1="0" x2="170" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="173" y="16.9" text="L2" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="190" y1="0" x2="190" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="193" y="16.9" text="L3" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="210" y1="0" x2="210" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="213" y="16.9" text="N" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="230" y1="0" x2="230" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="233" y="16.9" text="PE" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="270" y1="0" x2="270" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="273" y="16.9" text="L1" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="290" y1="0" x2="290" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="293" y="16.9" text="L2" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="310" y1="0" x2="310" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="313" y="16.9" text="L3" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="330" y1="0" x2="330" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="333" y="16.9" text="N" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="350" y1="0" x2="350" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="353" y="16.9" text="PE" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="22" y="2" width="96" height="27.9" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="22" y1="17.9" x2="118" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="40" y1="2" x2="40" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="60" y1="2" x2="60" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="80" y1="2" x2="80" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="100" y1="2" x2="100" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="60.1" y="26.9" text="INV1" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <rect x="142" y="2" width="96" height="27.9" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="142" y1="17.9" x2="238" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="160" y1="2" x2="160" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="180" y1="2" x2="180" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="200" y1="2" x2="200" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="220" y1="2" x2="220" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="180.1" y="26.9" text="INV2" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <rect x="262" y="2" width="96" height="27.9" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="262" y1="17.9" x2="358" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="280" y1="2" x2="280" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="300" y1="2" x2="300" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="320" y1="2" x2="320" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="340" y1="2" x2="340" y2="17.9" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="300.1" y="26.9" text="GRID" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="60" y1="560" x2="60" y2="570" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="63" y="557" text="L1" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="80" y1="560" x2="80" y2="570" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="83" y="557" text="L2" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="100" y1="560" x2="100" y2="570" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="103" y="557" text="L3" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="120" y1="560" x2="120" y2="570" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="123" y="557" text="N" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="140" y1="560" x2="140" y2="570" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="143" y="557" text="PE" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="180" y1="560" x2="180" y2="570" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="183" y="557" text="L1" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="200" y1="560" x2="200" y2="570" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="203" y="557" text="L2" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="220" y1="560" x2="220" y2="570" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="223" y="557" text="L3" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="240" y1="560" x2="240" y2="570" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="243" y="557" text="N" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="260" y1="560" x2="260" y2="570" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="263" y="557" text="PE" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="300" y1="560" x2="300" y2="570" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="303" y="557" text="PE" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="320" y1="560" x2="320" y2="570" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="323" y="557" text="GND" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="52" y="525.16" width="96" height="32.84" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="52" y1="537.16" x2="148" y2="537.16" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="70" y1="537.16" x2="70" y2="558" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="90" y1="537.16" x2="90" y2="558" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="110" y1="537.16" x2="110" y2="558" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="130" y1="537.16" x2="130" y2="558" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="85.16" y="534.16" text="BACKUP" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <rect x="172" y="525.16" width="96" height="32.84" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="172" y1="537.16" x2="268" y2="537.16" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="190" y1="537.16" x2="190" y2="558" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="210" y1="537.16" x2="210" y2="558" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="230" y1="537.16" x2="230" y2="558" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="250" y1="537.16" x2="250" y2="558" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="195.26" y="534.16" text="SMART-PORT" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <rect x="292" y="525.16" width="36" height="32.84" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="292" y1="537.16" x2="328" y2="537.16" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="310" y1="537.16" x2="310" y2="558" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="305.05" y="534.16" text="PE" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <rect x="328" y="52" width="50" height="56" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="328" y1="70" x2="378" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="348.05" y="63" text="FE" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="328" y1="90" x2="378" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <rect x="328" y="112" width="50" height="76" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="328" y1="130" x2="378" y2="130" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="345.58" y="123" text="485" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="328" y1="150" x2="378" y2="150" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="328" y1="170" x2="378" y2="170" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <rect x="328" y="192" width="50" height="56" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="328" y1="210" x2="378" y2="210" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="345.58" y="203" text="DI1" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="328" y1="230" x2="378" y2="230" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <rect x="328" y="252" width="50" height="56" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="328" y1="270" x2="378" y2="270" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="345.58" y="263" text="DI2" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="328" y1="290" x2="378" y2="290" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <rect x="328" y="312" width="50" height="76" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="328" y1="330" x2="378" y2="330" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="345.58" y="323" text="DO3" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="328" y1="350" x2="378" y2="350" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="328" y1="370" x2="378" y2="370" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <rect x="328" y="392" width="50" height="56" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="328" y1="410" x2="378" y2="410" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="345.58" y="403" text="DO2" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="328" y1="430" x2="378" y2="430" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <rect x="328" y="452" width="50" height="56" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="328" y1="470" x2="378" y2="470" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="345.58" y="463" text="DO1" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="328" y1="490" x2="378" y2="490" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="380" y1="80" x2="390" y2="80" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="83" text="FE1" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="227.17" y="83" text="povezava z razsmernikom" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="100" x2="390" y2="100" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="103" text="FE2" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="198.31" y="103" text="Sigen EV AC polnilnica / razs…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="140" x2="390" y2="140" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="143" text="PE" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="301.38" y="143" text="oklop" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="160" x2="390" y2="160" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="163" text="485-A" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="289.02" y="163" text="RS485 A+" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="180" x2="390" y2="180" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="183" text="485-B" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="289.02" y="183" text="RS485 B-" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="220" x2="390" y2="220" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="223" text="GND" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="268.4" y="223" text="signalna masa" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="240" x2="390" y2="240" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="243" text="DI1" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="198.31" y="243" text="povratni kontakt obvodnega st…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="280" x2="390" y2="280" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="283" text="GND" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="268.4" y="283" text="signalna masa" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="300" x2="390" y2="300" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="303" text="DI2" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="198.31" y="303" text="povratni signal zunanjega ATS…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="340" x2="390" y2="340" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="343" text="DO3-NO" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="202.43" y="343" text="zagon agregata (NO), 30 V DC…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="360" x2="390" y2="360" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="363" text="DO3-COM" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="297.26" y="363" text="skupni" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="380" x2="390" y2="380" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="383" text="DO3-NC" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="243.66" y="383" text="zagon agregata (NC)" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="420" x2="390" y2="420" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="423" text="DO2-NO" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="198.31" y="423" text="povratni signal kontaktorja a…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="440" x2="390" y2="440" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="443" text="DO2-COM" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="297.26" y="443" text="skupni" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="480" x2="390" y2="480" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="483" text="DO1-NO" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="198.31" y="483" text="povratni signal omrežnega kon…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="380" y1="500" x2="390" y2="500" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="332" y="503" text="DO1-COM" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="297.26" y="503" text="skupni" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="66.6" y="269" text="Sigenergy" rotation="0" font="Liberation Sans,8,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <text x="39.78" y="283" text="Sigen Gateway HomeMax TP" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="94.21" y="297" text="3F" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="6" y="44" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b4c8a163-d36d-5cf5-b597-31f78d93ee15}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="6" y="57" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{5abc32d7-5a83-51d3-9b45-584d8737d704}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal uuid="{757be6fc-0d6d-586f-9d73-69f80838b39f}" x="30" y="-10" orientation="n" type="Generic" name="INV1:L1" />
+        <terminal uuid="{b2f70a48-d651-5af2-915f-151c6712c74a}" x="50" y="-10" orientation="n" type="Generic" name="INV1:L2" />
+        <terminal uuid="{e2a11ef1-6f3a-5553-91a0-5bb23a24db69}" x="70" y="-10" orientation="n" type="Generic" name="INV1:L3" />
+        <terminal uuid="{fe7ae4fb-c696-5419-8db4-8b2310ab5f8d}" x="90" y="-10" orientation="n" type="Generic" name="INV1:N" />
+        <terminal uuid="{65588d0f-30fb-5237-a2c8-3e8158009f1d}" x="110" y="-10" orientation="n" type="Generic" name="INV1:PE" />
+        <terminal uuid="{4179ab0a-6747-5074-bf64-a89b7fe4ee53}" x="150" y="-10" orientation="n" type="Generic" name="INV2:L1" />
+        <terminal uuid="{142c972f-fda8-5398-bb67-c192c1a259ed}" x="170" y="-10" orientation="n" type="Generic" name="INV2:L2" />
+        <terminal uuid="{6c7d0856-433e-5293-9e58-a90e74c52726}" x="190" y="-10" orientation="n" type="Generic" name="INV2:L3" />
+        <terminal uuid="{fcfb6f18-c6c8-5ca7-b0da-101334a9a9a3}" x="210" y="-10" orientation="n" type="Generic" name="INV2:N" />
+        <terminal uuid="{ad97ff88-f4e2-5150-b729-a89303cbd218}" x="230" y="-10" orientation="n" type="Generic" name="INV2:PE" />
+        <terminal uuid="{2ad9f9ae-7c0d-55a1-986a-83f181e549bd}" x="270" y="-10" orientation="n" type="Generic" name="GRID:L1" />
+        <terminal uuid="{a313e196-341b-59a1-8f0a-4a41ec9ba1da}" x="290" y="-10" orientation="n" type="Generic" name="GRID:L2" />
+        <terminal uuid="{4628eeb6-cd3b-54db-aa8e-c317a78decda}" x="310" y="-10" orientation="n" type="Generic" name="GRID:L3" />
+        <terminal uuid="{a862be85-e67e-5d2d-929f-5327d71f4e3b}" x="330" y="-10" orientation="n" type="Generic" name="GRID:N" />
+        <terminal uuid="{10306f4d-fd54-5248-a4ad-3c78b4b34d3b}" x="350" y="-10" orientation="n" type="Generic" name="GRID:PE" />
+        <terminal uuid="{c23b87b1-8e52-56ee-a09c-4d2749832823}" x="60" y="570" orientation="s" type="Generic" name="BACKUP:L1" />
+        <terminal uuid="{d6a842b5-4507-50cf-b1f0-a008f3a3a262}" x="80" y="570" orientation="s" type="Generic" name="BACKUP:L2" />
+        <terminal uuid="{ae0f0ac2-6d5d-52b3-a116-c2aefaac11c2}" x="100" y="570" orientation="s" type="Generic" name="BACKUP:L3" />
+        <terminal uuid="{38e94b9d-df09-5e8c-aaa9-c5592d470122}" x="120" y="570" orientation="s" type="Generic" name="BACKUP:N" />
+        <terminal uuid="{b30356cd-f1b4-5859-9cc2-22722dbf4044}" x="140" y="570" orientation="s" type="Generic" name="BACKUP:PE" />
+        <terminal uuid="{ba6e6e2b-4464-5ba8-a156-55ce2ce9b5e4}" x="180" y="570" orientation="s" type="Generic" name="SMART-PORT:L1" />
+        <terminal uuid="{eaa451a8-a04f-5749-9bad-fde8db7be73a}" x="200" y="570" orientation="s" type="Generic" name="SMART-PORT:L2" />
+        <terminal uuid="{0c501fd2-4c6a-5750-bb1f-6696cc505058}" x="220" y="570" orientation="s" type="Generic" name="SMART-PORT:L3" />
+        <terminal uuid="{67910da1-513b-526c-9f45-8a102c9d1a76}" x="240" y="570" orientation="s" type="Generic" name="SMART-PORT:N" />
+        <terminal uuid="{d31c71d9-4eac-509e-b5e7-b3dddf9b2fff}" x="260" y="570" orientation="s" type="Generic" name="SMART-PORT:PE" />
+        <terminal uuid="{048844e0-83bd-53cb-951d-9bdae16ed232}" x="300" y="570" orientation="s" type="Generic" name="PE:PE" />
+        <terminal uuid="{6d680c17-4ace-5631-a361-e88d2705333a}" x="320" y="570" orientation="s" type="Generic" name="PE:GND" />
+        <terminal uuid="{3632409d-5a20-5570-812e-35b520f11867}" x="390" y="80" orientation="e" type="Generic" name="FE:FE1" />
+        <terminal uuid="{2d79614f-dedc-5fa7-90a8-993e175a639a}" x="390" y="100" orientation="e" type="Generic" name="FE:FE2" />
+        <terminal uuid="{0874110d-821a-5a75-9d0c-7c123f8710c7}" x="390" y="140" orientation="e" type="Generic" name="485:PE" />
+        <terminal uuid="{1ebb462c-8580-561b-9be2-f5cd87ed73cf}" x="390" y="160" orientation="e" type="Generic" name="485:485-A" />
+        <terminal uuid="{c51638df-316c-593b-b755-9a28619cc649}" x="390" y="180" orientation="e" type="Generic" name="485:485-B" />
+        <terminal uuid="{03562a68-183d-59ac-bdbc-8ba39d43d2aa}" x="390" y="220" orientation="e" type="Generic" name="DI1:GND" />
+        <terminal uuid="{dbf22a93-d183-51b6-bb8f-9f3918157bcc}" x="390" y="240" orientation="e" type="Generic" name="DI1:DI1" />
+        <terminal uuid="{7d02985e-38a7-5c31-b480-141ac16adbee}" x="390" y="280" orientation="e" type="Generic" name="DI2:GND" />
+        <terminal uuid="{2c59a79c-deec-51f1-b9c3-6169c3dc1d54}" x="390" y="300" orientation="e" type="Generic" name="DI2:DI2" />
+        <terminal uuid="{5a733bf3-3ec6-5ac8-848a-dc662160dbc4}" x="390" y="340" orientation="e" type="Generic" name="DO3:DO3-NO" />
+        <terminal uuid="{7aa88057-63e1-56f0-8b86-fb969af59f8f}" x="390" y="360" orientation="e" type="Generic" name="DO3:DO3-COM" />
+        <terminal uuid="{9acde626-9aef-500d-97f8-3da00500c07a}" x="390" y="380" orientation="e" type="Generic" name="DO3:DO3-NC" />
+        <terminal uuid="{4bb5dd04-431a-5866-be77-a3e9606c095d}" x="390" y="420" orientation="e" type="Generic" name="DO2:DO2-NO" />
+        <terminal uuid="{3223017e-b671-57fa-a022-7d8a940720e3}" x="390" y="440" orientation="e" type="Generic" name="DO2:DO2-COM" />
+        <terminal uuid="{4641fdf9-560e-51e0-a90b-62ab51ee100f}" x="390" y="480" orientation="e" type="Generic" name="DO1:DO1-NO" />
+        <terminal uuid="{a98e660b-1dff-5eb2-92f4-e4f177b008a3}" x="390" y="500" orientation="e" type="Generic" name="DO1:DO1-COM" />
+    </description>
+</definition>

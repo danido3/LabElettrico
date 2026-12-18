@@ -1,0 +1,32 @@
+<definition width="30" version="0.3" hotspot_x="15" hotspot_y="35" height="70" type="element" orientation="dyyy">
+    <uuid uuid="{d8312a87-1ae5-5cf5-a665-67fd9554899f}" />
+    <names>
+        <name lang="ar">موصل أنثوي</name>
+        <name lang="de">Stecker (weiblich)</name>
+        <name lang="ru">Гнездо (нов.)</name>
+        <name lang="pt">Conector fêmea</name>
+        <name lang="en">Female connector</name>
+        <name lang="it">Connettore femmina</name>
+        <name lang="fr">Connecteur femelle</name>
+        <name lang="pl">Gniazdo</name>
+        <name lang="es">Connector hembra</name>
+        <name lang="cs">Ženská spojka</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Connettore femmina</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <input x="4" y="-7.5" size="8" rotate="true" text="_" />
+        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" x1="0" y2="-1" x2="0" />
+        <arc width="6" x="-3" y="0" antialias="true" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" start="-180" angle="-84" />
+        <arc width="6" x="-3" y="0" antialias="true" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" start="83" angle="-84" />
+        <terminal x="0" y="-10" orientation="n" uuid="{508c6f20-a8bc-5b94-8612-88f8f6018f16}" />
+        <dynamic_text x="17" y="-35" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{fcdd47ec-a94e-55fb-ae52-03fc17cce07c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

@@ -1,0 +1,31 @@
+<definition version="0.90" link_type="terminal" height="20" hotspot_x="7" hotspot_y="7" type="element" width="20">
+    <uuid uuid="{c0a7cf66-1a28-5032-a13e-e3be9e491cb6}" />
+    <names>
+        <name lang="pt">Derivação</name>
+        <name lang="it">Derivazione marrone</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">generic</kindInformation>
+        <kindInformation name="function">generic</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="label" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="description" show="1">Derivazione marrone</elementInformation>
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="designation" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <line y1="0" y2="10" length1="1.5" length2="1.5" x1="0" x2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:HTMLBrownSaddleBrown" end1="none" end2="none" />
+        <line y1="0" y2="0" length1="1.5" length2="1.5" x1="10" x2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:HTMLBrownSaddleBrown" end1="none" end2="none" />
+        <terminal name="" uuid="{70f7d6cb-cccc-53c9-85c0-df979f36640f}" orientation="e" x="10" y="0" type="Generic" />
+        <terminal name="" uuid="{7a5bc0b6-6459-519c-8218-75ac1edb3004}" orientation="s" x="0" y="10" type="Generic" />
+    </description>
+</definition>

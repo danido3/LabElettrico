@@ -1,0 +1,37 @@
+<definition link_type="simple" hotspot_x="30" hotspot_y="10" type="element" width="60" version="0.80" height="20">
+    <uuid uuid="{da831809-9c37-50ad-ad5b-6f7979cd666a}" />
+    <names>
+        <name lang="pt">RESISTOR</name>
+        <name lang="it">Resistenza di frenatura</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Resistenza di frenatura</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <line y1="0" y2="0" antialias="false" x1="-21" length1="1.5" x2="-30" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" end2="none" />
+        <line y1="0" y2="0" antialias="false" x1="19" length1="1.5" x2="30" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" end2="none" />
+        <dynamic_text text_width="-1" rotation="0" font="Calibri,9,-1,5,50,0,0,0,0,0,Regular" text_from="CompositeText" x="-4" frame="false" y="4" z="3" uuid="{b3c70b76-a8da-4029-9235-0a9497d1412e}" Valignment="AlignTop" Halignment="AlignLeft">
+            <text>Ω</text>
+            <info_name>label</info_name>
+            <composite_text>%{comment}Ω</composite_text>
+        </dynamic_text>
+        <rect antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="39" rx="1" ry="1" x="-20" y="-5" height="10" />
+        <line y1="-5" y2="5" antialias="false" x1="-5" length1="1.5" x2="-5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" end2="none" />
+        <line y1="-5" y2="5" antialias="false" x1="-10" length1="1.5" x2="-10" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" end2="none" />
+        <line y1="-5" y2="5" antialias="false" x1="0" length1="1.5" x2="0" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" end2="none" />
+        <line y1="-5" y2="5" antialias="false" x1="5" length1="1.5" x2="5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" end2="none" />
+        <line y1="-5" y2="5" antialias="false" x1="10" length1="1.5" x2="10" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" end2="none" />
+        <dynamic_text text_width="-1" rotation="0" font="Calibri,9,-1,5,50,0,0,0,0,0,Regular" text_from="ElementInfo" x="-6" frame="false" y="-28" z="10" uuid="{55dfabed-218a-46ef-9010-413637bf8b13}" Valignment="AlignTop" Halignment="AlignLeft">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text text_width="-1" rotation="0" font="Calibri,9,-1,5,50,0,0,0,0,0,Regular" text_from="ElementInfo" x="-16" frame="false" y="16" z="11" uuid="{bcab9617-b1f4-41b1-8028-333a530c6b9b}" Valignment="AlignTop" Halignment="AlignLeft">
+            <text />
+            <info_name>description</info_name>
+        </dynamic_text>
+        <terminal x="-30" name="" y="0" uuid="{fe72bf74-9631-515a-8ccf-3e2b3477019d}" orientation="w" />
+        <terminal x="30" name="" y="0" uuid="{f4a2d744-09c8-5c06-b837-ee9fc073754f}" orientation="e" />
+    </description>
+</definition>

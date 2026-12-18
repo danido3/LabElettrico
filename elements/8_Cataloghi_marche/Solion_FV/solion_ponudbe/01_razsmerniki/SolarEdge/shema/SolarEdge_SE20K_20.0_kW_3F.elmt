@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?><definition version="0.200" type="element" link_type="simple" width="370" height="430" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{9d0aec6f-6ccd-5f31-857e-f8c45ebc6d5a}" />
+    <names><name lang="it">Inverter SolarEdge SE20K 20.0 kW 3F</name>
+        <name lang="en">SolarEdge SE20K 20.0 kW 3F</name>
+        <name lang="sl">SolarEdge SE20K 20.0 kW 3F</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="manufacturer" show="1">SolarEdge</elementInformation>
+        <elementInformation name="manufacturer_reference" show="1">SLESE20K-RW00IBNM4</elementInformation>
+        <elementInformation name="designation" show="1">SolarEdge SE20K 20.0 kW 3F</elementInformation>
+        <elementInformation name="description" show="1">omrežni razsmernik; 1 MPPT, nizov na MPPT [4], U_dc max 1000 V, MPPT [680, 1000] V, I max - A; komunikacija: 2x RS485 (RS485-1 in RS485-2, vsak B, A, G; vtična sponka na kom. plošči), Ethernet LAN (RJ45, CAT6, do 100 m), Wi-Fi (vgrajena dostopna točka za SetApp; za povezavo s portalom potrebna zunanja antena, opcija), mobilna povezava: Cellular Plug-in (opcija), PRI - Power Reduction Interface (sponka na kom. plošči; npr. preklop v način alternativnega vira), USB (na kom. plošči), števec energije: prek RS485 (Modbus), terminacija RS485: DIP stikalo SW1</elementInformation>
+        <elementInformation name="notes" show="1">Viri: SolarEdge Three Phase Commercial Inverter For Europe SE20K/SE25K/SE30K/SE33.3K, datasheet DS-000053-EU (17. 6. 2024), velja za SEXXK-RWX0IXXXX - kopija uradnega SolarEdge dokumenta (vir: vpsolar.com) str. 2-3; SolarEdge Installation Guide Three Phase Inverter with SetApp Configuration PN: SEXXK-XXXXIXXXX, For Europe and APAC, Version 1.0 (Dec. 2020) - kopija uradnega SolarEdge dokumenta (vir: memodo.de) str. PDF str. 15 (dolžine, preseki DC), 22-27 (vmesniki), 32 (ozemljitev), 34-38 (AC, DC), 47-60 (komunikacija, RS485, PRI), 64 (SPD), 67 (mere), 72-75 (tehnični podatki SE25K-SE33.3K); SolarEdge Three Phase Inverter For Europe SE12.5K-SE20K, datasheet DS-000040-3.2-EU (07/2021), stolpec SE20K velja za SEXXK-XXXXIBXX4 - kopija uradnega SolarEdge dokumenta (vir: shop.solexis.ch) str. 2; SolarEdge C&amp;I Product Portfolio - Three Phase Commercial Inverter For Europe SE20K...SE40K (SE-SIN-RWR0IBNH8 / SE-SIN-RW00IBNM4, MultiRange) - kopija uradnega SolarEdge dokumenta (vir: shop.krannich-solar.com); uporabljeno le za primerjavo opcij po kodi str. 2-3; Siblik Datenblatt SE25K-RW00IBNM4 (distributer, Stand 31.05.2024) - NI SolarEdge dokument, samo za navzkrižno preverjanje str. 1; ESTG (distributer) - naslovi strani v iskalniku: SE25K-RW00IBNM4 'mc4 with setapp configuration', SE30K-RW00IBNM4 'mc4 dc spd with setapp configuration', SE30K-RW00IBNJ4 'mc4 dc safety unit with switch ac dc spd'; strani zaradi HTTP 429 niso bile odprte str. -</elementInformation>
+        <elementInformation name="mass_kg" show="1">32</elementInformation>
+        <elementInformation name="width" show="1">328</elementInformation>
+        <elementInformation name="height" show="1">558</elementInformation>
+        <elementInformation name="depth" show="1">273</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Viri: SolarEdge Three Phase Commercial Inverter For Europe SE20K/SE25K/SE30K/SE33.3K, datasheet DS-000053-EU (17. 6. 2024), velja za SEXXK-RWX0IXXXX - kopija uradnega SolarEdge dokumenta (vir: vpsolar.com) str. 2-3; SolarEdge Installation Guide Three Phase Inverter with SetApp Configuration PN: SEXXK-XXXXIXXXX, For Europe and APAC, Version 1.0 (Dec. 2020) - kopija uradnega SolarEdge dokumenta (vir: memodo.de) str. PDF str. 15 (dolžine, preseki DC), 22-27 (vmesniki), 32 (ozemljitev), 34-38 (AC, DC), 47-60 (komunikacija, RS485, PRI), 64 (SPD), 67 (mere), 72-75 (tehnični podatki SE25K-SE33.3K); SolarEdge Three Phase Inverter For Europe SE12.5K-SE20K, datasheet DS-000040-3.2-EU (07/2021), stolpec SE20K velja za SEXXK-XXXXIBXX4 - kopija uradnega SolarEdge dokumenta (vir: shop.solexis.ch) str. 2; SolarEdge C&amp;I Product Portfolio - Three Phase Commercial Inverter For Europe SE20K...SE40K (SE-SIN-RWR0IBNH8 / SE-SIN-RW00IBNM4, MultiRange) - kopija uradnega SolarEdge dokumenta (vir: shop.krannich-solar.com); uporabljeno le za primerjavo opcij po kodi str. 2-3; Siblik Datenblatt SE25K-RW00IBNM4 (distributer, Stand 31.05.2024) - NI SolarEdge dokument, samo za navzkrižno preverjanje str. 1; ESTG (distributer) - naslovi strani v iskalniku: SE25K-RW00IBNM4 'mc4 with setapp configuration', SE30K-RW00IBNM4 'mc4 dc spd with setapp configuration', SE30K-RW00IBNJ4 'mc4 dc safety unit with switch ac dc spd'; strani zaradi HTTP 429 niso bile odprte str. -
+Drawn with terminals2qet 0.2.0 from the terminal table</informations>
+    <description>
+        <rect x="0" y="0" width="320" height="390" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="90" y1="0" x2="90" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="93" y="26.79" text="DC1+" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="110" y1="0" x2="110" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="113" y="26.79" text="DC1-" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="130" y1="0" x2="130" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="133" y="26.79" text="DC2+" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="150" y1="0" x2="150" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="153" y="26.79" text="DC2-" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="170" y1="0" x2="170" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="173" y="26.79" text="DC3+" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="190" y1="0" x2="190" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="193" y="26.79" text="DC3-" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="210" y1="0" x2="210" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="213" y="26.79" text="DC4+" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="230" y1="0" x2="230" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="233" y="26.79" text="DC4-" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="82" y="2" width="156" height="37.79" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="82" y1="27.79" x2="238" y2="27.79" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="100" y1="2" x2="100" y2="27.79" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="120" y1="2" x2="120" y2="27.79" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="140" y1="2" x2="140" y2="27.79" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="160" y1="2" x2="160" y2="27.79" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="180" y1="2" x2="180" y2="27.79" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="200" y1="2" x2="200" y2="27.79" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="220" y1="2" x2="220" y2="27.79" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="155.05" y="36.79" text="PV" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="110" y1="390" x2="110" y2="400" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="113" y="387" text="L1" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="130" y1="390" x2="130" y2="400" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="133" y="387" text="L2" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="150" y1="390" x2="150" y2="400" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="153" y="387" text="L3" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="170" y1="390" x2="170" y2="400" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="173" y="387" text="N" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="190" y1="390" x2="190" y2="400" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="193" y="387" text="PE" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="210" y1="390" x2="210" y2="400" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="213" y="387" text="GND" rotation="270" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <rect x="102" y="355.16" width="116" height="32.84" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="102" y1="367.16" x2="218" y2="367.16" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="120" y1="367.16" x2="120" y2="388" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="140" y1="367.16" x2="140" y2="388" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="160" y1="367.16" x2="160" y2="388" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="180" y1="367.16" x2="180" y2="388" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="200" y1="367.16" x2="200" y2="388" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="155.05" y="364.16" text="AC" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <rect x="268" y="62" width="50" height="76" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="268" y1="80" x2="318" y2="80" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="275.68" y="73" text="RS485-1" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="268" y1="100" x2="318" y2="100" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="268" y1="120" x2="318" y2="120" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <rect x="268" y="142" width="50" height="76" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="268" y1="160" x2="318" y2="160" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="275.68" y="153" text="RS485-2" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="268" y1="180" x2="318" y2="180" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="268" y1="200" x2="318" y2="200" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <rect x="268" y="222" width="50" height="116" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="268" y1="240" x2="318" y2="240" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <text x="285.58" y="233" text="COM" rotation="0" font="Liberation Sans,6,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <line x1="268" y1="260" x2="318" y2="260" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="268" y1="280" x2="318" y2="280" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="268" y1="300" x2="318" y2="300" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="268" y1="320" x2="318" y2="320" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
+        <line x1="320" y1="90" x2="330" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="272" y="93" text="B" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="208.4" y="93" text="RS485-1 B (-)" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="320" y1="110" x2="330" y2="110" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="272" y="113" text="A" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="208.4" y="113" text="RS485-1 A (+)" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="320" y1="130" x2="330" y2="130" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="272" y="133" text="G" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="224.89" y="133" text="RS485-1 G" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="320" y1="170" x2="330" y2="170" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="272" y="173" text="B" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="208.4" y="173" text="RS485-2 B (-)" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="320" y1="190" x2="330" y2="190" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="272" y="193" text="A" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="208.4" y="193" text="RS485-2 A (+)" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="320" y1="210" x2="330" y2="210" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="272" y="213" text="G" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="224.89" y="213" text="RS485-2 G" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="320" y1="250" x2="330" y2="250" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="272" y="253" text="LAN" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="179.54" y="253" text="RJ45 Ethernet (CAT6)" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="320" y1="270" x2="330" y2="270" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="272" y="273" text="PRI" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="138.31" y="273" text="Power Reduction Interface (sp…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="320" y1="290" x2="330" y2="290" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="272" y="293" text="USB" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="187.79" y="293" text="USB na kom. plošči" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="320" y1="310" x2="330" y2="310" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="272" y="313" text="CELL" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="138.31" y="313" text="reža za Cellular Plug-in (opc…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <line x1="320" y1="330" x2="330" y2="330" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="272" y="333" text="WIFI" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="138.31" y="333" text="priključek za Wi-Fi anteno (o…" rotation="0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="36.6" y="184" text="SolarEdge" rotation="0" font="Liberation Sans,8,-1,5,75,0,0,0,0,0,Bold" color="#000000" />
+        <text x="32.05" y="198" text="SE20K-RW00IBNM4" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text x="12.26" y="212" text="20.001 kW · 1 MPPT · 3F" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <dynamic_text x="6" y="54" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{16b50cfc-8ee5-5df5-ae3d-13fd307dc285}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="6" y="67" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{6d38e512-14ba-5047-b74f-2250e46b2eb6}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal uuid="{96bf0dbc-d989-5a0b-a5f4-8ba0ea96b6d0}" x="90" y="-10" orientation="n" type="Generic" name="PV:DC1+" />
+        <terminal uuid="{b45b5135-8db4-52da-9f2b-c1caa5e50d33}" x="110" y="-10" orientation="n" type="Generic" name="PV:DC1-" />
+        <terminal uuid="{14611694-4972-562a-832b-1e10de9bc33e}" x="130" y="-10" orientation="n" type="Generic" name="PV:DC2+" />
+        <terminal uuid="{0b35d869-eefe-56c0-bdb0-5a6ef65c2d0a}" x="150" y="-10" orientation="n" type="Generic" name="PV:DC2-" />
+        <terminal uuid="{45e9a045-9563-5d3b-b3a5-e8a0fce4d34d}" x="170" y="-10" orientation="n" type="Generic" name="PV:DC3+" />
+        <terminal uuid="{e477faae-6ec0-5304-a1a1-1016a1a9536c}" x="190" y="-10" orientation="n" type="Generic" name="PV:DC3-" />
+        <terminal uuid="{198a5588-b480-5133-8e41-1e91129a330b}" x="210" y="-10" orientation="n" type="Generic" name="PV:DC4+" />
+        <terminal uuid="{db9dcfdf-3552-5cb0-ae39-1c40df702963}" x="230" y="-10" orientation="n" type="Generic" name="PV:DC4-" />
+        <terminal uuid="{f1ae2b11-17d7-505c-acce-e1d9ba605906}" x="110" y="400" orientation="s" type="Generic" name="AC:L1" />
+        <terminal uuid="{c175ea30-de51-50e6-86bb-1ba97d4f2723}" x="130" y="400" orientation="s" type="Generic" name="AC:L2" />
+        <terminal uuid="{08e7cccc-f06e-538a-9148-40d205c60190}" x="150" y="400" orientation="s" type="Generic" name="AC:L3" />
+        <terminal uuid="{59fa2296-0c85-5f92-9c49-f55796735317}" x="170" y="400" orientation="s" type="Generic" name="AC:N" />
+        <terminal uuid="{98269edc-dd49-5d67-b32b-48dca6a60172}" x="190" y="400" orientation="s" type="Generic" name="AC:PE" />
+        <terminal uuid="{a03cc3e1-a7aa-5837-8be1-ce0b71a31efd}" x="210" y="400" orientation="s" type="Generic" name="AC:GND" />
+        <terminal uuid="{184d479b-7e54-5b2d-ac39-ea965e7cf1cd}" x="330" y="90" orientation="e" type="Generic" name="RS485-1:B" />
+        <terminal uuid="{7f7b2615-a66f-54aa-81de-fa808f0a06e9}" x="330" y="110" orientation="e" type="Generic" name="RS485-1:A" />
+        <terminal uuid="{86d7db70-c877-56a2-813a-9e9c288c7f50}" x="330" y="130" orientation="e" type="Generic" name="RS485-1:G" />
+        <terminal uuid="{7970ea4f-7fc4-5a88-873e-36e2cc9e50c8}" x="330" y="170" orientation="e" type="Generic" name="RS485-2:B" />
+        <terminal uuid="{ca7eca4d-d3a6-5874-8e95-4a3d403e6eca}" x="330" y="190" orientation="e" type="Generic" name="RS485-2:A" />
+        <terminal uuid="{fe780a1b-9724-5783-ac79-56ab7a951dd5}" x="330" y="210" orientation="e" type="Generic" name="RS485-2:G" />
+        <terminal uuid="{dd040e0e-9189-517f-bbd0-e78e20d7df0d}" x="330" y="250" orientation="e" type="Generic" name="COM:LAN" />
+        <terminal uuid="{037ec7ac-2bc6-570c-8148-cec2cbc94111}" x="330" y="270" orientation="e" type="Generic" name="COM:PRI" />
+        <terminal uuid="{44840ac5-ff07-5176-a956-1475bc03c8a4}" x="330" y="290" orientation="e" type="Generic" name="COM:USB" />
+        <terminal uuid="{cdc9afd2-c4e3-5085-a278-820b06bd47d3}" x="330" y="310" orientation="e" type="Generic" name="COM:CELL" />
+        <terminal uuid="{10a342ce-010c-5a68-b536-a7bd79b9a135}" x="330" y="330" orientation="e" type="Generic" name="COM:WIFI" />
+    </description>
+</definition>

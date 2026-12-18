@@ -1,0 +1,67 @@
+<definition width="90" height="60" version="0.100.0" link_type="simple" hotspot_x="34" type="element" hotspot_y="35">
+    <uuid uuid="{9e1715db-5bd4-5118-be7e-c9298b2d24d5}" />
+    <names>
+        <name lang="fr">Conditionneur de signal Phoenix Contact 2864082</name>
+        <name lang="en">Signal conditioner Phoenix Contact 2864082 </name>
+        <name lang="it">Condizionatore di segnale Phoenix Contact 2864082</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="label" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="comment" show="1">Mini MCR </elementInformation>
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="manufacturer" show="1">Phoenix Contact</elementInformation>
+        <elementInformation name="description" show="1">Condizionatore di segnale Phoenix Contact 2864082</elementInformation>
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="designation" show="1">2864082</elementInformation>
+    </elementInformations>
+    <informations />
+    <description>
+        <text text="+Ub" font="Sans Serif,4,-1,5,50,0,0,0,0,0" y="-21" color="#000000" x="14" rotation="0" />
+        <text text="GND3" font="Sans Serif,4,-1,5,50,0,0,0,0,0" y="-21" color="#000000" x="34" rotation="0" />
+        <rect width="80" style="line-style:normal;line-weight:normal;filling:none;color:black" rx="0" antialias="false" height="50" ry="0" y="-30" x="-30" />
+        <text text="3" font="Sans Serif,3,-1,5,50,0,0,0,0,0" y="-26" color="#000000" x="-19" rotation="0" />
+        <text text="4" font="Sans Serif,3,-1,5,50,0,0,0,0,0" y="-26" color="#000000" x="1" rotation="0" />
+        <text text="7" font="Sans Serif,3,-1,5,50,0,0,0,0,0" y="-26" color="#000000" x="21" rotation="0" />
+        <text text="8" font="Sans Serif,3,-1,5,50,0,0,0,0,0" y="-26" color="#000000" x="41" rotation="0" />
+        <text text="1" font="Sans Serif,3,-1,5,50,0,0,0,0,0" y="-11" color="#000000" x="-28" rotation="0" />
+        <text text="2" font="Sans Serif,3,-1,5,50,0,0,0,0,0" y="9" color="#000000" x="-28" rotation="0" />
+        <text text="6" font="Sans Serif,3,-1,5,50,0,0,0,0,0" y="9" color="#000000" x="46" rotation="0" />
+        <text text="5" font="Sans Serif,3,-1,5,50,0,0,0,0,0" y="-11" color="#000000" x="46" rotation="0" />
+        <text text="+Ub" font="Sans Serif,4,-1,5,50,0,0,0,0,0" y="-21" color="#000000" x="-26" rotation="0" />
+        <text text="GND3" font="Sans Serif,4,-1,5,50,0,0,0,0,0" y="-21" color="#000000" x="-6" rotation="0" />
+        <text text="OUT U/I" font="Sans Serif,4,-1,5,50,0,0,0,0,0" y="-8" color="#000000" x="26" rotation="0" />
+        <text text="GND2" font="Sans Serif,4,-1,5,50,0,0,0,0,0" y="12" color="#000000" x="33" rotation="0" />
+        <text text="GND1" font="Sans Serif,4,-1,5,50,0,0,0,0,0" y="12" color="#000000" x="-25" rotation="0" />
+        <text text="IN U/I" font="Sans Serif,4,-1,5,50,0,0,0,0,0" y="-8" color="#000000" x="-25" rotation="0" />
+        <rect width="26" style="line-style:normal;line-weight:normal;filling:none;color:black" rx="0" antialias="false" height="25" ry="0" y="-13" x="-5" />
+        <line end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="11.6992" end1="none" antialias="false" length2="1.5" length1="1.5" x2="20.759" y2="-12.7396" x1="-4.7964" />
+        <rect width="1" style="line-style:normal;line-weight:normal;filling:none;color:black" rx="0" antialias="false" height="5" ry="0" y="-10" x="-1" />
+        <rect width="1" style="line-style:normal;line-weight:normal;filling:none;color:black" rx="0" antialias="false" height="5" ry="0" y="-10" x="2" />
+        <line end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" end1="none" antialias="false" length2="1.5" length1="1.5" x2="-2" y2="-10" x1="-1" />
+        <line end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-5" end1="none" antialias="false" length2="1.5" length1="1.5" x2="-2" y2="-5" x1="-1" />
+        <line end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-5" end1="none" antialias="false" length2="1.5" length1="1.5" x2="4" y2="-5" x1="2" />
+        <line end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" end1="none" antialias="false" length2="1.5" length1="1.5" x2="4" y2="-10" x1="3" />
+        <text text="~" font="Sans Serif,10,-1,5,50,0,0,0,0,0" y="3" color="#000000" x="-4" rotation="0" />
+        <line end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-2.41149" end1="none" antialias="false" length2="1.5" length1="1.5" x2="0" y2="0" x1="1.43626" />
+        <polygon x3="17" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="1" y3="5" antialias="false" x2="11" y2="9" x1="11" />
+        <text text="MINI MCR-SL-UI-UI" font="Sans Serif,4,-1,5,50,0,0,0,0,0" y="18" color="#000000" x="-13" rotation="0" />
+        <polygon x3="20" y4="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" closed="false" y1="-20" y3="-18" antialias="false" x2="-20" y2="-18" x4="20" x1="-20" />
+        <polygon x3="40" y4="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" closed="false" y1="-20" y3="-16" antialias="false" x2="0" y2="-16" x4="40" x1="0" />
+        <dynamic_text frame="false" uuid="{827e1bbf-e049-408c-890e-7fd78dfdbb3b}" Halignment="AlignLeft" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_width="-1" y="-15" z="32" text_from="ElementInfo" x="55" rotation="0" keep_visual_rotation="false" Valignment="AlignTop">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <terminal uuid="{df9d86bb-553f-577d-9bc8-4678f1a0e063}" orientation="w" type="Generic" name="" y="-10" x="-30" />
+        <terminal uuid="{01a0df0d-5a52-5c70-84b2-2da1e0ad5709}" orientation="n" type="Generic" name="" y="-30" x="-20" />
+        <terminal uuid="{aad30a6d-3230-5574-8106-468c4098d49b}" orientation="n" type="Generic" name="" y="-30" x="20" />
+        <terminal uuid="{8896c19f-3a0e-51cd-9abf-0baa42c812a0}" orientation="w" type="Generic" name="" y="10" x="-30" />
+        <terminal uuid="{b3296d9f-824c-5782-a3c6-0548bca2f40b}" orientation="n" type="Generic" name="" y="-30" x="40" />
+        <terminal uuid="{476dc47e-a0bc-5e52-823b-57833f35f2ed}" orientation="e" type="Generic" name="" y="10" x="50" />
+        <terminal uuid="{ef6f9562-dfbf-50a6-add9-b49428878079}" orientation="e" type="Generic" name="" y="-10" x="50" />
+        <terminal uuid="{6b0cceea-b0fa-598d-8b9c-df73d953d26c}" orientation="n" type="Generic" name="" y="-30" x="0" />
+    </description>
+</definition>

@@ -1,0 +1,37 @@
+<definition height="30" hotspot_y="20" type="element" version="0.90" width="20" link_type="simple" hotspot_x="10">
+    <uuid uuid="{1f427639-1a99-587c-93d6-e570df5bc87c}" />
+    <names>
+        <name lang="pt">RJ45 PROFINET</name>
+        <name lang="it">RJ45</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="manufacturer" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="description">RJ45</elementInformation>
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="unity" />
+    </elementInformations>
+    <informations>
+     Author: DXF converter
+     License:see http://qelectrotech.org/wiki/doc/elements_license
+     Converter version:V3.0 DB
+
+</informations>
+    <description>
+        <rect height="15" rx="0" ry="0" x="-8" y="-11" style="line-style:normal;line-weight:normal;filling:gray;color:green" width="16" antialias="false" />
+        <rect height="6" rx="0" ry="0" x="-3" y="-9" style="line-style:normal;line-weight:thin;filling:black;color:black" width="6" antialias="false" />
+        <rect height="8" rx="0" ry="0" x="-6" y="-6" style="line-style:normal;line-weight:thin;filling:black;color:black" width="12" antialias="false" />
+        <line x1="0" y1="-1" x2="0" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal type="Generic" x="0" orientation="s" y="0" name="" uuid="{7b4d732f-14e1-532c-ae52-3148aef01f48}" />
+        <dynamic_text x="12" y="-13" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{68332f6a-7369-5e53-b525-3f1646213646}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

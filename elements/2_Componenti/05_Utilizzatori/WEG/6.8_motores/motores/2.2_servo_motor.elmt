@@ -1,0 +1,40 @@
+<definition height="60" version="0.80" link_type="simple" type="element" hotspot_x="37" width="80" hotspot_y="31">
+    <uuid uuid="{54fe362f-ce2b-5625-a0e8-4ebf20ca7c28}" />
+    <names>
+        <name lang="pt">SERVO MOTOR</name>
+        <name lang="it">Servo motore</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">Servo motore</elementInformation>
+        <elementInformation name="label" show="1" />
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <text x="12" y="-14" rotation="0" text="3" color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <text x="-8" y="-14" rotation="0" text="2" color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <text x="32" y="-14" rotation="0" text="4" color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <dynamic_text x="-44" frame="false" y="-1" text_from="ElementInfo" z="3" text_width="-1" uuid="{c5ef44fe-88f3-4ca7-bd36-0c8ee64f6740}" rotation="0" Valignment="AlignTop" Halignment="AlignLeft" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <circle x="-15" y="-7" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" diameter="30" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="false" y2="-10" end1="none" x1="-10" end2="none" x2="-10" />
+        <polygon x3="-13" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="false" y2="-12" y3="0" x1="-30" x2="-30" />
+        <polygon x3="13" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="false" y2="-12" y3="0" x1="30" x2="30" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="false" y2="-10" end1="none" x1="10" end2="none" x2="10" />
+        <polygon x3="-8" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="false" y2="-7" y3="-5" x1="-10" x2="-10" />
+        <polygon x3="8" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="false" y2="-7" y3="-5" x1="10" x2="10" />
+        <text x="-28" y="-13" rotation="0" text="1" color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
+        <text x="-15" y="10" rotation="0" text="    M" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="17" antialias="false" y2="15" end1="none" x1="-4" end2="none" x2="-4" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="15" antialias="false" y2="15" end1="none" x1="-4" end2="none" x2="5" />
+        <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="15" antialias="false" y2="13" end1="none" x1="5" end2="none" x2="5" />
+        <line x1="-30" y1="-23" x2="-30" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-30" y="-30" name="" uuid="{b0f23755-9496-5b20-bf6c-9f5e711893e4}" orientation="n" />
+        <terminal x="10" y="-30" name="" uuid="{a03b97b1-ed5b-5436-a6a7-03d10f29f4d5}" orientation="n" />
+        <line x1="30" y1="-23" x2="30" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="30" y="-30" name="" uuid="{c89e40b3-ef23-5dff-ac28-9992de516496}" orientation="n" />
+        <terminal x="-10" y="-30" name="" uuid="{81c55d3e-b0de-5cca-acf6-7bd678fd09eb}" orientation="n" />
+    </description>
+</definition>
