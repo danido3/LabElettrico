@@ -1,7 +1,7 @@
 """Controllo automatico della libreria "Laboratorio elettrico (IT)" per QElectroTech.
 
 Uso:
-    python controlla_libreria.py <cartella elements/LabElettrico> [qet_labels.xml]
+    python controlla_libreria.py <cartella elements> [qet_labels.xml]
 
 Controlla tutte le cartelle (qet_directory e sigle in qet_labels.xml) e, con le regole
 complete, i simboli didattici della libreria: quelli nelle cartelle 00_Generici e nei
@@ -57,6 +57,8 @@ def controlla_cartelle(root):
     def nonleggibile(e): err(str(e.filename), 'cartella non leggibile: %s' % e.strerror)
     for d, ds, fs in os.walk(root, onerror=nonleggibile):
         rel = os.path.relpath(d, root)
+        if rel == '.':
+            continue   # la cartella elements stessa non ha qet_directory
         if 'qet_directory' not in fs:
             err(rel, 'cartella senza qet_directory')
             continue
@@ -197,10 +199,8 @@ def controlla_sigle(labels, root):
         return
     if r.tag != 'labels':
         err('qet_labels.xml', 'radice %r invece di labels' % r.tag)
-    nome = os.path.basename(os.path.normpath(root))
-    top = [c for c in r.findall('category') if c.get('name') == nome]
-    if len(top) != 1:
-        err('qet_labels.xml', '%d categorie %r (ne serve una)' % (len(top), nome))
+    if not r.findall('category'):
+        err('qet_labels.xml', 'nessuna categoria')
         return
 
     def visita(cat, d, rel, ereditata=False):
@@ -210,9 +210,10 @@ def controlla_sigle(labels, root):
             if k > 1: err('qet_labels.xml', 'categoria ripetuta %s/%s' % (rel, n))
         sotto = sorted(x for x in os.listdir(d) if os.path.isdir(os.path.join(d, x)))
         for s in sotto:
-            if s not in nomi: err('qet_labels.xml', 'manca la categoria per la cartella %s/%s' % (rel, s))
+            if s not in nomi: err('qet_labels.xml', 'manca la categoria per la cartella %s' % ((rel + '/' + s) if rel else s))
         for c in figli:
             n = c.get('name')
+            pos = (rel + '/' + n) if rel else n
             pf = c.findall('prefix')
             if len(pf) > 1:
                 err('qet_labels.xml', 'categoria %s/%s con %d prefissi' % (rel, n, len(pf)))
@@ -221,8 +222,8 @@ def controlla_sigle(labels, root):
             if n not in sotto:
                 err('qet_labels.xml', 'categoria %s/%s senza cartella' % (rel, n))
             else:
-                visita(c, os.path.join(d, n), rel + '/' + n, ereditata or bool(pf))
-    visita(top[0], root, nome)
+                visita(c, os.path.join(d, n), pos, ereditata or bool(pf))
+    visita(r, root, '')
 
 
 def main():

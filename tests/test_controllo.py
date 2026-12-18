@@ -4,7 +4,7 @@ import os, re, shutil, subprocess, sys, tempfile
 QUI = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.normpath(os.path.join(QUI, '..'))
 SCRIPT = os.path.join(BASE, 'strumenti', 'controlla_libreria.py')
-LIB = os.path.join(BASE, 'elements', 'LabElettrico')
+LIB = os.path.join(BASE, 'elements')
 LAB = os.path.join(BASE, 'elements', 'qet_labels.xml')
 SIMBOLO = os.path.join('1_Schema_funzionale', '07_Morsetti_connettori', '01_Morsetti', '00_Generici', 'morsetto.elmt')
 
@@ -17,7 +17,7 @@ def esegui(lib, lab):
 def caso(nome, modifica, atteso, file=SIMBOLO, sigle=False):
     tmp = tempfile.mkdtemp()
     try:
-        lib = os.path.join(tmp, 'LabElettrico'); shutil.copytree(LIB, lib)
+        lib = os.path.join(tmp, 'elements'); shutil.copytree(LIB, lib)
         lab = os.path.join(tmp, 'qet_labels.xml'); shutil.copy(LAB, lab)
         bersaglio = lab if sigle else os.path.join(lib, file)
         t = open(bersaglio, encoding='utf-8').read()
@@ -73,9 +73,8 @@ def raccolte():
     # simbolo con morsetto fuori griglia e senza uuid: il controllo lo trova, la riparazione lo corregge
     tmp = tempfile.mkdtemp()
     try:
-        src = os.path.join(BASE, 'elements', 'LabElettrico', '4_Pneumatica')
-        dst = os.path.join(tmp, 'LabElettrico', '4_Pneumatica'); shutil.copytree(src, dst)
-        shutil.copy(os.path.join(BASE, 'elements', 'LabElettrico', 'qet_directory'), os.path.join(tmp, 'LabElettrico'))
+        src = os.path.join(BASE, 'elements', '4_Pneumatica')
+        dst = os.path.join(tmp, '4_Pneumatica'); shutil.copytree(src, dst)
         f = os.path.join(dst, '01_Compressori_serbatoi', 'reservoir.elmt')
         t = open(f, encoding='utf-8').read()
         t2 = re.sub(r'(<terminal[^>]*?) x="(-?\d+)"', lambda m: '%s x="%d"' % (m.group(1), int(m.group(2)) + 3), t, count=1)
@@ -96,9 +95,8 @@ def raccolte():
     # vengono trovati e distingui_nomi.py li rende distinguibili
     tmp = tempfile.mkdtemp()
     try:
-        dst = os.path.join(tmp, 'LabElettrico', '4_Pneumatica')
-        shutil.copytree(os.path.join(BASE, 'elements', 'LabElettrico', '4_Pneumatica'), dst)
-        shutil.copy(os.path.join(BASE, 'elements', 'LabElettrico', 'qet_directory'), os.path.join(tmp, 'LabElettrico'))
+        dst = os.path.join(tmp, '4_Pneumatica')
+        shutil.copytree(os.path.join(BASE, 'elements', '4_Pneumatica'), dst)
         d = os.path.join(dst, '01_Compressori_serbatoi')
         shutil.copy(os.path.join(d, 'reservoir.elmt'), os.path.join(d, 'copia.elmt'))
         p = subprocess.run([sys.executable, RACCOLTE, tmp], capture_output=True, text=True)

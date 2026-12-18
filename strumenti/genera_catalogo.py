@@ -1,6 +1,6 @@
 """Catalogo PDF dei simboli didattici della libreria (cartelle 00_Generici e trainer):
 cartelle in ordine, nome, file, sigla.
-Uso: python genera_catalogo.py elements/LabElettrico elements/qet_labels.xml <file.pdf>"""
+Uso: python genera_catalogo.py elements elements/qet_labels.xml <file.pdf>"""
 import os, sys, io, xml.etree.ElementTree as ET, cairosvg
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from render_elmt import svg
 from reportlab.lib.pagesizes import A4
@@ -43,7 +43,7 @@ def png(path):
     return ImageReader(io.BytesIO(cairosvg.svg2png(bytestring=s.encode(), output_width=640, output_height=440)))
 
 secs = []
-base = os.path.dirname(LIB.rstrip('/'))
+base = LIB.rstrip('/')
 for d, subs, files in os.walk(LIB):
     subs.sort()
     el = sorted(f for f in files if f.endswith('.elmt'))

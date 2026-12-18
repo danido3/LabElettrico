@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Controlla cartelle, sigle (qet_labels.xml) e simboli didattici
-        run: python strumenti/controlla_libreria.py elements/LabElettrico elements/qet_labels.xml
+        run: python strumenti/controlla_libreria.py elements elements/qet_labels.xml
       - name: Controlla i simboli di marca e i doppioni
         if: always()
         run: python strumenti/controlla_raccolte.py elements elements/qet_labels.xml

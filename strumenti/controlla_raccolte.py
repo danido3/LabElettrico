@@ -77,7 +77,7 @@ def main():
                     err.append('%s: XML non valido (%s)' % (rel, e)); continue
                 if r.tag != 'definition' or r.get('type') != 'element':
                     err.append('%s: non e\' un elemento di QElectroTech' % rel); continue
-                vista = '/'.join(rel.replace(os.sep, '/').split('/')[:2])
+                vista = rel.replace(os.sep, '/').split('/')[0]
                 per_vista[vista] += 1
                 if CL.didattico(rel):
                     it = [x.text or '' for x in r.iter('name') if x.get('lang') == 'it']

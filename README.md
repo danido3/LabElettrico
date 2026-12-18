@@ -2,7 +2,7 @@
 
 Libreria italiana di simboli per [QElectroTech](https://qelectrotech.org) 0.200, pensata per i laboratori di elettrotecnica ed elettronica degli istituti professionali: schemi di comando e potenza, impianti civili, quadri, fotovoltaico, domotica, PLC, pneumatica e trainer didattici.
 
-Contiene **4.145 simboli** in un'unica cartella, ordinati per **tipo di schema** e per **funzione**, con la marca all'ultimo livello. I **165 simboli didattici** (cartelle `00_Generici`) sono disegnati e controllati per la scuola; gli altri sono simboli di prodotti e di altre librerie (vedi [Provenienza e licenze](#provenienza-e-licenze)).
+Contiene **4.145 simboli** in sei cartelle, ordinati per **tipo di schema** e per **funzione**, con la marca all'ultimo livello. I **165 simboli didattici** (cartelle `00_Generici`) sono disegnati e controllati per la scuola; gli altri sono simboli di prodotti e di altre librerie (vedi [Provenienza e licenze](#provenienza-e-licenze)).
 
 Il catalogo dei simboli didattici, da stampare o da dare agli studenti, è in [`docs/Catalogo_simboli_LabElettrico_IT.pdf`](docs/Catalogo_simboli_LabElettrico_IT.pdf).
 
@@ -22,7 +22,7 @@ Il catalogo dei simboli didattici, da stampare o da dare agli studenti, è in [`
 
 ## Contenuto
 
-In QElectroTech la libreria è in **Collezione utente › Laboratorio elettrico (IT)**. Le prime tre cartelle corrispondono ai tre fogli di un'esercitazione; dentro, i numeri delle funzioni sono gli stessi ovunque (02 sono sempre le protezioni, 04 i contattori…):
+In QElectroTech le sei cartelle della libreria sono direttamente nella **Collezione utente**. Le prime tre corrispondono ai tre fogli di un'esercitazione; dentro, i numeri delle funzioni sono gli stessi ovunque (02 sono sempre le protezioni, 04 i contattori…):
 
 | Cartella | Contenuto |
 |---|---|
@@ -79,29 +79,28 @@ Per i simboli WEG e per quelli Solion dei prodotti la licenza **non è verificat
 3. Fai doppio clic su **INSTALLA.bat**. Windows può mostrare l'avviso «PC protetto» perché lo script non è firmato: se lo zip l'hai scaricato da questa pagina, scegli *Ulteriori informazioni › Esegui comunque*.
 
    **Sui PC della scuola** gestiti da un amministratore, gli script PowerShell possono essere bloccati dai criteri di sicurezza: non aggirarli, chiedi all'amministratore di eseguire l'installazione oppure usa l'installazione a mano qui sotto, che richiede solo di copiare file.
-4. Riapri QElectroTech (o, se era aperto, clic destro sulla collezione utente › **Ricarica le collezioni**): la libreria compare in **Collezioni › Collezione utente › Laboratorio elettrico (IT)**.
+4. Riapri QElectroTech (o, se era aperto, clic destro sulla collezione utente › **Ricarica le collezioni**): in **Collezioni › Collezione utente** trovi le cartelle da **1 - Schema funzionale** a **6 - Accessori di disegno**.
 
-L'installatore copia la cartella `LabElettrico` e, nel file delle sigle `qet_labels.xml`, **sostituisce solo la parte di LabElettrico**: le sigle delle tue altre collezioni restano come prima. Prima di modificarlo ne salva una copia, `qet_labels_backup_<data-ora>.xml`, nella stessa cartella. Se il tuo `qet_labels.xml` era danneggiato, lo sostituisce con quello della libreria (la copia resta comunque).
+L'installatore copia le sei cartelle e, nel file delle sigle `qet_labels.xml`, **sostituisce solo la parte di queste cartelle**: le sigle delle tue altre collezioni restano come prima. Prima di modificarlo ne salva una copia, `qet_labels_backup_<data-ora>.xml`, nella stessa cartella. Se il tuo `qet_labels.xml` era danneggiato, lo sostituisce con quello della libreria (la copia resta comunque).
 
-**Se avevi la versione 1.x** (cartelle `1_LabElettrico`, `2_Componenti`, `3_Fronte_quadro`, `5_Pneumatica`, `8_Cataloghi_marche`), l'installatore le **sposta**, senza cancellarle, in `%APPDATA%\QElectroTech\QElectroTech\LabElettrico_versioni_precedenti\<data-ora>`, fuori dalla collezione, così non vedi i simboli due volte. Lo stesso fa con una cartella `LabElettrico` già installata, così la libreria è sempre identica alla versione nuova: **non mettere simboli tuoi dentro `LabElettrico`**, tienili in una cartella separata. Gli schemi già disegnati non cambiano, perché ogni progetto conserva la sua copia dei simboli.
+**Se avevi una versione precedente** (cartelle `1_LabElettrico`, `2_Componenti`, `3_Fronte_quadro`, `5_Pneumatica`, `8_Cataloghi_marche` o `LabElettrico`), l'installatore le **sposta**, senza cancellarle, in `%APPDATA%\QElectroTech\QElectroTech\LabElettrico_versioni_precedenti\<data-ora>`, fuori dalla collezione, così non vedi i simboli due volte. Lo stesso fa con le sei cartelle della libreria già installate, così la libreria è sempre identica alla versione nuova: **non mettere simboli tuoi dentro queste cartelle**, tienili in una cartella separata della collezione utente. Gli schemi già disegnati non cambiano, perché ogni progetto conserva la sua copia dei simboli.
 
-**Tornare indietro.** Chiudi QElectroTech e apri la cartella `%APPDATA%\QElectroTech\QElectroTech\elements`. Se c'è una copia `qet_labels_backup_<data-ora>.xml`, cancella `qet_labels.xml` e rinomina la copia più recente in `qet_labels.xml`. Se non c'è nessuna copia, vuol dire che prima dell'installazione il file non esisteva: basta cancellare `qet_labels.xml`. Per togliere la libreria, cancella la cartella `LabElettrico`; per riavere la versione precedente, riporta qui le cartelle da `LabElettrico_versioni_precedenti`.
+**Tornare indietro.** Chiudi QElectroTech e apri la cartella `%APPDATA%\QElectroTech\QElectroTech\elements`. Se c'è una copia `qet_labels_backup_<data-ora>.xml`, cancella `qet_labels.xml` e rinomina la copia più recente in `qet_labels.xml`. Se non c'è nessuna copia, vuol dire che prima dell'installazione il file non esisteva: basta cancellare `qet_labels.xml`. Per togliere la libreria, cancella le sei cartelle da `1_Schema_funzionale` a `6_Accessori_disegno`; per riavere la versione precedente, riporta qui le cartelle da `LabElettrico_versioni_precedenti`.
 
 **A mano (Windows, Linux, macOS)**
 
 1. Chiudi QElectroTech.
-2. Se hai le cartelle della versione 1.x (`1_LabElettrico`, `2_Componenti`, `3_Fronte_quadro`, `5_Pneumatica`, `8_Cataloghi_marche`), spostale fuori dalla cartella qui sotto. Poi copia `elements/LabElettrico` nella cartella degli elementi utente:
+2. Se hai le cartelle della versione 1.x (`1_LabElettrico`, `2_Componenti`, `3_Fronte_quadro`, `5_Pneumatica`, `8_Cataloghi_marche`), spostale fuori dalla cartella qui sotto. Poi copia le sei cartelle di `elements` (da `1_Schema_funzionale` a `6_Accessori_disegno`) nella cartella degli elementi utente:
    - Windows: `%APPDATA%\QElectroTech\QElectroTech\elements`
    - Linux: `~/.local/share/QElectroTech/QElectroTech/elements`
    - macOS: `~/Library/Application Support/QElectroTech/QElectroTech/elements`
 
    Se hai una versione portatile o un percorso personalizzato, la cartella giusta è quella indicata in QElectroTech in *Impostazioni › Configura QElectroTech › Generale*, alla voce della collezione utente.
 3. Sigle: se in quella cartella non c'è un `qet_labels.xml`, copia quello della libreria. Se c'è già, **fanne prima una copia**, poi aprilo con un editor di testo e:
-   - togli i blocchi `<category name="1_LabElettrico">`, `2_Componenti` e `8_Cataloghi_marche` della versione 1.x, se ci sono;
-   - se contiene già un blocco `<category name="LabElettrico"> … </category>`, **sostituiscilo** con quello di `elements/qet_labels.xml`;
-   - altrimenti incolla quel blocco **dentro** `<labels>`, subito prima della riga `</labels>`.
+   - togli i blocchi `<category name="1_LabElettrico">`, `2_Componenti`, `8_Cataloghi_marche` e `LabElettrico` delle versioni precedenti, e quelli delle sei cartelle se ci sono già;
+   - incolla i sei blocchi `<category>` di `elements/qet_labels.xml` **dentro** `<labels>`, subito prima della riga `</labels>`.
 
-**Aggiornare.** Ripeti l'installazione con lo zip nuovo: la cartella `LabElettrico` precedente viene spostata in `LabElettrico_versioni_precedenti` e sostituita da quella nuova.
+**Aggiornare.** Ripeti l'installazione con lo zip nuovo: le sei cartelle installate vengono spostate in `LabElettrico_versioni_precedenti` e sostituite da quelle nuove.
 
 ## Strumenti
 
@@ -118,10 +117,10 @@ La cartella `strumenti` contiene gli script Python usati per mantenere la librer
 - `tests/test_controllo.py` – test di regressione: copie della libreria con errori voluti, per verificare che il controllo li riconosca.
 
 ```
-python strumenti/controlla_libreria.py elements/LabElettrico elements/qet_labels.xml
+python strumenti/controlla_libreria.py elements elements/qet_labels.xml
 python strumenti/controlla_raccolte.py elements elements/qet_labels.xml
 python tests/test_controllo.py
-python strumenti/genera_catalogo.py elements/LabElettrico elements/qet_labels.xml docs/Catalogo_simboli_LabElettrico_IT.pdf
+python strumenti/genera_catalogo.py elements elements/qet_labels.xml docs/Catalogo_simboli_LabElettrico_IT.pdf
 ```
 
 ## Script per QElectroTech
