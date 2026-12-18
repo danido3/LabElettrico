@@ -1,4 +1,4 @@
-<definition width="41" height="60" link_type="simple" hotspot_x="20" hotspot_y="31" version="0.80" type="element">
+<definition width="50" height="60" link_type="simple" hotspot_x="20" hotspot_y="31" version="0.80" type="element">
     <uuid uuid="{3415c7ee-60a2-5a10-abbc-ea2d832a8534}" />
     <names>
         <name lang="pt">Ventilador Cooler</name>

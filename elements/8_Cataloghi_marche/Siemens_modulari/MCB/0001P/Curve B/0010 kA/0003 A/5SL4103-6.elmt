@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="40" height="184" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
+<definition version="0.90" width="40" height="190" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
     <uuid uuid="{6530da7e-4e01-5483-b980-017c4fd10ee1}" />
-    <names><name lang="it">Magnetotermico Siemens 5SL4103-6 230/400V 10kA, 1P, B, 3A</name>
+    <names>
+        <name lang="it">Magnetotermico Siemens 5SL4103-6 230/400V 10kA, 1P, B, 3A</name>
         <name lang="en">5SL4103-6 Leitungsschutzschalter 230/400V 10kA, 1-polig, B, 3A</name>
         <name lang="de">5SL4103-6 Leitungsschutzschalter 230/400V 10kA, 1-polig, B, 3A</name>
     </names>

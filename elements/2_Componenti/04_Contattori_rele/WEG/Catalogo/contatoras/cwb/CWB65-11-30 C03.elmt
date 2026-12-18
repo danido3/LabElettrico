@@ -1,4 +1,4 @@
-<definition hotspot_x="20" height="60" version="0.70" hotspot_y="28" link_type="master" type="element" width="52" orientation="dyyy">
+<definition hotspot_x="20" height="60" version="0.70" hotspot_y="28" link_type="master" type="element" width="60" orientation="dyyy">
     <uuid uuid="{66b06248-b65d-5784-98cd-8d96c119e00b}" />
     <names>
         <name lang="ru">Обмотка</name>

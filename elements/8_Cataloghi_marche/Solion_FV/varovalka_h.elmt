@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="60" height="20" hotspot_x="30" hotspot_y="10">
+<definition version="0.100.0" type="element" link_type="simple" width="70" height="20" hotspot_x="31" hotspot_y="10">
     <uuid uuid="{9fc6a1d1-31c7-5052-831e-54c83b14a7b7}" />
-    <names><name lang="it">Fusibile, simbolo generale (orizzontale)</name>
+    <names>
+        <name lang="it">Fusibile, simbolo generale (orizzontale)</name>
         <name lang="en">Fuse, general symbol (horizontal)</name>
         <name lang="fr">Fusible, symbole général (horizontal)</name>
         <name lang="sl">Varovalka (vodoravno)</name>

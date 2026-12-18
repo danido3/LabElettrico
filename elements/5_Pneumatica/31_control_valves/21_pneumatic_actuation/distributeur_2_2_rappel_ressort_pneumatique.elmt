@@ -1,4 +1,4 @@
-<definition width="120" version="0.3" hotspot_x="70" hotspot_y="50" height="70" type="element">
+<definition width="120" version="0.3" hotspot_x="70" hotspot_y="51" height="80" type="element">
     <uuid uuid="{3fbd098e-2d31-5a1f-a0bf-1162ca41ac60}" />
     <names>
         <name lang="en">Shut-off valve</name>

@@ -1,4 +1,4 @@
-<definition height="70" hotspot_x="40" hotspot_y="33" link_type="simple" width="113" type="element" version="0.90">
+<definition height="70" hotspot_x="40" hotspot_y="33" link_type="simple" width="120" type="element" version="0.90">
     <uuid uuid="{87cd403e-2c85-503b-87ff-5e2204f2e241}" />
     <names>
         <name lang="cs">Snímač tlaku</name>

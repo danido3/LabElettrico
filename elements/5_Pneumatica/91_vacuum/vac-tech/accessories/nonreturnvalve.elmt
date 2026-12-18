@@ -1,4 +1,4 @@
-<definition hotspot_x="30" height="34" type="element" hotspot_y="20" version="0.80" link_type="simple" width="61">
+<definition hotspot_x="31" height="40" type="element" hotspot_y="20" version="0.80" link_type="simple" width="70">
     <uuid uuid="{de4ba5c0-0d8d-5fe3-a18b-b52713f97708}" />
     <names>
         <name lang="en">Nonreturn valve</name>

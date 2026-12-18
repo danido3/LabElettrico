@@ -1,4 +1,4 @@
-<definition width="33" hotspot_x="20" version="0.70" hotspot_y="24" height="50" orientation="dyyy" type="element" link_type="master">
+<definition width="40" hotspot_x="20" version="0.70" hotspot_y="24" height="50" orientation="dyyy" type="element" link_type="master">
     <uuid uuid="{68672b17-aa5d-54e2-a603-106826397d4f}" />
     <names>
         <name lang="pt">POTENCIOMETRO</name>

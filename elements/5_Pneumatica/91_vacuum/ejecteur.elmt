@@ -1,4 +1,4 @@
-<definition width="100" version="0.3" hotspot_x="40" hotspot_y="40" height="60" type="element">
+<definition width="110" version="0.3" hotspot_x="41" hotspot_y="40" height="60" type="element">
     <uuid uuid="{f1bbcaaa-b165-5d1a-a007-02abafc308b3}" />
     <names>
         <name lang="en">Vacuum generators</name>
@@ -27,6 +27,8 @@ License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
         <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-24" x1="-36" y2="-24" x2="36" />
         <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" x1="0" y2="-21" x2="0" />
         <terminal x="0" y="0" orientation="s" uuid="{e59b1bcc-df43-56eb-addc-09ded427741a}" />
-        <terminal x="-36" y="-24" orientation="w" uuid="{a958f82b-9210-5d16-9631-55829266aefc}" />
+        <line x1="-36" y1="-24" x2="-36" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-36" y1="-20" x2="-40" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-40" y="-20" orientation="w" uuid="{a958f82b-9210-5d16-9631-55829266aefc}" />
     </description>
 </definition>

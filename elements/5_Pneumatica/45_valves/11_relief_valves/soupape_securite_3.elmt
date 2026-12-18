@@ -1,4 +1,4 @@
-<definition height="70" version="0.5" width="62" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
+<definition height="70" version="0.5" width="70" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
     <uuid uuid="{aec5154c-848c-5a44-bdd1-98b3566c44aa}" />
     <names>
         <name lang="en">Pressure regulator valve </name>

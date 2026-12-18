@@ -1,4 +1,4 @@
-<definition height="60" version="0.5" width="53" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
+<definition height="60" version="0.5" width="60" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
     <uuid uuid="{ff4e5ba4-9ba3-54c0-afc5-94f5ee58d5a6}" />
     <names>
         <name lang="en">Motor with two directions of

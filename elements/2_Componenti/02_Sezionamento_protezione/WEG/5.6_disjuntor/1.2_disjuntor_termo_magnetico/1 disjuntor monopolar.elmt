@@ -43,5 +43,9 @@
         <terminal orientation="n" x="0" y="-30" name="" uuid="{c9553fad-e58b-5e55-8226-8d9ea29af322}" />
         <line x1="0" y1="25" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <terminal orientation="s" x="0" y="30" name="" uuid="{c5b3fd85-4526-5c0f-827a-43270146e0c2}" />
+        <dynamic_text x="5" y="-30" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{26e9aea9-af44-5639-9b4f-83f4bd0bcfe3}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

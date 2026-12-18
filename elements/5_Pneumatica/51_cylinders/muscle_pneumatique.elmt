@@ -1,4 +1,4 @@
-<definition height="41" version="0.5" width="90" hotspot_x="14" type="element" link_type="simple" hotspot_y="30">
+<definition height="50" version="0.5" width="90" hotspot_x="14" type="element" link_type="simple" hotspot_y="30">
     <uuid uuid="{3fc1def9-5c89-5ab1-84b3-0785b4b3799f}" />
     <names>
         <name lang="en">Flexible cylinder, pneumatic muscle</name>

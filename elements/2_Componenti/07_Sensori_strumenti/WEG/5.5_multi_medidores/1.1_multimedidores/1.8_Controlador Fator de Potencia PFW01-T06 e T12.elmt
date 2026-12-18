@@ -1,4 +1,4 @@
-<definition height="201" type="element" width="680" link_type="simple" hotspot_x="5" hotspot_y="10" version="0.80">
+<definition height="210" type="element" width="680" link_type="simple" hotspot_x="5" hotspot_y="11" version="0.80">
     <uuid uuid="{4c36b3c4-b736-5866-91a3-605397ac350a}" />
     <names>
         <name lang="pt">PFW01</name>

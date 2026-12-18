@@ -1,4 +1,4 @@
-<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="41">
+<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="50">
     <uuid uuid="{e2035671-1972-5d01-b85c-30adac29e083}" />
     <names>
         <name lang="pt">CONTATOR CWB12-11-30C03</name>

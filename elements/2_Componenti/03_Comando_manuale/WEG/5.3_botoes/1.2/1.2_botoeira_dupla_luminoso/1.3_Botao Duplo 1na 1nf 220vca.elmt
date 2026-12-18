@@ -1,4 +1,4 @@
-<definition height="130" version="0.90" width="32" link_type="master" hotspot_x="20" type="element" hotspot_y="24">
+<definition height="130" version="0.90" width="40" link_type="master" hotspot_x="20" type="element" hotspot_y="24">
     <uuid uuid="{d1b9030e-89e7-5f0e-9948-a53dac74d3f0}" />
     <names>
         <name lang="pt">Botão Pulsador Duplo  22mm  1na 1nf</name>

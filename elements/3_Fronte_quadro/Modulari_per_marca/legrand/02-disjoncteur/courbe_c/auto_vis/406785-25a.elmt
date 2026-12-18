@@ -1,19 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_y="4" type="element" version="0.80" link_type="simple" width="50" hotspot_x="5" height="210">
+<definition hotspot_y="4" type="element" version="0.80" link_type="simple" width="50" hotspot_x="5" height="210">
     <uuid uuid="{62643563-f385-4cb2-b4bc-11fb181e4775}" />
-    <names><name lang="it">Legrand 406785 - magnetotermico 25A C 6kA - Auto/vite</name>
+    <names>
+        <name lang="it">Legrand 406785 - magnetotermico 25A C 6kA - Auto/vite</name>
         <name lang="fr">406785 - Disjoncteur 25A C 6kA - Auto/Vis</name>
     </names>
     <elementInformations>
-        <elementInformation name="comment" show="1"></elementInformation>
+        <elementInformation name="comment" show="1" />
         <elementInformation name="designation" show="1">4067 85</elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
-        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
-        <elementInformation name="quantity" show="1"></elementInformation>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="quantity" show="1" />
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
-        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
         <elementInformation name="description" show="1">Disjoncteur Phase+Neutre DNX³4500 6kA Auto/Vis 1P+N 230V~ 25A courbe C - 1 module</elementInformation>
     </elementInformations>
     <informations>Arnaud Valmary</informations>
@@ -21,7 +22,7 @@
         <rect ry="0" x="0" y="0" width="40" rx="0" antialias="false" style="line-style:normal;line-weight:thin;filling:white;color:black" height="200" />
         <circle diameter="10" x="25" y="184" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <dynamic_text font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" z="3" Halignment="AlignLeft" x="0" y="-20" text_width="-1" text_from="ElementInfo" Valignment="AlignTop" uuid="{58b7ce38-810c-4865-8f14-ee41cd829a36}" frame="false">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <line x1="28" x2="32" length2="1.5" y1="187" y2="191" end1="none" length1="1.5" antialias="false" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" />
@@ -60,7 +61,7 @@
             <text>4067 85</text>
             <info_name>designation</info_name>
         </dynamic_text>
-        <text font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="3" y="23" text="&#xA;&#xA;&#xA;&#xA;&#xA;230V∿" />
+        <text font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="3" y="23" text="&#10;&#10;&#10;&#10;&#10;230V∿" />
         <text font="Sans Serif,1,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="31" y="31" text="N" />
         <line x1="37" x2="36" length2="1.5" y1="31" y2="32" end1="none" length1="1.5" antialias="false" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
         <line x1="36" x2="37" length2="1.5" y1="31" y2="32" end1="none" length1="1.5" antialias="false" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
@@ -90,9 +91,9 @@
         <dynamic_text font="Sans Serif,4,-1,5,25,0,0,0,0,0" rotation="0" z="61" Halignment="AlignLeft" x="0" y="50" text_width="-1" text_from="UserText" Valignment="AlignTop" uuid="{64bd90f5-9227-4c8a-b9af-0c89d568a812}" frame="false">
             <text>_</text>
         </dynamic_text>
-        <terminal orientation="n" x="10" y="0" />
-        <terminal orientation="n" x="30" y="0" />
-        <terminal orientation="s" x="30" y="200" />
-        <terminal orientation="s" x="10" y="200" />
+        <terminal orientation="n" x="10" y="0" uuid="{69c9ed21-30c1-5410-9719-44e2607ec011}" />
+        <terminal orientation="n" x="30" y="0" uuid="{ce66996c-c3b9-511d-b47b-1536e25710f4}" />
+        <terminal orientation="s" x="30" y="200" uuid="{368d9e3f-89d0-5576-8893-3af25d479540}" />
+        <terminal orientation="s" x="10" y="200" uuid="{c1c631cf-c77a-5f62-ac0c-157c230c6aa3}" />
     </description>
 </definition>

@@ -1,4 +1,4 @@
-<definition width="510" version="0.4" hotspot_x="36" hotspot_y="50" height="100" type="element" ic="true" link_type="master">
+<definition width="510" version="0.4" hotspot_x="36" hotspot_y="51" height="110" type="element" ic="true" link_type="master">
     <uuid uuid="{26a6bb5d-0a92-583e-9ddb-b2c84ff79466}" />
     <names>
         <name lang="ar">Wago 750-430</name>
@@ -22,6 +22,9 @@
 		Author: RDS for QelectroTech
 		Ref: K750-430
     </informations>
+    <kindInformations>
+        <kindInformation name="type">coil</kindInformation>
+    </kindInformations>
     <description>
         <text x="375" y="27" size="4" text="DI8" />
         <text x="74" y="28" size="4" text="DI 3" />

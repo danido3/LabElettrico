@@ -1,4 +1,4 @@
-<definition height="60" version="0.5" width="101" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
+<definition height="60" version="0.5" width="110" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
     <uuid uuid="{cf2f647b-3365-5b2a-8d39-cce65d4ad8e0}" />
     <names>
         <name lang="en">Distributor 4 / 2 control, controlled by push button</name>

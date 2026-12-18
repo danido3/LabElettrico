@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition width="81" hotspot_x="40" type="element" link_type="simple" height="70" hotspot_y="36" version="0.51">
+<definition width="90" hotspot_x="40" type="element" link_type="simple" height="70" hotspot_y="36" version="0.51">
     <uuid uuid="{e468772f-6ceb-52e1-a851-4517d2f5edbe}" />
-    <names><name lang="it">Sensore induttivo Balluff BES 516-324-G-E5-C-S49 (BES00P7)</name>
+    <names>
+        <name lang="it">Sensore induttivo Balluff BES 516-324-G-E5-C-S49 (BES00P7)</name>
         <name lang="en">BES 516-324-G-E5-C-S49 (BES00P7)</name>
     </names>
     <elementInformations>

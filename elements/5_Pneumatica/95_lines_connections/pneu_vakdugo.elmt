@@ -1,4 +1,4 @@
-<definition hotspot_x="15" version="0.70" hotspot_y="20" width="30" link_type="simple" type="element" height="33">
+<definition hotspot_x="15" version="0.70" hotspot_y="20" width="30" link_type="simple" type="element" height="40">
     <uuid uuid="{d62b14e5-1aa0-5d14-bc0a-fe987402275c}" />
     <names>
         <name lang="fr">Bouchon pneumatique</name>

@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_y="10" orientation="dyyy" version="0.70" width="80" link_type="simple" type="element" hotspot_x="40" height="32">
+<definition hotspot_y="10" orientation="dyyy" version="0.70" width="80" link_type="simple" type="element" hotspot_x="40" height="40">
     <uuid uuid="{856d18ef-e748-5fc1-a739-99091066e82c}" />
-    <names><name lang="it">Presa WEG TEWD-32P4H6E53</name>
+    <names>
+        <name lang="it">Presa WEG TEWD-32P4H6E53</name>
         <name lang="pt">TEWD-32P4H6E53</name>
     </names>
     <elementInformations>

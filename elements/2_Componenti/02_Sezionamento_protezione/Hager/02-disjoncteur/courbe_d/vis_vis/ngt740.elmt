@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition width="52" height="70" hotspot_x="20" hotspot_y="40" link_type="master" version="0.80" type="element">
+<definition width="60" height="70" hotspot_x="20" hotspot_y="40" link_type="master" version="0.80" type="element">
     <uuid uuid="{6f316678-48dd-5d90-965e-e5dd207ad858}" />
-    <names><name lang="it">Magnetotermico Hager NGT740 40A</name>
+    <names>
+        <name lang="it">Magnetotermico Hager NGT740 40A</name>
         <name lang="fr">NGT740 40A</name>
     </names>
     <kindInformations>

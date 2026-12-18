@@ -1,4 +1,4 @@
-<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="41">
+<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="50">
     <uuid uuid="{1d7a5580-6432-5335-a04f-8f257390ebd3}" />
     <names>
         <name lang="pt">CONTATOR CWMC9-10-30X26  9 A / (AC-6b - T = 55°C) 16 A</name>

@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="40" height="20" hotspot_x="20" hotspot_y="10">
+<definition version="0.100.0" type="element" link_type="simple" width="50" height="20" hotspot_x="21" hotspot_y="10">
     <uuid uuid="{f1984276-4b4e-57f8-9bea-5c09ed162214}" />
-    <names><name lang="it">Interruttore differenziale (orizzontale)</name>
+    <names>
+        <name lang="it">Interruttore differenziale (orizzontale)</name>
         <name lang="en">Differential switch (horizontal)</name>
         <name lang="fr">Interrupteur différentiel (horizontal)</name>
         <name lang="sl">Zaščitno stikalo na diferenčni tok (RCD) (vodoravno)</name>

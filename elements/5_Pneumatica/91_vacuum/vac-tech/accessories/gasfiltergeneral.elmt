@@ -1,4 +1,4 @@
-<definition hotspot_x="20" height="61" type="element" hotspot_y="30" version="0.80" link_type="simple" width="40">
+<definition hotspot_x="20" height="70" type="element" hotspot_y="31" version="0.80" link_type="simple" width="40">
     <uuid uuid="{1f9679da-58ef-5758-8d20-e7774c5b3a6d}" />
     <names>
         <name lang="en">Gas filter, general</name>

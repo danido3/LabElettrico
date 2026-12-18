@@ -1,4 +1,4 @@
-<definition width="90" height="35" link_type="simple" hotspot_x="24" hotspot_y="20" version="0.80" type="element">
+<definition width="90" height="40" link_type="simple" hotspot_x="24" hotspot_y="20" version="0.80" type="element">
     <uuid uuid="{fb246caf-ea29-56ab-9f3a-da1633550eaa}" />
     <names>
         <name lang="pt">Termopar</name>

@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition link_type="master" hotspot_y="70" height="161" orientation="dyyy" version="0.70" width="780" hotspot_x="365" type="element">
+<definition link_type="master" hotspot_y="71" height="170" orientation="dyyy" version="0.70" width="780" hotspot_x="365" type="element">
     <uuid uuid="{a3551385-b30d-543c-84ef-df9fb78668f3}" />
-    <names><name lang="it">Avviatore statico WEG SSW070130T5SZ</name>
+    <names>
+        <name lang="it">Avviatore statico WEG SSW070130T5SZ</name>
         <name lang="pt">SSW070130T5SZ</name>
     </names>
     <kindInformations>

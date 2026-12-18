@@ -1,4 +1,4 @@
-<definition type="element" width="132" height="320" version="0.70" orientation="dyyy" link_type="simple" hotspot_x="70" hotspot_y="130">
+<definition type="element" width="140" height="320" version="0.70" orientation="dyyy" link_type="simple" hotspot_x="70" hotspot_y="130">
     <uuid uuid="{676891d3-355a-5eaf-af60-f5dc887d96d0}" />
     <names>
         <name lang="pt">DIGITAL STEPPER  DRIVE DM860D</name>

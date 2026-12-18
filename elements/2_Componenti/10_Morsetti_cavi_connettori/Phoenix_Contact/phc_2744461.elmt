@@ -1,4 +1,4 @@
-<definition height="106" width="120" hotspot_x="45" version="0.100.0" link_type="simple" type="element" hotspot_y="30">
+<definition height="110" width="120" hotspot_x="45" version="0.100.0" link_type="simple" type="element" hotspot_y="30">
     <uuid uuid="{0afaf005-bfe5-535d-b78e-6a3e36074a33}" />
     <names>
         <name lang="en">Interface converter Phoenix Contact 2744461</name>

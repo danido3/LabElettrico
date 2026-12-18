@@ -1,4 +1,4 @@
-<definition version="0.80" link_type="simple" hotspot_x="5" hotspot_y="5" width="210" height="210" type="element">
+<definition version="0.80" link_type="simple" hotspot_x="5" hotspot_y="5" width="220" height="220" type="element">
     <uuid uuid="{aa026f8d-7cf7-4b74-9a56-bb0fd594dc3b}" />
     <names>
         <name lang="pt">Régua TDS Autotec 45°</name>

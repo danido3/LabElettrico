@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition width="52" height="70" hotspot_x="20" hotspot_y="40" link_type="master" version="0.80" type="element">
+<definition width="60" height="70" hotspot_x="20" hotspot_y="40" link_type="master" version="0.80" type="element">
     <uuid uuid="{d0f2758a-ad06-5ee6-97fd-b85ee9ff04cb}" />
-    <names><name lang="it">Magnetotermico Hager NGT701 1A</name>
+    <names>
+        <name lang="it">Magnetotermico Hager NGT701 1A</name>
         <name lang="fr">NGT701  1A</name>
     </names>
     <kindInformations>

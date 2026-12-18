@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition height="50" link_type="simple" hotspot_y="25" version="0.70" hotspot_x="20" type="element" width="41" orientation="dyyy">
+<definition height="50" link_type="simple" hotspot_y="25" version="0.70" hotspot_x="20" type="element" width="50" orientation="dyyy">
     <uuid uuid="{5b1b30e8-02ba-5d50-86a6-28169a10ff4c}" />
-    <names><name lang="it">Comando WEG CSW-BESGS WH</name>
+    <names>
+        <name lang="it">Comando WEG CSW-BESGS WH</name>
         <name lang="pt">CSW-BESGS WH </name>
     </names>
     <elementInformations>

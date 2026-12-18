@@ -1,4 +1,4 @@
-<definition hotspot_x="10" hotspot_y="34" width="25" version="0.80" type="element" height="70" link_type="slave">
+<definition hotspot_x="10" hotspot_y="34" width="30" version="0.80" type="element" height="70" link_type="slave">
     <uuid uuid="{629f790e-887b-51cf-8673-a142afc49f2c}" />
     <names>
         <name lang="pt">CONTATO ABERTO NF</name>

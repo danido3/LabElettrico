@@ -1,26 +1,27 @@
-<?xml version="1.0" encoding="UTF-8"?><definition link_type="simple" hotspot_y="4" height="210" width="50" type="element" version="0.80" hotspot_x="5">
+<definition link_type="simple" hotspot_y="4" height="210" width="50" type="element" version="0.80" hotspot_x="5">
     <uuid uuid="{e175746e-6038-41e4-8efd-5704cbec34fd}" />
-    <names><name lang="it">Legrand 412408 - relè passo-passo temporizzato 1P 16A 250V - 1F 230V</name>
+    <names>
+        <name lang="it">Legrand 412408 - relè passo-passo temporizzato 1P 16A 250V - 1F 230V</name>
         <name lang="fr">412408 - Télérupteur temporisé 1P 16A 250V - 1F 230V</name>
     </names>
     <elementInformations>
-        <elementInformation name="comment" show="1"></elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="label" show="1" />
         <elementInformation name="description" show="1">Télérupteur CX³ standard avec bornes à vis 1P 16A 250V~ contact 1F - tension commande 230V~ - 1 module</elementInformation>
         <elementInformation name="designation" show="1">4124 08</elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
-        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
-        <elementInformation name="quantity" show="1"></elementInformation>
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="quantity" show="1" />
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
-        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
     </elementInformations>
-    <informations></informations>
+    <informations />
     <description>
         <rect height="200" style="line-style:normal;line-weight:thin;filling:white;color:black" rx="0" x="0" width="40" antialias="false" y="0" ry="0" />
         <dynamic_text font="Sans Serif,6,-1,5,50,0,0,0,0,0" uuid="{58b7ce38-810c-4865-8f14-ee41cd829a36}" text_width="-1" x="0" frame="false" rotation="0" Valignment="AlignTop" y="-20" text_from="ElementInfo" Halignment="AlignLeft" z="2">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <line end2="none" y2="150" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" length2="1.5" x1="0" y1="150" x2="40" end1="none" length1="1" />
@@ -92,10 +93,11 @@
             <text>4124 08</text>
             <info_name>designation</info_name>
         </dynamic_text>
-        <text text="50Hz&#xA;230V~" font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" x="2" rotation="0" y="38" />
-        <terminal x="30" orientation="s" y="200" />
-        <terminal x="35" orientation="e" y="170" />
-        <terminal x="30" orientation="n" y="0" />
-        <terminal x="10" orientation="s" y="200" />
+        <text text="50Hz&#10;230V~" font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" x="2" rotation="0" y="38" />
+        <terminal x="30" orientation="s" y="200" uuid="{579da662-8b6a-5e05-9cc6-72a3977be4a1}" />
+        <line x1="35" y1="170" x2="40" y2="170" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" orientation="e" y="170" uuid="{d8b59a66-54de-5aed-aa18-8cd24fa20d31}" />
+        <terminal x="30" orientation="n" y="0" uuid="{e1ef0c00-9820-584e-a00a-4ea16dfc50f5}" />
+        <terminal x="10" orientation="s" y="200" uuid="{27c2ebdd-b886-5f8f-bfa8-50888598647b}" />
     </description>
 </definition>

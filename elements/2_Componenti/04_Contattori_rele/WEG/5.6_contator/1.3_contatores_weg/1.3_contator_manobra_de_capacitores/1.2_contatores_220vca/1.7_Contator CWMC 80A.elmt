@@ -1,4 +1,4 @@
-<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="41">
+<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="50">
     <uuid uuid="{8183de92-bee7-5ba2-a93a-c42d6b4199e8}" />
     <names>
         <name lang="pt">CONTATOR CWMC80-10-30X26 80 A / (AC-6b - T = 55°C) 93 A </name>

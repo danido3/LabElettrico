@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="112" height="184" link_type="thumbnail" type="element" hotspot_x="56" hotspot_y="92">
+<definition version="0.90" width="120" height="190" link_type="thumbnail" type="element" hotspot_x="56" hotspot_y="92">
     <uuid uuid="{f576db74-78b2-5c60-9326-6ebf264ecddc}" />
-    <names><name lang="it">Scaricatore SPD Siemens 5SD7473-1 tipo 2 UC 600V AC moduli estraibili 3P, schema 3+0 per sistemi IT senza neutro, con contatto di segnalazione remota</name>
+    <names>
+        <name lang="it">Scaricatore SPD Siemens 5SD7473-1 tipo 2 UC 600V AC moduli estraibili 3P, schema 3+0 per sistemi IT senza neutro, con contatto di segnalazione remota</name>
         <name lang="en">5SD7473-1 Überspannungsableiter Typ 2 UC 600V AC Schutzbausteine steckbar 3-polig, 3+0 Schaltung für IT-Systeme ohne MITG. N-Leiter mit Fernmeldekontakt</name>
         <name lang="de">5SD7473-1 Überspannungsableiter Typ 2 UC 600V AC Schutzbausteine steckbar 3-polig, 3+0 Schaltung für IT-Systeme ohne MITG. N-Leiter mit Fernmeldekontakt</name>
     </names>
@@ -33,7 +34,8 @@
         <line x1="-54" x2="54" y1="45" y2="45" style="line-style:normal;line-weight:normal;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="-18" x2="-18" y1="-45" y2="45" style="line-style:normal;line-weight:normal;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="18" x2="18" y1="-45" y2="45" style="line-style:normal;line-weight:normal;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
-        <terminal x="-36" y="90" type="Generic" name="L1" uuid="{0f633cff-cce3-4d6c-9ab6-cb472e122828}" orientation="s" />
+        <line x1="-36" y1="90" x2="-40" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-40" y="90" type="Generic" name="L1" uuid="{0f633cff-cce3-4d6c-9ab6-cb472e122828}" orientation="s" />
         <circle x="-43" y="65" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
         <line x1="-40.059" y1="67.941" x2="-31.941" y2="76.059" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="-38.475" y1="74.475" x2="-33.525" y2="69.525" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
@@ -54,14 +56,16 @@
         <line x1="-3.5" y1="72" x2="3.5" y2="72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="0" y1="68.5" x2="0" y2="75.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <text text="L2" x="-5.5" y="59" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
-        <terminal x="36" y="-90" type="Generic" name="⏚" uuid="{3f4aafd2-b3da-429e-94a8-24877d32721e}" orientation="n" />
+        <line x1="36" y1="-90" x2="40" y2="-90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" y="-90" type="Generic" name="⏚" uuid="{3f4aafd2-b3da-429e-94a8-24877d32721e}" orientation="n" />
         <circle x="29" y="-79" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
         <line x1="31.941" y1="-76.059" x2="40.059" y2="-67.941" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="33.525" y1="-69.525" x2="38.475" y2="-74.475" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="32.5" y1="-72" x2="39.5" y2="-72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="36" y1="-75.5" x2="36" y2="-68.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <text text="⏚" x="33" y="-53" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
-        <terminal x="36" y="90" type="Generic" name="L3" uuid="{95aea91b-892c-4372-ae4f-f754116510f9}" orientation="s" />
+        <line x1="36" y1="90" x2="40" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" y="90" type="Generic" name="L3" uuid="{95aea91b-892c-4372-ae4f-f754116510f9}" orientation="s" />
         <circle x="29" y="65" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
         <line x1="31.941" y1="67.941" x2="40.059" y2="76.059" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="33.525" y1="74.475" x2="38.475" y2="69.525" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />

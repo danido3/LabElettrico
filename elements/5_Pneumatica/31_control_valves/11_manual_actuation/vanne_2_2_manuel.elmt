@@ -1,4 +1,4 @@
-<definition width="100" version="0.3" hotspot_x="70" hotspot_y="50" height="70" type="element">
+<definition width="100" version="0.3" hotspot_x="70" hotspot_y="51" height="80" type="element">
     <uuid uuid="{422432b2-2721-50eb-b89a-9cc86e03789f}" />
     <names>
         <name lang="en">2/2-way stop valve</name>

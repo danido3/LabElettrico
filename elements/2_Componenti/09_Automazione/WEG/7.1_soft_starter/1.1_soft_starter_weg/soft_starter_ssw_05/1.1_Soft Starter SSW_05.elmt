@@ -1,4 +1,4 @@
-<definition type="element" height="151" link_type="simple" width="480" hotspot_x="110" hotspot_y="70" version="0.80">
+<definition type="element" height="160" link_type="simple" width="480" hotspot_x="110" hotspot_y="71" version="0.80">
     <uuid uuid="{1369806e-b560-5675-9028-263767a5b410}" />
     <names>
         <name lang="pt">Soft Starter SSW-05</name>

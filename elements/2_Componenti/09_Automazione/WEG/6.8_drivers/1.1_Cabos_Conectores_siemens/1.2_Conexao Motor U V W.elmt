@@ -1,4 +1,4 @@
-<definition height="70" hotspot_y="34" type="element" version="0.90" width="35" link_type="simple" hotspot_x="10">
+<definition height="70" hotspot_y="34" type="element" version="0.90" width="40" link_type="simple" hotspot_x="10">
     <uuid uuid="{2f40001e-bd4f-5ad7-879e-5e99e2506871}" />
     <names>
         <name lang="pt">CONEXÃO MOTOR</name>

@@ -1,4 +1,4 @@
-<definition link_type="simple" hotspot_x="30" hotspot_y="10" type="element" width="60" version="0.80" height="20">
+<definition link_type="simple" hotspot_x="31" hotspot_y="10" type="element" width="70" version="0.80" height="20">
     <uuid uuid="{da831809-9c37-50ad-ad5b-6f7979cd666a}" />
     <names>
         <name lang="pt">RESISTOR</name>

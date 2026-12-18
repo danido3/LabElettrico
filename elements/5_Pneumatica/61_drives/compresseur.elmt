@@ -1,4 +1,4 @@
-<definition height="50" version="0.5" width="53" hotspot_x="10" type="element" link_type="simple" hotspot_y="36">
+<definition height="50" version="0.5" width="60" hotspot_x="10" type="element" link_type="simple" hotspot_y="36">
     <uuid uuid="{aef1c1cf-2e8e-52f5-91b1-05230af057ae}" />
     <names>
         <name lang="en">Compressor</name>

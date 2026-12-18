@@ -1,15 +1,23 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.80" width="50" hotspot_y="4" type="element" hotspot_x="8" orientation="dyyy" link_type="simple" height="10">
-    <uuid uuid="{29045a11-9835-4285-8925-e897dc0cb0f5}" />
-    <names><name lang="it">Legrand 037547 - pettine blocco vite 3 livelli 5mm blu (4/12)</name>
+<definition version="0.80" width="50" hotspot_y="4" type="element" hotspot_x="8" orientation="dyyy" link_type="simple" height="10">
+    <uuid uuid="{46b387a3-7a52-5578-80fc-821eb2726895}" />
+    <names>
+        <name lang="it">Legrand 037547 - pettine blocco vite 3 livelli 5mm blu (4/12)</name>
         <name lang="fr">037547 - Peigne bloc vis 3 étages 5mm Bleu (4/12)</name>
     </names>
     <elementInformations />
-    <informations></informations>
+    <informations />
     <description>
         <rect rx="0" width="37" style="line-style:normal;line-weight:thin;filling:HTMLBrownMaroon;color:black" x="-2" y="-2" ry="0" antialias="false" height="4" />
-        <terminal x="11" y="0" orientation="w" />
-        <terminal x="22" y="0" orientation="w" />
-        <terminal x="0" y="0" orientation="w" />
-        <terminal x="33" y="0" orientation="e" />
+        <line x1="11" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="10" y="0" orientation="w" uuid="{79c4a7f5-1d0d-5134-a9db-1f44ed7c1dda}" />
+        <line x1="22" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="20" y="0" orientation="w" uuid="{5092f841-c225-5c65-9155-4f4e6aa9fe52}" />
+        <terminal x="0" y="0" orientation="w" uuid="{413001c0-d1ae-5fa5-965e-a699099d9afc}" />
+        <line x1="33" y1="0" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="30" y="0" orientation="e" uuid="{c6ba077f-8b67-5d19-926a-895bdcb50f67}" />
+        <dynamic_text x="-2" y="-18" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{106d63b2-f775-567e-80b0-abdd0e031160}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

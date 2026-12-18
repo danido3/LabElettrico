@@ -1,4 +1,4 @@
-<definition width="290" version="0.4" hotspot_x="82" hotspot_y="50" height="100" type="element" ic="true" link_type="master">
+<definition width="290" version="0.4" hotspot_x="82" hotspot_y="50" height="110" type="element" ic="true" link_type="master">
     <uuid uuid="{c5c5d928-ec7e-5908-93b8-79230209dfce}" />
     <names>
         <name lang="ar">Wago 750-881</name>
@@ -22,6 +22,9 @@
 		Author: RDS for QelectroTech
 		Ref: 750-881
     </informations>
+    <kindInformations>
+        <kindInformation name="type">coil</kindInformation>
+    </kindInformations>
     <description>
         <text x="39" y="30" size="4" text="-" />
         <rect width="220" x="-31" y="-40" antialias="false" height="80" style="line-style:normal;line-weight:normal;filling:none;color:black" />

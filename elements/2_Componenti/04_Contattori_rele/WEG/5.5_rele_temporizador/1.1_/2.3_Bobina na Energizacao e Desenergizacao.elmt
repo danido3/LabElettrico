@@ -1,4 +1,4 @@
-<definition type="element" height="50" link_type="master" hotspot_x="20" hotspot_y="23" width="41" version="0.80">
+<definition type="element" height="50" link_type="master" hotspot_x="20" hotspot_y="23" width="50" version="0.80">
     <uuid uuid="{751bc7bd-5a56-5951-acfd-0c1cba61f30f}" />
     <names>
         <name lang="pt">BOBINA  NA  ENERGIZAÇÃO E DESENERGIZAÇÃO</name>

@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_x="20" height="60" version="0.70" hotspot_y="21" link_type="simple" type="element" width="45" orientation="dyyy">
+<definition hotspot_x="20" height="60" version="0.70" hotspot_y="21" link_type="simple" type="element" width="50" orientation="dyyy">
     <uuid uuid="{a36d4c3f-a308-57f7-b876-2b3df8623b4c}" />
-    <names><name lang="it">Comando WEG CSW-CK3F45 WH</name>
+    <names>
+        <name lang="it">Comando WEG CSW-CK3F45 WH</name>
         <name lang="pt">CSW-CK3F45 WH</name>
     </names>
     <elementInformations>

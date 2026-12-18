@@ -1,4 +1,4 @@
-<definition version="0.90" link_type="master" type="element" height="50" hotspot_x="20" width="41" hotspot_y="27">
+<definition version="0.90" link_type="master" type="element" height="50" hotspot_x="20" width="50" hotspot_y="27">
     <uuid uuid="{70ee3878-9673-58be-b47f-f2d969cf425a}" />
     <names>
         <name lang="pt">MINI CONTATOR CWCA0-40-00V26</name>

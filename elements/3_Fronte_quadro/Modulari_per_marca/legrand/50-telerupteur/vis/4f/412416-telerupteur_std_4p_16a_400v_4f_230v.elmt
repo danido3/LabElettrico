@@ -1,25 +1,26 @@
-<?xml version="1.0" encoding="UTF-8"?><definition link_type="simple" version="0.80" hotspot_x="5" type="element" height="210" width="90" hotspot_y="4">
+<definition link_type="simple" version="0.80" hotspot_x="5" type="element" height="210" width="90" hotspot_y="4">
     <uuid uuid="{634a66dc-079b-4429-ac4d-1ce8a41e9647}" />
-    <names><name lang="it">Legrand 412416 - relè passo-passo temporizzato 4P 16A 250V - 4F 230V</name>
+    <names>
+        <name lang="it">Legrand 412416 - relè passo-passo temporizzato 4P 16A 250V - 4F 230V</name>
         <name lang="fr">412416 - Télérupteur temporisé 4P 16A 250V - 4F 230V</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Télérupteur CX³ standard avec bornes à vis 4P 16A 400V~ contact 4F - tension commande 230V~ - 2 modules</elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
-        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
-        <elementInformation name="comment" show="1"></elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
-        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
-        <elementInformation name="quantity" show="1"></elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="label" show="1" />
         <elementInformation name="designation" show="1">4124 16</elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
+        <elementInformation name="plant" show="1" />
     </elementInformations>
-    <informations></informations>
+    <informations />
     <description>
         <dynamic_text text_width="-1" rotation="0" Valignment="AlignTop" Halignment="AlignLeft" x="0" uuid="{58b7ce38-810c-4865-8f14-ee41cd829a36}" z="1" text_from="ElementInfo" frame="false" y="-20" font="Sans Serif,6,-1,5,50,0,0,0,0,0">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <dynamic_text text_width="-1" rotation="0" Valignment="AlignTop" Halignment="AlignLeft" x="0" uuid="{64bd90f5-9227-4c8a-b9af-0c89d568a812}" z="2" text_from="UserText" frame="false" y="50" font="Sans Serif,4,-1,5,25,0,0,0,0,0">
@@ -95,7 +96,7 @@
         <line y1="9" end2="none" antialias="false" x1="50" x2="50" length2="1.5" y2="13" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" length1="1.5" />
         <line y1="11" end2="none" antialias="false" x1="28" x2="32" length2="1.5" y2="11" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" length1="1.5" />
         <line y1="11" end2="none" antialias="false" x1="48" x2="52" length2="1.5" y2="11" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" length1="1.5" />
-        <text rotation="0" text="50Hz&#xA;230V~" color="#000000" x="3" y="23" font="Sans Serif,2,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" text="50Hz&#10;230V~" color="#000000" x="3" y="23" font="Sans Serif,2,-1,5,50,0,0,0,0,0" />
         <text rotation="0" text="1" color="#000000" x="1" y="7" font="Sans Serif,5,-1,5,50,0,0,0,0,0" />
         <circle antialias="true" x="5" diameter="10" style="line-style:normal;line-weight:normal;filling:none;color:black" y="6" />
         <line y1="9" end2="none" antialias="false" x1="8" x2="12" length2="1.5" y2="13" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" length1="1.5" />
@@ -141,15 +142,19 @@
         <line y1="187" end2="none" antialias="false" x1="12" x2="8" length2="1.5" y2="191" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" length1="1.5" />
         <line y1="187" end2="none" antialias="false" x1="10" x2="10" length2="1.5" y2="191" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" length1="1.5" />
         <line y1="189" end2="none" antialias="false" x1="8" x2="12" length2="1.5" y2="189" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" length1="1.5" />
-        <terminal x="30" orientation="s" y="175" />
-        <terminal x="70" orientation="n" y="0" />
-        <terminal x="5" orientation="w" y="170" />
-        <terminal x="10" orientation="s" y="200" />
-        <terminal x="70" orientation="s" y="200" />
-        <terminal x="30" orientation="n" y="0" />
-        <terminal x="10" orientation="n" y="0" />
-        <terminal x="50" orientation="n" y="0" />
-        <terminal x="50" orientation="s" y="175" />
-        <terminal x="75" orientation="e" y="170" />
+        <line x1="30" y1="175" x2="30" y2="180" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="30" orientation="s" y="180" uuid="{2e56069e-2d1d-5d43-b359-4e1039c5083c}" />
+        <terminal x="70" orientation="n" y="0" uuid="{501c16b9-18be-5e6f-90db-da680ae7ff4f}" />
+        <line x1="5" y1="170" x2="0" y2="170" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="0" orientation="w" y="170" uuid="{3b27d358-b703-5ae1-b459-fc5373213a11}" />
+        <terminal x="10" orientation="s" y="200" uuid="{de1dd1af-76f5-522e-8993-5afbf959f378}" />
+        <terminal x="70" orientation="s" y="200" uuid="{45bf2168-3bcc-5129-ac74-8a69769a01ef}" />
+        <terminal x="30" orientation="n" y="0" uuid="{807d4c51-21b3-567f-b022-4f6eaf120b09}" />
+        <terminal x="10" orientation="n" y="0" uuid="{c5be0883-26a2-5eb3-bbae-948a2e77b59b}" />
+        <terminal x="50" orientation="n" y="0" uuid="{b533d874-177e-5407-9336-4a2abe0be2fd}" />
+        <line x1="50" y1="175" x2="50" y2="180" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="50" orientation="s" y="180" uuid="{c0e24d8b-7fa6-54bc-bf78-41525989c04f}" />
+        <line x1="75" y1="170" x2="80" y2="170" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="80" orientation="e" y="170" uuid="{abbb1743-1cf5-5196-9119-fd8e59c21740}" />
     </description>
 </definition>

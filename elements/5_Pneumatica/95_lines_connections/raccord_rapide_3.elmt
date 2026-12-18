@@ -1,4 +1,4 @@
-<definition height="30" version="0.5" width="60" hotspot_x="14" type="element" link_type="simple" hotspot_y="15">
+<definition height="30" version="0.5" width="70" hotspot_x="14" type="element" link_type="simple" hotspot_y="15">
     <uuid uuid="{52484370-c651-5d17-8688-ccb99c2be001}" />
     <names>
         <name lang="en">Quick coupling with check valve</name>
@@ -27,6 +27,7 @@ License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
         <line y1="0" end2="none" length2="1.5" x1="-10" end1="none" x2="40" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <terminal x="-10" y="0" orientation="w" uuid="{4b6128f2-d5fd-51c5-b53d-2380d6fca702}" />
         <terminal x="40" y="0" orientation="e" uuid="{47eae2ff-bec8-5003-b7ec-ed7bb3bde4ca}" />
-        <terminal x="40" y="0" orientation="e" uuid="{92a5b926-a5ad-5ad8-ab5c-7eb4a6893be3}" />
+        <line x1="40" y1="0" x2="50" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="50" y="0" orientation="e" uuid="{92a5b926-a5ad-5ad8-ab5c-7eb4a6893be3}" />
     </description>
 </definition>

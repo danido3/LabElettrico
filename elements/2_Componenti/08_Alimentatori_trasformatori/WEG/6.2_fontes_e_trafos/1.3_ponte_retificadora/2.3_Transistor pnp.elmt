@@ -1,4 +1,4 @@
-<definition link_type="simple" hotspot_x="10" version="0.80" hotspot_y="20" type="element" height="41" width="41">
+<definition link_type="simple" hotspot_x="11" version="0.80" hotspot_y="21" type="element" height="50" width="50">
     <uuid uuid="{73df7028-66ba-501c-978a-8ea9be6f1903}" />
     <names>
         <name lang="pt">Transistor pnp</name>

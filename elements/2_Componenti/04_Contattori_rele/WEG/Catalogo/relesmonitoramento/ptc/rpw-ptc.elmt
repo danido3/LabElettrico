@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition height="161" type="element" link_type="simple" version="0.70" width="340" hotspot_x="165" hotspot_y="80" orientation="dyyy">
+<definition height="170" type="element" link_type="simple" version="0.70" width="340" hotspot_x="165" hotspot_y="81" orientation="dyyy">
     <uuid uuid="{b3c74a9a-f3ce-515e-9bcb-4369184cd25a}" />
-    <names><name lang="it">Relè WEG RPW-PTCE05</name>
+    <names>
+        <name lang="it">Relè WEG RPW-PTCE05</name>
         <name lang="pt">RPW-PTCE05</name>
     </names>
     <elementInformations>

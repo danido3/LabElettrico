@@ -1,4 +1,4 @@
-<definition type="element" width="53" height="70" link_type="simple" hotspot_x="30" hotspot_y="34" version="0.90">
+<definition type="element" width="60" height="80" link_type="simple" hotspot_x="30" hotspot_y="34" version="0.90">
     <uuid uuid="{36bcca24-ba08-57e4-ac94-d0dd93197980}" />
     <names>
         <name lang="pt">PRESSOSTATO NA</name>
@@ -32,7 +32,8 @@
         <line x2="-5" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" y1="0" length2="1.5" y2="0" antialias="false" x1="-7" />
         <line x2="-1" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" y1="0" length2="1.5" y2="0" antialias="false" x1="-3" />
         <terminal x="10" y="30" type="Generic" name="" uuid="{a9726cda-d7c6-543a-b6f7-097ef66cc6b4}" orientation="s" />
-        <terminal x="10" y="30" type="Generic" name="" uuid="{5f0b0b76-3ac2-5ed4-b4a8-aab34b65a108}" orientation="s" />
+        <line x1="10" y1="30" x2="10" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="10" y="40" type="Generic" name="" uuid="{5f0b0b76-3ac2-5ed4-b4a8-aab34b65a108}" orientation="s" />
         <terminal x="10" y="-30" type="Generic" name="" uuid="{6c0be074-ca28-5a9f-9e0c-8223438bb63a}" orientation="n" />
         <dynamic_text x="25" y="-34" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{70111dd3-0c7e-533a-9279-13c6d2a2e98e}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text />

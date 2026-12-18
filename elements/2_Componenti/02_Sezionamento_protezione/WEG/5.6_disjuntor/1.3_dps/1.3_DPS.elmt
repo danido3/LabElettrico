@@ -1,4 +1,4 @@
-<definition width="123" version="0.80" link_type="master" hotspot_x="70" height="70" hotspot_y="34" type="element">
+<definition width="130" version="0.80" link_type="master" hotspot_x="70" height="70" hotspot_y="34" type="element">
     <uuid uuid="{1d8b4ab0-9d18-52b4-a6cf-48d4562efede}" />
     <names>
         <name lang="pt">Dispositivo de proteção contra surtos DPS</name>

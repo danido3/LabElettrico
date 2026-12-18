@@ -1,4 +1,4 @@
-<definition hotspot_y="60" version="0.51" height="121" link_type="simple" type="element" orientation="dyyy" width="430" hotspot_x="215">
+<definition hotspot_y="61" version="0.51" height="130" link_type="simple" type="element" orientation="dyyy" width="430" hotspot_x="215">
     <uuid uuid="{1c9d520c-6b74-5f53-8f2b-0a00be2c631d}" />
     <names>
         <name lang="pt">Relé fata de fase</name>

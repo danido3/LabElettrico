@@ -1,4 +1,4 @@
-<definition hotspot_y="37" version="0.80" type="element" height="70" width="61" link_type="simple" hotspot_x="30">
+<definition hotspot_y="37" version="0.80" type="element" height="70" width="70" link_type="simple" hotspot_x="30">
     <uuid uuid="{fbec15e5-760b-591c-9012-2fa0e996f859}" />
     <names>
         <name lang="pt">DISJUNTOR TRIFÁSICO</name>

@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition width="124" type="element" hotspot_x="60" link_type="master" version="0.5" hotspot_y="51" height="90">
+<definition width="130" type="element" hotspot_x="60" link_type="master" version="0.5" hotspot_y="51" height="90">
     <uuid uuid="{8003574c-0718-5654-b2e6-f3515021f0b7}" />
-    <names><name lang="it">Magnetotermico Eaton PKE32/XTUCP-36 (168972)</name>
+    <names>
+        <name lang="it">Magnetotermico Eaton PKE32/XTUCP-36 (168972)</name>
         <name lang="en">PKE32/XTUCP-36 (168972)</name>
     </names>
     <kindInformations>

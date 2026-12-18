@@ -1,4 +1,4 @@
-<definition type="element" version="0.80" height="60" width="61" link_type="simple" hotspot_x="10" hotspot_y="25">
+<definition type="element" version="0.80" height="60" width="70" link_type="simple" hotspot_x="10" hotspot_y="25">
     <uuid uuid="{67d30e39-23d3-54bf-823a-3c994c88f688}" />
     <names>
         <name lang="pt">Resistência</name>

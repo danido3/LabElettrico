@@ -1,4 +1,4 @@
-<definition height="60" link_type="master" hotspot_y="30" version="0.70" hotspot_x="60" type="element" width="93" orientation="dyyy">
+<definition height="60" link_type="master" hotspot_y="30" version="0.70" hotspot_x="60" type="element" width="100" orientation="dyyy">
     <uuid uuid="{4e47a72e-7e5c-5c66-a330-1ec5c7cc5856}" />
     <names>
         <name lang="pt">Botão de emergencia duplo</name>

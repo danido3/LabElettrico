@@ -1,4 +1,4 @@
-<definition hotspot_x="25" height="41" type="element" hotspot_y="30" version="0.80" link_type="simple" width="50">
+<definition hotspot_x="25" height="50" type="element" hotspot_y="30" version="0.80" link_type="simple" width="50">
     <uuid uuid="{6259229c-c96d-5da2-9727-acb4bcc05940}" />
     <names>
         <name lang="en">Vacuum bell jar</name>

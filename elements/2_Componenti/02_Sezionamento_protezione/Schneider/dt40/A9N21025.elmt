@@ -1,4 +1,4 @@
-<definition width="51" type="element" hotspot_x="20" link_type="master" hotspot_y="40" height="70" version="0.80">
+<definition width="60" type="element" hotspot_x="20" link_type="master" hotspot_y="40" height="70" version="0.80">
     <uuid uuid="{8b9a0cb5-bd72-5df2-9d21-872bc146fa9a}" />
     <names>
         <name lang="ar">قاطع ثنائي القطبية - 1 قطب محمي</name>

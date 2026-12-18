@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.80" link_type="master" hotspot_y="40" height="70" type="element" width="52" hotspot_x="20">
+<definition version="0.80" link_type="master" hotspot_y="40" height="70" type="element" width="60" hotspot_x="20">
     <uuid uuid="{94ce8929-da46-5ebb-a3d1-6c477455d80f}" />
-    <names><name lang="it">Magnetotermico Hager MFS701 1A</name>
+    <names>
+        <name lang="it">Magnetotermico Hager MFS701 1A</name>
         <name lang="fr">MFS701 1A</name>
     </names>
     <kindInformations>

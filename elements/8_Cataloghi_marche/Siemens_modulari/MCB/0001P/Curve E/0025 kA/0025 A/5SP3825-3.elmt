@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="40" height="184" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
+<definition version="0.90" width="40" height="190" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
     <uuid uuid="{7d52e3be-3222-55e6-a530-a3f3c3cb6a88}" />
-    <names><name lang="it">Magnetotermico Siemens 5SP3825-3 generale selettivo (SHU), 3x 1P, E 25, 400V</name>
+    <names>
+        <name lang="it">Magnetotermico Siemens 5SP3825-3 generale selettivo (SHU), 3x 1P, E 25, 400V</name>
         <name lang="en">5SP3825-3 Hauptleitungsschutzschalter (SHU), 3x 1-polig, E 25, 400V</name>
         <name lang="de">5SP3825-3 Hauptleitungsschutzschalter (SHU), 3x 1-polig, E 25, 400V</name>
     </names>

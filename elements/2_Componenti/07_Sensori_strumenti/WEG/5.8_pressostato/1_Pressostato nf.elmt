@@ -1,4 +1,4 @@
-<definition height="76" link_type="simple" type="element" hotspot_x="30" hotspot_y="40" version="0.80" width="44">
+<definition height="80" link_type="simple" type="element" hotspot_x="30" hotspot_y="40" version="0.80" width="50">
     <uuid uuid="{43357946-c750-5c66-b316-25e31d90ef59}" />
     <names>
         <name lang="pt">Pressostato</name>

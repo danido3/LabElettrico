@@ -40,7 +40,8 @@ License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
             <text>_Vca</text>
             <info_name>comment</info_name>
         </dynamic_text>
-        <terminal orientation="w" name="" uuid="{ed857e65-d5f7-5702-87f7-9c8748a37a92}" x="-10" y="25" />
+        <line x1="-10" y1="25" x2="-10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="w" name="" uuid="{ed857e65-d5f7-5702-87f7-9c8748a37a92}" x="-10" y="20" />
         <terminal orientation="s" name="" uuid="{41edb69f-552f-5f70-8179-f0137f0ae075}" x="0" y="70" />
         <terminal orientation="n" name="" uuid="{01b3a06a-ee22-5df9-af8f-a2a9605e0bd1}" x="0" y="-20" />
         <terminal orientation="n" name="" uuid="{1c7cbc20-ee26-5532-8e46-5a85e8b2462b}" x="20" y="-20" />

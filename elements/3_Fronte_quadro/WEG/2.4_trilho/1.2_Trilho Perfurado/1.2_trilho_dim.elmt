@@ -1,11 +1,11 @@
-<definition height="40" width="20" link_type="simple" type="element" hotspot_x="13" hotspot_y="20" version="0.90">
+<definition height="40" width="30" link_type="simple" type="element" hotspot_x="13" hotspot_y="20" version="0.90">
     <uuid uuid="{d1d766c5-f260-48c5-8ad6-c662ef3286a7}" />
     <names>
         <name lang="pt">Trilho</name>
         <name lang="it">Guida DIN DIN</name>
     </names>
     <elementInformations />
-    <informations></informations>
+    <informations />
     <description>
         <rect height="16" rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:HTMLGrayLightGray;color:HTMLGrayLightGray" width="10" x="-10" y="1" antialias="false" />
         <rect height="3" rx="1" ry="0" style="line-style:normal;line-weight:thin;filling:none;color:HTMLGrayLightGray" width="8" x="-9" y="-2" antialias="false" />

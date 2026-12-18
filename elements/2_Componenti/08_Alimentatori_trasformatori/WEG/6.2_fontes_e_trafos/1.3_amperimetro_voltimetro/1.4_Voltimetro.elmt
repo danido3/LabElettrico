@@ -1,4 +1,4 @@
-<definition type="element" version="0.80" width="53" link_type="simple" hotspot_x="20" height="40" hotspot_y="10">
+<definition type="element" version="0.80" width="60" link_type="simple" hotspot_x="21" height="40" hotspot_y="10">
     <uuid uuid="{c95508af-9d9e-5806-8d10-2a9ae3f3a029}" />
     <names>
         <name lang="pt">Voltimetro V</name>

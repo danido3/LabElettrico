@@ -1,4 +1,4 @@
-<definition hotspot_y="20" type="element" width="66" height="40" version="0.90" link_type="simple" hotspot_x="10">
+<definition hotspot_y="20" type="element" width="70" height="40" version="0.90" link_type="simple" hotspot_x="10">
     <uuid uuid="{11aa4410-9cd7-55f3-91a8-5b2ac67c7b5b}" />
     <names>
         <name lang="pt">Transformador de Corrente TC</name>

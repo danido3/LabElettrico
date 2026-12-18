@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition type="element" hotspot_y="10" link_type="master" height="161" hotspot_x="50" version="0.70" orientation="dyyy" width="1200">
+<definition type="element" hotspot_y="11" link_type="master" height="170" hotspot_x="51" version="0.70" orientation="dyyy" width="1210">
     <uuid uuid="{e65ff654-1cec-54b3-9fdb-3c68824fbd4d}" />
-    <names><name lang="it">Inverter WEG CFW900A09P6T4DB20Y2B</name>
+    <names>
+        <name lang="it">Inverter WEG CFW900A09P6T4DB20Y2B</name>
         <name lang="pt">CFW900A09P6T4DB20Y2B</name>
     </names>
     <kindInformations>

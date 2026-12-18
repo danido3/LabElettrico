@@ -1,4 +1,4 @@
-<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="41">
+<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="50">
     <uuid uuid="{86ac07b4-40b1-5c16-a11a-eb078ab060a3}" />
     <names>
         <name lang="pt">CONTATOR CAWB-41-00C03</name>

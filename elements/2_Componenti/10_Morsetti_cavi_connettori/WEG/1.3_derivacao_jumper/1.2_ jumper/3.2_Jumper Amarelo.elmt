@@ -1,4 +1,4 @@
-<definition height="30" type="element" width="21" link_type="terminal" hotspot_x="10" hotspot_y="14" version="0.80">
+<definition height="30" type="element" width="30" link_type="terminal" hotspot_x="10" hotspot_y="14" version="0.80">
     <uuid uuid="{36efa847-a211-5d1b-a112-217a6e3ad760}" />
     <names>
         <name lang="pt">Jumper</name>
@@ -24,5 +24,9 @@
         <line style="line-style:normal;line-weight:normal;filling:none;color:yellow" y1="4" end1="none" y2="10" length1="1.5" end2="none" length2="1.5" antialias="false" x1="0" x2="0" />
         <terminal x="0" y="10" orientation="s" name="" uuid="{bfc33216-d9da-5745-ad4a-f2c65a8eec9d}" />
         <terminal x="0" y="-10" orientation="n" name="" uuid="{fb5b42cf-5304-54ab-9977-3b79937ef6e4}" />
+        <dynamic_text x="7" y="-10" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{e03e6518-7a9b-547a-a57d-b67f9a257a41}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

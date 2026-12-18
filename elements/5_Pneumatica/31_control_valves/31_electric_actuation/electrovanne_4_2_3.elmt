@@ -1,4 +1,4 @@
-<definition height="60" version="0.5" width="131" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
+<definition height="60" version="0.5" width="140" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
     <uuid uuid="{7bf2ee31-497b-586f-a927-45dcce66a323}" />
     <names>
         <name lang="en">Valve 4 / 3 control, controlled by push button</name>

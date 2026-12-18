@@ -1,4 +1,4 @@
-<definition height="90" hotspot_x="70" version="0.70" link_type="master" hotspot_y="44" orientation="dyyy" width="92" type="element">
+<definition height="90" hotspot_x="70" version="0.70" link_type="master" hotspot_y="44" orientation="dyyy" width="100" type="element">
     <uuid uuid="{c44a30b7-b794-5db7-a665-6d509fc723ea}" />
     <names>
         <name lang="cs">Magnetotepelný jistič</name>

@@ -1,20 +1,21 @@
-<?xml version="1.0" encoding="UTF-8"?><definition type="element" version="0.80" width="50" hotspot_x="5" hotspot_y="4" height="210" link_type="simple">
+<definition type="element" version="0.80" width="50" hotspot_x="5" hotspot_y="4" height="210" link_type="simple">
     <uuid uuid="{9447d64f-d7b2-41f7-b1be-8a250d82ef34}" />
-    <names><name lang="it">Legrand 406875 - magnetotermico 1A C 6kA - Auto/vite</name>
+    <names>
+        <name lang="it">Legrand 406875 - magnetotermico 1A C 6kA - Auto/vite</name>
         <name lang="fr">406875 - Disjoncteur 1A C 6kA - Auto/Vis</name>
     </names>
     <elementInformations>
-        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
-        <elementInformation name="comment" show="1"></elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
-        <elementInformation name="quantity" show="1"></elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="label" show="1" />
         <elementInformation name="designation" show="1">4068 75</elementInformation>
         <elementInformation name="description" show="1">Disjoncteur Phase+Neutre DNX³4500 6kA Auto/Vis 1P+N 230V~ 1A courbe C - 1 module</elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
+        <elementInformation name="supplier" show="1" />
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
-        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="machine_manufacturer_reference" show="1" />
     </elementInformations>
     <informations>Arnaud Valmary</informations>
     <description>
@@ -22,7 +23,7 @@
         <polygon x1="18" y1="25" x3="20" y2="25" x7="18" x2="14" y6="9" y7="9" x4="26" x5="22" y3="35" y5="25" y4="25" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" x6="22" />
         <circle y="184" diameter="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" x="25" />
         <dynamic_text y="-20" uuid="{58b7ce38-810c-4865-8f14-ee41cd829a36}" rotation="0" z="4" text_from="ElementInfo" font="Sans Serif,6,-1,5,50,0,0,0,0,0" text_width="-1" Valignment="AlignTop" frame="false" x="0" Halignment="AlignLeft">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <line x1="0" y1="150" end2="none" y2="150" end1="none" x2="40" length2="1.5" antialias="false" length1="1" style="line-style:normal;line-weight:thin;filling:none;color:black" />
@@ -65,9 +66,9 @@
         <dynamic_text y="50" uuid="{64bd90f5-9227-4c8a-b9af-0c89d568a812}" rotation="0" z="36" text_from="UserText" font="Sans Serif,4,-1,5,25,0,0,0,0,0" text_width="-1" Valignment="AlignTop" frame="false" x="0" Halignment="AlignLeft">
             <text>_</text>
         </dynamic_text>
-        <terminal y="200" orientation="s" x="30" />
-        <terminal y="0" orientation="n" x="30" />
-        <terminal y="200" orientation="s" x="10" />
-        <terminal y="0" orientation="n" x="10" />
+        <terminal y="200" orientation="s" x="30" uuid="{a45a207b-9f8b-559d-9b76-34bd4c157389}" />
+        <terminal y="0" orientation="n" x="30" uuid="{207f5f75-d370-520e-b3b9-c2948319ba84}" />
+        <terminal y="200" orientation="s" x="10" uuid="{25a7c228-43b8-5205-93d6-41de0ef20223}" />
+        <terminal y="0" orientation="n" x="10" uuid="{15e874bf-7e84-5ca2-8262-272ded009261}" />
     </description>
 </definition>

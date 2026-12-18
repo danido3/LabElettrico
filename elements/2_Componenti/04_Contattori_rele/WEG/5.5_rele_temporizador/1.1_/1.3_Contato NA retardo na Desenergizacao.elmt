@@ -1,4 +1,4 @@
-<definition link_type="slave" hotspot_x="30" hotspot_y="24" type="element" width="37" version="0.80" height="50">
+<definition link_type="slave" hotspot_x="30" hotspot_y="24" type="element" width="40" version="0.80" height="50">
     <uuid uuid="{93869c58-b62f-56a6-a6b9-3d6c32771183}" />
     <names>
         <name lang="pt">CONTATO TEMPORIZADOR  NA</name>

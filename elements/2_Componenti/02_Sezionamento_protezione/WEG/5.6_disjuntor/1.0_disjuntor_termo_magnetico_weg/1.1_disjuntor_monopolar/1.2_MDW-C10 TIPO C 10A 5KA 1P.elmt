@@ -52,5 +52,9 @@
         <terminal orientation="n" name="" uuid="{5cffec41-7383-5367-ad98-4723815234f7}" x="0" y="-30" type="Generic" />
         <line x1="0" y1="25" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <terminal orientation="s" name="" uuid="{1394c90a-c402-5c48-a8e3-f1030c3d1a79}" x="0" y="30" type="Generic" />
+        <dynamic_text x="5" y="-30" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{8be91b8d-bb65-53ef-91d0-d4f74c6add9c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

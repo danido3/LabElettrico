@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_y="50" orientation="dyyy" version="0.70" width="430" link_type="simple" type="element" hotspot_x="185" height="121">
+<definition hotspot_y="51" orientation="dyyy" version="0.70" width="430" link_type="simple" type="element" hotspot_x="185" height="130">
     <uuid uuid="{dbb40ca5-ce70-57c0-91ad-9c14a2b9c2c8}" />
-    <names><name lang="it">Relè WEG RMW17-SS01D23</name>
+    <names>
+        <name lang="it">Relè WEG RMW17-SS01D23</name>
         <name lang="pt">RMW17-SS01D23 </name>
     </names>
     <elementInformations>

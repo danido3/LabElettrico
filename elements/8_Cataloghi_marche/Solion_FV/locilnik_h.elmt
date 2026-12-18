@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="60" height="20" hotspot_x="40" hotspot_y="10">
+<definition version="0.100.0" type="element" link_type="simple" width="70" height="20" hotspot_x="41" hotspot_y="10">
     <uuid uuid="{913c74ab-c1f3-5807-8e30-4e8bc04d958e}" />
-    <names><name lang="it">Interruttore-sezionatore (orizzontale)</name>
+    <names>
+        <name lang="it">Interruttore-sezionatore (orizzontale)</name>
         <name lang="en">Switch-disconnector; On-load isolating switch (horizontal)</name>
         <name lang="fr">Interrupteur-sectionneur (horizontal)</name>
         <name lang="sl">Bremensko ločilno stikalo (vodoravno)</name>

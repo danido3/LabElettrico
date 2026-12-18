@@ -50,7 +50,7 @@ Caratteristiche principali:
 
 ## Raccolte aggiuntive
 
-Simboli raccolti da altre librerie e ordinati per l'uso in laboratorio. Non sono rivisti come quelli di `1_LabElettrico`: nomi e dati restano quelli originali (spesso in francese, inglese, portoghese o sloveno) e su GitHub viene controllato solo che si aprano in QElectroTech (`strumenti/controlla_raccolte.py`).
+Simboli raccolti da altre librerie e ordinati per l'uso in laboratorio. Non sono rivisti come quelli di `1_LabElettrico` (descrizioni e note restano quelle originali, spesso in francese, inglese, portoghese o sloveno), ma i nomi sono in italiano e i difetti di disegno tipici di queste librerie sono stati corretti: morsetti sulla griglia di 10 px, UUID, riquadro, testo della sigla. Su GitHub il controllo `strumenti/controlla_raccolte.py` verifica che restino così.
 
 | Cartella | Simboli | Contenuto e provenienza |
 |---|---|---|
@@ -105,7 +105,9 @@ L'installatore copia le cartelle scelte e, nel file delle sigle `qet_labels.xml`
 La cartella `strumenti` contiene gli script Python usati per mantenere la libreria:
 
 - `controlla_libreria.py` – controllo **strutturale** automatico: file XML leggibili, UUID nel formato corretto e non ripetuti, testi dinamici completi, dimensioni e morsetti sulla griglia, morsetti dentro il riquadro, nomi italiani delle cartelle e dei simboli, corrispondenza tra cartelle e `qet_labels.xml`. Distingue gli **errori** dalle **note** (ad esempio testi fuori dal riquadro, che QElectroTech accetta) e termina con codice 1 se trova errori; lo stesso controllo gira su GitHub a ogni modifica (scheda *Actions*). Non controlla la correttezza elettrica dei simboli (numerazioni, passo dei poli): quella resta una verifica a vista;
-- `controlla_raccolte.py` – controllo leggero delle raccolte aggiuntive: file XML leggibili, elementi validi, `qet_directory` in ogni cartella, percorsi non troppo lunghi per Windows, categorie di `qet_labels.xml` con la loro cartella; segnala come note gli UUID ripetuti;
+- `controlla_raccolte.py` – controllo delle raccolte aggiuntive: file XML leggibili, elementi validi, `qet_directory` in ogni cartella, percorsi non troppo lunghi per Windows, categorie di `qet_labels.xml` con la loro cartella e gli stessi controlli di disegno della libreria (morsetti in griglia e con UUID, UUID non ripetuti, riquadro, testo della sigla). Non pretende i dati didattici della libreria (descrizione, note);
+- `ripara_simboli.py` – corregge in automatico i difetti di disegno delle raccolte: porta i morsetti sulla griglia ricollegandoli al disegno con un tratto di linea, separa i morsetti doppi, assegna gli UUID mancanti o ripetuti, allarga il riquadro, aggiunge il testo della sigla dove manca. Le coordinate del disegno non cambiano;
+- `traduzioni_nomi.py` – regole usate per tradurre in italiano i nomi delle raccolte;
 - `genera_catalogo.py` – rigenera il catalogo PDF (richiede `reportlab` e `cairosvg`);
 - `genera_cpu_s7_1200.py`, `genera_pulsantiera_PULS_EV.py`, `genera_nastro_MCS700_EV.py`, `genera_robot_MCS710_EV.py` – generano i simboli disegnati come vista frontale.
 

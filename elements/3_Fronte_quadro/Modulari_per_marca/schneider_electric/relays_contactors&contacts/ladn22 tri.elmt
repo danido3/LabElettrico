@@ -1,10 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?><definition type="element" version="0.80" link_type="simple" width="130" hotspot_y="7" height="90" hotspot_x="5">
+<definition type="element" version="0.80" link_type="simple" width="130" hotspot_y="7" height="90" hotspot_x="5">
     <uuid uuid="{0c0a4d6b-508c-4ce7-bf8c-37a500f0ffd1}" />
-    <names><name lang="it">Modulare Schneider LADN22 TRI 2NO 2NC</name>
+    <names>
+        <name lang="it">Modulare Schneider LADN22 TRI 2NO 2NC</name>
         <name lang="fr">LADN22 TRI 2NO 2NC</name>
     </names>
     <elementInformations />
-    <informations></informations>
+    <informations />
     <description>
         <rect antialias="false" y="0" rx="3" ry="3" width="120" style="line-style:normal;line-weight:normal;filling:white;color:black" height="75" x="0" />
         <text y="41" color="#000000" text="LADN22" x="5" font="Comic Sans MS,3,-1,5,75,0,0,0,0,0,Gras" rotation="0" />
@@ -90,7 +91,7 @@
         <line end2="none" antialias="false" y2="15" length2="1.5" length1="1.5" y1="15" x2="50" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="46" end1="none" />
         <line end2="none" antialias="false" y2="17" length2="1.5" length1="1.5" y1="13" x2="26" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="22" end1="none" />
         <dynamic_text z="58" y="-143" text_from="ElementInfo" Halignment="AlignLeft" Valignment="AlignTop" x="-140" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" uuid="{eeb31081-e004-424d-b01b-25486a1bddc3}" frame="false" text_width="-1">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <line end2="none" antialias="false" y2="17" length2="1.5" length1="1.5" y1="13" x2="22" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="26" end1="none" />
@@ -99,13 +100,25 @@
         <text y="11" color="#000000" text="53NO" x="6" font="Sans Serif,3,-1,5,50,0,0,0,0,0" rotation="0" />
         <rect antialias="false" y="32" rx="0" ry="0" width="14" style="line-style:normal;line-weight:hight;filling:blue;color:black" height="10" x="101" />
         <circle antialias="false" y="47" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="10" x="19" />
-        <terminal y="75" orientation="s" x="96" />
-        <terminal y="0" orientation="n" x="96" />
-        <terminal y="75" orientation="s" x="72" />
-        <terminal y="0" orientation="n" x="48" />
-        <terminal y="75" orientation="s" x="24" />
-        <terminal y="0" orientation="n" x="24" />
-        <terminal y="0" orientation="n" x="72" />
-        <terminal y="75" orientation="s" x="48" />
+        <line x1="96" y1="75" x2="100" y2="75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="100" y1="75" x2="100" y2="80" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="80" orientation="s" x="100" uuid="{392487e3-60ee-5469-9a26-6b934c2ef8a2}" />
+        <line x1="96" y1="0" x2="100" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="0" orientation="n" x="100" uuid="{951c56b3-36fa-52fb-96b2-bd010c45798d}" />
+        <line x1="72" y1="75" x2="70" y2="75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="70" y1="75" x2="70" y2="80" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="80" orientation="s" x="70" uuid="{ab79e4cb-0351-5534-886f-3e5884af11ca}" />
+        <line x1="48" y1="0" x2="50" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="0" orientation="n" x="50" uuid="{6ca96fe0-fb09-5f89-a4ff-6b117f6872e6}" />
+        <line x1="24" y1="75" x2="20" y2="75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="75" x2="20" y2="80" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="80" orientation="s" x="20" uuid="{92b52b81-920c-5609-bb0c-90f8d45186e2}" />
+        <line x1="24" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="0" orientation="n" x="20" uuid="{b539f2cf-34e5-59bd-8063-85b8fe2bdc24}" />
+        <line x1="72" y1="0" x2="70" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="0" orientation="n" x="70" uuid="{c23a5620-f9e3-5f31-90bc-d3ed4ca39454}" />
+        <line x1="48" y1="75" x2="50" y2="75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="50" y1="75" x2="50" y2="80" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal y="80" orientation="s" x="50" uuid="{527e344e-5c74-5d0d-bbcd-93570ddfc047}" />
     </description>
 </definition>

@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="40" height="184" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
+<definition version="0.90" width="40" height="190" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
     <uuid uuid="{1310693b-927c-504f-9b82-4c1b8574e095}" />
-    <names><name lang="it">Scaricatore SPD Siemens 5SD7461-0 tipo 2 classe C, UC 350V moduli estraibili 1P, L-N schema</name>
+    <names>
+        <name lang="it">Scaricatore SPD Siemens 5SD7461-0 tipo 2 classe C, UC 350V moduli estraibili 1P, L-N schema</name>
         <name lang="en">5SD7461-0 Überspannungsableiter Typ 2 Anforderungsklasse C, UC 350V Schutzbausteine steckbar 1-polig, L-N Schaltung</name>
         <name lang="de">5SD7461-0 Überspannungsableiter Typ 2 Anforderungsklasse C, UC 350V Schutzbausteine steckbar 1-polig, L-N Schaltung</name>
     </names>

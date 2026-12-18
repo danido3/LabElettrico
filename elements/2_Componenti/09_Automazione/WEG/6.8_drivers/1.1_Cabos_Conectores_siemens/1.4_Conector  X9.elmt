@@ -1,4 +1,4 @@
-<definition height="40" hotspot_y="20" type="element" version="0.90" width="46" link_type="simple" hotspot_x="20">
+<definition height="40" hotspot_y="20" type="element" version="0.90" width="50" link_type="simple" hotspot_x="20">
     <uuid uuid="{dcf9229e-22d7-5def-ae32-b6ae2f47c2cf}" />
     <names>
         <name lang="pt">CONECTOR X9</name>

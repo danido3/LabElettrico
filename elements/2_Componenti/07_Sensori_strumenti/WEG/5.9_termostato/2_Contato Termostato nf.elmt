@@ -1,4 +1,4 @@
-<definition type="element" width="41" height="76" link_type="simple" hotspot_x="20" hotspot_y="40" version="0.90">
+<definition type="element" width="50" height="80" link_type="simple" hotspot_x="20" hotspot_y="40" version="0.90">
     <uuid uuid="{9d37b2e2-522d-5a06-8b2b-3c04577f5836}" />
     <names>
         <name lang="pt">Contato Termostato nf</name>

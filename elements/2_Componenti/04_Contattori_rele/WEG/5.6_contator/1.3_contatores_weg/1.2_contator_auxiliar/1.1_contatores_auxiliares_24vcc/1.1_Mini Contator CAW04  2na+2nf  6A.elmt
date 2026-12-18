@@ -1,4 +1,4 @@
-<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="41">
+<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="50">
     <uuid uuid="{8b385a27-a7fd-5d55-aba8-619191fafc5c}" />
     <names>
         <name lang="pt">MINICONTATOR AZ CAW04-30-00C03</name>

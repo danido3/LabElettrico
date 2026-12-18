@@ -1,4 +1,4 @@
-<definition width="105" link_type="master" type="element" version="0.70" hotspot_x="70" height="90" orientation="dyyy" hotspot_y="44">
+<definition width="110" link_type="master" type="element" version="0.70" hotspot_x="70" height="90" orientation="dyyy" hotspot_y="44">
     <uuid uuid="{529ac0a2-1738-5d26-9344-318c8b3e5cb8}" />
     <names>
         <name lang="en">MDW-C80-3</name>

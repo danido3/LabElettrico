@@ -1,4 +1,4 @@
-<definition version="0.90" type="element" link_type="master" height="50" hotspot_x="20" hotspot_y="24" width="32">
+<definition version="0.90" type="element" link_type="master" height="50" hotspot_x="20" hotspot_y="24" width="40">
     <uuid uuid="{5b6462b6-82ae-56ab-9ef8-87b13d6a28a4}" />
     <names>
         <name lang="pt">BOTÃO DE EMERGÊNCIA 1NF</name>

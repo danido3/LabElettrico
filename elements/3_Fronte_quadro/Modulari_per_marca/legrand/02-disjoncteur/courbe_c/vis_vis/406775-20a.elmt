@@ -1,27 +1,28 @@
-<?xml version="1.0" encoding="UTF-8"?><definition type="element" version="0.80" width="50" hotspot_x="5" hotspot_y="4" height="210" link_type="simple">
+<definition type="element" version="0.80" width="50" hotspot_x="5" hotspot_y="4" height="210" link_type="simple">
     <uuid uuid="{80de0e2e-52ad-4f1f-964b-f5a940a89749}" />
-    <names><name lang="it">Legrand 406775 - magnetotermico 20A C 6kA - vite/vite</name>
+    <names>
+        <name lang="it">Legrand 406775 - magnetotermico 20A C 6kA - vite/vite</name>
         <name lang="fr">406775 - Disjoncteur 20A C 6kA - Vis/Vis</name>
     </names>
     <elementInformations>
-        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
-        <elementInformation name="comment" show="1"></elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
-        <elementInformation name="quantity" show="1"></elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="label" show="1" />
         <elementInformation name="designation" show="1">4067 75</elementInformation>
         <elementInformation name="description" show="1">Disjoncteur Phase+Neutre DNX³4500 6kA Vis/Vis 1P+N 230V~ 20A courbe C - 1 module</elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
+        <elementInformation name="supplier" show="1" />
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
-        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="machine_manufacturer_reference" show="1" />
     </elementInformations>
     <informations>Arnaud Valmary</informations>
     <description>
         <rect y="0" ry="0" width="40" rx="0" height="200" antialias="false" style="line-style:normal;line-weight:thin;filling:white;color:black" x="0" />
         <circle y="184" diameter="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" x="25" />
         <dynamic_text y="-20" uuid="{58b7ce38-810c-4865-8f14-ee41cd829a36}" rotation="0" z="3" text_from="ElementInfo" font="Sans Serif,6,-1,5,50,0,0,0,0,0" text_width="-1" Valignment="AlignTop" frame="false" x="0" Halignment="AlignLeft">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <line x1="28" y1="187" end2="none" y2="191" end1="none" x2="32" length2="1.5" antialias="false" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" />
@@ -71,7 +72,7 @@
         <line x1="12" y1="9" end2="none" y2="13" end1="none" x2="8" length2="1.5" antialias="false" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <line x1="10" y1="9" end2="none" y2="13" end1="none" x2="10" length2="1.5" antialias="false" length1="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" />
         <line x1="8" y1="11" end2="none" y2="11" end1="none" x2="12" length2="1.5" antialias="false" length1="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" />
-        <text y="27" color="#000000" rotation="0" text="&#xA;&#xA;&#xA;&#xA;&#xA;230V∿" font="Sans Serif,2,-1,5,50,0,0,0,0,0" x="3" />
+        <text y="27" color="#000000" rotation="0" text="&#10;&#10;&#10;&#10;&#10;230V∿" font="Sans Serif,2,-1,5,50,0,0,0,0,0" x="3" />
         <text y="35" color="#000000" rotation="0" text="N" font="Sans Serif,1,-1,5,50,0,0,0,0,0" x="31" />
         <line x1="37" y1="35" end2="none" y2="36" end1="none" x2="36" length2="1.5" antialias="false" length1="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" />
         <line x1="36" y1="35" end2="none" y2="36" end1="none" x2="37" length2="1.5" antialias="false" length1="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" />
@@ -101,9 +102,9 @@
         <dynamic_text y="50" uuid="{64bd90f5-9227-4c8a-b9af-0c89d568a812}" rotation="0" z="72" text_from="UserText" font="Sans Serif,4,-1,5,25,0,0,0,0,0" text_width="-1" Valignment="AlignTop" frame="false" x="0" Halignment="AlignLeft">
             <text>_</text>
         </dynamic_text>
-        <terminal y="200" orientation="s" x="10" />
-        <terminal y="0" orientation="n" x="30" />
-        <terminal y="200" orientation="s" x="30" />
-        <terminal y="0" orientation="n" x="10" />
+        <terminal y="200" orientation="s" x="10" uuid="{5c1dfa6e-467d-5b5f-b536-de8c71e70dbf}" />
+        <terminal y="0" orientation="n" x="30" uuid="{d8955f55-fb86-5a6e-bf5b-d3935395d61d}" />
+        <terminal y="200" orientation="s" x="30" uuid="{94a6ad65-2c45-59b2-a22f-ea7fd17708aa}" />
+        <terminal y="0" orientation="n" x="10" uuid="{08778935-fced-5039-8b25-82b0f254cbad}" />
     </description>
 </definition>

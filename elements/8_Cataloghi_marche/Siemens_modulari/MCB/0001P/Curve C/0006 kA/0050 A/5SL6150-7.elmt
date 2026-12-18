@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="40" height="184" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
+<definition version="0.90" width="40" height="190" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
     <uuid uuid="{a563f3f3-e1df-5e16-9588-63f4f0172f53}" />
-    <names><name lang="it">Magnetotermico Siemens 5SL6150-7 230/400V 6kA, 1P, C, 50A</name>
+    <names>
+        <name lang="it">Magnetotermico Siemens 5SL6150-7 230/400V 6kA, 1P, C, 50A</name>
         <name lang="en">5SL6150-7 Leitungsschutzschalter 230/400V 6kA, 1-polig, C, 50A</name>
         <name lang="de">5SL6150-7 Leitungsschutzschalter 230/400V 6kA, 1-polig, C, 50A</name>
     </names>

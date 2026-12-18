@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="40" height="184" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
+<definition version="0.90" width="40" height="190" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
     <uuid uuid="{47cb3d20-0813-55ae-a4e5-1f8a31db34c7}" />
-    <names><name lang="it">Magnetotermico Siemens 5SP3716-2 generale selettivo (SHU), 1P, E 16A, 230/400V (set per L1, L2, L3)</name>
+    <names>
+        <name lang="it">Magnetotermico Siemens 5SP3716-2 generale selettivo (SHU), 1P, E 16A, 230/400V (set per L1, L2, L3)</name>
         <name lang="en">5SP3716-2 Hauptleitungsschutzschalter (SHU), 1-polig, E 16A, 230/400V (Satz mit L1, L2, L3)</name>
         <name lang="de">5SP3716-2 Hauptleitungsschutzschalter (SHU), 1-polig, E 16A, 230/400V (Satz mit L1, L2, L3)</name>
     </names>

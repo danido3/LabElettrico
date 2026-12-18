@@ -1,4 +1,4 @@
-<definition version="0.80" height="50" type="element" width="32" link_type="master" hotspot_x="20" hotspot_y="24">
+<definition version="0.80" height="50" type="element" width="40" link_type="master" hotspot_x="20" hotspot_y="24">
     <uuid uuid="{2060f0ca-cce4-5a9f-b383-af6368d96778}" />
     <names>
         <name lang="pt">Botão com Retenção  Verde  22mm  1na </name>

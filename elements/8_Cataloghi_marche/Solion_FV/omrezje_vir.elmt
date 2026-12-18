@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="50" height="40" hotspot_x="20" hotspot_y="20">
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="50" hotspot_x="21" hotspot_y="21">
     <uuid uuid="{47cceff2-2789-59bd-8b77-09485703e793}" />
-    <names><name lang="it">Rete</name>
+    <names>
+        <name lang="it">Rete</name>
         <name lang="en">Grid supply</name>
         <name lang="fr">Réseau</name>
         <name lang="sl">Omrežje / dovod (distribucija)</name>

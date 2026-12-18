@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="70" height="80" hotspot_x="30" hotspot_y="40">
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="90" hotspot_x="31" hotspot_y="41">
     <uuid uuid="{5d1698c0-0164-55d5-9c12-e5b545ac4797}" />
-    <names><name lang="it">Inverter DC/AC (unifilare)</name>
+    <names>
+        <name lang="it">Inverter DC/AC (unifilare)</name>
         <name lang="de">Wechselrichter DC/AC (einpolig)</name>
         <name lang="en">Inverter DC/AC (single line)</name>
         <name lang="fr">Onduleur DC/AC (unifilaire)</name>

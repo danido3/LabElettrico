@@ -1,4 +1,4 @@
-<definition version="0.80" height="50" type="element" width="35" link_type="slave" hotspot_x="30" hotspot_y="24">
+<definition version="0.80" height="50" type="element" width="40" link_type="slave" hotspot_x="30" hotspot_y="24">
     <uuid uuid="{d143e29b-7371-5742-b264-22b58997b310}" />
     <names>
         <name lang="pt">CONTATO NA RELÉ TERMICO</name>

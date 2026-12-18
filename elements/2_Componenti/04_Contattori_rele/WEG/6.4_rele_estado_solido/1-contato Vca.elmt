@@ -1,4 +1,4 @@
-<definition version="0.80" type="element" height="70" link_type="slave" hotspot_x="10" hotspot_y="34" width="21">
+<definition version="0.80" type="element" height="70" link_type="slave" hotspot_x="10" hotspot_y="34" width="30">
     <uuid uuid="{e9870e58-3977-5eb4-bb03-a745ea897b4a}" />
     <names>
         <name lang="pt">CONTATO ABERTO NA</name>

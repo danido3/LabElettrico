@@ -1,4 +1,4 @@
-<definition type="element" link_type="simple" hotspot_x="10" width="692" hotspot_y="7" version="0.90" height="200">
+<definition type="element" link_type="simple" hotspot_x="10" width="700" hotspot_y="7" version="0.90" height="200">
     <uuid uuid="{e47371ec-8ae0-51f7-9f68-5d4ec45644d0}" />
     <names>
         <name lang="pt">CLP Micrologix 2880-LC20-20QBB</name>

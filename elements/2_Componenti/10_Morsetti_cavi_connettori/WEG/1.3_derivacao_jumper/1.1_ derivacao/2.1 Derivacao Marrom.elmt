@@ -1,4 +1,4 @@
-<definition link_type="terminal" type="element" hotspot_x="10" hotspot_y="10" width="23" height="21" version="0.80">
+<definition link_type="terminal" type="element" hotspot_x="10" hotspot_y="11" width="30" height="30" version="0.80">
     <uuid uuid="{ee4d2a32-d7d7-560a-96dd-97bbd936012c}" />
     <names>
         <name lang="pt">Derivação</name>
@@ -25,5 +25,9 @@
         <terminal x="0" y="10" name="" uuid="{5cbc096a-8f56-5cf1-a8d0-a93b7c24f67e}" orientation="s" />
         <terminal x="0" y="-10" name="" uuid="{22d8a35f-65ec-5fa8-8d12-646cc2e2ca84}" orientation="n" />
         <terminal x="10" y="0" name="" uuid="{7091ef90-2b9e-58c1-947a-a43b7bd62ca5}" orientation="e" />
+        <dynamic_text x="-30" y="-10" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{b923c769-aa24-5b2f-af0d-d9df1a5386d9}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

@@ -57,11 +57,15 @@
             <info_name>label</info_name>
         </dynamic_text>
         <terminal x="20" y="-30" name="" orientation="n" uuid="{1268b684-6acd-5db7-b010-2bde5a1bd32e}" />
-        <terminal x="0" y="35" name="" orientation="s" uuid="{66a4d75d-ec8f-539d-b814-a5909828bdc3}" />
+        <line x1="0" y1="35" x2="0" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="0" y="40" name="" orientation="s" uuid="{66a4d75d-ec8f-539d-b814-a5909828bdc3}" />
         <terminal x="0" y="-30" name="" orientation="n" uuid="{ba11476c-68e1-5059-b7e9-197bd6b08c1c}" />
-        <terminal x="-20" y="35" name="" orientation="s" uuid="{9344b651-0dce-5fb1-b2ff-848c73521778}" />
-        <terminal x="20" y="35" name="" orientation="s" uuid="{849494a3-74fd-5b94-9d00-7325a967a200}" />
+        <line x1="-20" y1="35" x2="-20" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-20" y="40" name="" orientation="s" uuid="{9344b651-0dce-5fb1-b2ff-848c73521778}" />
+        <line x1="20" y1="35" x2="20" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="20" y="40" name="" orientation="s" uuid="{849494a3-74fd-5b94-9d00-7325a967a200}" />
         <terminal x="-20" y="-30" name="" orientation="n" uuid="{e47685d6-4637-59d2-ab01-881544c93e5a}" />
-        <terminal x="-20" y="35" name="" orientation="s" uuid="{ff442e73-61a0-5044-abb2-0328d818d453}" />
+        <line x1="-20" y1="35" x2="-20" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-20" y="30" name="" orientation="s" uuid="{ff442e73-61a0-5044-abb2-0328d818d453}" />
     </description>
 </definition>

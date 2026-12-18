@@ -1,20 +1,21 @@
-<?xml version="1.0" encoding="UTF-8"?><definition type="element" version="0.80" width="90" hotspot_x="5" hotspot_y="6" height="210" link_type="simple">
+<definition type="element" version="0.80" width="90" hotspot_x="5" hotspot_y="6" height="210" link_type="simple">
     <uuid uuid="{61065248-6969-4cbf-85c6-b98e684f0bd9}" />
-    <names><name lang="it">Legrand 411614 - interruttore differenziale AC 40A 300mA alto vite/alto vite</name>
+    <names>
+        <name lang="it">Legrand 411614 - interruttore differenziale AC 40A 300mA alto vite/alto vite</name>
         <name lang="fr">411614 - Interrupteur différentiel AC 40A 300mA Haut-Vis/Haut-Vis</name>
     </names>
     <elementInformations>
-        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
-        <elementInformation name="comment" show="1"></elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
-        <elementInformation name="quantity" show="1"></elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="label" show="1" />
         <elementInformation name="designation" show="1">4116 14</elementInformation>
         <elementInformation name="description" show="1">Interrupteur différentiel DX³-ID arrivée haute et départ haut à vis - 2P 230V~ 40A type AC 300mA - 2 modules</elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
+        <elementInformation name="supplier" show="1" />
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
-        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="machine_manufacturer_reference" show="1" />
     </elementInformations>
     <informations>Arnaud VALMARY</informations>
     <description>
@@ -39,7 +40,7 @@
         <line x1="10" y1="17" end2="none" y2="21" end1="none" x2="10" length2="1.5" antialias="false" length1="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" />
         <line x1="8" y1="19" end2="none" y2="19" end1="none" x2="12" length2="1.5" antialias="false" length1="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" />
         <dynamic_text y="-31.5" uuid="{2c1aca5c-fe8c-439f-9802-1424a7e94409}" rotation="0" z="21" text_from="ElementInfo" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" Valignment="AlignTop" frame="false" x="0" Halignment="AlignLeft">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <dynamic_text y="139" uuid="{12f92c49-51df-46d1-9487-6330b21ab387}" rotation="0" z="22" text_from="ElementInfo" font="Sans Serif,2,-1,5,25,0,0,0,0,0" text_width="-1" Valignment="AlignTop" frame="false" x="8" Halignment="AlignLeft">
@@ -127,9 +128,9 @@
         <line x1="52" y1="17" end2="none" y2="21" end1="none" x2="48" length2="1.5" antialias="false" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <line x1="50" y1="17" end2="none" y2="21" end1="none" x2="50" length2="1.5" antialias="false" length1="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" />
         <line x1="48" y1="19" end2="none" y2="19" end1="none" x2="52" length2="1.5" antialias="false" length1="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" />
-        <terminal y="0" orientation="n" x="70" />
-        <terminal y="0" orientation="n" x="30" />
-        <terminal y="0" orientation="n" x="50" />
-        <terminal y="0" orientation="n" x="10" />
+        <terminal y="0" orientation="n" x="70" uuid="{782b6e3a-713a-53a0-909a-4033f1d14612}" />
+        <terminal y="0" orientation="n" x="30" uuid="{b28fc555-1efc-5210-a63d-62ab9e546d52}" />
+        <terminal y="0" orientation="n" x="50" uuid="{86493ccc-1741-59f6-b01d-460cac635ff0}" />
+        <terminal y="0" orientation="n" x="10" uuid="{f0bb6545-a6d8-50b2-972c-1e02d1f8b111}" />
     </description>
 </definition>

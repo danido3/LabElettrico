@@ -1,4 +1,4 @@
-<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="41">
+<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="50">
     <uuid uuid="{987db4fb-1429-56c8-98fa-fbbccbcc5532}" />
     <names>
         <name lang="pt">CONTATOR CWMC50-10-30C34 50 A / (AC-6b - T = 55°C) 60 A </name>

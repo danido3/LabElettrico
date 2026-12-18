@@ -1,4 +1,4 @@
-<definition version="0.80" height="50" type="element" width="32" link_type="master" hotspot_x="20" hotspot_y="24">
+<definition version="0.80" height="50" type="element" width="40" link_type="master" hotspot_x="20" hotspot_y="24">
     <uuid uuid="{a5568167-78d8-5502-a0c3-8bd8b17e7d33}" />
     <names>
         <name lang="pt">Botão Pulsador  Verde 22mm  1na</name>

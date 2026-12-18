@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition height="60" version="0.70" width="83" orientation="dyyy" link_type="master" hotspot_x="40" hotspot_y="25" type="element">
+<definition height="60" version="0.70" width="90" orientation="dyyy" link_type="master" hotspot_x="40" hotspot_y="25" type="element">
     <uuid uuid="{010af09f-6351-56ca-98c0-fd5690d31103}" />
-    <names><name lang="it">Sezionatore WEG MSW 25 P-3 H</name>
+    <names>
+        <name lang="it">Sezionatore WEG MSW 25 P-3 H</name>
         <name lang="pt">MSW 25 P-3 H</name>
     </names>
     <kindInformations>
@@ -14,12 +15,12 @@
     </elementInformations>
     <informations />
     <description>
-        <text y="19" x="32" size="4" text="5&#xA;L3" />
-        <text y="19" x="12" size="4" text="3&#xA;L2" />
-        <text y="-12" x="-8" size="4" text="2&#xA;T1" />
-        <text y="-12" x="32" size="4" text="6&#xA;T3" />
-        <text y="-12" x="12" size="4" text="4&#xA;T2" />
-        <text y="20" x="-8" size="4" text="1&#xA;L1" />
+        <text y="19" x="32" size="4" text="5&#10;L3" />
+        <text y="19" x="12" size="4" text="3&#10;L2" />
+        <text y="-12" x="-8" size="4" text="2&#10;T1" />
+        <text y="-12" x="32" size="4" text="6&#10;T3" />
+        <text y="-12" x="12" size="4" text="4&#10;T2" />
+        <text y="20" x="-8" size="4" text="1&#10;L1" />
         <circle y="-4" diameter="4" x="28" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
         <polygon y2="-1" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-5" x4="-25" closed="false" y4="-5" x2="-28" antialias="true" x3="-24" y3="-1" x1="-27" />
         <circle y="-4" diameter="4" x="8" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />

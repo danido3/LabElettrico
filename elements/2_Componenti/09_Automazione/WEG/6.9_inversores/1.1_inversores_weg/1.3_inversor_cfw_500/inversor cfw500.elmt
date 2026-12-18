@@ -1,4 +1,4 @@
-<definition type="element" height="131" version="0.90" link_type="simple" hotspot_x="215" hotspot_y="60" width="590">
+<definition type="element" height="140" version="0.90" link_type="simple" hotspot_x="215" hotspot_y="61" width="590">
     <uuid uuid="{b354c811-ab74-52a1-8f19-2752c76efefb}" />
     <names>
         <name lang="pt">INVERSOR</name>
@@ -198,31 +198,57 @@
         <line end1="none" end2="none" length1="1.5" length2="1.5" y1="-39" y2="-39" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-100" antialias="false" x2="360" />
         <rect ry="0" x="80" y="36" height="11" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="100" rx="0" />
         <line end1="none" end2="none" length1="1.5" length2="1.5" y1="-39" y2="-39" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-120" antialias="false" x2="-200" />
-        <terminal orientation="s" x="150" y="64" type="Generic" name="" uuid="{6ea260ba-d94e-5d62-a44f-26a506593ecc}" />
-        <terminal orientation="s" x="110" y="64" type="Generic" name="" uuid="{7392d3c7-ccce-5bf2-ac8d-916354213c74}" />
-        <terminal orientation="n" x="30" y="-54" type="Generic" name="" uuid="{734e5530-6eec-5d4a-977a-dc4659de6cfe}" />
-        <terminal orientation="n" x="190" y="-54" type="Generic" name="" uuid="{35466e2e-6cbe-5898-bca1-32c8e6c297cb}" />
-        <terminal orientation="s" x="90" y="64" type="Generic" name="" uuid="{67541137-03bf-5977-a8b9-9ef50fa6a45b}" />
-        <terminal orientation="n" x="-50" y="-54" type="Generic" name="" uuid="{6a11b654-3928-532b-8d76-b46c1940e9a0}" />
-        <terminal orientation="n" x="70" y="-54" type="Generic" name="" uuid="{34f632df-7224-56e0-a401-bc7931ffa9f8}" />
-        <terminal orientation="n" x="-10" y="-54" type="Generic" name="" uuid="{1889e7c4-cf67-59a2-9e94-e5423558cfef}" />
-        <terminal orientation="n" x="310" y="-54" type="Generic" name="" uuid="{46c4589b-001f-51c2-a730-e194c4ed618b}" />
-        <terminal orientation="s" x="-190" y="64" type="Generic" name="" uuid="{6d395aaf-826a-53aa-94ba-4cf91fd488d2}" />
-        <terminal orientation="n" x="270" y="-54" type="Generic" name="" uuid="{bcdb9b79-6ca4-5c4a-886b-c91c254fe130}" />
-        <terminal orientation="s" x="-170" y="64" type="Generic" name="" uuid="{41e545ee-6e82-5e31-9630-c6379bfab5ac}" />
-        <terminal orientation="n" x="230" y="-54" type="Generic" name="" uuid="{128b5763-69be-5fe3-ab3a-c1d4af7006be}" />
-        <terminal orientation="n" x="110" y="-54" type="Generic" name="" uuid="{8ce8277e-3cbe-5ea9-9b43-2851832e3b9a}" />
-        <terminal orientation="n" x="-150" y="-54" type="Generic" name="" uuid="{fe1aa6d6-af0d-5a00-aaf1-c32e6b11ac9f}" />
-        <terminal orientation="s" x="170" y="64" type="Generic" name="" uuid="{b0741456-7f81-528d-a02f-17a4b44d0901}" />
-        <terminal orientation="s" x="-150" y="64" type="Generic" name="" uuid="{b85ea85d-7aae-5756-9c17-d06050968d53}" />
-        <terminal orientation="n" x="-170" y="-54" type="Generic" name="" uuid="{c5ff35c8-00af-5503-bad8-5a064e7802f3}" />
-        <terminal orientation="n" x="-190" y="-54" type="Generic" name="" uuid="{db41ce67-d332-54a4-8d3f-ed8148af2bb0}" />
-        <terminal orientation="s" x="-130" y="64" type="Generic" name="" uuid="{923114bf-eacf-526d-988d-2912ec6e6111}" />
-        <terminal orientation="n" x="350" y="-54" type="Generic" name="" uuid="{ec14222c-1b9f-5bf8-a6ac-01be6ca87eec}" />
-        <terminal orientation="n" x="-130" y="-54" type="Generic" name="" uuid="{ebd9eb77-be61-52ba-a780-de473fc7adcf}" />
-        <terminal orientation="s" x="130" y="64" type="Generic" name="" uuid="{c82344a2-7b68-58c6-ad30-587a4fd9fb62}" />
-        <terminal orientation="n" x="150" y="-54" type="Generic" name="" uuid="{ea2b8d9e-3285-5edd-9847-575c54564850}" />
-        <terminal orientation="n" x="30" y="-54" type="Generic" name="" uuid="{a59bd228-dedc-566a-9d8e-6d0a350d3046}" />
-        <terminal orientation="n" x="-90" y="-54" type="Generic" name="" uuid="{e915e2ff-deb2-5ebe-95b9-19b109633fff}" />
+        <line x1="150" y1="64" x2="150" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="150" y="60" type="Generic" name="" uuid="{6ea260ba-d94e-5d62-a44f-26a506593ecc}" />
+        <line x1="110" y1="64" x2="110" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="110" y="60" type="Generic" name="" uuid="{7392d3c7-ccce-5bf2-ac8d-916354213c74}" />
+        <line x1="30" y1="-54" x2="30" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="30" y="-50" type="Generic" name="" uuid="{734e5530-6eec-5d4a-977a-dc4659de6cfe}" />
+        <line x1="190" y1="-54" x2="190" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="190" y="-50" type="Generic" name="" uuid="{35466e2e-6cbe-5898-bca1-32c8e6c297cb}" />
+        <line x1="90" y1="64" x2="90" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="90" y="60" type="Generic" name="" uuid="{67541137-03bf-5977-a8b9-9ef50fa6a45b}" />
+        <line x1="-50" y1="-54" x2="-50" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="-50" y="-50" type="Generic" name="" uuid="{6a11b654-3928-532b-8d76-b46c1940e9a0}" />
+        <line x1="70" y1="-54" x2="70" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="70" y="-50" type="Generic" name="" uuid="{34f632df-7224-56e0-a401-bc7931ffa9f8}" />
+        <line x1="-10" y1="-54" x2="-10" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="-10" y="-50" type="Generic" name="" uuid="{1889e7c4-cf67-59a2-9e94-e5423558cfef}" />
+        <line x1="310" y1="-54" x2="310" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="310" y="-50" type="Generic" name="" uuid="{46c4589b-001f-51c2-a730-e194c4ed618b}" />
+        <line x1="-190" y1="64" x2="-190" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="-190" y="60" type="Generic" name="" uuid="{6d395aaf-826a-53aa-94ba-4cf91fd488d2}" />
+        <line x1="270" y1="-54" x2="270" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="270" y="-50" type="Generic" name="" uuid="{bcdb9b79-6ca4-5c4a-886b-c91c254fe130}" />
+        <line x1="-170" y1="64" x2="-170" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="-170" y="60" type="Generic" name="" uuid="{41e545ee-6e82-5e31-9630-c6379bfab5ac}" />
+        <line x1="230" y1="-54" x2="230" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="230" y="-50" type="Generic" name="" uuid="{128b5763-69be-5fe3-ab3a-c1d4af7006be}" />
+        <line x1="110" y1="-54" x2="110" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="110" y="-50" type="Generic" name="" uuid="{8ce8277e-3cbe-5ea9-9b43-2851832e3b9a}" />
+        <line x1="-150" y1="-54" x2="-150" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="-150" y="-50" type="Generic" name="" uuid="{fe1aa6d6-af0d-5a00-aaf1-c32e6b11ac9f}" />
+        <line x1="170" y1="64" x2="170" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="170" y="60" type="Generic" name="" uuid="{b0741456-7f81-528d-a02f-17a4b44d0901}" />
+        <line x1="-150" y1="64" x2="-150" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="-150" y="60" type="Generic" name="" uuid="{b85ea85d-7aae-5756-9c17-d06050968d53}" />
+        <line x1="-170" y1="-54" x2="-170" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="-170" y="-50" type="Generic" name="" uuid="{c5ff35c8-00af-5503-bad8-5a064e7802f3}" />
+        <line x1="-190" y1="-54" x2="-190" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="-190" y="-50" type="Generic" name="" uuid="{db41ce67-d332-54a4-8d3f-ed8148af2bb0}" />
+        <line x1="-130" y1="64" x2="-130" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="-130" y="60" type="Generic" name="" uuid="{923114bf-eacf-526d-988d-2912ec6e6111}" />
+        <line x1="350" y1="-54" x2="350" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="350" y="-50" type="Generic" name="" uuid="{ec14222c-1b9f-5bf8-a6ac-01be6ca87eec}" />
+        <line x1="-130" y1="-54" x2="-130" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="-130" y="-50" type="Generic" name="" uuid="{ebd9eb77-be61-52ba-a780-de473fc7adcf}" />
+        <line x1="130" y1="64" x2="130" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="130" y="60" type="Generic" name="" uuid="{c82344a2-7b68-58c6-ad30-587a4fd9fb62}" />
+        <line x1="150" y1="-54" x2="150" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="150" y="-50" type="Generic" name="" uuid="{ea2b8d9e-3285-5edd-9847-575c54564850}" />
+        <line x1="30" y1="-54" x2="30" y2="-60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="30" y="-60" type="Generic" name="" uuid="{a59bd228-dedc-566a-9d8e-6d0a350d3046}" />
+        <line x1="-90" y1="-54" x2="-90" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" x="-90" y="-50" type="Generic" name="" uuid="{e915e2ff-deb2-5ebe-95b9-19b109633fff}" />
     </description>
 </definition>

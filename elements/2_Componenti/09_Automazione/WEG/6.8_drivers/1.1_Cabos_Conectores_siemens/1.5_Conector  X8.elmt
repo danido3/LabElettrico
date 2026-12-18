@@ -1,4 +1,4 @@
-<definition height="75" hotspot_y="40" type="element" version="0.90" width="60" link_type="simple" hotspot_x="21">
+<definition height="80" hotspot_y="40" type="element" version="0.90" width="60" link_type="simple" hotspot_x="21">
     <uuid uuid="{df8d41d1-e914-5f9f-aa09-6c13c1d8ea8a}" />
     <names>
         <name lang="pt">CONECTOR X8</name>

@@ -70,6 +70,27 @@ def raccolte():
         print('%-4s %s' % ('OK' if ris[-1] else 'NO', 'raccolta con file rotto e cartella senza qet_directory'))
     finally:
         shutil.rmtree(tmp)
+    # simbolo con morsetto fuori griglia e senza uuid: il controllo lo trova, la riparazione lo corregge
+    tmp = tempfile.mkdtemp()
+    try:
+        src = os.path.join(BASE, 'elements', '5_Pneumatica')
+        dst = os.path.join(tmp, '5_Pneumatica'); shutil.copytree(src, dst)
+        f = os.path.join(dst, '21_tanks', 'reservoir.elmt')
+        t = open(f, encoding='utf-8').read()
+        t2 = re.sub(r'(<terminal[^>]*?) x="(-?\d+)"', lambda m: '%s x="%d"' % (m.group(1), int(m.group(2)) + 3), t, count=1)
+        t2 = re.sub(r'(<terminal[^>]*?) uuid="[^"]*"', r'\1', t2, count=1)
+        assert t2 != t
+        open(f, 'w', encoding='utf-8').write(t2)
+        p = subprocess.run([sys.executable, RACCOLTE, tmp], capture_output=True, text=True)
+        ris.append(p.returncode == 1 and 'morsetto fuori griglia' in p.stdout and 'morsetto senza uuid' in p.stdout)
+        print('%-4s %s' % ('OK' if ris[-1] else 'NO', 'raccolta: morsetto fuori griglia e senza uuid trovati'))
+        subprocess.run([sys.executable, os.path.join(BASE, 'strumenti', 'ripara_simboli.py'), tmp], capture_output=True)
+        p = subprocess.run([sys.executable, RACCOLTE, tmp], capture_output=True, text=True)
+        ris.append(p.returncode == 0)
+        print('%-4s %s' % ('OK' if ris[-1] else 'NO', 'raccolta: dopo ripara_simboli.py nessun errore'))
+        if not ris[-1]: print(p.stdout[-600:])
+    finally:
+        shutil.rmtree(tmp)
     return ris
 
 

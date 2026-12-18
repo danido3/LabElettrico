@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.5" height="161" type="element" hotspot_y="10" width="1153" orientation="dyyy" link_type="master" hotspot_x="20">
+<definition version="0.5" height="170" type="element" hotspot_y="11" width="1160" orientation="dyyy" link_type="master" hotspot_x="21">
     <uuid uuid="{cfdfff8e-4beb-55c7-8387-56ba465d8aed}" />
-    <names><name lang="it">Inverter WEG CFW 700</name>
+    <names>
+        <name lang="it">Inverter WEG CFW 700</name>
         <name lang="pt">CFW 700</name>
     </names>
     <kindInformations>

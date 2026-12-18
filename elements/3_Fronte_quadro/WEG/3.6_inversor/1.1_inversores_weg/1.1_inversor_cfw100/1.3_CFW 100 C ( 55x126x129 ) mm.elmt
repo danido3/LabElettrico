@@ -1,4 +1,4 @@
-<definition width="60" height="130" version="0.90" link_type="terminal" hotspot_x="2" hotspot_y="2" type="element">
+<definition width="80" height="130" version="0.90" link_type="terminal" hotspot_x="2" hotspot_y="2" type="element">
     <uuid uuid="{7ff085e3-f6c4-497a-9c11-c6384a96c6ef}" />
     <names>
         <name lang="pt">INVERSOR CFW 100 C04P2S220</name>
@@ -9,7 +9,7 @@
         <kindInformation name="function">generic</kindInformation>
     </kindInformations>
     <elementInformations />
-    <informations></informations>
+    <informations />
     <description>
         <rect style="line-style:normal;line-weight:thin;filling:lightgray;color:black" width="55" height="110" rx="5" x="0" ry="0" y="0" antialias="false" />
         <rect style="line-style:normal;line-weight:thin;filling:lightgray;color:black" width="45" height="16" rx="0" x="5" ry="0" y="110" antialias="false" />

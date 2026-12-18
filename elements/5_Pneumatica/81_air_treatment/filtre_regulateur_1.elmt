@@ -1,4 +1,4 @@
-<definition height="107" version="0.5" width="170" hotspot_x="24" type="element" link_type="simple" hotspot_y="70">
+<definition height="110" version="0.5" width="170" hotspot_x="24" type="element" link_type="simple" hotspot_y="70">
     <uuid uuid="{5bb4e0eb-1179-5cb7-a5ea-531dcfe47f73}" />
     <names>
         <name lang="en">Filter, regulator, pressure gauge</name>

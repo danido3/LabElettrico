@@ -1,4 +1,4 @@
-<definition height="60" version="0.5" width="93" hotspot_x="20" type="element" link_type="simple" hotspot_y="24">
+<definition height="60" version="0.5" width="100" hotspot_x="20" type="element" link_type="simple" hotspot_y="24">
     <uuid uuid="{68d52416-1d58-53b5-bfb0-7caa25243d60}" />
     <names>
         <name lang="en">Double acting single rod cylinder with locking pin pneumatic</name>

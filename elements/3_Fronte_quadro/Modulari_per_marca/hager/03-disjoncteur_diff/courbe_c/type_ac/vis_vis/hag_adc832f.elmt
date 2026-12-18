@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.80" height="210" type="element" link_type="slave" hotspot_x="5" hotspot_y="4" width="90">
+<definition version="0.80" height="210" type="element" link_type="slave" hotspot_x="5" hotspot_y="4" width="90">
     <uuid uuid="{e29ff148-7c88-4cd6-b5ae-90c8cd9e9e4e}" />
-    <names><name lang="it">Magnetotermico differenziale Hager ADC 832F</name>
+    <names>
+        <name lang="it">Magnetotermico differenziale Hager ADC 832F</name>
         <name lang="fr">ADC 832F</name>
     </names>
     <kindInformations>
@@ -34,7 +35,7 @@
         <line x1="20" x2="20" y2="182" length1="1.5" length2="1.5" y1="178" end1="none" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" end2="none" />
         <line x1="18" x2="22" y2="180" length1="1.5" length2="1.5" y1="180" end1="none" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" end2="none" />
         <dynamic_text text_width="-1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" uuid="{8bfcdd4d-1cb4-4f48-a75f-e35e2f211334}" y="-10" rotation="270" text_from="ElementInfo" frame="false" Halignment="AlignLeft" Valignment="AlignTop" z="24" x="-1">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <rect height="17" y="106" antialias="false" width="40" rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:lightgray;color:lightgray" x="0" />
@@ -108,9 +109,9 @@
         <rect height="3" y="127" antialias="false" width="20" rx="0" ry="0" style="line-style:normal;line-weight:thin;filling:none;color:black" x="50" />
         <line x1="53" x2="53" y2="60" length1="1.5" length2="1.5" y1="63" end1="none" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end2="none" />
         <text font="Sans Serif,4,-1,5,50,0,0,0,0,0" y="101" text="AC" rotation="0" color="#000000" x="67" />
-        <terminal y="0" orientation="n" x="30" />
-        <terminal y="200" orientation="s" x="60" />
-        <terminal y="200" orientation="s" x="20" />
-        <terminal y="0" orientation="n" x="10" />
+        <terminal y="0" orientation="n" x="30" uuid="{8dee829a-4cb8-5c70-82ce-4f8f57976c8a}" />
+        <terminal y="200" orientation="s" x="60" uuid="{fab0d694-d419-57c0-b2b6-7bf2fbe5108a}" />
+        <terminal y="200" orientation="s" x="20" uuid="{d047fb5f-58c4-5f9d-9958-173544a537ed}" />
+        <terminal y="0" orientation="n" x="10" uuid="{e2053a80-f89f-5420-b51f-1af47834b915}" />
     </description>
 </definition>

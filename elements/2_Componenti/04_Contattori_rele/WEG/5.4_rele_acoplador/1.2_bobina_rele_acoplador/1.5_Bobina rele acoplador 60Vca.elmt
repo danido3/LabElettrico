@@ -1,4 +1,4 @@
-<definition hotspot_x="20" hotspot_y="27" type="element" height="50" width="41" version="0.90" link_type="master">
+<definition hotspot_x="20" hotspot_y="27" type="element" height="50" width="50" version="0.90" link_type="master">
     <uuid uuid="{de2e91f5-8cce-5bd7-8097-6561c32bf7b6}" />
     <names>
         <name lang="pt">Borne Relé Interface 60Vcc/ca 6A 1NAF</name>

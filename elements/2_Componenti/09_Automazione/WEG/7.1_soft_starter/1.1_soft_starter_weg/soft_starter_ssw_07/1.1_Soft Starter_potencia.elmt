@@ -1,4 +1,4 @@
-<definition hotspot_x="25" hotspot_y="10" width="90" version="0.90" type="element" height="161" link_type="slave">
+<definition hotspot_x="25" hotspot_y="11" width="90" version="0.90" type="element" height="170" link_type="slave">
     <uuid uuid="{dacfbd21-4874-5139-a3df-316265828afc}" />
     <names>
         <name lang="pt">SOFT START</name>

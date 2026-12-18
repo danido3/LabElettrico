@@ -1,4 +1,4 @@
-<definition height="95" version="0.5" width="120" hotspot_x="4" type="element" link_type="simple" hotspot_y="10">
+<definition height="100" version="0.5" width="120" hotspot_x="4" type="element" link_type="simple" hotspot_y="10">
     <uuid uuid="{8fef0ef0-379a-51fb-87a0-e8df73b302c3}" />
     <names>
         <name lang="en">Rressure regulator</name>

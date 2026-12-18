@@ -52,8 +52,10 @@ License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
             <info_name>comment</info_name>
         </dynamic_text>
         <terminal orientation="s" name="" uuid="{6fee070c-b120-53e9-ba3b-58fb76ad09c2}" x="-30" y="30" />
-        <terminal orientation="n" name="" uuid="{fa50988b-e741-5eb2-9983-0f6b98bcb3b4}" x="-15" y="-40" />
-        <terminal orientation="n" name="" uuid="{eb030973-5aa7-57fe-b9c3-8abd53643ce5}" x="5" y="-40" />
+        <line x1="-15" y1="-40" x2="-20" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" name="" uuid="{fa50988b-e741-5eb2-9983-0f6b98bcb3b4}" x="-20" y="-40" />
+        <line x1="5" y1="-40" x2="0" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" name="" uuid="{eb030973-5aa7-57fe-b9c3-8abd53643ce5}" x="0" y="-40" />
         <terminal orientation="s" name="" uuid="{d86ec1c1-d4f9-5a45-90e0-35ca7cd9556d}" x="-10" y="30" />
         <terminal orientation="s" name="" uuid="{1a4a92ab-0463-5356-9a13-9644b4dfd3d6}" x="20" y="30" />
         <terminal orientation="s" name="" uuid="{eaa91e4c-14d9-5b13-9380-30182f8a2d38}" x="0" y="30" />

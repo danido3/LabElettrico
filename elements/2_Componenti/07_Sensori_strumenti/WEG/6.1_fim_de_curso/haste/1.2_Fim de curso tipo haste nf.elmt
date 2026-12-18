@@ -1,4 +1,4 @@
-<definition link_type="simple" hotspot_x="20" version="0.80" hotspot_y="34" type="element" height="70" width="33">
+<definition link_type="simple" hotspot_x="20" version="0.80" hotspot_y="34" type="element" height="70" width="40">
     <uuid uuid="{02003839-d46f-512b-a110-d37961f4c64b}" />
     <names>
         <name lang="pt">CHAVE FIM DE CURSO NF</name>

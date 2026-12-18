@@ -1,4 +1,4 @@
-<definition type="element" height="161" link_type="master" orientation="dyyy" hotspot_y="10" version="0.70" width="1013" hotspot_x="50">
+<definition type="element" height="170" link_type="master" orientation="dyyy" hotspot_y="11" version="0.70" width="1020" hotspot_x="51">
     <uuid uuid="{a4ce76c8-71ed-517b-9cf9-2314a0951062}" />
     <names>
         <name lang="pt">Inversor de frequencia</name>

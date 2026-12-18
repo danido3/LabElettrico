@@ -1,4 +1,4 @@
-<definition width="130" version="0.3" hotspot_x="10" hotspot_y="10" height="60" type="element" link_type="master">
+<definition width="130" version="0.3" hotspot_x="10" hotspot_y="11" height="70" type="element" link_type="master">
     <uuid uuid="{564be7bf-d4b9-594f-b5e8-56b544d7abe5}" />
     <names>
         <name lang="ar">انطلاق محرك</name>

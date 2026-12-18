@@ -1,4 +1,4 @@
-<definition height="40" version="0.5" width="70" hotspot_x="14" type="element" link_type="simple" hotspot_y="35">
+<definition height="40" version="0.5" width="80" hotspot_x="14" type="element" link_type="simple" hotspot_y="35">
     <uuid uuid="{0c893949-4c83-5075-b52e-9ce0b5673ea2}" />
     <names>
         <name lang="en">Torque meter</name>
@@ -27,10 +27,16 @@ License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
         <line y1="-14" end2="none" length2="1.5" x1="35" end1="none" x2="50" length1="1.5" y2="-14" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <line y1="-16" end2="none" length2="1.5" x1="-10" end1="none" x2="5" length1="1.5" y2="-16" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <line y1="-16" end2="none" length2="1.5" x1="35" end1="none" x2="50" length1="1.5" y2="-16" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
-        <terminal x="-10" y="-16" orientation="w" uuid="{f5165f3b-56d7-55aa-9828-ab426fceddfd}" />
-        <terminal x="50" y="-16" orientation="e" uuid="{6cb48fac-e1cc-5bf3-a44f-db8bb1553718}" />
-        <terminal x="50" y="-14" orientation="e" uuid="{df347a9d-749a-54ab-933d-3819ebdffc2c}" />
-        <terminal x="-10" y="-14" orientation="w" uuid="{48f1ec26-4788-50d9-83e2-780af195c844}" />
-        <terminal x="50" y="-14" orientation="e" uuid="{f9e1b311-9507-501b-8c3d-37561606b132}" />
+        <line x1="-10" y1="-16" x2="-10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-10" y="-20" orientation="w" uuid="{f5165f3b-56d7-55aa-9828-ab426fceddfd}" />
+        <line x1="50" y1="-16" x2="50" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="50" y="-20" orientation="e" uuid="{6cb48fac-e1cc-5bf3-a44f-db8bb1553718}" />
+        <line x1="50" y1="-14" x2="50" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="50" y="-10" orientation="e" uuid="{df347a9d-749a-54ab-933d-3819ebdffc2c}" />
+        <line x1="-10" y1="-14" x2="-10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-10" y="-10" orientation="w" uuid="{48f1ec26-4788-50d9-83e2-780af195c844}" />
+        <line x1="50" y1="-14" x2="50" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="50" y1="-10" x2="60" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="60" y="-10" orientation="e" uuid="{f9e1b311-9507-501b-8c3d-37561606b132}" />
     </description>
 </definition>

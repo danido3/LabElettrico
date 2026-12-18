@@ -14,7 +14,9 @@
         <name lang="es">Wago 750-600</name>
         <name lang="fr">Wago 750-600</name>
     </names>
-    <kindInformations />
+    <kindInformations>
+        <kindInformation name="type">coil</kindInformation>
+    </kindInformations>
     <elementInformations>
         <elementInformation name="description" show="1">Wago 750-600</elementInformation>
         <elementInformation name="label" show="1" />

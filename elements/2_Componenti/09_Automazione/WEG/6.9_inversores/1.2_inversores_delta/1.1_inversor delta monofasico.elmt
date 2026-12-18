@@ -1,4 +1,4 @@
-<definition link_type="simple" width="520" hotspot_x="185" hotspot_y="60" version="0.90" height="131" type="element">
+<definition link_type="simple" width="520" hotspot_x="185" hotspot_y="61" version="0.90" height="140" type="element">
     <uuid uuid="{f3628eb0-a688-5779-934e-3a2888457ef5}" />
     <names>
         <name lang="pt">INVERSOR</name>

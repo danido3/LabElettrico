@@ -1,4 +1,4 @@
-<definition hotspot_x="30" height="30" type="element" hotspot_y="15" version="0.80" link_type="simple" width="61">
+<definition hotspot_x="31" height="30" type="element" hotspot_y="15" version="0.80" link_type="simple" width="70">
     <uuid uuid="{2da498a9-29ae-558e-9f39-d6f00f55144d}" />
     <names>
         <name lang="en">Butterflyvalve</name>

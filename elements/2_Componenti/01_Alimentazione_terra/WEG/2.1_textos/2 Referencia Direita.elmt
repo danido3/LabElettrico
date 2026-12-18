@@ -1,4 +1,4 @@
-<definition link_type="terminal" hotspot_x="10" version="0.80" hotspot_y="10" type="element" height="20" width="24">
+<definition link_type="terminal" hotspot_x="10" version="0.80" hotspot_y="10" type="element" height="20" width="30">
     <uuid uuid="{4c107b3c-d231-59af-96cb-216b98cb8455}" />
     <names>
         <name lang="pt">direita</name>
@@ -25,5 +25,9 @@
             <text>_</text>
         </dynamic_text>
         <terminal x="10" y="0" orientation="e" name="" uuid="{ed7a517d-6345-50a0-b1ba-8684022dbbd2}" />
+        <dynamic_text x="-31" y="-3" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{41ffa443-80a0-5eda-a9d9-ae749d0bb0f8}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

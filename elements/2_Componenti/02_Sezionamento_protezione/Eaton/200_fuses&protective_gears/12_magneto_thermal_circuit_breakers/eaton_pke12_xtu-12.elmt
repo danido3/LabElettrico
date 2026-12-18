@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_y="51" type="element" hotspot_x="60" height="100" version="0.5" link_type="master" width="121">
+<definition hotspot_y="51" type="element" hotspot_x="60" height="100" version="0.5" link_type="master" width="130">
     <uuid uuid="{c3d39a19-b097-55d0-9d75-89403fa12c5d}" />
-    <names><name lang="it">Magnetotermico Eaton PKE12/XTU-12 (121733)</name>
+    <names>
+        <name lang="it">Magnetotermico Eaton PKE12/XTU-12 (121733)</name>
         <name lang="en">PKE12/XTU-12 (121733)</name>
     </names>
     <kindInformations>

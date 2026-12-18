@@ -100,11 +100,19 @@
         <text x="-17" y="38" font="Sans Serif,3,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="N" />
         <text x="3" y="34" font="Sans Serif,3,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="PE" />
         <text x="14" y="38" font="Sans Serif,3,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="F" />
-        <terminal x="-20" y="38" name="" orientation="s" uuid="{a661c73b-ea0d-5dfb-8bc3-6658c32ce0d5}" />
-        <terminal x="0" y="33" name="" orientation="s" uuid="{2d009b96-a4bd-5286-a560-2e5e804fcadb}" />
-        <terminal x="20" y="38" name="" orientation="s" uuid="{6cdd3b90-a557-549c-a912-063729f97087}" />
-        <terminal x="-15" y="-74" name="" orientation="n" uuid="{4391f9db-d3d3-5741-b28e-fce15b1680c9}" />
-        <terminal x="15" y="-74" name="" orientation="n" uuid="{190c0524-a3c7-54fd-a526-969ee90d5906}" />
-        <terminal x="0" y="-74" name="" orientation="n" uuid="{857dee6e-6d39-56db-86bb-cbe07704a531}" />
+        <line x1="-20" y1="38" x2="-20" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-20" y="40" name="" orientation="s" uuid="{a661c73b-ea0d-5dfb-8bc3-6658c32ce0d5}" />
+        <line x1="0" y1="33" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="0" y="30" name="" orientation="s" uuid="{2d009b96-a4bd-5286-a560-2e5e804fcadb}" />
+        <line x1="20" y1="38" x2="20" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="20" y="40" name="" orientation="s" uuid="{6cdd3b90-a557-549c-a912-063729f97087}" />
+        <line x1="-15" y1="-74" x2="-20" y2="-74" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-20" y1="-74" x2="-20" y2="-70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-20" y="-70" name="" orientation="n" uuid="{4391f9db-d3d3-5741-b28e-fce15b1680c9}" />
+        <line x1="15" y1="-74" x2="10" y2="-74" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="-74" x2="10" y2="-70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="10" y="-70" name="" orientation="n" uuid="{190c0524-a3c7-54fd-a526-969ee90d5906}" />
+        <line x1="0" y1="-74" x2="0" y2="-70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="0" y="-70" name="" orientation="n" uuid="{857dee6e-6d39-56db-86bb-cbe07704a531}" />
     </description>
 </definition>

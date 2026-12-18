@@ -1,4 +1,4 @@
-<definition version="0.90" width="340" height="680" type="element" link_type="terminal" hotspot_x="2" hotspot_y="2">
+<definition version="0.90" width="360" height="680" type="element" link_type="terminal" hotspot_x="2" hotspot_y="2">
     <uuid uuid="{ea6853e7-77a6-4f61-bd75-053895c53bdc}" />
     <names>
         <name lang="pt">INVERSOR CFW 700</name>
@@ -9,7 +9,7 @@
         <kindInformation name="function">generic</kindInformation>
     </kindInformations>
     <elementInformations />
-    <informations></informations>
+    <informations />
     <description>
         <rect style="line-style:normal;line-weight:thin;filling:lightgray;color:HTMLGraySlateGray" width="335" height="668" rx="5" ry="0" x="0" y="7" antialias="false" />
         <ellipse style="line-style:normal;line-weight:thin;filling:white;color:white" width="1.48361" height="4.05846" x="176.657" y="1.5851" antialias="true" />

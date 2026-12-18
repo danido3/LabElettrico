@@ -1,4 +1,4 @@
-<definition height="100" link_type="master" width="94" version="0.80" type="element" hotspot_x="60" hotspot_y="50">
+<definition height="100" link_type="master" width="100" version="0.80" type="element" hotspot_x="60" hotspot_y="50">
     <uuid uuid="{b59c43d8-2ec1-5b52-bc0c-740af1da4ba4}" />
     <names>
         <name lang="fr">GV2ME10</name>

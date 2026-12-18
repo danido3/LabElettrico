@@ -1,16 +1,25 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.80" width="60" hotspot_y="4" type="element" hotspot_x="7" orientation="dyyy" link_type="simple" height="10">
-    <uuid uuid="{8050a517-6a29-44a6-9949-fa4825202f86}" />
-    <names><name lang="it">Legrand 037547 - pettine blocco vite 3 livelli 5mm blu (5/12)</name>
+<definition version="0.80" width="60" hotspot_y="4" type="element" hotspot_x="7" orientation="dyyy" link_type="simple" height="10">
+    <uuid uuid="{7af69598-9da0-5da2-bd11-c1be706ba252}" />
+    <names>
+        <name lang="it">Legrand 037547 - pettine blocco vite 3 livelli 5mm blu (5/12)</name>
         <name lang="fr">037547 - Peigne bloc vis 3 étages 5mm Bleu (5/12)</name>
     </names>
     <elementInformations />
-    <informations></informations>
+    <informations />
     <description>
         <rect rx="0" width="48" style="line-style:normal;line-weight:thin;filling:HTMLBrownMaroon;color:black" x="-2" y="-2" ry="0" antialias="false" height="4" />
-        <terminal x="22" y="0" orientation="w" />
-        <terminal x="33" y="0" orientation="w" />
-        <terminal x="11" y="0" orientation="w" />
-        <terminal x="44" y="0" orientation="e" />
-        <terminal x="0" y="0" orientation="w" />
+        <line x1="22" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="20" y="0" orientation="w" uuid="{e10b18dd-f0e3-55bc-ae56-f4388019e596}" />
+        <line x1="33" y1="0" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="30" y="0" orientation="w" uuid="{66732210-9eaa-54b6-af02-64f9c7fa58be}" />
+        <line x1="11" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="10" y="0" orientation="w" uuid="{d851a9bf-da73-5393-bddd-525f026bf2ff}" />
+        <line x1="44" y1="0" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" y="0" orientation="e" uuid="{a8ee7390-9ced-5df6-8731-13778f3a49a9}" />
+        <terminal x="0" y="0" orientation="w" uuid="{a9184389-e472-577f-a0b2-560934b63c8a}" />
+        <dynamic_text x="-2" y="-18" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{e41680da-881c-540b-b156-ee100bed4d80}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

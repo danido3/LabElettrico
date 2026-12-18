@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_y="54" link_type="simple" width="82" version="0.70" type="element" height="80" hotspot_x="40" orientation="dyyy">
+<definition hotspot_y="54" link_type="simple" width="90" version="0.70" type="element" height="80" hotspot_x="40" orientation="dyyy">
     <uuid uuid="{56a8dd97-be09-5fe4-977d-30587a8cc1fc}" />
-    <names><name lang="it">Relè WEG SSM5-30R1P201</name>
+    <names>
+        <name lang="it">Relè WEG SSM5-30R1P201</name>
         <name lang="pt">SSM5-30R1P201</name>
     </names>
     <elementInformations>

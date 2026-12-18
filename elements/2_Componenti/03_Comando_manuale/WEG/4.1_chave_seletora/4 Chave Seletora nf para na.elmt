@@ -1,4 +1,4 @@
-<definition height="70" link_type="simple" type="element" hotspot_x="10" hotspot_y="34" version="0.80" width="51">
+<definition height="70" link_type="simple" type="element" hotspot_x="10" hotspot_y="34" version="0.80" width="60">
     <uuid uuid="{0312cb80-d06c-508d-8638-613060366f16}" />
     <names>
         <name lang="pt">Chave Seletora 1nf + 1na</name>

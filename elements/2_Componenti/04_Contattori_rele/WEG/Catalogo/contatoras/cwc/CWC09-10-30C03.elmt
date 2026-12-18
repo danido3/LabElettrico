@@ -1,4 +1,4 @@
-<definition hotspot_y="29" orientation="dyyy" height="60" hotspot_x="20" link_type="master" width="52" version="0.70" type="element">
+<definition hotspot_y="29" orientation="dyyy" height="60" hotspot_x="20" link_type="master" width="60" version="0.70" type="element">
     <uuid uuid="{26f06833-74fa-5d7a-a041-be618bfe1cd8}" />
     <names>
         <name lang="it">Bobina</name>

@@ -1,4 +1,4 @@
-<definition height="94" type="element" link_type="simple" version="0.70" width="102" hotspot_x="50" hotspot_y="40" orientation="dyyy">
+<definition height="100" type="element" link_type="simple" version="0.70" width="110" hotspot_x="50" hotspot_y="40" orientation="dyyy">
     <uuid uuid="{f49b56b5-bbf8-56a5-bc8d-5fbbdbacc0b4}" />
     <names>
         <name lang="pt">CISC-PP21A - Plastica</name>

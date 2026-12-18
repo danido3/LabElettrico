@@ -1,4 +1,4 @@
-<definition height="40" version="0.5" width="94" hotspot_x="20" type="element" link_type="simple" hotspot_y="24">
+<definition height="40" version="0.5" width="100" hotspot_x="20" type="element" link_type="simple" hotspot_y="24">
     <uuid uuid="{e0ec9463-1d73-59c8-b6d1-2342705ba9ee}" />
     <names>
         <name lang="en">Cylinder (engine) telescopic single acting pneumatic</name>

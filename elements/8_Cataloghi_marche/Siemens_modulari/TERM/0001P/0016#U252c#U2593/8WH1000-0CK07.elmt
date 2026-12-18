@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="28" height="115" link_type="thumbnail" type="element" hotspot_x="14" hotspot_y="56">
+<definition version="0.90" width="30" height="130" link_type="thumbnail" type="element" hotspot_x="14" hotspot_y="61">
     <uuid uuid="{5b69f208-36fb-5400-ac6b-103572738dff}" />
-    <names><name lang="it">Morsetto Siemens 8WH1000-0CK07, connessione a vite, PE/PEN-morsetto, 16mm², giallo-verde</name>
+    <names>
+        <name lang="it">Morsetto Siemens 8WH1000-0CK07, connessione a vite, PE/PEN-morsetto, 16mm², giallo-verde</name>
         <name lang="en">8WH1000-0CK07 Klemme, Schraubanschluss, PE/PEN-Klemme, 16mm², grün-gelb</name>
         <name lang="de">8WH1000-0CK07 Klemme, Schraubanschluss, PE/PEN-Klemme, 16mm², grün-gelb</name>
     </names>
@@ -32,14 +33,16 @@
         <rect x="-12" y="-55.5" width="24" height="111" style="line-style:normal;line-weight:normal;color:black;filling:none" antialias="false" rx="0" ry="0" />
         <rect x="-12" y="-55.5" width="24" height="111" style="line-style:normal;line-weight:none;color:none;filling:yellow" antialias="false" rx="0" ry="0" />
         <rect x="0" y="-55.5" width="12" height="111" style="line-style:normal;line-weight:none;color:none;filling:green" antialias="false" rx="0" ry="0" />
-        <terminal x="0" y="-55.5" type="Generic" name="1" uuid="{c7cab4cb-db7f-480a-adea-f1acf0890f95}" orientation="n" />
+        <line x1="0" y1="-55.5" x2="0" y2="-60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="0" y="-60" type="Generic" name="1" uuid="{c7cab4cb-db7f-480a-adea-f1acf0890f95}" orientation="n" />
         <circle x="-7" y="-42.5" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
         <line x1="-4.059" y1="-39.559" x2="4.059" y2="-31.441" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="-2.475" y1="-33.025" x2="2.475" y2="-37.975" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="-3.5" y1="-35.5" x2="3.5" y2="-35.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="0" y1="-39" x2="0" y2="-32" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <text text="1" x="-2" y="-13.5" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
-        <terminal x="0" y="55.5" type="Generic" name="2" uuid="{85091886-604c-443a-9dbe-c642f8c9f00c}" orientation="s" />
+        <line x1="0" y1="55.5" x2="0" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="0" y="60" type="Generic" name="2" uuid="{85091886-604c-443a-9dbe-c642f8c9f00c}" orientation="s" />
         <circle x="-7" y="28.5" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
         <line x1="-4.059" y1="31.441" x2="4.059" y2="39.559" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="-2.475" y1="37.975" x2="2.475" y2="33.025" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />

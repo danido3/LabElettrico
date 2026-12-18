@@ -1,4 +1,4 @@
-<definition width="52" hotspot_x="20" type="element" link_type="master" version="0.70" orientation="dyyy" hotspot_y="28" height="60">
+<definition width="60" hotspot_x="20" type="element" link_type="master" version="0.70" orientation="dyyy" hotspot_y="28" height="60">
     <uuid uuid="{b6aa5e0e-b7a4-5ea8-85c0-2d051adc9eda}" />
     <names>
         <name lang="fr">Bobine</name>

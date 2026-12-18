@@ -1,4 +1,4 @@
-<definition height="50" version="0.5" width="81" hotspot_x="20" type="element" link_type="simple" hotspot_y="32">
+<definition height="50" version="0.5" width="90" hotspot_x="20" type="element" link_type="simple" hotspot_y="32">
     <uuid uuid="{4e76cbf6-c6d0-5134-90d0-08e63cd7cbae}" />
     <names>
         <name lang="en">Translation table double acting pneumatic</name>

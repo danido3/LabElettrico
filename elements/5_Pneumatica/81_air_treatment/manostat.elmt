@@ -1,4 +1,4 @@
-<definition width="140" version="0.3" hotspot_x="100" hotspot_y="50" height="70" type="element">
+<definition width="140" version="0.3" hotspot_x="100" hotspot_y="51" height="80" type="element">
     <uuid uuid="{a23975b7-a1c7-5434-952a-694e0c290e33}" />
     <names>
         <name lang="en">Pressure Switches</name>

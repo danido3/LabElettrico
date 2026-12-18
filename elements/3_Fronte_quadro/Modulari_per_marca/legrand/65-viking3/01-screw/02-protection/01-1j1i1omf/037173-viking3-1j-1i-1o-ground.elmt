@@ -1,17 +1,18 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.80" link_type="simple" hotspot_x="4" hotspot_y="6" type="element" width="30" height="130">
+<definition version="0.80" link_type="simple" hotspot_x="4" hotspot_y="6" type="element" width="30" height="130">
     <uuid uuid="{5f9a5c7a-769a-414c-bbbc-40fed5f7dd3a}" />
-    <names><name lang="it">Morsetto Legrand 037173 - Viking3 - 1 livello 1 ingressi 1 uscite 10mm² passo 10mm verde/giallo</name>
+    <names>
+        <name lang="it">Morsetto Legrand 037173 - Viking3 - 1 livello 1 ingressi 1 uscite 10mm² passo 10mm verde/giallo</name>
         <name lang="fr">037173 - Viking3 - 1 jonction 1 entrée 1 sortie 10mm² pas 10mm Vert/jaune</name>
     </names>
     <elementInformations>
-        <elementInformation show="1" name="supplier"></elementInformation>
-        <elementInformation show="1" name="quantity"></elementInformation>
-        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="comment" />
         <elementInformation show="1" name="description">Bloc de jonction pour conducteur de protection à vis Viking3 avec 1 jonction 1 entrée 1 sortie section 10mm² - pas 10mm</elementInformation>
-        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="unity" />
         <elementInformation show="1" name="manufacturer">Legrand</elementInformation>
-        <elementInformation show="1" name="label"></elementInformation>
-        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="plant" />
         <elementInformation show="1" name="designation">037173</elementInformation>
     </elementInformations>
     <informations>Arnaud VALMARY</informations>
@@ -25,7 +26,14 @@
         <polygon y3="68.3" x1="8.8" style="line-style:normal;line-weight:thin;filling:gray;color:black" antialias="false" x2="12.8" y2="67.8" x4="9.3" y4="72.3" y1="71.8" x3="13.3" />
         <circle x="8" style="line-style:normal;line-weight:thin;filling:gray;color:black" antialias="false" diameter="6" y="44" />
         <polygon y3="45.3" x1="8.8" style="line-style:normal;line-weight:thin;filling:gray;color:black" antialias="false" x2="12.8" y2="44.8" x4="9.3" y4="49.3" y1="48.8" x3="13.3" />
-        <terminal x="11" orientation="s" y="117" />
-        <terminal x="11" orientation="n" y="0" />
+        <line x1="11" y1="117" x2="10" y2="117" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="117" x2="10" y2="120" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="10" orientation="s" y="120" uuid="{5162d71e-420b-5d80-ac9d-1afcd6917ef3}" />
+        <line x1="11" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="10" orientation="n" y="0" uuid="{995edab2-4273-5f99-ad69-9de477597079}" />
+        <dynamic_text x="25" y="0" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{2a8d0b5c-faa1-5e8f-bd2c-25abe044e2a5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

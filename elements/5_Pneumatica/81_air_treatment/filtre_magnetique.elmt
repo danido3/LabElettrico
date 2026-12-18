@@ -1,4 +1,4 @@
-<definition height="50" version="0.5" width="70" hotspot_x="14" type="element" link_type="simple" hotspot_y="35">
+<definition height="50" version="0.5" width="80" hotspot_x="21" type="element" link_type="simple" hotspot_y="35">
     <uuid uuid="{85ada270-8c71-5216-9e95-f2ba78306069}" />
     <names>
         <name lang="en">Barrier filter with magnetic</name>
@@ -31,6 +31,7 @@ License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
         <line y1="-10" end2="none" length2="1.5" x1="-10" end1="none" x2="0" length1="1.5" y2="-10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <terminal x="50" y="-10" orientation="e" uuid="{358e7bcc-e79f-5214-9e6b-e4941a70ad25}" />
         <terminal x="-10" y="-10" orientation="w" uuid="{31c57880-555e-51df-a26c-7bb9570d2948}" />
-        <terminal x="-10" y="-10" orientation="w" uuid="{8eadcfbc-ad27-500d-bd19-7ef6ccb2345c}" />
+        <line x1="-10" y1="-10" x2="-20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-20" y="-10" orientation="w" uuid="{8eadcfbc-ad27-500d-bd19-7ef6ccb2345c}" />
     </description>
 </definition>

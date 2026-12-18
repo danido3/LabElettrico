@@ -1,4 +1,4 @@
-<definition version="0.80" type="element" height="160" link_type="simple" hotspot_x="130" hotspot_y="62" width="255">
+<definition version="0.80" type="element" height="160" link_type="simple" hotspot_x="130" hotspot_y="62" width="260">
     <uuid uuid="{caef57c9-e89d-52aa-b178-51bb9f7dfb2f}" />
     <names>
         <name lang="pt">Controlador de Temperatura</name>

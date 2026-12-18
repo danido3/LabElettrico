@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="112" height="184" link_type="thumbnail" type="element" hotspot_x="56" hotspot_y="92">
+<definition version="0.90" width="120" height="190" link_type="thumbnail" type="element" hotspot_x="56" hotspot_y="92">
     <uuid uuid="{8a964417-2849-5253-8bfb-693ab775da4f}" />
-    <names><name lang="it">Magnetotermico differenziale Siemens 5SU1636-7FP06, 6 kA, 3P tipo A, 300mA, curva C, In: 6A Un: 400V</name>
+    <names>
+        <name lang="it">Magnetotermico differenziale Siemens 5SU1636-7FP06, 6 kA, 3P tipo A, 300mA, curva C, In: 6A Un: 400V</name>
         <name lang="en">5SU1636-7FP06 FI/LS-Schalter, 6 kA, 3P Typ A, 300mA, C-Char, In: 6A Un: 400V</name>
         <name lang="de">5SU1636-7FP06 FI/LS-Schalter, 6 kA, 3P Typ A, 300mA, C-Char, In: 6A Un: 400V</name>
     </names>
@@ -35,14 +36,16 @@
         <rect x="-54" y="-90" width="108" height="180" style="line-style:normal;line-weight:normal;color:black;filling:HTMLWhiteWhiteSmoke" antialias="false" rx="0" ry="0" />
         <line x1="-54" x2="54" y1="-45" y2="-45" style="line-style:normal;line-weight:normal;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="-54" x2="54" y1="45" y2="45" style="line-style:normal;line-weight:normal;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
-        <terminal x="-36" y="-90" type="Generic" name="1" uuid="{4064210e-cb0d-4997-bda6-a39d55f50e3d}" orientation="n" />
+        <line x1="-36" y1="-90" x2="-40" y2="-90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-40" y="-90" type="Generic" name="1" uuid="{4064210e-cb0d-4997-bda6-a39d55f50e3d}" orientation="n" />
         <circle x="-43" y="-79" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
         <line x1="-40.059" y1="-76.059" x2="-31.941" y2="-67.941" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="-38.475" y1="-69.525" x2="-33.525" y2="-74.475" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="-39.5" y1="-72" x2="-32.5" y2="-72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="-36" y1="-75.5" x2="-36" y2="-68.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <text text="1" x="-38" y="-50" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
-        <terminal x="-36" y="90" type="Generic" name="2" uuid="{1c29e1b1-afa0-4a47-bbb2-cc41dcc5df7a}" orientation="s" />
+        <line x1="-36" y1="90" x2="-40" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-40" y="90" type="Generic" name="2" uuid="{1c29e1b1-afa0-4a47-bbb2-cc41dcc5df7a}" orientation="s" />
         <circle x="-43" y="65" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
         <line x1="-40.059" y1="67.941" x2="-31.941" y2="76.059" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="-38.475" y1="74.475" x2="-33.525" y2="69.525" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
@@ -63,14 +66,16 @@
         <line x1="-3.5" y1="72" x2="3.5" y2="72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="0" y1="68.5" x2="0" y2="75.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <text text="4" x="-3" y="59" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
-        <terminal x="36" y="-90" type="Generic" name="5" uuid="{d42bb6be-aa4d-4768-99dc-3c2a4d631fcf}" orientation="n" />
+        <line x1="36" y1="-90" x2="40" y2="-90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" y="-90" type="Generic" name="5" uuid="{d42bb6be-aa4d-4768-99dc-3c2a4d631fcf}" orientation="n" />
         <circle x="29" y="-79" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
         <line x1="31.941" y1="-76.059" x2="40.059" y2="-67.941" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="33.525" y1="-69.525" x2="38.475" y2="-74.475" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="32.5" y1="-72" x2="39.5" y2="-72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="36" y1="-75.5" x2="36" y2="-68.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <text text="5" x="33" y="-50" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
-        <terminal x="36" y="90" type="Generic" name="6" uuid="{9945b4a8-8a7c-4b53-b9ff-b2096df68d69}" orientation="s" />
+        <line x1="36" y1="90" x2="40" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" y="90" type="Generic" name="6" uuid="{9945b4a8-8a7c-4b53-b9ff-b2096df68d69}" orientation="s" />
         <circle x="29" y="65" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
         <line x1="31.941" y1="67.941" x2="40.059" y2="76.059" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="33.525" y1="74.475" x2="38.475" y2="69.525" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />

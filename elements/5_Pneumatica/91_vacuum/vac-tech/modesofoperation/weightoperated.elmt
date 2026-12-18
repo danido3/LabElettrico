@@ -1,4 +1,4 @@
-<definition hotspot_x="24" height="44" type="element" hotspot_y="30" version="0.80" link_type="simple" width="50">
+<definition hotspot_x="24" height="50" type="element" hotspot_y="30" version="0.80" link_type="simple" width="50">
     <uuid uuid="{8a13f36a-7b9e-58b5-8015-6a1deb606b63}" />
     <names>
         <name lang="en">Weight-operated valve</name>

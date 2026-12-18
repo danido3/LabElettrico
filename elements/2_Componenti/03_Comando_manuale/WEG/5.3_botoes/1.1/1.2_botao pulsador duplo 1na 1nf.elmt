@@ -1,4 +1,4 @@
-<definition version="0.80" height="130" type="element" width="32" link_type="master" hotspot_x="20" hotspot_y="24">
+<definition version="0.80" height="130" type="element" width="40" link_type="master" hotspot_x="20" hotspot_y="24">
     <uuid uuid="{16e210f0-438a-5237-8dc1-99a5b399c26b}" />
     <names>
         <name lang="pt">Botão Pulsador Duplo  22mm  1na 1nf</name>
@@ -49,5 +49,9 @@
         <terminal uuid="{b394d3de-0c89-50ae-af97-f84ac4dd6914}" x="0" y="-20" orientation="n" name="" />
         <terminal uuid="{d158183b-44a0-56a7-b18d-ff2fde4d208b}" x="0" y="100" orientation="s" name="" />
         <terminal uuid="{f54b1014-e625-5e58-a0b8-0cc49f651bb5}" x="0" y="60" orientation="n" name="" />
+        <dynamic_text x="11" y="-20" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{e1bac1d8-490d-5c9c-af7c-9aa7cedc2c4d}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

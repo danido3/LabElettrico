@@ -1,4 +1,4 @@
-<definition width="200" version="0.3" hotspot_x="100" hotspot_y="50" height="70" type="element">
+<definition width="200" version="0.3" hotspot_x="100" hotspot_y="51" height="80" type="element">
     <uuid uuid="{5c22af34-9355-5659-92a3-605b8e91bd19}" />
     <names>
         <name lang="en">5/3-way valve</name>

@@ -1,4 +1,4 @@
-<definition hotspot_x="30" height="60" version="0.70" hotspot_y="32" link_type="simple" type="element" width="46" orientation="dyyy">
+<definition hotspot_x="30" height="60" version="0.70" hotspot_y="32" link_type="simple" type="element" width="50" orientation="dyyy">
     <uuid uuid="{1d1d3d57-521b-5b8c-b64d-d3af560de340}" />
     <names>
         <name lang="pt">comutador 2 posições de retenção</name>

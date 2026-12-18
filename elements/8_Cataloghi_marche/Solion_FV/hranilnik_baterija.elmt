@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="60" height="60" hotspot_x="30" hotspot_y="30">
+<definition version="0.100.0" type="element" link_type="simple" width="70" height="70" hotspot_x="31" hotspot_y="31">
     <uuid uuid="{00b2b773-cc53-540d-a3ec-865a4cbcc8e0}" />
-    <names><name lang="it">Accumulo a batteria (unifilare)</name>
+    <names>
+        <name lang="it">Accumulo a batteria (unifilare)</name>
         <name lang="de">Batteriespeicher (einpolig)</name>
         <name lang="en">Battery storage (single line)</name>
         <name lang="fr">Stockage batterie (unifilaire)</name>

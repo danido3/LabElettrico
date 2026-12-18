@@ -1,4 +1,4 @@
-<definition link_type="simple" hotspot_x="10" version="0.80" hotspot_y="10" type="element" height="33" width="20">
+<definition link_type="simple" hotspot_x="10" version="0.80" hotspot_y="10" type="element" height="40" width="20">
     <uuid uuid="{b6a864e3-cf58-5efc-893f-03fded90d0ce}" />
     <names>
         <name lang="pt">Capacitor variavel</name>

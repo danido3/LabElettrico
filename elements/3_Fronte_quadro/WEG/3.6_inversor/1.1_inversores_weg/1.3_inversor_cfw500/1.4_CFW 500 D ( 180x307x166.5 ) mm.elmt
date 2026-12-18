@@ -1,11 +1,11 @@
-<definition width="190" height="320" link_type="terminal" type="element" hotspot_x="5" hotspot_y="6" version="0.80">
+<definition width="210" height="320" link_type="terminal" type="element" hotspot_x="5" hotspot_y="6" version="0.80">
     <uuid uuid="{1133cef5-c2f4-49f8-8554-5870ba44b595}" />
     <names>
         <name lang="pt">INVERSOR CFW 500 D</name>
         <name lang="it">CFW 500 D ( 180x307x166.5 ) mm</name>
     </names>
     <elementInformations />
-    <informations></informations>
+    <informations />
     <description>
         <ellipse style="line-style:normal;line-weight:thin;filling:white;color:white" width="1.48361" height="4.05846" x="166.657" y="1.8989" antialias="true" />
         <ellipse style="line-style:normal;line-weight:thin;filling:white;color:white" width="2.47267" height="2.89889" x="158.162" y="0.532" antialias="true" />

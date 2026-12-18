@@ -1,4 +1,4 @@
-<definition hotspot_x="70" link_type="master" version="0.70" width="105" type="element" hotspot_y="44" height="90" orientation="dyyy">
+<definition hotspot_x="70" link_type="master" version="0.70" width="110" type="element" hotspot_y="44" height="90" orientation="dyyy">
     <uuid uuid="{debbbbcb-9137-5140-b80c-5bd8e8a8298f}" />
     <names>
         <name lang="ar">قاطع مغناطيسي-حراري </name>

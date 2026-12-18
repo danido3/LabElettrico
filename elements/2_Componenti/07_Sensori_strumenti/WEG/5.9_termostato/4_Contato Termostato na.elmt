@@ -1,4 +1,4 @@
-<definition type="element" width="53" height="70" link_type="simple" hotspot_x="30" hotspot_y="34" version="0.90">
+<definition type="element" width="60" height="80" link_type="simple" hotspot_x="30" hotspot_y="34" version="0.90">
     <uuid uuid="{fb541ebd-f98d-57bf-b3ac-c0385636e5dd}" />
     <names>
         <name lang="pt">Contato Termostato na</name>
@@ -32,7 +32,8 @@
         <line x2="-5" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" y1="0" length2="1.5" y2="0" antialias="false" x1="-7" />
         <line x2="-1" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" y1="0" length2="1.5" y2="0" antialias="false" x1="-3" />
         <terminal x="10" y="30" type="Generic" name="" uuid="{e42ee18e-6bf1-5679-8ed5-b723d6568344}" orientation="s" />
-        <terminal x="10" y="30" type="Generic" name="" uuid="{cbe64a30-2122-5e4f-93e2-d14b0cd0c851}" orientation="s" />
+        <line x1="10" y1="30" x2="10" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="10" y="40" type="Generic" name="" uuid="{cbe64a30-2122-5e4f-93e2-d14b0cd0c851}" orientation="s" />
         <terminal x="10" y="-30" type="Generic" name="" uuid="{48b589a0-e166-5b71-b516-d09fde974e18}" orientation="n" />
         <dynamic_text x="25" y="-34" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{60fa56ad-9b9e-581b-91e7-3d9b3b8cf6ee}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text />

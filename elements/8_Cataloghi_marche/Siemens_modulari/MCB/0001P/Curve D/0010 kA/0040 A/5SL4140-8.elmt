@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="40" height="184" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
+<definition version="0.90" width="40" height="190" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
     <uuid uuid="{9cc7d316-347a-56fe-9d6d-82949a5f9433}" />
-    <names><name lang="it">Magnetotermico Siemens 5SL4140-8 230/400V 10kA, 1P, D, 40A</name>
+    <names>
+        <name lang="it">Magnetotermico Siemens 5SL4140-8 230/400V 10kA, 1P, D, 40A</name>
         <name lang="en">5SL4140-8 Leitungsschutzschalter 230/400V 10kA, 1-polig, D, 40A</name>
         <name lang="de">5SL4140-8 Leitungsschutzschalter 230/400V 10kA, 1-polig, D, 40A</name>
     </names>

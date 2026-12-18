@@ -1,26 +1,35 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.80" width="70" hotspot_y="4" type="element" hotspot_x="8" orientation="dyyy" link_type="terminal" height="10">
+<definition version="0.80" width="70" hotspot_y="4" type="element" hotspot_x="8" orientation="dyyy" link_type="terminal" height="10">
     <uuid uuid="{2479d22b-7ac5-478a-bd3f-95a90dc1488c}" />
-    <names><name lang="it">Legrand 037504 - pettine blocco vite e molla 6mm rosso (5/10)</name>
+    <names>
+        <name lang="it">Legrand 037504 - pettine blocco vite e molla 6mm rosso (5/10)</name>
         <name lang="fr">037504 - Peigne bloc vis et ressort 6mm Rouge (5/10)</name>
     </names>
     <elementInformations>
-        <elementInformation show="1" name="plant"></elementInformation>
-        <elementInformation show="1" name="unity"></elementInformation>
-        <elementInformation show="1" name="label"></elementInformation>
-        <elementInformation show="1" name="comment"></elementInformation>
-        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="quantity" />
         <elementInformation show="1" name="manufacturer">Legrand</elementInformation>
         <elementInformation show="1" name="description">Peigne pour 10 blocs de jonction à vis ou ressort Viking3 pas 6mm - rouge</elementInformation>
-        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="supplier" />
         <elementInformation show="1" name="designation">037504</elementInformation>
     </elementInformations>
-    <informations></informations>
+    <informations />
     <description>
         <rect rx="0" width="56" style="line-style:normal;line-weight:thin;filling:HTMLRedCrimson;color:black" x="-2" y="-2" ry="0" antialias="false" height="4" />
-        <terminal x="52" y="0" orientation="e" />
-        <terminal x="26" y="0" orientation="w" />
-        <terminal x="0" y="0" orientation="w" />
-        <terminal x="13" y="0" orientation="w" />
-        <terminal x="39" y="0" orientation="w" />
+        <line x1="52" y1="0" x2="50" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="50" y="0" orientation="e" uuid="{4e8c27c4-08d9-5d1a-b92a-3a0838f42d27}" />
+        <line x1="26" y1="0" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="30" y="0" orientation="w" uuid="{afa4fcdd-1c9d-55d4-9c25-8c59cc32a701}" />
+        <terminal x="0" y="0" orientation="w" uuid="{17bea1d9-f431-5c3f-ab78-5d370c8dc228}" />
+        <line x1="13" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="10" y="0" orientation="w" uuid="{a773917f-8fd1-5212-a80b-08c614ac3860}" />
+        <line x1="39" y1="0" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" y="0" orientation="w" uuid="{73c9c175-6ea6-540c-a8c6-4c43b3b92449}" />
+        <dynamic_text x="-2" y="-18" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{9a3a509f-1703-514d-9069-346a6542755e}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

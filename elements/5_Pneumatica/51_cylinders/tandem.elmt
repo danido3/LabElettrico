@@ -40,7 +40,9 @@ License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
         <line y1="-20" end2="none" length2="1.5" x1="52" end1="none" x2="52" length1="1.5" y2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <terminal x="50" y="10" orientation="s" uuid="{9932a8ec-23f0-5fea-8851-a693b747c36c}" />
         <terminal x="0" y="10" orientation="s" uuid="{dcd9589f-6b1f-5403-9c72-ab7fc6c7f090}" />
-        <terminal x="104" y="10" orientation="s" uuid="{fe75902a-a349-59b5-ac80-696880fd699c}" />
-        <terminal x="54" y="10" orientation="s" uuid="{b1a2b9d6-a972-541c-899b-43e016cb9e1e}" />
+        <line x1="104" y1="10" x2="100" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="100" y="10" orientation="s" uuid="{fe75902a-a349-59b5-ac80-696880fd699c}" />
+        <line x1="54" y1="10" x2="60" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="60" y="10" orientation="s" uuid="{b1a2b9d6-a972-541c-899b-43e016cb9e1e}" />
     </description>
 </definition>

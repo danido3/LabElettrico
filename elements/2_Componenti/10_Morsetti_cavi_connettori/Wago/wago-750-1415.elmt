@@ -1,4 +1,4 @@
-<definition width="490" hotspot_x="245" hotspot_y="50" link_type="master" version="0.61" type="element" height="102">
+<definition width="490" hotspot_x="245" hotspot_y="51" link_type="master" version="0.61" type="element" height="110">
     <uuid uuid="{4107aa88-6673-56c1-9d17-3ab5b3437310}" />
     <names>
         <name lang="it">Wago 750-1415</name>
@@ -14,7 +14,9 @@
         <name lang="nl">Wago 750-1415</name>
         <name lang="fr">Wago 750-1415</name>
     </names>
-    <kindInformations />
+    <kindInformations>
+        <kindInformation name="type">coil</kindInformation>
+    </kindInformations>
     <elementInformations>
         <elementInformation name="description" show="1">Wago 750-1415</elementInformation>
         <elementInformation name="label" show="1" />

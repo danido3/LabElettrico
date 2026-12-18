@@ -1,4 +1,4 @@
-<definition width="111" version="0.5" height="170" type="element" hotspot_y="44" link_type="simple" hotspot_x="70">
+<definition width="120" version="0.5" height="170" type="element" hotspot_y="44" link_type="simple" hotspot_x="70">
     <uuid uuid="{93a7f229-4bd1-5142-a19b-91b80ec5d041}" />
     <names>
         <name lang="en">Surge suppression module wago 230 AC 286-842</name>

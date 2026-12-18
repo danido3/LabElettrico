@@ -6,9 +6,19 @@ non si pretendono i dati della libreria LabElettrico, ma devono aprirsi in QElec
 Uso: python controlla_raccolte.py <cartella elements> [qet_labels.xml]
 ERRORI (uscita 1): XML non leggibile, file .elmt che non e' un elemento, cartella
 senza qet_directory, percorso troppo lungo per Windows, categoria di qet_labels.xml
-senza cartella. NOTE: UUID ripetuti, elementi senza nome italiano.
+senza cartella, e i difetti di disegno controllati anche per la libreria
+(controlla_libreria.py): morsetti fuori griglia, doppi o senza uuid, uuid ripetuti,
+riquadro con misure non multiple di 10 o che non contiene il disegno, archi con
+misure non valide, simboli con morsetti senza testo per la sigla.
+Non sono errori, per le raccolte: simboli senza morsetti (viste frontali, testi,
+cartigli) e sigla nel formato vecchio <input tagg="label">, che QElectroTech
+converte da solo.
+NOTE: elementi senza nome italiano, percorsi lunghi con nomi utente lunghi.
+Per correggere i difetti di disegno: python strumenti/ripara_simboli.py elements
 """
 import os, sys, collections, xml.etree.ElementTree as ET
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import controlla_libreria as CL
 
 ESCLUSE = {'1_LabElettrico'}          # ha il suo controllo completo
 # %APPDATA%\QElectroTech\QElectroTech\elements\ con un nome utente di 20 caratteri (errore)
@@ -25,7 +35,7 @@ def main():
     base = sys.argv[1].rstrip('/\\')
     labels = sys.argv[2] if len(sys.argv) > 2 else None
     err, note = [], []
-    uuid = collections.defaultdict(list)
+    uuid_el, stat = {}, collections.Counter()
     raccolte = sorted(d for d in os.listdir(base) if os.path.isdir(os.path.join(base, d)) and d not in ESCLUSE)
     conteggio = {}
     lunghi = [0]
@@ -56,9 +66,20 @@ def main():
                     err.append('%s: XML non valido (%s)' % (rel, e)); continue
                 if r.tag != 'definition' or r.get('type') != 'element':
                     err.append('%s: non e\' un elemento di QElectroTech' % rel); continue
-                u = r.find('uuid')
-                if u is not None and u.get('uuid'):
-                    uuid[u.get('uuid').strip('{}').lower()].append(rel)
+                # difetti di disegno, con le stesse regole della libreria
+                prima = len(CL.errori)
+                try:
+                    CL.controlla_elemento(os.path.join(cart, f), rel, uuid_el, stat)
+                except (ValueError, ET.ParseError) as e:
+                    CL.errori.append('%s: %s' % (rel, e))
+                vecchia_sigla = any(i.get('tagg') == 'label' for i in r.iter('input'))
+                for m in CL.errori[prima:]:
+                    if m.endswith(': nessun morsetto') or m.endswith(': manca il nome italiano'):
+                        continue
+                    if m.endswith(': nessun testo per la sigla') and vecchia_sigla:
+                        continue
+                    err.append(m)
+                del CL.errori[prima:]
                 if not any(x.get('lang') == 'it' for x in r.iter('name')):
                     senza_it += 1
         conteggio[rac] = n
@@ -66,9 +87,6 @@ def main():
             note.append('%s: %d simboli senza nome italiano' % (rac, senza_it))
     if lunghi[0]:
         note.append('%d percorsi superano i 259 caratteri se il nome utente di Windows e\' piu\' lungo di 20 caratteri' % lunghi[0])
-    doppi = {k: v for k, v in uuid.items() if len(v) > 1}
-    for k, v in sorted(doppi.items()):
-        note.append('UUID ripetuto in %d simboli: %s' % (len(v), ', '.join(v)))
     if labels:
         try:
             r = ET.parse(labels).getroot()

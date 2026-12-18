@@ -1,4 +1,4 @@
-<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="41">
+<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="27" version="0.90" width="50">
     <uuid uuid="{42daf6d5-646a-54f8-a594-87810f8816ac}" />
     <names>
         <name lang="pt">CONTATOR CWMC18-10-30X26 18 A / (AC-6b - T = 55°C) 22 A </name>

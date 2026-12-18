@@ -1,4 +1,4 @@
-<definition hotspot_y="70" width="70" type="element" hotspot_x="35" height="91" version="0.70" link_type="simple">
+<definition hotspot_y="70" width="70" type="element" hotspot_x="35" height="100" version="0.70" link_type="simple">
     <uuid uuid="{46974d2a-207a-5498-87fd-4ac41e75e880}" />
     <names>
         <name lang="hu">E/P vezérlőszelep 4-20 mA</name>

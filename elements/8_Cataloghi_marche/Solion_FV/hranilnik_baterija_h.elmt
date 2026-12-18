@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="simple" width="70" height="70" hotspot_x="30" hotspot_y="30">
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="80" hotspot_x="31" hotspot_y="31">
     <uuid uuid="{9861a18c-92de-58d9-9a48-6f9111d19f92}" />
-    <names><name lang="it">Accumulo a batteria (orizzontale, BMS)</name>
+    <names>
+        <name lang="it">Accumulo a batteria (orizzontale, BMS)</name>
         <name lang="en">Battery storage (horizontal, BMS)</name>
         <name lang="fr">Stockage batterie (horizontal, BMS)</name>
         <name lang="sl">Hranilnik energije (vodoravno, BMS)</name>

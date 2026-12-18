@@ -1,4 +1,4 @@
-<definition version="0.80" height="50" type="element" width="31" link_type="slave" hotspot_x="20" hotspot_y="24">
+<definition version="0.80" height="50" type="element" width="40" link_type="slave" hotspot_x="20" hotspot_y="24">
     <uuid uuid="{76d1a54a-1b8e-5c35-86f9-e4b87b4f9506}" />
     <names>
         <name lang="pt">CONTATO NF RELÉ TERMICO</name>

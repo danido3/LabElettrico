@@ -1,19 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_y="4" type="element" version="0.80" link_type="simple" width="90" hotspot_x="5" height="210">
+<definition hotspot_y="4" type="element" version="0.80" link_type="simple" width="90" hotspot_x="5" height="210">
     <uuid uuid="{6de42770-0034-47eb-9d35-b8122b7625fb}" />
-    <names><name lang="it">Legrand 003971 - scaricatore SPD Type 2 1P+N Distribution + Cassette 003974</name>
+    <names>
+        <name lang="it">Legrand 003971 - scaricatore SPD Type 2 1P+N Distribution + Cassette 003974</name>
         <name lang="fr">003971 - Parafoudre Type 2 1P+N Distribution + Cassette 003974</name>
     </names>
     <elementInformations>
-        <elementInformation name="comment" show="1"></elementInformation>
+        <elementInformation name="comment" show="1" />
         <elementInformation name="designation" show="1">0039 71</elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
-        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
-        <elementInformation name="quantity" show="1"></elementInformation>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="quantity" show="1" />
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
-        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
         <elementInformation name="description" show="1">Parafoudre pour protection tableau de distribution avec protection intégrée type2 Imax 12kA/pôle - 1P+N - 2 modules + Cassette 003974</elementInformation>
     </elementInformations>
     <informations>Alexandre Dis</informations>
@@ -75,12 +76,12 @@
         <text font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="7.1" y="103" text="UF2" />
         <text font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="6" y="115" text="T2" />
         <rect ry="0" x="4" y="106" width="14" rx="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" height="12" />
-        <text font="Sans Serif,3,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="4" y="126" text="Uc : 275V~&#xA;In/Imax : 10/12kA&#xA;Up : 1,2kV&#xA;Icc : 10kA" />
+        <text font="Sans Serif,3,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="4" y="126" text="Uc : 275V~&#10;In/Imax : 10/12kA&#10;Up : 1,2kV&#10;Icc : 10kA" />
         <polygon x1="3" y3="145.5" x2="3" y1="120.5" y2="145.5" x3="8" closed="false" y4="145.5" x4="8" antialias="false" style="line-style:normal;line-weight:normal;filling:red;color:red" />
         <rect ry="0" x="57" y="123" width="2" rx="0" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" height="7" />
         <line x1="58" x2="58" length2="1.5" y1="121" y2="132" end1="none" length1="1.5" antialias="false" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
         <rect ry="0" x="55" y="119" width="8" rx="0" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" height="15" />
-        <text font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="59.8529" y="123.365" text="S&#xA;P&#xA;D" />
+        <text font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="59.8529" y="123.365" text="S&#10;P&#10;D" />
         <rect ry="0" x="69.25" y="120.195" width="2" rx="0" antialias="false" style="line-style:normal;line-weight:thin;filling:black;color:black" height="12" />
         <circle diameter="1" x="69.75" y="129.695" antialias="false" style="line-style:normal;line-weight:thin;filling:white;color:black" />
         <dynamic_text font="DejaVu Sans,2,-1,5,50,0,0,0,0,0" rotation="270" z="66" Halignment="AlignLeft" x="67.25" y="136.195" text_width="-1" text_from="UserText" Valignment="AlignTop" uuid="{e9015d33-dac1-4928-9c1a-0b9dc300e5da}" frame="false">
@@ -91,7 +92,7 @@
             <text>_</text>
         </dynamic_text>
         <dynamic_text font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" z="68" Halignment="AlignLeft" x="0" y="-22.5" text_width="-1" text_from="ElementInfo" Valignment="AlignTop" uuid="{3f912e8c-d21a-4f53-a26c-dd65642c1b72}" frame="false">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <dynamic_text font="Sans Serif,3,-1,5,25,0,0,0,0,0" rotation="0" z="69" Halignment="AlignLeft" x="6.4375" y="138" text_width="-1" text_from="ElementInfo" Valignment="AlignTop" uuid="{12f92c49-51df-46d1-9487-6330b21ab387}" frame="false">
@@ -102,10 +103,11 @@
             <text>0039 71</text>
             <info_name>designation</info_name>
         </dynamic_text>
-        <terminal orientation="n" x="50" y="0" />
-        <terminal orientation="n" x="30" y="0" />
-        <terminal orientation="s" x="66" y="200" />
-        <terminal orientation="n" x="70" y="0" />
-        <terminal orientation="n" x="10" y="0" />
+        <terminal orientation="n" x="50" y="0" uuid="{edf06b53-b2a8-5077-aa67-c67f77748d88}" />
+        <terminal orientation="n" x="30" y="0" uuid="{9ccf4714-e1d1-5708-8c35-4340e79fea69}" />
+        <line x1="66" y1="200" x2="70" y2="200" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" x="70" y="200" uuid="{60283a64-1acf-587e-9a57-cd60e1056854}" />
+        <terminal orientation="n" x="70" y="0" uuid="{9eecafbf-854a-50c5-9b52-ce93183084c9}" />
+        <terminal orientation="n" x="10" y="0" uuid="{628eeaad-f12b-5a82-a169-49aa54475327}" />
     </description>
 </definition>

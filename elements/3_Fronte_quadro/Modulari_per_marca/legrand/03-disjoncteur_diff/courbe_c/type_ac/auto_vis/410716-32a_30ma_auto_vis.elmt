@@ -1,19 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_y="4" type="element" version="0.80" link_type="simple" width="90" hotspot_x="5" height="210">
+<definition hotspot_y="4" type="element" version="0.80" link_type="simple" width="90" hotspot_x="5" height="210">
     <uuid uuid="{fe087a26-5f5d-42d7-9bcf-f0ef0402d1d1}" />
-    <names><name lang="it">Legrand 410716 - magnetotermico differenziale AC 32A 30mA alto Auto/basso vite</name>
+    <names>
+        <name lang="it">Legrand 410716 - magnetotermico differenziale AC 32A 30mA alto Auto/basso vite</name>
         <name lang="fr">410716 - Disjoncteur différentiel AC 32A 30mA Haut-Auto/Bas-Vis</name>
     </names>
     <elementInformations>
-        <elementInformation name="comment" show="1"></elementInformation>
+        <elementInformation name="comment" show="1" />
         <elementInformation name="designation" show="1">4107 16</elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
-        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
-        <elementInformation name="quantity" show="1"></elementInformation>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+        <elementInformation name="quantity" show="1" />
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
-        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
         <elementInformation name="description" show="1">Disjoncteur différentiel DX³4500 arrivée haute automatique et départ bas à vis U+N 230V~ - 32A type AC 30mA - 2 modules</elementInformation>
     </elementInformations>
     <informations>Arnaud VALMARY</informations>
@@ -70,12 +71,12 @@
         <line x1="10" x2="10" length2="1.5" y1="182" y2="186" end1="none" length1="1.5" antialias="false" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
         <line x1="8" x2="12" length2="1.5" y1="184" y2="184" end1="none" length1="1.5" antialias="false" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
         <text font="Sans Serif,4,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="26.7656" y="140.05" text="6kA" />
-        <text font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="2" y="31" text="IEC 60947-2 Cat. A&#xA;Icu=6kA&#xA;50/60Hz&#xA;50°C&#xA;230V∿" />
+        <text font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="2" y="31" text="IEC 60947-2 Cat. A&#10;Icu=6kA&#10;50/60Hz&#10;50°C&#10;230V∿" />
         <ellipse x="36" y="34" width="12" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" height="8" />
         <text font="Sans Serif,4,-1,5,50,0,0,0,0,0" color="#000000" rotation="345" x="39" y="40" text="N" />
         <text font="Sans Serif,4,-1,5,50,0,0,0,0,0" color="#000000" rotation="15" x="42" y="39" text="F" />
         <text font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="37" y="46" text="UF182" />
-        <text font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="17" y="35" text="Ics&#xA;Icu" />
+        <text font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="17" y="35" text="Ics&#10;Icu" />
         <text font="Sans Serif,2,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="22" y="37" text="=75%" />
         <line x1="17" x2="21" length2="1.5" y1="36" y2="36" end1="none" length1="1.5" antialias="false" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
         <rect ry="0" x="0" y="50" width="80" rx="0" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" height="100" />
@@ -108,7 +109,7 @@
         <rect ry="0" x="73.5" y="39" width="2" rx="0" antialias="false" style="line-style:normal;line-weight:thin;filling:white;color:black" height="3" />
         <polygon x1="64.5" y3="38" x2="66.5" y1="29" y2="33" x3="66.5" closed="false" y4="38" x4="58.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" />
         <dynamic_text font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" z="100" Halignment="AlignLeft" x="0" y="-22.5" text_width="-1" text_from="ElementInfo" Valignment="AlignTop" uuid="{2c1aca5c-fe8c-439f-9802-1424a7e94409}" frame="false">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <dynamic_text font="Sans Serif,2,-1,5,25,0,0,0,0,0" rotation="0" z="101" Halignment="AlignLeft" x="8" y="139" text_width="-1" text_from="ElementInfo" Valignment="AlignTop" uuid="{12f92c49-51df-46d1-9487-6330b21ab387}" frame="false">
@@ -122,9 +123,9 @@
         <dynamic_text font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" z="104" Halignment="AlignLeft" x="0" y="50" text_width="-1" text_from="UserText" Valignment="AlignTop" uuid="{c62cbf36-ce5f-48c8-a662-ca8a967870fa}" frame="false">
             <text>_</text>
         </dynamic_text>
-        <terminal orientation="s" x="10" y="200" />
-        <terminal orientation="s" x="30" y="200" />
-        <terminal orientation="n" x="30" y="0" />
-        <terminal orientation="n" x="10" y="0" />
+        <terminal orientation="s" x="10" y="200" uuid="{f2f8fbb1-33b1-5525-93b9-32e5e66a71a2}" />
+        <terminal orientation="s" x="30" y="200" uuid="{10e488c6-e372-5cad-9f82-3fde53158fec}" />
+        <terminal orientation="n" x="30" y="0" uuid="{fa61653b-9a32-5452-a0ee-121d8d400d21}" />
+        <terminal orientation="n" x="10" y="0" uuid="{d0682dfc-b4e0-5664-ba74-8ce23e5fea7d}" />
     </description>
 </definition>

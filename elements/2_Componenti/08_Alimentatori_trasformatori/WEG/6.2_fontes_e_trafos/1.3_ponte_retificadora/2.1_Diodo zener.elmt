@@ -1,4 +1,4 @@
-<definition link_type="simple" hotspot_x="20" version="0.80" hotspot_y="10" type="element" height="20" width="32">
+<definition link_type="simple" hotspot_x="21" version="0.80" hotspot_y="10" type="element" height="20" width="40">
     <uuid uuid="{84a83491-4ca3-5d62-8735-6e1d6daa1331}" />
     <names>
         <name lang="pt">diodo zener</name>

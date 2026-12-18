@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.100.0" type="element" link_type="terminal" width="20" height="20" hotspot_x="10" hotspot_y="10">
+<definition version="0.100.0" type="element" link_type="terminal" width="30" height="30" hotspot_x="11" hotspot_y="10">
     <uuid uuid="{4742457b-e3e6-5483-894f-0b25f7932bcc}" />
-    <names><name lang="it">Livello in T</name>
+    <names>
+        <name lang="it">Livello in T</name>
         <name lang="en">T junction (dot)</name>
         <name lang="fr">Jonction en T</name>
         <name lang="sl">Razcep T (točka)</name>
@@ -21,5 +22,9 @@
         <terminal uuid="{c03d4ed8-68f7-5b35-bb1d-7f854ca7cc3d}" name="1" x="-10" y="0" orientation="w" type="Generic" />
         <terminal uuid="{fb832fe6-3e72-5160-9d9d-be17c910a0a6}" name="2" x="10" y="0" orientation="e" type="Generic" />
         <terminal uuid="{8dc0f78c-c48b-50e1-8397-db38676e39f5}" name="3" x="0" y="10" orientation="s" type="Generic" />
+        <dynamic_text x="-10" y="-18.5" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{ad10308b-36dd-520c-87cf-d4c06027819c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

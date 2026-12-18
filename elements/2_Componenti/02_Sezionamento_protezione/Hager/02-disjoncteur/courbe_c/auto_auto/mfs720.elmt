@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_x="20" link_type="master" height="70" type="element" width="51" version="0.80" hotspot_y="40">
+<definition hotspot_x="20" link_type="master" height="70" type="element" width="60" version="0.80" hotspot_y="40">
     <uuid uuid="{2ae3551f-c33f-500b-9905-efb55d67a633}" />
-    <names><name lang="it">Magnetotermico Hager MFS720 20A</name>
+    <names>
+        <name lang="it">Magnetotermico Hager MFS720 20A</name>
         <name lang="fr">MFS720 20A</name>
     </names>
     <kindInformations>

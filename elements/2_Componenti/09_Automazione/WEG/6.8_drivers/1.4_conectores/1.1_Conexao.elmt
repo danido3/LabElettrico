@@ -1,4 +1,4 @@
-<definition type="element" version="0.70" width="21" link_type="simple" height="110" orientation="dyyy" hotspot_x="10" hotspot_y="54">
+<definition type="element" version="0.70" width="30" link_type="simple" height="110" orientation="dyyy" hotspot_x="11" hotspot_y="54">
     <uuid uuid="{52c6b6fa-ed06-52fd-83f7-3bdf8326b578}" />
     <names>
         <name lang="pt">CONECTOR ENCODER</name>

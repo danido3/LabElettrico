@@ -38,5 +38,9 @@
         </dynamic_text>
         <terminal type="Generic" orientation="s" name="" x="0" uuid="{470808ae-1da6-5f70-9647-618736af313c}" y="10" />
         <terminal type="Generic" orientation="n" name="" x="0" uuid="{13d52dc0-1ebf-5ea2-819f-61da7b2cad76}" y="-10" />
+        <dynamic_text x="6" y="-10" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{26accfbc-a091-5d6c-a799-5596f447aaf8}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

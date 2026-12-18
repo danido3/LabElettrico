@@ -1,4 +1,4 @@
-<definition width="143" link_type="simple" type="element" hotspot_x="70" hotspot_y="60" version="0.80" height="121">
+<definition width="150" link_type="simple" type="element" hotspot_x="70" hotspot_y="61" version="0.80" height="130">
     <uuid uuid="{a8d32c3b-d667-5757-98e8-d66836e19f96}" />
     <names>
         <name lang="pr">Transformador trifasico com neutro</name>

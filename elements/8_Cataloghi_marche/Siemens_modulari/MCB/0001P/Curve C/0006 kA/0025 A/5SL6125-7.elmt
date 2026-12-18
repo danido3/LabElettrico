@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="40" height="184" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
+<definition version="0.90" width="40" height="190" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
     <uuid uuid="{64c59e67-5ec8-5a45-9009-5c79dda2838e}" />
-    <names><name lang="it">Magnetotermico Siemens 5SL6125-7 230/400V 6kA, 1P, C, 25A</name>
+    <names>
+        <name lang="it">Magnetotermico Siemens 5SL6125-7 230/400V 6kA, 1P, C, 25A</name>
         <name lang="en">5SL6125-7 Leitungsschutzschalter 230/400V 6kA, 1-polig, C, 25A</name>
         <name lang="de">5SL6125-7 Leitungsschutzschalter 230/400V 6kA, 1-polig, C, 25A</name>
     </names>

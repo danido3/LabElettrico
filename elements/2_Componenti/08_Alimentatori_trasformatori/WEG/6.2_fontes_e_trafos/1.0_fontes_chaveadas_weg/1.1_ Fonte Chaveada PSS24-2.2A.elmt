@@ -1,4 +1,4 @@
-<definition width="192" link_type="simple" hotspot_x="140" hotspot_y="54" version="0.90" type="element" height="120">
+<definition width="200" link_type="simple" hotspot_x="140" hotspot_y="54" version="0.90" type="element" height="120">
     <uuid uuid="{8600e119-c986-5db2-820d-9a7285d92d5c}" />
     <names>
         <name lang="pt">FONTE RETIFICADORA L1 + L2 + L3 + PE</name>

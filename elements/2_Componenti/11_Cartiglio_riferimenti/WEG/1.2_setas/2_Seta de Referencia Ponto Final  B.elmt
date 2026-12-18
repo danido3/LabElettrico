@@ -15,5 +15,9 @@
         <input size="9" rotate="true" x="4" text="/" y="0" tagg="none" />
         <line x1="-15" y1="0" x2="-20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <terminal orientation="w" x="-20" y="0" uuid="{aceac29a-18b2-51ef-b95f-2c3bd2d61998}" />
+        <dynamic_text x="3" y="-4" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{322ff25e-98f2-5f8c-8478-5bb0e5bcf007}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

@@ -1,4 +1,4 @@
-<definition type="element" version="0.80" height="80" width="102" link_type="master" hotspot_x="50" hotspot_y="37">
+<definition type="element" version="0.80" height="80" width="110" link_type="master" hotspot_x="50" hotspot_y="37">
     <uuid uuid="{ff56eed2-a67c-5c63-9a1d-a3a2aea06f69}" />
     <names>
         <name lang="pt">Chave Seccionadora Quadripolar </name>

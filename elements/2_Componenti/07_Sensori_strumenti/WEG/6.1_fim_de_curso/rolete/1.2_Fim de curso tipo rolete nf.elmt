@@ -1,4 +1,4 @@
-<definition width="33" type="element" version="0.80" link_type="simple" hotspot_x="20" hotspot_y="40" height="75">
+<definition width="40" type="element" version="0.80" link_type="simple" hotspot_x="20" hotspot_y="40" height="80">
     <uuid uuid="{713c501c-c0dc-52da-a67f-b7e43ce522f7}" />
     <names>
         <name lang="pt">Fim de curso tipo rolete nf</name>

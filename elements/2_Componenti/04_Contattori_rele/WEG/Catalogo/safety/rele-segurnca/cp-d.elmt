@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition height="191" type="element" link_type="simple" version="0.70" width="970" hotspot_x="394" hotspot_y="110" orientation="dyyy">
+<definition height="200" type="element" link_type="simple" version="0.70" width="970" hotspot_x="394" hotspot_y="111" orientation="dyyy">
     <uuid uuid="{fee94251-f37a-57a7-ab5d-d97c22b54cdb}" />
-    <names><name lang="it">Relè WEG CP-D</name>
+    <names>
+        <name lang="it">Relè WEG CP-D</name>
         <name lang="pt">CP-D</name>
     </names>
     <elementInformations>

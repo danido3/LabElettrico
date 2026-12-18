@@ -1,4 +1,4 @@
-<definition link_type="simple" hotspot_x="20" version="0.80" hotspot_y="20" type="element" height="33" width="32">
+<definition link_type="simple" hotspot_x="21" version="0.80" hotspot_y="20" type="element" height="40" width="40">
     <uuid uuid="{b53f0aac-0a21-559f-9630-6b290e3c178c}" />
     <names>
         <name lang="pt">Diodo emissor de luz</name>

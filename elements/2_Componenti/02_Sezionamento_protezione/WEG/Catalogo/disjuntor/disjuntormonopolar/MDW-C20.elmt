@@ -1,4 +1,4 @@
-<definition hotspot_y="44" orientation="dyyy" width="65" hotspot_x="30" link_type="master" version="0.70" type="element" height="90">
+<definition hotspot_y="44" orientation="dyyy" width="70" hotspot_x="30" link_type="master" version="0.70" type="element" height="90">
     <uuid uuid="{a9442ccb-b67a-5bcb-b69d-58c3f7fb9099}" />
     <names>
         <name lang="en">MDW-C20</name>

@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_x="470" version="0.70" width="943" orientation="dyyy" link_type="master" type="element" height="161" hotspot_y="70">
+<definition hotspot_x="471" version="0.70" width="950" orientation="dyyy" link_type="master" type="element" height="170" hotspot_y="71">
     <uuid uuid="{d8a662e3-be82-5745-a7a5-0362a94cab72}" />
-    <names><name lang="it">Inverter WEG CFW500B02P6T4DB20C2</name>
+    <names>
+        <name lang="it">Inverter WEG CFW500B02P6T4DB20C2</name>
         <name lang="pt">CFW500B02P6T4DB20C2</name>
     </names>
     <kindInformations>

@@ -1,16 +1,17 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_y="5" hotspot_x="3" height="180" version="0.80" link_type="simple" type="element" width="20">
+<definition hotspot_y="5" hotspot_x="3" height="180" version="0.80" link_type="simple" type="element" width="20">
     <uuid uuid="{34d1502b-2f9e-4888-ab26-7b870869fb6b}" />
-    <names><name lang="it">Morsetto Legrand 037168 - Viking3 - 2 livello 2 livelli 4mm² passo 6mm grigio</name>
+    <names>
+        <name lang="it">Morsetto Legrand 037168 - Viking3 - 2 livello 2 livelli 4mm² passo 6mm grigio</name>
         <name lang="fr">037168 - Viking3 - 2 jonctions 2 étages 4mm² pas 6mm Gris</name>
     </names>
     <elementInformations>
-        <elementInformation name="quantity" show="1"></elementInformation>
+        <elementInformation name="quantity" show="1" />
         <elementInformation name="description" show="1">Bloc de jonction de passage à vis Viking3 avec 2 jonctions 2 étages section 4mm² - pas 6mm - gris</elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
-        <elementInformation name="comment" show="1"></elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="unity" show="1" />
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
         <elementInformation name="designation" show="1">037168</elementInformation>
     </elementInformations>
@@ -30,9 +31,20 @@
         <circle y="22" style="line-style:normal;line-weight:thin;filling:gray;color:black" diameter="6" x="3.5" antialias="false" />
         <polygon x1="4.3" y4="27.3" style="line-style:normal;line-weight:thin;filling:gray;color:black" y2="22.8" antialias="false" y1="26.8" x2="8.3" x4="4.8" x3="8.8" y3="23.3" />
         <circle y="117" style="line-style:normal;line-weight:thin;filling:lightgray;color:black" diameter="4" x="4.5" antialias="false" />
-        <terminal orientation="n" y="0" x="6.5" />
-        <terminal orientation="s" y="63" x="6.5" />
-        <terminal orientation="s" y="168" x="6.5" />
-        <terminal orientation="s" y="102" x="6.5" />
+        <line x1="6.5" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" y="0" x="10" uuid="{78362548-c57b-5551-a6fa-f7dcd0677bc6}" />
+        <line x1="6.5" y1="63" x2="10" y2="63" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="63" x2="10" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" y="60" x="10" uuid="{54cd0b73-af26-5e04-b42d-bbff01c455d4}" />
+        <line x1="6.5" y1="168" x2="10" y2="168" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="168" x2="10" y2="170" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" y="170" x="10" uuid="{57eda658-dbab-55ab-8882-122d4f8dbca8}" />
+        <line x1="6.5" y1="102" x2="10" y2="102" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="102" x2="10" y2="100" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" y="100" x="10" uuid="{46bc6925-5776-5bf7-993a-53a4d4505ef1}" />
+        <dynamic_text x="16" y="0" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{c7c46234-5452-5158-9c42-1c478f1ffc19}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

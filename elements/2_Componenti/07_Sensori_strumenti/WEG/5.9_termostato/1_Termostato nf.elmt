@@ -1,4 +1,4 @@
-<definition height="76" link_type="simple" type="element" hotspot_x="30" hotspot_y="40" version="0.80" width="44">
+<definition height="80" link_type="simple" type="element" hotspot_x="30" hotspot_y="40" version="0.80" width="50">
     <uuid uuid="{a7c12938-1cea-58b8-b73a-acaaf7172557}" />
     <names>
         <name lang="pt">Termostato</name>

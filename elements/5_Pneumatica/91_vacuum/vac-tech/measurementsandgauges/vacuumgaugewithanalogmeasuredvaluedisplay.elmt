@@ -1,4 +1,4 @@
-<definition hotspot_x="34" height="41" type="element" hotspot_y="20" version="0.80" link_type="simple" width="70">
+<definition hotspot_x="34" height="50" type="element" hotspot_y="20" version="0.80" link_type="simple" width="70">
     <uuid uuid="{5b817d3b-ff34-50c2-b5a3-d54e85011eb8}" />
     <names>
         <name lang="en">Vacuum gauge with analog measured-value display</name>

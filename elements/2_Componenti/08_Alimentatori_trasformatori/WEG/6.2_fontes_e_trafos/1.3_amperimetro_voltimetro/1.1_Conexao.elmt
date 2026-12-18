@@ -23,5 +23,9 @@
         <line end1="none" end2="none" y1="0" style="line-style:normal;line-weight:thin;filling:none;color:black" y2="0" x1="6" x2="29" antialias="false" length1="1.5" length2="1.5" />
         <line end1="none" end2="none" y1="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="0" x1="28" x2="30" antialias="false" length1="1.5" length2="1.5" />
         <terminal name="" uuid="{8cc06849-ff06-5eda-b69b-e0b925f232ad}" x="30" y="0" orientation="e" />
+        <dynamic_text x="-34" y="-6" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{35eaa2c2-8943-5c97-bf05-34355f907ade}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

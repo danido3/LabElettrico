@@ -1,4 +1,4 @@
-<definition height="70" version="0.5" width="61" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
+<definition height="70" version="0.5" width="70" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
     <uuid uuid="{f9f1e484-3124-5b5a-a351-17cf0bcca6b6}" />
     <names>
         <name lang="en">Pressure relief valve</name>

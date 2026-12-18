@@ -1,15 +1,23 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.80" width="50" hotspot_y="4" type="element" hotspot_x="8" orientation="dyyy" link_type="simple" height="10">
+<definition version="0.80" width="50" hotspot_y="4" type="element" hotspot_x="8" orientation="dyyy" link_type="simple" height="10">
     <uuid uuid="{29045a11-9835-4285-8925-e897dc0cb0f5}" />
-    <names><name lang="it">Legrand 037546 - pettine blocco vite 3 livelli 5mm marrone (4/12)</name>
+    <names>
+        <name lang="it">Legrand 037546 - pettine blocco vite 3 livelli 5mm marrone (4/12)</name>
         <name lang="fr">037546 - Peigne bloc vis 3 étages 5mm Brun (4/12)</name>
     </names>
     <elementInformations />
-    <informations></informations>
+    <informations />
     <description>
         <rect rx="0" width="37" style="line-style:normal;line-weight:thin;filling:HTMLBrownMaroon;color:black" x="-2" y="-2" ry="0" antialias="false" height="4" />
-        <terminal x="11" y="0" orientation="w" />
-        <terminal x="22" y="0" orientation="w" />
-        <terminal x="0" y="0" orientation="w" />
-        <terminal x="33" y="0" orientation="e" />
+        <line x1="11" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="10" y="0" orientation="w" uuid="{c539afe2-d708-5290-b92b-1488fd7e3b3b}" />
+        <line x1="22" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="20" y="0" orientation="w" uuid="{02771679-a466-5101-9730-aa8e2a7dd7b6}" />
+        <terminal x="0" y="0" orientation="w" uuid="{b436944e-3c4e-520f-a964-e50857071439}" />
+        <line x1="33" y1="0" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="30" y="0" orientation="e" uuid="{44aee163-ee17-56ad-9f89-896cd6e4983d}" />
+        <dynamic_text x="-2" y="-18" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{ec97079b-14df-571f-973b-3316b8c41c97}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

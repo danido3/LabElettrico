@@ -29,6 +29,8 @@ License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
         <circle x="-3" y="-3" diameter="6" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <terminal x="0" y="-20" orientation="n" uuid="{7b9ea1de-d06c-5754-9ddc-a79c3956ff38}" />
         <terminal x="0" y="20" orientation="s" uuid="{e260c867-f2bf-5a74-9ca7-b973fe26b9fd}" />
-        <terminal x="14" y="-15" orientation="e" uuid="{e3a5b604-8a64-59ef-93fa-79ed417f4288}" />
+        <line x1="14" y1="-15" x2="14" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="14" y1="-20" x2="10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="10" y="-20" orientation="e" uuid="{e3a5b604-8a64-59ef-93fa-79ed417f4288}" />
     </description>
 </definition>

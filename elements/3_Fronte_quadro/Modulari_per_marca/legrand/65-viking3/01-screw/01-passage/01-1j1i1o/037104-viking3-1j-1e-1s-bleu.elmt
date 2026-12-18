@@ -1,16 +1,17 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_y="5" hotspot_x="6" height="140" version="0.80" link_type="simple" type="element" width="40">
+<definition hotspot_y="5" hotspot_x="6" height="140" version="0.80" link_type="simple" type="element" width="40">
     <uuid uuid="{022f8899-2059-4999-8e03-c23175a5a527}" />
-    <names><name lang="it">Morsetto Legrand 037104 - Viking3 - 1 livello 1 ingressi 1 uscite 16mm² passo 12mm blu</name>
+    <names>
+        <name lang="it">Morsetto Legrand 037104 - Viking3 - 1 livello 1 ingressi 1 uscite 16mm² passo 12mm blu</name>
         <name lang="fr">037104 - Viking3 - 1 jonction 1 entrée 1 sortie 16mm² pas 12mm Bleu</name>
     </names>
     <elementInformations>
-        <elementInformation name="quantity" show="1"></elementInformation>
+        <elementInformation name="quantity" show="1" />
         <elementInformation name="description" show="1">Bloc de jonction de passage à vis Viking3 avec 1 jonction 1 entrée 1 sortie section 16mm² - pas 12mm - bleu</elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
-        <elementInformation name="comment" show="1"></elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="unity" show="1" />
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
         <elementInformation name="designation" show="1">037104</elementInformation>
     </elementInformations>
@@ -25,7 +26,14 @@
         <polygon x1="11.3" y4="77.3" style="line-style:normal;line-weight:thin;filling:gray;color:black" y2="72.8" antialias="false" y1="76.8" x2="15.3" x4="11.8" x3="15.8" y3="73.3" />
         <circle y="49" style="line-style:normal;line-weight:thin;filling:gray;color:black" diameter="6" x="10.5" antialias="false" />
         <polygon x1="11.3" y4="54.3" style="line-style:normal;line-weight:thin;filling:gray;color:black" y2="49.8" antialias="false" y1="53.8" x2="15.3" x4="11.8" x3="15.8" y3="50.3" />
-        <terminal orientation="s" y="128" x="13.5" />
-        <terminal orientation="n" y="0" x="13.5" />
+        <line x1="13.5" y1="128" x2="10" y2="128" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="128" x2="10" y2="130" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="s" y="130" x="10" uuid="{e38de676-529d-546c-8601-57b7d3cb9f32}" />
+        <line x1="13.5" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" y="0" x="10" uuid="{0dbe11a7-d2d7-5f1c-856d-7280df54a264}" />
+        <dynamic_text x="30" y="0" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{3455b58b-6dc2-5da3-ae96-858f5b538a85}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

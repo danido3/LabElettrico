@@ -1,4 +1,4 @@
-<definition height="55" version="0.5" width="40" hotspot_x="20" type="element" link_type="simple" hotspot_y="50">
+<definition height="60" version="0.5" width="40" hotspot_x="20" type="element" link_type="simple" hotspot_y="50">
     <uuid uuid="{1dc417ed-0e78-57b3-99ac-47507f60dfcc}" />
     <names>
         <name lang="en">Coupling</name>

@@ -1,4 +1,4 @@
-<definition link_type="simple" hotspot_x="70" hotspot_y="130" type="element" version="0.80" height="460" width="132">
+<definition link_type="simple" hotspot_x="70" hotspot_y="130" type="element" version="0.80" height="460" width="140">
     <uuid uuid="{55b3fed3-8c4d-57f3-8687-b15a8aaad50d}" />
     <names>
         <name lang="pt">HYBRID SERVO DRIVE</name>

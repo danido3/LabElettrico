@@ -1,4 +1,4 @@
-<definition width="51" type="element" link_type="master" height="70" version="0.80" hotspot_y="40" hotspot_x="20">
+<definition width="60" type="element" link_type="master" height="70" version="0.80" hotspot_y="40" hotspot_x="20">
     <uuid uuid="{bd54f75c-e620-501a-840e-6134706b385d}" />
     <names>
         <name lang="cs">Dvojpólový jistič 1 pól chránící</name>
@@ -27,7 +27,8 @@
         <elementInformation show="1" name="supplier" />
         <elementInformation show="1" name="description">Int. Aut. Magneto-termico 1P+N</elementInformation>
     </elementInformations>
-    <informations>Author: The QElectroTech team
+    <informations>Author: The QElectroTech team
+
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
     <description>
         <line y1="3" end1="none" y2="20" antialias="false" x1="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-10" length2="1.5" length1="1.5" end2="none" />

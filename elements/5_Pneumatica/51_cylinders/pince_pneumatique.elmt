@@ -1,4 +1,4 @@
-<definition height="50" version="0.5" width="92" hotspot_x="20" type="element" link_type="simple" hotspot_y="32">
+<definition height="50" version="0.5" width="100" hotspot_x="20" type="element" link_type="simple" hotspot_y="32">
     <uuid uuid="{6d36011e-120a-51c3-9ac7-74dd758930d5}" />
     <names>
         <name lang="en">Pneumatic clamp</name>

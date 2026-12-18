@@ -1,4 +1,4 @@
-<definition height="40" version="0.90" width="41" link_type="master" hotspot_x="20" type="element" hotspot_y="15">
+<definition height="40" version="0.90" width="50" link_type="master" hotspot_x="20" type="element" hotspot_y="15">
     <uuid uuid="{19bf5289-09c2-502a-a609-8ce23e4a7aec}" />
     <names>
         <name lang="pt">BOBINA RETARDO NA  ENERGIZAÇÃO</name>

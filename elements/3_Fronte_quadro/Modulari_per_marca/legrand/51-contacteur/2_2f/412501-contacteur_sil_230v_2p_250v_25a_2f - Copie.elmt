@@ -1,26 +1,27 @@
-<?xml version="1.0" encoding="UTF-8"?><definition link_type="simple" version="0.80" hotspot_x="5" type="element" height="210" width="50" hotspot_y="4">
+<definition link_type="simple" version="0.80" hotspot_x="5" type="element" height="210" width="50" hotspot_y="4">
     <uuid uuid="{727704bb-ac95-47a2-a47b-62595fbf007a}" />
-    <names><name lang="it">Legrand 412501 - contattore silenzioso 230V - 2P 250V 25A 2F</name>
+    <names>
+        <name lang="it">Legrand 412501 - contattore silenzioso 230V - 2P 250V 25A 2F</name>
         <name lang="fr">412501 - Contacteur silencieux 230V - 2P 250V 25A 2F</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Contacteur domestique CX³ silencieux bobine 230V~ - 2P 250V~ - 25A - contact 2F - 1 module</elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
-        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
-        <elementInformation name="comment" show="1"></elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
-        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
-        <elementInformation name="quantity" show="1"></elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="label" show="1" />
         <elementInformation name="designation" show="1">4125 01</elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
+        <elementInformation name="plant" show="1" />
     </elementInformations>
-    <informations></informations>
+    <informations />
     <description>
         <rect ry="0" rx="0" antialias="false" x="0" height="200" width="40" style="line-style:normal;line-weight:thin;filling:white;color:black" y="0" />
         <dynamic_text text_width="-1" rotation="0" Valignment="AlignTop" Halignment="AlignLeft" x="0" uuid="{58b7ce38-810c-4865-8f14-ee41cd829a36}" z="2" text_from="ElementInfo" frame="false" y="-20" font="Sans Serif,6,-1,5,50,0,0,0,0,0">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <dynamic_text text_width="-1" rotation="0" Valignment="AlignTop" Halignment="AlignLeft" x="0" uuid="{64bd90f5-9227-4c8a-b9af-0c89d568a812}" z="3" text_from="UserText" frame="false" y="50" font="Sans Serif,4,-1,5,25,0,0,0,0,0">
@@ -34,7 +35,7 @@
         <line y1="9" end2="none" antialias="false" x1="32" x2="28" length2="1.5" y2="13" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" length1="1.5" />
         <line y1="9" end2="none" antialias="false" x1="30" x2="30" length2="1.5" y2="13" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" length1="1.5" />
         <line y1="11" end2="none" antialias="false" x1="28" x2="32" length2="1.5" y2="11" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" length1="1.5" />
-        <text rotation="0" text="50Hz&#xA;230V~" color="#000000" x="3" y="23" font="Sans Serif,2,-1,5,50,0,0,0,0,0" />
+        <text rotation="0" text="50Hz&#10;230V~" color="#000000" x="3" y="23" font="Sans Serif,2,-1,5,50,0,0,0,0,0" />
         <text rotation="0" text="1" color="#000000" x="1" y="7" font="Sans Serif,5,-1,5,50,0,0,0,0,0" />
         <circle antialias="true" x="5" diameter="10" style="line-style:normal;line-weight:normal;filling:none;color:black" y="6" />
         <line y1="9" end2="none" antialias="false" x1="8" x2="12" length2="1.5" y2="13" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" length1="1.5" />
@@ -103,11 +104,13 @@
         <polygon style="line-style:normal;line-weight:thin;filling:none;color:black" y3="131" x8="26" x6="29" x3="25" closed="false" x2="25" y7="127" y9="131" y1="127" y8="131" x4="26" x1="26" x5="29" x9="26" x7="26" y2="127" y6="124" y4="131" antialias="false" y5="134" />
         <line y1="124" end2="none" antialias="false" x1="23" x2="31" length2="1.5" y2="134" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" length1="1.5" />
         <line y1="124" end2="none" antialias="false" x1="31" x2="23" length2="1.5" y2="134" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none" length1="1.5" />
-        <terminal x="10" orientation="s" y="200" />
-        <terminal x="10" orientation="n" y="0" />
-        <terminal x="30" orientation="s" y="200" />
-        <terminal x="30" orientation="n" y="0" />
-        <terminal x="5" orientation="w" y="170" />
-        <terminal x="35" orientation="e" y="170" />
+        <terminal x="10" orientation="s" y="200" uuid="{3fa06419-d46a-57bb-a337-d50521854356}" />
+        <terminal x="10" orientation="n" y="0" uuid="{2df84405-c123-5931-88bd-de1d9e76b2a3}" />
+        <terminal x="30" orientation="s" y="200" uuid="{bdf13cf5-2475-503e-95f7-b4ac6f4716e3}" />
+        <terminal x="30" orientation="n" y="0" uuid="{60c5319b-6d54-5a60-8a29-d868fd149b8b}" />
+        <line x1="5" y1="170" x2="0" y2="170" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="0" orientation="w" y="170" uuid="{82f19b27-6cd9-5b65-8760-d75473763b65}" />
+        <line x1="35" y1="170" x2="40" y2="170" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" orientation="e" y="170" uuid="{a5a25420-bfdd-534d-88e2-0c5d3e5e3bae}" />
     </description>
 </definition>

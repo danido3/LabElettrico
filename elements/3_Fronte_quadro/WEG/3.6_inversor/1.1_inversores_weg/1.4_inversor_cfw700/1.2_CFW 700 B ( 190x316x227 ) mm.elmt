@@ -1,11 +1,11 @@
-<definition type="element" version="0.80" link_type="terminal" hotspot_x="5" hotspot_y="2" height="320" width="200">
+<definition type="element" version="0.80" link_type="terminal" hotspot_x="5" hotspot_y="2" height="320" width="220">
     <uuid uuid="{81074c3c-71d3-42d4-b2dc-f82b0bb7518b}" />
     <names>
         <name lang="pt">INVERSOR CFW 700</name>
         <name lang="it">CFW 700 B ( 190x316x227 ) mm</name>
     </names>
     <elementInformations />
-    <informations></informations>
+    <informations />
     <description>
         <ellipse antialias="true" x="176.657" y="1.5851" style="line-style:normal;line-weight:thin;filling:white;color:white" height="4.05846" width="1.48361" />
         <ellipse antialias="true" x="168.162" y="0.2182" style="line-style:normal;line-weight:thin;filling:white;color:white" height="2.89889" width="2.47267" />

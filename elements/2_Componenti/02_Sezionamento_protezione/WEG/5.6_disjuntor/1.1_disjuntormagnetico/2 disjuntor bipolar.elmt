@@ -1,4 +1,4 @@
-<definition hotspot_y="37" version="0.80" type="element" height="70" width="41" link_type="master" hotspot_x="20">
+<definition hotspot_y="37" version="0.80" type="element" height="70" width="50" link_type="master" hotspot_x="20">
     <uuid uuid="{1c6c32d2-749f-5c6b-8400-22a23448d051}" />
     <names>
         <name lang="pt">DISJUNTOR BIFÁSICO</name>

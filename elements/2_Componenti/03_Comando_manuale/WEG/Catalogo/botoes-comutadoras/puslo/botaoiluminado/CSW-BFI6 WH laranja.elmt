@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition type="element" hotspot_x="30" width="34" orientation="dyyy" hotspot_y="30" height="60" link_type="simple" version="0.70">
+<definition type="element" hotspot_x="30" width="40" orientation="dyyy" hotspot_y="30" height="70" link_type="simple" version="0.70">
     <uuid uuid="{d0f76d01-c03c-56e4-9fd2-14d3c3aef189}" />
-    <names><name lang="it">Comando WEG CSW-BFI6 WH</name>
+    <names>
+        <name lang="it">Comando WEG CSW-BFI6 WH</name>
         <name lang="pt">CSW-BFI6 WH</name>
     </names>
     <elementInformations>

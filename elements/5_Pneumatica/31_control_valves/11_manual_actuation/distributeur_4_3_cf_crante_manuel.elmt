@@ -1,4 +1,4 @@
-<definition width="130" version="0.3" hotspot_x="70" hotspot_y="50" height="70" type="element">
+<definition width="130" version="0.3" hotspot_x="70" hotspot_y="51" height="80" type="element">
     <uuid uuid="{18ef8c94-51df-5f6c-bac5-0244dcbc0311}" />
     <names>
         <name lang="en">4/3-way valve lockable</name>

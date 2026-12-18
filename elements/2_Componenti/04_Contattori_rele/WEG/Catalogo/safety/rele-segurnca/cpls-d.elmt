@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.70" height="191" width="970" hotspot_y="90" orientation="dyyy" link_type="simple" type="element" hotspot_x="484">
+<definition version="0.70" height="200" width="970" hotspot_y="91" orientation="dyyy" link_type="simple" type="element" hotspot_x="484">
     <uuid uuid="{65927f2b-0436-56cd-9a7f-434479ee32b1}" />
-    <names><name lang="it">Relè WEG CPLS-D</name>
+    <names>
+        <name lang="it">Relè WEG CPLS-D</name>
         <name lang="pt">CPLS-D</name>
     </names>
     <elementInformations>

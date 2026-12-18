@@ -1,4 +1,4 @@
-<definition hotspot_y="40" link_type="master" type="element" height="70" width="51" version="0.80" hotspot_x="20">
+<definition hotspot_y="40" link_type="master" type="element" height="70" width="60" version="0.80" hotspot_x="20">
     <uuid uuid="{a93d4f46-4436-5069-9326-a2442b1a7a64}" />
     <names>
         <name lang="es">Disyuntor termico magnetico en polo P+N</name>
@@ -27,7 +27,8 @@
         <elementInformation name="label" show="1" />
         <elementInformation name="quantity" show="1" />
     </elementInformations>
-    <informations>Author: The QElectroTech team
+    <informations>Author: The QElectroTech team
+
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
     <description>
         <line y1="3" y2="20" end2="none" x2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" x1="-10" antialias="false" end1="none" length2="1.5" />

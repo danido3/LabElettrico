@@ -1,4 +1,4 @@
-<definition height="40" version="0.5" width="74" hotspot_x="20" type="element" link_type="simple" hotspot_y="24">
+<definition height="40" version="0.5" width="80" hotspot_x="20" type="element" link_type="simple" hotspot_y="24">
     <uuid uuid="{92f6c320-8fa3-5e2c-ae38-a64cfd7902e6}" />
     <names>
         <name lang="en">Pneumatic Actuators Impact</name>

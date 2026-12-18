@@ -1,4 +1,4 @@
-<definition hotspot_y="37" version="0.80" type="element" height="70" width="21" link_type="master" hotspot_x="10">
+<definition hotspot_y="37" version="0.80" type="element" height="70" width="30" link_type="master" hotspot_x="10">
     <uuid uuid="{6b22078d-6d7a-5e74-a35a-4d80cb1c00c0}" />
     <names>
         <name lang="pt">DISJUNTOR MONOFÁSICO</name>

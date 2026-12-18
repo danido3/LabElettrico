@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="40" height="184" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
+<definition version="0.90" width="40" height="190" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
     <uuid uuid="{8f0b6063-f63b-51b8-b790-c4f84dd753e5}" />
-    <names><name lang="it">Magnetotermico Siemens 5SP3863-3 generale selettivo (SHU), 3x 1P, E 63, 400V</name>
+    <names>
+        <name lang="it">Magnetotermico Siemens 5SP3863-3 generale selettivo (SHU), 3x 1P, E 63, 400V</name>
         <name lang="en">5SP3863-3 Hauptleitungsschutzschalter (SHU), 3x 1-polig, E 63, 400V</name>
         <name lang="de">5SP3863-3 Hauptleitungsschutzschalter (SHU), 3x 1-polig, E 63, 400V</name>
     </names>

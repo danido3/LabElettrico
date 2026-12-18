@@ -1,19 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_x="5" height="210" width="90" version="0.80" hotspot_y="6" link_type="simple" type="element">
+<definition hotspot_x="5" height="210" width="90" version="0.80" hotspot_y="6" link_type="simple" type="element">
     <uuid uuid="{78300521-971b-4df2-99be-e944a79d269a}" />
-    <names><name lang="it">Legrand 411623 - interruttore differenziale F/HPI 40A 30mA alto vite/alto vite</name>
+    <names>
+        <name lang="it">Legrand 411623 - interruttore differenziale F/HPI 40A 30mA alto vite/alto vite</name>
         <name lang="fr">411623 - Interrupteur différentiel F/HPI 40A 30mA Haut-Vis/Haut-Vis</name>
     </names>
     <elementInformations>
-        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
-        <elementInformation show="1" name="supplier"></elementInformation>
-        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="plant" />
         <elementInformation show="1" name="designation">4116 23</elementInformation>
-        <elementInformation show="1" name="quantity"></elementInformation>
-        <elementInformation show="1" name="label"></elementInformation>
-        <elementInformation show="1" name="comment"></elementInformation>
-        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="manufacturer_reference" />
         <elementInformation show="1" name="manufacturer">Legrand</elementInformation>
-        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="unity" />
         <elementInformation show="1" name="description">Interrupteur différentiel DX³-ID arrivée haute et départ haut à vis - 2P 230V~ 40A type F 30mA - 2 modules</elementInformation>
     </elementInformations>
     <informations>Arnaud VALMARY</informations>
@@ -40,7 +41,7 @@
         <line x2="8" y2="21" end2="none" antialias="false" length2="1.5" end1="none" y1="17" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" x1="12" />
         <line x2="10" y2="21" end2="none" antialias="false" length2="1.5" end1="none" y1="17" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" x1="10" />
         <dynamic_text font="Sans Serif,9,-1,5,50,0,0,0,0,0" uuid="{2c1aca5c-fe8c-439f-9802-1424a7e94409}" Valignment="AlignTop" text_width="-1" x="0" Halignment="AlignLeft" text_from="ElementInfo" z="22" rotation="0" y="-31.5" frame="false">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <dynamic_text font="Sans Serif,2,-1,5,25,0,0,0,0,0" uuid="{12f92c49-51df-46d1-9487-6330b21ab387}" Valignment="AlignTop" text_width="-1" x="8" Halignment="AlignLeft" text_from="ElementInfo" z="23" rotation="0" y="139" frame="false">
@@ -131,9 +132,9 @@
         <arc antialias="true" x="65.5244" height="1" width="2" angle="180" style="line-style:normal;line-weight:thin;filling:none;color:black" start="180" y="94.4792" />
         <arc antialias="true" x="63.5244" height="1" width="2" angle="180" style="line-style:normal;line-weight:thin;filling:none;color:black" start="0" y="94.4792" />
         <line x2="66.0894" y2="96.9792" end2="none" antialias="false" length2="1.5" end1="none" y1="96.9792" style="line-style:normal;line-weight:thin;filling:none;color:black" length1="1.5" x1="64.9394" />
-        <terminal x="30" orientation="n" y="0" />
-        <terminal x="50" orientation="n" y="0" />
-        <terminal x="10" orientation="n" y="0" />
-        <terminal x="70" orientation="n" y="0" />
+        <terminal x="30" orientation="n" y="0" uuid="{f84b11bb-1dcc-5788-80a3-26cb989448c4}" />
+        <terminal x="50" orientation="n" y="0" uuid="{2c19f75b-6550-5398-ac94-6062d4c3a15d}" />
+        <terminal x="10" orientation="n" y="0" uuid="{08b0bb6a-3d45-5ee3-9c8f-efbe10327580}" />
+        <terminal x="70" orientation="n" y="0" uuid="{93e708df-f11c-5c3f-86cd-6055abf54b66}" />
     </description>
 </definition>

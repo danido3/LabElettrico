@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition type="element" hotspot_y="51" link_type="master" version="0.5" width="123" height="100" hotspot_x="60">
+<definition type="element" hotspot_y="51" link_type="master" version="0.5" width="130" height="100" hotspot_x="60">
     <uuid uuid="{8d35d7d4-471e-5185-aa43-3b38964e8f67}" />
-    <names><name lang="it">Magnetotermico Eaton PKZM0-4 (072737)</name>
+    <names>
+        <name lang="it">Magnetotermico Eaton PKZM0-4 (072737)</name>
         <name lang="en">PKZM0-4 (072737)</name>
     </names>
     <kindInformations>

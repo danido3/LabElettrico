@@ -1,4 +1,4 @@
-<definition height="70" version="0.5" width="62" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
+<definition height="70" version="0.5" width="70" hotspot_x="10" type="element" link_type="simple" hotspot_y="34">
     <uuid uuid="{a61e60b5-d3d0-5f9b-ba9d-d99efc31e095}" />
     <names>
         <name lang="en">Pressure relief valve adjustable spring</name>

@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_y="40" link_type="master" width="52" height="70" type="element" version="0.80" hotspot_x="20">
+<definition hotspot_y="40" link_type="master" width="60" height="70" type="element" version="0.80" hotspot_x="20">
     <uuid uuid="{ab470c0e-dfc3-5a19-999e-52cc0c80bf05}" />
-    <names><name lang="it">Magnetotermico Hager NGT720 20A</name>
+    <names>
+        <name lang="it">Magnetotermico Hager NGT720 20A</name>
         <name lang="fr">NGT720  20A</name>
     </names>
     <kindInformations>
@@ -19,7 +20,9 @@
         <elementInformation name="label" show="1" />
         <elementInformation name="quantity" show="1" />
     </elementInformations>
-    <informations>Author: The QElectroTech team
+    <informations>Author: The QElectroTech team
+
+
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
     <description>
         <line x1="-10" end2="none" antialias="false" y2="20" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" length1="1.5" x2="-10" y1="3" />

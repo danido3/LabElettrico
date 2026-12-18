@@ -1,26 +1,27 @@
-<?xml version="1.0" encoding="UTF-8"?><definition type="element" version="0.80" link_type="simple" width="30" height="210" hotspot_x="5" hotspot_y="4">
+<definition type="element" version="0.80" link_type="simple" width="30" height="210" hotspot_x="5" hotspot_y="4">
     <uuid uuid="{3d10f914-b5be-4801-a7af-e1329e4dc8ea}" />
-    <names><name lang="it">Legrand 412429 - ausiliario di segnalazione per relè passo-passo e contattore NA+NC</name>
+    <names>
+        <name lang="it">Legrand 412429 - ausiliario di segnalazione per relè passo-passo e contattore NA+NC</name>
         <name lang="fr">412429 - Auxiliaire de signalisation Télérupteur et contacteur NO+NF</name>
     </names>
     <elementInformations>
         <elementInformation name="designation" show="1">4124 29</elementInformation>
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
-        <elementInformation name="comment" show="1"></elementInformation>
-        <elementInformation name="quantity" show="1"></elementInformation>
-        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
         <elementInformation name="description" show="1">Auxiliaire de signalisation pour télérupteurs et contacteurs 1 module 16A à 25A - contact O+F - 5A 250V~ - 0,5 module</elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
-        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="unity" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="plant" show="1" />
     </elementInformations>
     <informations>Arnaud Valmary</informations>
     <description>
         <rect y="0" rx="0" antialias="false" ry="0" width="20" height="200" x="0" style="line-style:normal;line-weight:thin;filling:white;color:black" />
         <dynamic_text y="-20" rotation="0" z="2" Halignment="AlignLeft" Valignment="AlignTop" text_from="ElementInfo" text_width="-1" x="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" uuid="{58b7ce38-810c-4865-8f14-ee41cd829a36}" frame="false">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <rect y="50" rx="0" antialias="false" ry="0" width="20" height="100" x="0" style="line-style:normal;line-weight:thin;filling:none;color:black" />
@@ -79,8 +80,11 @@
         <text text="24" y="178" rotation="0" color="#000000" x="1" font="Sans Serif,3,-1,5,50,0,0,0,0,0" />
         <text text="12" y="188" rotation="0" color="#000000" x="0" font="Sans Serif,3,-1,5,50,0,0,0,0,0" />
         <terminal name="" y="200" x="10" orientation="s" uuid="{fa2d53d7-0a9c-46d2-8429-8adc9367e94b}" />
-        <terminal name="" y="6" x="10" orientation="n" uuid="{7443b9b5-adc9-417a-bbe7-9fc4498cd42e}" />
-        <terminal name="" y="182" x="10" orientation="s" uuid="{e4d58b0c-715f-456e-b058-0a7a20a81425}" />
-        <terminal name="" y="19" x="10" orientation="n" uuid="{d2dc6b93-cc6f-42f8-8419-42bf95f23814}" />
+        <line x1="10" y1="6" x2="10" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal name="" y="10" x="10" orientation="n" uuid="{7443b9b5-adc9-417a-bbe7-9fc4498cd42e}" />
+        <line x1="10" y1="182" x2="10" y2="180" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal name="" y="180" x="10" orientation="s" uuid="{e4d58b0c-715f-456e-b058-0a7a20a81425}" />
+        <line x1="10" y1="19" x2="10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal name="" y="20" x="10" orientation="n" uuid="{d2dc6b93-cc6f-42f8-8419-42bf95f23814}" />
     </description>
 </definition>

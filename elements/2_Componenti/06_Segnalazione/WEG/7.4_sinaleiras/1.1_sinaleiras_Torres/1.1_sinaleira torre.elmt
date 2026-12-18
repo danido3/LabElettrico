@@ -1,4 +1,4 @@
-<definition type="element" hotspot_y="92" width="123" height="160" version="0.80" link_type="simple" hotspot_x="40">
+<definition type="element" hotspot_y="92" width="130" height="160" version="0.80" link_type="simple" hotspot_x="40">
     <uuid uuid="{820c5b50-98e6-5a33-a2fa-9edb6eacd7d4}" />
     <names>
         <name lang="pt">LAMPADA</name>

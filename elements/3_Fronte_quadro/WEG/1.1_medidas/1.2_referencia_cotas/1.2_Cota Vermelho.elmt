@@ -9,23 +9,27 @@
         <kindInformation name="function">generic</kindInformation>
     </kindInformations>
     <elementInformations>
-        <elementInformation show="1" name="manufacturer"></elementInformation>
-        <elementInformation show="1" name="plant"></elementInformation>
-        <elementInformation show="1" name="comment"></elementInformation>
-        <elementInformation show="1" name="label"></elementInformation>
-        <elementInformation show="1" name="unity"></elementInformation>
-        <elementInformation show="1" name="description"></elementInformation>
-        <elementInformation show="1" name="supplier"></elementInformation>
-        <elementInformation show="1" name="quantity"></elementInformation>
-        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
-        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
-        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="manufacturer" />
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="label" />
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="description" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="designation" />
     </elementInformations>
-    <informations></informations>
+    <informations />
     <description>
         <polygon style="line-style:normal;line-weight:thin;filling:red;color:red" y1="-3" antialias="true" y2="3" y3="0" x1="-10" y4="-3" x2="-10" x3="0" x4="-10" />
         <line style="line-style:normal;line-weight:thin;filling:red;color:red" y1="-10" antialias="false" y2="10" x1="0" length1="1.5" x2="0" length2="1.5" end1="none" end2="none" />
         <line style="line-style:normal;line-weight:normal;filling:none;color:red" y1="0" antialias="false" y2="0" x1="-10" length1="1.5" x2="-6" length2="1.5" end1="none" end2="none" />
         <terminal x="-10" uuid="{aab8578d-3060-4772-89a9-3316d238035c}" y="0" orientation="w" type="Generic" name="" />
+        <dynamic_text x="3" y="-10" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{c4c9fa5d-dc6c-59a7-bbb4-b50aec5893e5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

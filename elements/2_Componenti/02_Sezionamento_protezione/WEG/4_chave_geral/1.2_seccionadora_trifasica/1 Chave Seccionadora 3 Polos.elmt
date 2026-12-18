@@ -1,4 +1,4 @@
-<definition type="element" version="0.80" height="80" width="82" link_type="master" hotspot_x="50" hotspot_y="37">
+<definition type="element" version="0.80" height="80" width="90" link_type="master" hotspot_x="50" hotspot_y="37">
     <uuid uuid="{f8cbb6e9-d97a-53d8-a909-3104413f1f6f}" />
     <names>
         <name lang="pt">Chave Seccionadora Trifásica </name>

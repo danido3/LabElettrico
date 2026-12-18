@@ -1,4 +1,4 @@
-<definition link_type="master" height="90" orientation="dyyy" width="105" version="0.70" hotspot_y="44" type="element" hotspot_x="70">
+<definition link_type="master" height="90" orientation="dyyy" width="110" version="0.70" hotspot_y="44" type="element" hotspot_x="70">
     <uuid uuid="{90302941-7c27-5400-98d7-dda7e77441f1}" />
     <names>
         <name lang="de">Motorschutzschalter</name>

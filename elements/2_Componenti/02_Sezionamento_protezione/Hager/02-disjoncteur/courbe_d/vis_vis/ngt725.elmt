@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition width="52" height="70" hotspot_x="20" hotspot_y="40" link_type="master" version="0.80" type="element">
+<definition width="60" height="70" hotspot_x="20" hotspot_y="40" link_type="master" version="0.80" type="element">
     <uuid uuid="{a535f4b4-bcd1-5472-8355-c357d6e78556}" />
-    <names><name lang="it">Magnetotermico Hager NGT725 25A</name>
+    <names>
+        <name lang="it">Magnetotermico Hager NGT725 25A</name>
         <name lang="fr">NGT725 25A</name>
     </names>
     <kindInformations>

@@ -1,21 +1,21 @@
-<definition height="190" type="element" version="0.90" link_type="simple" hotspot_x="5" width="100" hotspot_y="5">
+<definition height="190" type="element" version="0.90" link_type="simple" hotspot_x="11" width="120" hotspot_y="5">
     <uuid uuid="{a824022d-9439-44c4-a1c5-940b9e8708a5}" />
     <names>
         <name lang="pt">Chave Seccionadora FSW100</name>
         <name lang="it">FSW100 ( 89x180x81 )mm</name>
     </names>
     <elementInformations>
-        <elementInformation show="1" name="unity"></elementInformation>
-        <elementInformation show="1" name="designation"></elementInformation>
-        <elementInformation show="1" name="comment"></elementInformation>
-        <elementInformation show="1" name="manufacturer"></elementInformation>
-        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
-        <elementInformation show="1" name="quantity"></elementInformation>
-        <elementInformation show="1" name="supplier"></elementInformation>
-        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
-        <elementInformation show="1" name="plant"></elementInformation>
-        <elementInformation show="1" name="description"></elementInformation>
-        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="designation" />
+        <elementInformation show="1" name="comment" />
+        <elementInformation show="1" name="manufacturer" />
+        <elementInformation show="1" name="machine_manufacturer_reference" />
+        <elementInformation show="1" name="quantity" />
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="manufacturer_reference" />
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="description" />
+        <elementInformation show="1" name="label" />
     </elementInformations>
     <informations>
      Author: DXF converter

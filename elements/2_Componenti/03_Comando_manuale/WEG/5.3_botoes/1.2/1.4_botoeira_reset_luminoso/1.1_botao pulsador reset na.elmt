@@ -1,4 +1,4 @@
-<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="24" version="0.90" width="32">
+<definition height="50" type="element" link_type="master" hotspot_x="20" hotspot_y="24" version="0.90" width="40">
     <uuid uuid="{680b2ffa-e9fd-52ad-98fd-e87b2a184659}" />
     <names>
         <name lang="pt">Botão Pulsador Iluminado Azul  24Vcc  22mm  1na</name>

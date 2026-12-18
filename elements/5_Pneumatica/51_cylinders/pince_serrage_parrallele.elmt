@@ -1,4 +1,4 @@
-<definition height="55" version="0.5" width="101" hotspot_x="10" type="element" link_type="simple" hotspot_y="50">
+<definition height="60" version="0.5" width="110" hotspot_x="10" type="element" link_type="simple" hotspot_y="50">
     <uuid uuid="{cdcda725-1ed5-5048-83ad-5e98708f8a12}" />
     <names>
         <name lang="en">Grippers</name>

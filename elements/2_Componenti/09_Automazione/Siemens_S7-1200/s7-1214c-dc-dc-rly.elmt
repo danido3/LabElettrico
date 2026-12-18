@@ -1,4 +1,4 @@
-<definition type="element" link_type="simple" hotspot_x="265" hotspot_y="124" width="550" height="250" version="0.100.0">
+<definition type="element" link_type="simple" hotspot_x="265" hotspot_y="131" width="550" height="260" version="0.100.0">
     <uuid uuid="{1a0d3ec7-ecf7-5629-9f8c-e0a5bf45b08c}" />
     <names>
         <name lang="it">1214C DC/DC/RLY</name>
@@ -164,7 +164,8 @@
         <terminal type="Generic" x="-220" y="-120" name="" uuid="{c0fc4e25-038c-558c-9304-3838a572da20}" orientation="n" />
         <terminal type="Generic" x="40" y="120" name="" uuid="{94477f35-f3e7-5205-878c-99552a3323fa}" orientation="s" />
         <terminal type="Generic" x="140" y="120" name="" uuid="{fd63e827-6b2f-5844-a3f0-89cab083e45a}" orientation="s" />
-        <terminal type="Generic" x="60" y="-120" name="" uuid="{7ce18372-ad09-50d5-a254-0b772a9ade47}" orientation="n" />
+        <line x1="60" y1="-120" x2="60" y2="-130" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal type="Generic" x="60" y="-130" name="" uuid="{7ce18372-ad09-50d5-a254-0b772a9ade47}" orientation="n" />
         <terminal type="Generic" x="-20" y="-120" name="" uuid="{4617c9db-5a5e-511a-84a0-34123c4f091d}" orientation="n" />
         <terminal type="Generic" x="-220" y="120" name="" uuid="{4425dd11-823f-5cc3-bf3b-1d43699834c1}" orientation="s" />
         <terminal type="Generic" x="220" y="120" name="" uuid="{48f34d9c-33dc-57ec-b0d0-585cf963e831}" orientation="s" />
@@ -179,7 +180,8 @@
         <terminal type="Generic" x="-60" y="-120" name="" uuid="{ee19eabf-56be-533c-90be-6009a26bdff7}" orientation="n" />
         <terminal type="Generic" x="-160" y="-120" name="" uuid="{12c8feed-8a44-583c-a289-f6bf5518c1d7}" orientation="n" />
         <terminal type="Generic" x="-100" y="-120" name="" uuid="{160c3586-740c-56e9-8303-a2d32900a368}" orientation="n" />
-        <terminal type="Generic" x="120" y="-120" name="" uuid="{25e318e6-b813-57d8-8798-2963a8c4657e}" orientation="n" />
+        <line x1="120" y1="-120" x2="120" y2="-130" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal type="Generic" x="120" y="-130" name="" uuid="{25e318e6-b813-57d8-8798-2963a8c4657e}" orientation="n" />
         <terminal type="Generic" x="200" y="-120" name="" uuid="{d10c0834-ffde-5c49-9905-6e79beac11f5}" orientation="n" />
         <terminal type="Generic" x="-120" y="-120" name="" uuid="{a977a361-432a-5c8d-a648-f8285d405890}" orientation="n" />
         <terminal type="Generic" x="240" y="-120" name="" uuid="{46b7253a-c211-50b9-a036-efc79fd22873}" orientation="n" />

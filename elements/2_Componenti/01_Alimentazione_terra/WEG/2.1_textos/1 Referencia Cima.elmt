@@ -25,5 +25,9 @@
             <text>_</text>
         </dynamic_text>
         <terminal x="0" y="-10" orientation="n" name="" uuid="{86a91da1-dacd-5994-887f-751243324181}" />
+        <dynamic_text x="6" y="-10" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{30386470-2d0c-558d-9062-a7e7297126bb}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

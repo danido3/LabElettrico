@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_x="20" link_type="master" height="70" type="element" width="51" version="0.80" hotspot_y="40">
+<definition hotspot_x="20" link_type="master" height="70" type="element" width="60" version="0.80" hotspot_y="40">
     <uuid uuid="{c771fa07-1ed8-55f5-b454-a71892634a06}" />
-    <names><name lang="it">Magnetotermico Hager MFS706 6A</name>
+    <names>
+        <name lang="it">Magnetotermico Hager MFS706 6A</name>
         <name lang="fr">MFS706  6A</name>
     </names>
     <kindInformations>

@@ -1,4 +1,4 @@
-<definition link_type="simple" hotspot_x="20" version="0.80" hotspot_y="10" type="element" height="20" width="32">
+<definition link_type="simple" hotspot_x="21" version="0.80" hotspot_y="10" type="element" height="20" width="40">
     <uuid uuid="{f6025920-1781-5a9f-bee1-54fd29d0deb2}" />
     <names>
         <name lang="pt">Tiristor</name>

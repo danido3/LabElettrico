@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.80" link_type="master" hotspot_y="40" height="70" type="element" width="52" hotspot_x="20">
+<definition version="0.80" link_type="master" hotspot_y="40" height="70" type="element" width="60" hotspot_x="20">
     <uuid uuid="{1e7d6ac6-4acb-530a-9300-520b5baebad7}" />
-    <names><name lang="it">Magnetotermico Hager MFS725 25A</name>
+    <names>
+        <name lang="it">Magnetotermico Hager MFS725 25A</name>
         <name lang="fr">MFS725 25A</name>
     </names>
     <kindInformations>
@@ -19,7 +20,8 @@
         <elementInformation name="manufacturer_reference" show="1" />
         <elementInformation name="quantity" show="1" />
     </elementInformations>
-    <informations>Author: The QElectroTech team
+    <informations>Author: The QElectroTech team
+
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
     <description>
         <line length1="1.5" end2="none" length2="1.5" y1="3" antialias="false" x2="-10" end1="none" y2="20" x1="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" />

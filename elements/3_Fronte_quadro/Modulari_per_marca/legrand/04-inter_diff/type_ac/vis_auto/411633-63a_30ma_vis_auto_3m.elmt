@@ -1,19 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?><definition hotspot_y="8" type="element" version="0.80" link_type="simple" width="130" hotspot_x="4" height="230">
+<definition hotspot_y="8" type="element" version="0.80" link_type="simple" width="130" hotspot_x="4" height="230">
     <uuid uuid="{b5d82168-1431-443a-ad44-022e0182e116}" />
-    <names><name lang="it">Legrand 411633 - interruttore differenziale AC 63A 30mA alto vite/alto Auto - 3 moduli</name>
+    <names>
+        <name lang="it">Legrand 411633 - interruttore differenziale AC 63A 30mA alto vite/alto Auto - 3 moduli</name>
         <name lang="fr">411633 - Interrupteur différentiel AC 63A 30mA Haut-Vis/Haut-Auto - 3 modules</name>
     </names>
     <elementInformations>
         <elementInformation name="designation" show="1">4116 33</elementInformation>
-        <elementInformation name="comment" show="1"></elementInformation>
-        <elementInformation name="label" show="1"></elementInformation>
-        <elementInformation name="plant" show="1"></elementInformation>
-        <elementInformation name="supplier" show="1"></elementInformation>
-        <elementInformation name="quantity" show="1"></elementInformation>
-        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="comment" show="1" />
+        <elementInformation name="label" show="1" />
+        <elementInformation name="plant" show="1" />
+        <elementInformation name="supplier" show="1" />
+        <elementInformation name="quantity" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
         <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
-        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
-        <elementInformation name="unity" show="1"></elementInformation>
+        <elementInformation name="machine_manufacturer_reference" show="1" />
+        <elementInformation name="unity" show="1" />
         <elementInformation name="description" show="1">Interrupteur différentiel DX³-ID arrivée haut vis et départ haut automatique - 2P 230V~ 63A type AC 30mA - 3 modules</elementInformation>
     </elementInformations>
     <informations>Arnaud VALMARY</informations>
@@ -34,7 +35,7 @@
         <line x1="60" x2="60" length2="1.5" y1="17" y2="21" end1="none" length1="1.5" antialias="false" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
         <circle diameter="10" x="15" y="14" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
         <dynamic_text font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" z="16" Halignment="AlignLeft" x="0" y="-20.5" text_width="-1" text_from="ElementInfo" Valignment="AlignTop" uuid="{2c1aca5c-fe8c-439f-9802-1424a7e94409}" frame="false">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <line x1="58" x2="62" length2="1.5" y1="19" y2="19" end1="none" length1="1.5" antialias="false" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
@@ -137,7 +138,7 @@
         <text font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="88" y="140" text="I≤63 A" />
         <rect ry="0" x="110" y="118" width="2" rx="0" antialias="false" style="line-style:normal;line-weight:thin;filling:black;color:black" height="12" />
         <circle diameter="1" x="110.5" y="127.5" antialias="false" style="line-style:normal;line-weight:thin;filling:white;color:black" />
-        <text font="Sans Serif,3,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="109" y="74" text="N&#xA;&#xA;L" />
+        <text font="Sans Serif,3,-1,5,50,0,0,0,0,0" color="#000000" rotation="0" x="109" y="74" text="N&#10;&#10;L" />
         <rect ry="0" x="102.5" y="71.7" width="6" rx="0" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" height="2" />
         <rect ry="0" x="112.5" y="71.7" width="6" rx="0" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" height="2" />
         <rect ry="0" x="102.5" y="81.7" width="6" rx="0" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" height="2" />
@@ -153,9 +154,9 @@
         <circle diameter="1" x="54.5" y="45.5" antialias="false" style="line-style:normal;line-weight:thin;filling:black;color:black" />
         <circle diameter="1" x="58.5" y="44.5" antialias="false" style="line-style:normal;line-weight:thin;filling:black;color:black" />
         <line x1="0" x2="80" length2="1.5" y1="200" y2="200" end1="none" length1="1.5" antialias="false" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" />
-        <terminal orientation="n" x="90" y="0" />
-        <terminal orientation="n" x="110" y="0" />
-        <terminal orientation="n" x="60" y="0" />
-        <terminal orientation="n" x="20" y="0" />
+        <terminal orientation="n" x="90" y="0" uuid="{c4291aef-6191-5f26-84ef-4874e15534fc}" />
+        <terminal orientation="n" x="110" y="0" uuid="{2a869840-d1bb-5c6b-9e89-0b051225e32d}" />
+        <terminal orientation="n" x="60" y="0" uuid="{45134324-7f61-5a96-97ba-c2b81cd9b03f}" />
+        <terminal orientation="n" x="20" y="0" uuid="{e224bcb7-2ab7-5e85-beea-53be8312b370}" />
     </description>
 </definition>

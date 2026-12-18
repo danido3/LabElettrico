@@ -1,4 +1,4 @@
-<definition version="0.80" link_type="master" hotspot_x="30" height="60" width="63" type="element" hotspot_y="30">
+<definition version="0.80" link_type="master" hotspot_x="30" height="60" width="70" type="element" hotspot_y="30">
     <uuid uuid="{b68e0345-1ddb-506e-9ded-97ecc9fe9353}" />
     <names>
         <name lang="it">3 Contatti NA di potenza</name>

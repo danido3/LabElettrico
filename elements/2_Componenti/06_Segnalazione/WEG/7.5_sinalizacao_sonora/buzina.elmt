@@ -1,4 +1,4 @@
-<definition hotspot_x="10" hotspot_y="24" version="0.90" width="33" height="50" type="element" link_type="simple">
+<definition hotspot_x="10" hotspot_y="24" version="0.90" width="40" height="50" type="element" link_type="simple">
     <uuid uuid="{42a1d03b-90f6-59f0-ac95-891b1d192768}" />
     <names>
         <name lang="pt">Buzina</name>

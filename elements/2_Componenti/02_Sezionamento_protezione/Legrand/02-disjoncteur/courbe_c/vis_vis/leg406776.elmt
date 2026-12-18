@@ -1,4 +1,4 @@
-<definition type="element" height="70" hotspot_x="20" version="0.80" width="51" hotspot_y="40" link_type="master">
+<definition type="element" height="70" hotspot_x="20" version="0.80" width="60" hotspot_y="40" link_type="master">
     <uuid uuid="{3796ae0a-592f-573f-b95b-79a821c9a433}" />
     <names>
         <name lang="en">Circuit-breaker</name>
@@ -27,7 +27,8 @@
         <elementInformation show="1" name="label" />
         <elementInformation show="1" name="manufacturer">Legrand</elementInformation>
     </elementInformations>
-    <informations>Author: The QElectroTech team
+    <informations>Author: The QElectroTech team
+
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
     <description>
         <line end2="none" antialias="false" end1="none" y2="20" length2="1.5" x2="-10" x1="-10" y1="3" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" />

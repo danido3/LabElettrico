@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition width="122" height="100" hotspot_x="70" version="0.80" type="element" hotspot_y="41" link_type="master">
+<definition width="130" height="100" hotspot_x="70" version="0.80" type="element" hotspot_y="41" link_type="master">
     <uuid uuid="{8aa9527e-e7e0-55bf-89a7-e78c85670b61}" />
-    <names><name lang="it">Magnetotermico Eaton NZMN1-AF60-NA (274232)</name>
+    <names>
+        <name lang="it">Magnetotermico Eaton NZMN1-AF60-NA (274232)</name>
         <name lang="en">NZMN1-AF60-NA (274232)</name>
     </names>
     <kindInformations>

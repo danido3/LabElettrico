@@ -1,4 +1,4 @@
-<definition width="41" height="50" link_type="master" hotspot_x="20" hotspot_y="27" version="0.80" type="element">
+<definition width="50" height="50" link_type="master" hotspot_x="20" hotspot_y="27" version="0.80" type="element">
     <uuid uuid="{912fceb0-5a88-5cd9-bb24-bf3d3443d1a6}" />
     <names>
         <name lang="pt">Borne Relé Interface 5vca/vcc 6A 1NAF</name>

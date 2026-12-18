@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition height="60" version="0.90" hotspot_y="31" type="element" link_type="simple" width="81" hotspot_x="40">
+<definition height="60" version="0.90" hotspot_y="31" type="element" link_type="simple" width="90" hotspot_x="40">
     <uuid uuid="{2dee468f-72ba-56f2-947f-46d79d443b7a}" />
-    <names><name lang="it">Sezionatore Eaton P3-25/EA/SVB-SW</name>
+    <names>
+        <name lang="it">Sezionatore Eaton P3-25/EA/SVB-SW</name>
         <name lang="en">P3-25/EA/SVB-SW </name>
     </names>
     <elementInformations>
@@ -16,7 +17,8 @@
         <elementInformation name="label" show="1" />
         <elementInformation name="description" show="1">P3-25/EA/SVB-SW </elementInformation>
     </elementInformations>
-    <informations>Author: The QElectroTech team
+    <informations>Author: The QElectroTech team
+
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
     <description>
         <text x="-35" color="#000000" text="25A" rotation="0" y="20" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />

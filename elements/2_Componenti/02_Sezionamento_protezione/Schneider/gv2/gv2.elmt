@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.70" height="100" hotspot_x="26" link_type="simple" hotspot_y="49" width="60" type="element">
+<definition version="0.70" height="100" hotspot_x="26" link_type="simple" hotspot_y="49" width="60" type="element">
     <uuid uuid="{ceb6b2ff-4b22-5340-a4d8-46d9e9f8f679}" />
-    <names><name lang="it">Schneider GV2ME</name>
+    <names>
+        <name lang="it">Schneider GV2ME</name>
         <name lang="fr">GV2ME</name>
     </names>
     <elementInformations>
@@ -95,11 +96,23 @@
         <ellipse height="10.0464" y="-19.3322" width="9.78594" antialias="false" style="line-style:normal;line-weight:hight;filling:none;color:gray" x="-15.419" />
         <line length1="1.5" y2="-11.0941" length2="1.5" end1="simple" antialias="false" x1="-13.2661" style="line-style:normal;line-weight:hight;filling:none;color:gray" y1="-17.5239" x2="-7.3945" end2="none" />
         <rect height="4.01857" rx="5" y="2.56901" width="11.7431" antialias="false" ry="5" style="line-style:normal;line-weight:normal;filling:white;color:black" x="14.1346" />
-        <terminal orientation="n" y="39.138" x="-11.3089" uuid="{b1d942ea-e2be-5960-ad30-c5844bf02c16}" />
-        <terminal orientation="n" y="39.138" x="20.3976" uuid="{3d39976c-b2ca-5d04-8d7b-5cd083bce79f}" />
-        <terminal orientation="n" y="-39.626" x="4.34862" uuid="{02bbe431-0182-51de-9535-f0b848501ab7}" />
-        <terminal orientation="n" y="-39.626" x="20.0061" uuid="{aef2db37-3f88-50b3-8b7a-a4c57486b1e9}" />
-        <terminal orientation="n" y="-39.626" x="-11.3089" uuid="{3ed58b59-e18a-5c1e-b52c-93ead38ac07d}" />
-        <terminal orientation="n" y="39.138" x="4.34862" uuid="{8d4a89cd-8966-5e39-9347-9de5ed801b6d}" />
+        <line x1="-11.3089" y1="39.138" x2="-10" y2="39.138" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="39.138" x2="-10" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" y="40" x="-10" uuid="{b1d942ea-e2be-5960-ad30-c5844bf02c16}" />
+        <line x1="20.3976" y1="39.138" x2="20" y2="39.138" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="39.138" x2="20" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" y="40" x="20" uuid="{3d39976c-b2ca-5d04-8d7b-5cd083bce79f}" />
+        <line x1="4.3486" y1="-39.626" x2="0" y2="-39.626" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-39.626" x2="0" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" y="-40" x="0" uuid="{02bbe431-0182-51de-9535-f0b848501ab7}" />
+        <line x1="20.0061" y1="-39.626" x2="20" y2="-39.626" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="-39.626" x2="20" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" y="-40" x="20" uuid="{aef2db37-3f88-50b3-8b7a-a4c57486b1e9}" />
+        <line x1="-11.3089" y1="-39.626" x2="-10" y2="-39.626" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="-39.626" x2="-10" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" y="-40" x="-10" uuid="{3ed58b59-e18a-5c1e-b52c-93ead38ac07d}" />
+        <line x1="4.3486" y1="39.138" x2="0" y2="39.138" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="39.138" x2="0" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal orientation="n" y="40" x="0" uuid="{8d4a89cd-8966-5e39-9347-9de5ed801b6d}" />
     </description>
 </definition>

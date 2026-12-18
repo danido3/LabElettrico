@@ -1,13 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.80" width="20" hotspot_y="4" type="element" hotspot_x="4" orientation="dyyy" link_type="simple" height="10">
-    <uuid uuid="{c0cf2480-9861-465a-8852-7efffdf5a8cb}" />
-    <names><name lang="it">Legrand 037547 - pettine blocco vite 3 livelli 5mm blu (2/12)</name>
+<definition version="0.80" width="20" hotspot_y="4" type="element" hotspot_x="4" orientation="dyyy" link_type="simple" height="10">
+    <uuid uuid="{bbfa2dc1-8ffd-5410-9af6-0472d70682ff}" />
+    <names>
+        <name lang="it">Legrand 037547 - pettine blocco vite 3 livelli 5mm blu (2/12)</name>
         <name lang="fr">037547 - Peigne bloc vis 3 étages 5mm Bleu (2/12)</name>
     </names>
     <elementInformations />
-    <informations></informations>
+    <informations />
     <description>
         <rect rx="0" width="15" style="line-style:normal;line-weight:thin;filling:HTMLBrownMaroon;color:black" x="-2" y="-2" ry="0" antialias="false" height="4" />
-        <terminal x="0" y="0" orientation="w" />
-        <terminal x="11" y="0" orientation="e" />
+        <terminal x="0" y="0" orientation="w" uuid="{122f1707-fd14-54cd-83df-395952cb34be}" />
+        <line x1="11" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="10" y="0" orientation="e" uuid="{2b67b73e-f2d1-5279-8dd7-1128126d27a2}" />
+        <dynamic_text x="-2" y="-18" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{3d652524-06da-5b25-9bd2-6d4bfebd593a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

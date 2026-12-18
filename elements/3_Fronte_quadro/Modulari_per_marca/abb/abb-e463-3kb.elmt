@@ -1,20 +1,21 @@
-<?xml version="1.0" encoding="UTF-8"?><definition width="130" link_type="simple" hotspot_x="5" orientation="dyyy" hotspot_y="4" version="0.70" type="element" height="210">
+<definition width="130" link_type="simple" hotspot_x="5" orientation="dyyy" hotspot_y="4" version="0.70" type="element" height="210">
     <uuid uuid="{702963d4-1d80-4621-9b3f-6c3cb1238c07}" />
-    <names><name lang="it">ABB E463/3KB - interruttore generale</name>
+    <names>
+        <name lang="it">ABB E463/3KB - interruttore generale</name>
         <name lang="de">ABB E463/3KB Hauptschalter</name>
     </names>
     <elementInformations>
-        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="quantity" />
         <elementInformation show="1" name="description">Hauptschalter</elementInformation>
-        <elementInformation show="1" name="plant"></elementInformation>
-        <elementInformation show="1" name="manufacturer-reference"></elementInformation>
+        <elementInformation show="1" name="plant" />
+        <elementInformation show="1" name="manufacturer-reference" />
         <elementInformation show="1" name="manufacturer">ABB</elementInformation>
-        <elementInformation show="1" name="unity"></elementInformation>
-        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="unity" />
+        <elementInformation show="1" name="comment" />
         <elementInformation show="1" name="designation">E463/3KB</elementInformation>
-        <elementInformation show="1" name="supplier"></elementInformation>
-        <elementInformation show="1" name="machine-manufacturer-reference"></elementInformation>
-        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="supplier" />
+        <elementInformation show="1" name="machine-manufacturer-reference" />
+        <elementInformation show="1" name="label" />
     </elementInformations>
     <informations>Alexandre Dis</informations>
     <description>
@@ -55,7 +56,7 @@
         <line x1="58" x2="62" style="line-style:normal;line-weight:thin;filling:none;color:black" y2="20" length1="1.5" end2="none" y1="20" end1="none" length2="1.5" antialias="false" />
         <line x1="58" x2="62" style="line-style:normal;line-weight:thin;filling:none;color:black" y2="180" length1="1.5" end2="none" y1="180" end1="none" length2="1.5" antialias="false" />
         <dynamic_text uuid="{0f009245-53a2-4af5-9b00-ec4cd2d25450}" z="37" frame="false" text_from="ElementInfo" rotation="0" Halignment="AlignLeft" x="3" y="-19.95" text_width="-1" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0">
-            <text></text>
+            <text />
             <info_name>label</info_name>
         </dynamic_text>
         <rect rx="0" width="120" style="line-style:normal;line-weight:thin;filling:red;color:black" x="0" y="50" antialias="false" height="10" ry="0" />
@@ -70,11 +71,11 @@
         <text color="#d3d7cf" text="0" rotation="0" x="57" y="91" font="Sans,9,-1,5,75,0,0,0,0,0" />
         <text color="#000000" text="6" rotation="0" x="97" y="194" font="Sans Serif,9,-1,5,50,0,0,0,0,0" />
         <text color="#000000" text="63 A ~ 400 V" rotation="0" x="60.9531" y="70" font="Sans,4,-1,5,50,0,0,0,0,0" />
-        <terminal x="20" y="0" orientation="n" />
-        <terminal x="100" y="200" orientation="s" />
-        <terminal x="20" y="200" orientation="s" />
-        <terminal x="100" y="0" orientation="n" />
-        <terminal x="60" y="200" orientation="s" />
-        <terminal x="60" y="0" orientation="n" />
+        <terminal x="20" y="0" orientation="n" uuid="{a3325495-39a6-5f5a-bb58-ed9a3a377a9c}" />
+        <terminal x="100" y="200" orientation="s" uuid="{caccb876-009b-515d-a5e3-449b2644a025}" />
+        <terminal x="20" y="200" orientation="s" uuid="{24dc458f-6f09-5757-bc73-1fac4ca370d2}" />
+        <terminal x="100" y="0" orientation="n" uuid="{a33664c9-c96d-5e15-8e5c-7bffa22eedfe}" />
+        <terminal x="60" y="200" orientation="s" uuid="{b5e67adf-e6fc-58ac-931e-6a45faa3a137}" />
+        <terminal x="60" y="0" orientation="n" uuid="{795da567-8d6f-5091-90e6-ff00c24e7e3f}" />
     </description>
 </definition>

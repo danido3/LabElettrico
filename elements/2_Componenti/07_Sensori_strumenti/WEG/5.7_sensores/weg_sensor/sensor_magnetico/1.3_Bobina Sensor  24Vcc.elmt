@@ -1,4 +1,4 @@
-<definition hotspot_x="20" height="50" hotspot_y="27" type="element" version="0.80" width="42" link_type="master">
+<definition hotspot_x="20" height="50" hotspot_y="27" type="element" version="0.80" width="50" link_type="master">
     <uuid uuid="{0ae5ff0a-d2a7-5938-aae2-ce203fc11629}" />
     <names>
         <name lang="pt">Sensor Magnético SSH5-30R1PD2A</name>

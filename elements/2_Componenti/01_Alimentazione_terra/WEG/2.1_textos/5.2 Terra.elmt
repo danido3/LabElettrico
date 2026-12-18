@@ -16,5 +16,9 @@
         <line length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:green" y1="-10" antialias="false" y2="0" end1="none" x1="0" end2="none" x2="0" />
         <text x="2" y="-2" rotation="0" text="PE" color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" />
         <terminal x="0" y="-10" name="" uuid="{bc7653f3-80c4-5a8d-90e1-e5169f8ef47f}" orientation="n" />
+        <dynamic_text x="13" y="-10" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{ecee74ea-e19f-59d4-b86b-ee84e5bf6004}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>

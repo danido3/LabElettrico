@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.90" width="40" height="184" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
+<definition version="0.90" width="70" height="190" link_type="thumbnail" type="element" hotspot_x="20" hotspot_y="92">
     <uuid uuid="{81b3f091-693a-5bd6-8c2f-cc8cd596111c}" />
-    <names><name lang="it">Magnetotermico differenziale compatto Siemens 5SV1313-7KK16 1TE 1P+N 4,5kA tipo A 30mA C16</name>
+    <names>
+        <name lang="it">Magnetotermico differenziale compatto Siemens 5SV1313-7KK16 1TE 1P+N 4,5kA tipo A 30mA C16</name>
         <name lang="en">5SV1313-7KK16 FI/LS kompakt 1TE 1P+N 4,5kA Typ A 30mA C16</name>
         <name lang="de">5SV1313-7KK16 FI/LS kompakt 1TE 1P+N 4,5kA Typ A 30mA C16</name>
     </names>
@@ -48,14 +49,16 @@
         <line x1="-3.5" y1="72" x2="3.5" y2="72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="0" y1="68.5" x2="0" y2="75.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <text text="2" x="-2.5" y="59" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
-        <terminal x="36" y="-90" type="Generic" name="N" uuid="{5a6b939d-57ff-405c-9b4e-ec79fdcd1ccd}" orientation="n" />
+        <line x1="36" y1="-90" x2="40" y2="-90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" y="-90" type="Generic" name="N" uuid="{5a6b939d-57ff-405c-9b4e-ec79fdcd1ccd}" orientation="n" />
         <circle x="29" y="-79" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
         <line x1="31.941" y1="-76.059" x2="40.059" y2="-67.941" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="33.525" y1="-69.525" x2="38.475" y2="-74.475" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="32.5" y1="-72" x2="39.5" y2="-72" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="36" y1="-75.5" x2="36" y2="-68.5" style="line-style:normal;line-weight:thin;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <text text="N" x="32.5" y="-50" HAlignment="AlignCenter" color="gray" font="Arial Black,6,-1,5,75,0,0,0,0,0" rotation="0" />
-        <terminal x="36" y="90" type="Generic" name="N" uuid="{0779cb46-7fb3-4500-8d3c-a9d112774eb3}" orientation="s" />
+        <line x1="36" y1="90" x2="40" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="40" y="90" type="Generic" name="N" uuid="{0779cb46-7fb3-4500-8d3c-a9d112774eb3}" orientation="s" />
         <circle x="29" y="65" diameter="14" style="line-style:normal;line-weight:thin;color:black;filling:lightgray" antialias="false" />
         <line x1="31.941" y1="67.941" x2="40.059" y2="76.059" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />
         <line x1="33.525" y1="74.475" x2="38.475" y2="69.525" style="line-style:normal;line-weight:hight;color:black;filling:none" antialias="false" end1="none" end2="none" length1="1.5" length2="1.5" />

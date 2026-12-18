@@ -1,14 +1,21 @@
-<?xml version="1.0" encoding="UTF-8"?><definition version="0.80" width="40" hotspot_y="4" type="element" hotspot_x="8" orientation="dyyy" link_type="simple" height="10">
+<definition version="0.80" width="40" hotspot_y="4" type="element" hotspot_x="8" orientation="dyyy" link_type="simple" height="10">
     <uuid uuid="{e935b294-ab2e-4777-991c-6a63836d26bf}" />
-    <names><name lang="it">Legrand 037546 - pettine blocco vite 3 livelli 5mm marrone (3/12)</name>
+    <names>
+        <name lang="it">Legrand 037546 - pettine blocco vite 3 livelli 5mm marrone (3/12)</name>
         <name lang="fr">037546 - Peigne bloc vis 3 étages 5mm Brun (3/12)</name>
     </names>
     <elementInformations />
-    <informations></informations>
+    <informations />
     <description>
         <rect rx="0" width="26" style="line-style:normal;line-weight:thin;filling:HTMLBrownMaroon;color:black" x="-2" y="-2" ry="0" antialias="false" height="4" />
-        <terminal x="11" y="0" orientation="w" />
-        <terminal x="22" y="0" orientation="e" />
-        <terminal x="0" y="0" orientation="w" />
+        <line x1="11" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="10" y="0" orientation="w" uuid="{db657c96-534a-59f2-91d7-bf517fea25b5}" />
+        <line x1="22" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="20" y="0" orientation="e" uuid="{cd7a7ef9-d0d5-53c8-9edc-fb2557f390dc}" />
+        <terminal x="0" y="0" orientation="w" uuid="{26b0893d-132a-58dd-858a-338da0b7ad12}" />
+        <dynamic_text x="-2" y="-18" z="50" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{bad63a8d-cceb-5660-a7f0-55dfa11dec23}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
     </description>
 </definition>
