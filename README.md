@@ -2,6 +2,8 @@
 
 Libreria italiana di **165 simboli** per [QElectroTech](https://qelectrotech.org) 0.200, pensata per i laboratori di elettrotecnica ed elettronica degli istituti professionali: schemi di comando e potenza, impianti civili, quadri, fotovoltaico, domotica, PLC e trainer didattici.
 
+Insieme alla libreria ci sono quattro **raccolte aggiuntive** di simboli presi da altre librerie (circa 4.000 simboli, vedi [Raccolte aggiuntive](#raccolte-aggiuntive)).
+
 Il catalogo completo, da stampare o da dare agli studenti, è in [`docs/Catalogo_simboli_LabElettrico_IT.pdf`](docs/Catalogo_simboli_LabElettrico_IT.pdf).
 
 ## Anteprima
@@ -46,6 +48,26 @@ Caratteristiche principali:
 - numeri dei morsetti già scritti (13-14, A1-A2, 95-96, 1/L1-2/T1…);
 - sigle automatiche secondo la designazione CEI (`elements/qet_labels.xml`): Q, QF, ID, QM, QS, KA, KT, RP, S, B, P, M, F, X, T, A…
 
+## Raccolte aggiuntive
+
+Simboli raccolti da altre librerie e ordinati per l'uso in laboratorio. Non sono rivisti come quelli di `1_LabElettrico`: nomi e dati restano quelli originali (spesso in francese, inglese, portoghese o sloveno) e su GitHub viene controllato solo che si aprano in QElectroTech (`strumenti/controlla_raccolte.py`).
+
+| Cartella | Simboli | Contenuto e provenienza |
+|---|---|---|
+| `2_Componenti` – Componenti per funzione | 919 | simboli di prodotti ordinati per funzione (protezioni, comandi, contattori, sensori, automazione, morsetti…): 198 dalla collezione QElectroTech, 709 dalla libreria WEG, 12 senza autore indicato |
+| `3_Fronte_quadro` – Fronte quadro e pannello | 887 | viste frontali di moduli DIN e componenti per marca (Legrand, Hager, ABB, Schneider, bticino…): circa 557 dalla collezione QElectroTech, 330 dalla libreria WEG |
+| `5_Pneumatica` | 238 | serbatoi, valvole, distributori, cilindri, trattamento aria, vuoto: collezione QElectroTech |
+| `8_Cataloghi_marche` – Cataloghi per marca | 1.945 | Siemens modulari (1.355, dichiarati di pubblico dominio) e Solion FV (590, simboli per schemi fotovoltaici e prodotti Sigenergy, Victron, SolarEdge…) |
+
+**Provenienza e licenze.**
+
+- *Collezione QElectroTech* – © The QElectroTech team e autori della comunità indicati nel file (Arnaud Valmary, S. Deffaux, TheKilroy…), licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- *Siemens modulari* – nel file è indicato «Public Domain. No warranty for the accuracy of the content».
+- *Solion FV* – © SOLION d.o.o. / Elektro David Podlesnik s.p.; il `readme.md` della cartella dichiara CC BY 3.0 per i 16 simboli di base. Per i simboli dei prodotti (cartella `solion_ponudbe`) la licenza non è indicata.
+- *WEG* – simboli di una libreria brasiliana per QElectroTech, in parte convertiti da DXF; autore e licenza non sono indicati.
+
+Per i simboli WEG e per quelli Solion dei prodotti la licenza **non è verificata**: se sei titolare dei diritti e non vuoi che siano distribuiti qui, apri una segnalazione (*Issues*) e verranno tolti.
+
 ## Installazione
 
 **Windows (consigliato)**
@@ -55,16 +77,17 @@ Caratteristiche principali:
 3. Fai doppio clic su **INSTALLA.bat**. Windows può mostrare l'avviso «PC protetto» perché lo script non è firmato: se lo zip l'hai scaricato da questa pagina, scegli *Ulteriori informazioni › Esegui comunque*.
 
    **Sui PC della scuola** gestiti da un amministratore, gli script PowerShell possono essere bloccati dai criteri di sicurezza: non aggirarli, chiedi all'amministratore di eseguire l'installazione oppure usa l'installazione a mano qui sotto, che richiede solo di copiare file.
-4. Riapri QElectroTech: la libreria compare in **Collezioni › Collezione utente › 1 - Laboratorio elettrico (IT)**.
+4. L'installatore chiede se installare anche le **raccolte aggiuntive** (`2_Componenti`, `3_Fronte_quadro`, `5_Pneumatica`, `8_Cataloghi_marche`): premi Invio per sì, scrivi `n` per installare solo la libreria.
+5. Riapri QElectroTech: la libreria compare in **Collezioni › Collezione utente › 1 - Laboratorio elettrico (IT)**, le raccolte subito sotto.
 
-L'installatore copia la cartella `1_LabElettrico` e, nel file delle sigle `qet_labels.xml`, **sostituisce solo la parte di questa libreria**: le sigle delle tue altre collezioni restano come prima. Prima di modificarlo ne salva una copia, `qet_labels_backup_<data-ora>.xml`, nella stessa cartella. Se il tuo `qet_labels.xml` era danneggiato, lo sostituisce con quello della libreria (la copia resta comunque).
+L'installatore copia le cartelle scelte e, nel file delle sigle `qet_labels.xml`, **sostituisce solo la parte delle cartelle installate**: le sigle delle tue altre collezioni restano come prima. Prima di modificarlo ne salva una copia, `qet_labels_backup_<data-ora>.xml`, nella stessa cartella. Se il tuo `qet_labels.xml` era danneggiato, lo sostituisce con quello della libreria (la copia resta comunque).
 
-**Tornare indietro.** Chiudi QElectroTech e apri la cartella `%APPDATA%\QElectroTech\QElectroTech\elements`. Se c'è una copia `qet_labels_backup_<data-ora>.xml`, cancella `qet_labels.xml` e rinomina la copia più recente in `qet_labels.xml`. Se non c'è nessuna copia, vuol dire che prima dell'installazione il file non esisteva: basta cancellare `qet_labels.xml`. Per togliere la libreria, cancella la cartella `1_LabElettrico`.
+**Tornare indietro.** Chiudi QElectroTech e apri la cartella `%APPDATA%\QElectroTech\QElectroTech\elements`. Se c'è una copia `qet_labels_backup_<data-ora>.xml`, cancella `qet_labels.xml` e rinomina la copia più recente in `qet_labels.xml`. Se non c'è nessuna copia, vuol dire che prima dell'installazione il file non esisteva: basta cancellare `qet_labels.xml`. Per togliere la libreria, cancella la cartella `1_LabElettrico` (e, se le hai installate, le cartelle delle raccolte).
 
 **A mano (Windows, Linux, macOS)**
 
 1. Chiudi QElectroTech.
-2. Copia `elements/1_LabElettrico` nella cartella degli elementi utente:
+2. Copia `elements/1_LabElettrico` (e, se vuoi, le cartelle delle raccolte aggiuntive) nella cartella degli elementi utente:
    - Windows: `%APPDATA%\QElectroTech\QElectroTech\elements`
    - Linux: `~/.local/share/QElectroTech/QElectroTech/elements`
    - macOS: `~/Library/Application Support/QElectroTech/QElectroTech/elements`
@@ -72,7 +95,8 @@ L'installatore copia la cartella `1_LabElettrico` e, nel file delle sigle `qet_l
    Se hai una versione portatile o un percorso personalizzato, la cartella giusta è quella indicata in QElectroTech in *Impostazioni › Configura QElectroTech › Generale*, alla voce della collezione utente.
 3. Sigle: se in quella cartella non c'è un `qet_labels.xml`, copia quello della libreria. Se c'è già, **fanne prima una copia**, poi aprilo con un editor di testo e:
    - se contiene già un blocco `<category name="1_LabElettrico"> … </category>`, **sostituiscilo** con quello di `elements/qet_labels.xml`;
-   - altrimenti incolla quel blocco **dentro** `<labels>`, subito prima della riga `</labels>`.
+   - altrimenti incolla quel blocco **dentro** `<labels>`, subito prima della riga `</labels>`;
+   - fai lo stesso con i blocchi `2_Componenti` e `8_Cataloghi_marche` se hai copiato quelle raccolte.
 
 **Aggiornare.** Ripeti l'installazione. I simboli già usati negli schemi non cambiano, perché ogni progetto ne conserva una copia. L'installazione non cancella i simboli che una versione nuova ha rinominato o tolto: per avere la libreria identica alla nuova versione, prima di installare cancella la cartella `1_LabElettrico` (non metterci simboli tuoi: tienili in una cartella separata).
 
@@ -81,6 +105,7 @@ L'installatore copia la cartella `1_LabElettrico` e, nel file delle sigle `qet_l
 La cartella `strumenti` contiene gli script Python usati per mantenere la libreria:
 
 - `controlla_libreria.py` – controllo **strutturale** automatico: file XML leggibili, UUID nel formato corretto e non ripetuti, testi dinamici completi, dimensioni e morsetti sulla griglia, morsetti dentro il riquadro, nomi italiani delle cartelle e dei simboli, corrispondenza tra cartelle e `qet_labels.xml`. Distingue gli **errori** dalle **note** (ad esempio testi fuori dal riquadro, che QElectroTech accetta) e termina con codice 1 se trova errori; lo stesso controllo gira su GitHub a ogni modifica (scheda *Actions*). Non controlla la correttezza elettrica dei simboli (numerazioni, passo dei poli): quella resta una verifica a vista;
+- `controlla_raccolte.py` – controllo leggero delle raccolte aggiuntive: file XML leggibili, elementi validi, `qet_directory` in ogni cartella, percorsi non troppo lunghi per Windows, categorie di `qet_labels.xml` con la loro cartella; segnala come note gli UUID ripetuti;
 - `genera_catalogo.py` – rigenera il catalogo PDF (richiede `reportlab` e `cairosvg`);
 - `genera_cpu_s7_1200.py`, `genera_pulsantiera_PULS_EV.py`, `genera_nastro_MCS700_EV.py`, `genera_robot_MCS710_EV.py` – generano i simboli disegnati come vista frontale.
 
@@ -88,6 +113,7 @@ La cartella `strumenti` contiene gli script Python usati per mantenere la librer
 
 ```
 python strumenti/controlla_libreria.py elements/1_LabElettrico elements/qet_labels.xml
+python strumenti/controlla_raccolte.py elements elements/qet_labels.xml
 python tests/test_controllo.py
 python strumenti/genera_catalogo.py elements/1_LabElettrico elements/qet_labels.xml docs/Catalogo_simboli_LabElettrico_IT.pdf
 ```
@@ -115,4 +141,4 @@ I simboli di prodotti commerciali (Siemens, Elettronica Veneta, Shelly…) sono 
 
 ## Licenza
 
-Vedi [LICENSE](LICENSE). Molti simboli derivano dalla collezione ufficiale di QElectroTech (© The QElectroTech team), distribuita con licenza Creative Commons Attribuzione 3.0: nei simboli derivati il campo informazioni del file `.elmt` indica l'elemento di origine.
+Vedi [LICENSE](LICENSE); per le raccolte aggiuntive vedi anche [Provenienza e licenze](#raccolte-aggiuntive). Molti simboli derivano dalla collezione ufficiale di QElectroTech (© The QElectroTech team), distribuita con licenza Creative Commons Attribuzione 3.0: nei simboli derivati il campo informazioni del file `.elmt` indica l'elemento di origine.
