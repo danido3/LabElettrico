@@ -1,0 +1,5 @@
+// Adapter for the read-only methods actually used by LabElettrico's script.
+// This is an offline execution, not QElectroTech/QJSEngine live.
+const fs=require('fs'),vm=require('vm');const data=JSON.parse(fs.readFileSync(process.argv[2],'utf8')),source=fs.readFileSync(process.argv[3],'utf8');const out=[];
+for(const p of data){const f=p.folios;const el=(i,id)=>f[i].elements.find(x=>x.uuid===id);let message='';const qet={folioCount:()=>f.length,folioTitle:i=>f[i].title,elementUuids:i=>f[i].elements.map(x=>x.uuid),elementLinkType:(i,id)=>el(i,id).lt,elementName:(i,id)=>el(i,id).name,elementLabel:(i,id)=>el(i,id).label,elementTerminals:(i,id)=>el(i,id).term,linkedElements:(i,id)=>el(i,id).links,conductorUuids:i=>f[i].conductors.map(x=>x.uuid),conductorPropertyByUuid:(i,id,k)=>f[i].conductors.find(x=>x.uuid===id)[k],showMessage:x=>{message=x;}};vm.runInNewContext(source,{qet},{timeout:2000});const e=message.match(/ERRORI \((\d+)\)/),w=message.match(/DA CONTROLLARE \((\d+)\)/);out.push({file:p.file,errors:e?+e[1]:0,warnings:w?+w[1]:0,message});}
+console.log(JSON.stringify(out,null,2));

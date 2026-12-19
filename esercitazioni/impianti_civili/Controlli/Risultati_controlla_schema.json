@@ -1,0 +1,116 @@
+[
+  {
+    "file": "BTicino_F67SR_11_-_selettore_AUTO-0-MAN.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Camper_-_FV_accumulo_inverter_e_rete_esterna.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Comando_luce_con_crepuscolare_e_bipolare.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Comando_ronzatore_12_V_da_due_pulsanti.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Comando_suoneria_230_V_da_tre_pulsanti.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Due_lampade_interrotte_e_presa_comandata_da_bipolare.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Illuminazione_pubblica_-_crepuscolare_AUTO-0-MAN.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Illuminazione_pubblica_-_programmatore_orario.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Illuminazione_pubblica_-_programmatore_orario_variante_2.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Illuminazione_pubblica_con_crepuscolare_e_bypass.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Luce_con_rele_commutatore_-_eccitazione_comune_230_V.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Luce_con_rele_commutatore_-_eccitazione_separata_12_V.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Luce_con_rele_interruttore_-_eccitazione_comune_230_V.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Luce_con_rele_interruttore_-_eccitazione_separata_12_V.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Luci_scale_con_temporizzatore_monostabile.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Punto_luce_crepuscolare_-_selettore_AUTO-0-MAN.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Punto_luce_deviato.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Punto_luce_interrotto.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "Punto_luce_invertito_-_due_lampade.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  }
+]

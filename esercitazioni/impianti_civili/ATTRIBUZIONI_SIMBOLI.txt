@@ -1,0 +1,710 @@
+﻿Attribuzioni dei simboli e delle varianti grafiche
+Fonti: LabElettrico – Laboratorio elettrico (IT), collezione QElectroTech (The QElectroTech team); licenza della collezione CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+Le attribuzioni e informazioni originali restano nelle definizioni .elmt incorporate.
+
+001_P1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+001_T1_diretto.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+001_X0_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "110_network_supplies/src_1p_pe_n.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+001_X0_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "110_network_supplies/src_1p_pe_n.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+002_B1_retro.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+002_G1_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "392_generators_sources/10_generators/photovoltaic_solar_module.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+002_P2_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+002_QF1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+002_QS1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "130_terminals_terminal_strips/borne_continuite.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+002_RP1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+002_S1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+002_S1_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+---
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+002_T1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "330_transformers_power_supplies/10_transformers/transfo_mono.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+002_T1_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "330_transformers_power_supplies/10_transformers/transfo_mono.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+002_X0_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "110_network_supplies/src_1p_pe_n.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+003_B1_retro.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+003_G2_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "392_generators_sources/10_generators/photovoltaic_solar_module.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+003_KT1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+003_P1_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+003_P3_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+003_RP1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+003_S1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+---
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+003_S1_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+003_S2_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+003_S2_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+---
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+003_X0_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "110_network_supplies/src_1p_pe_n.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+004_B1_diretto.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+004_G1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "392_generators_sources/10_generators/photovoltaic_solar_module.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+004_KT1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+004_P0_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+004_P1_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+004_S1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+---
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+004_S1_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+004_S2_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+---
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+004_S3_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+004_S3_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+---
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+004_T1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "330_transformers_power_supplies/10_transformers/transfo_mono.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+004_T2_retro.elmt
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+004_X0_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "110_network_supplies/src_1p_pe_n.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+005_G2_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "392_generators_sources/10_generators/photovoltaic_solar_module.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+005_G3_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+005_P1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/12_acoustic_signaling/buzzer.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+---
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/12_acoustic_signaling/sonnerie.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+005_P1_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+---
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/12_acoustic_signaling/sonnerie.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+005_P2_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+005_S1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+---
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+005_S2_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+---
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+005_S2_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+005_T1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "330_transformers_power_supplies/10_transformers/transfo_mono.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+005_X0_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "110_network_supplies/src_1p_pe_n.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+006_B1_diretto.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+006_G4_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+006_P1_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+---
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/12_acoustic_signaling/buzzer.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+006_P2_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+006_S1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+006_S2_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+006_S3_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+---
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+006_S3_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+006_T2_diretto.elmt
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+006_X1_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+006_X1_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+007_G3_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+007_P0_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+007_P1_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+007_P3_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+007_S2_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+008_G4_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+008_P2_retro.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+008_S3_diretto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+009_E1_diretto.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+Adattamento LabElettrico / QElectroTech CC BY 3.0: vista didattica dei morsetti; non specifica di marca.
+
+010_E1_retro.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+011_T1_retro.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+Adattamento grafico per il laboratorio: vista dei morsetti di principio, non riferita a un costruttore; collegamenti conservati dalla REV04.
+
+batteria_accumulo.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+bobina_rele_passo_passo.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "310_relays_contactors_contacts/01_coils/telerupteur.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+cassetta-derivazione.elmt
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+
+cassetta_J1_aperta.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento grafico: cassetta aperta, ingombro indicativo proporzionato alle giunzioni; non in scala.
+
+cassetta_J2_aperta.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento grafico: cassetta aperta, ingombro indicativo proporzionato alle giunzioni; non in scala.
+
+cassetta_J3_aperta.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+Adattamento grafico: cassetta aperta, ingombro indicativo proporzionato alle giunzioni; non in scala.
+
+cassetta_derivazione_150x100.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+comm_par_horl_no.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+
+commutatore.elmt
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+
+contatto_NA_ritardato_apertura.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross_referencing/11_delayed_contacts/con_simple_tmp_r.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+contatto_rele_passo_passo.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+crepuscolar.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+
+deviatore.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+---
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+
+en_60617_06_14_05.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+
+fronte_magnetotermico_1P_N_2mod.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+fronte_magnetotermico_differenziale_1P_N.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+fronte_rele_passo_passo.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+fronte_temporizzatore.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+interruttore-unipolare.elmt
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+
+interruttore_bipolare.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+interruttore_unipolare.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+interruttorebipolare.elmt
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+
+invertitore.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+---
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+
+lampada.elmt
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+
+lampada_spia.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+magnetotermico_1P_N.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "200_fuses_protective_gears/11_circuit_breakers/disjonct-m_1fn.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+magnetotermico_differenziale_1P_N.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "200_fuses_protective_gears/50_residual_current_circuit_breaker/int_diff5.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+modulo_stringa_FV.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "392_generators_sources/10_generators/photovoltaic_solar_module.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+morsetto.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "130_terminals_terminal_strips/borne_continuite.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+morsetto_a_leva_2_poli.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+morsetto_a_leva_3_poli.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+morsetto_a_leva_5_poli.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+presa.elmt
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+
+presa_2P_T_10-16A_bipasso.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+pulsante.elmt
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+
+pulsante_civile.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/20_push_buttons/poussoir.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+punto_luce.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/11_optical_signaling/lampe2.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+refrigerateur_avec_partie_conglateur.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+
+regolatore_di_carica.elmt
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+
+relais_tempo_retard_commande_externe.elmt
+License: see http://qelectrotech.org/wiki/doc/elements_license
+
+reloj-prog.elmt
+edited with "QET_ElementScaler"
+
+ronzatore.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/12_acoustic_signaling/buzzer.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+scatola_503.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+scatola_504.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+selettore_3_posizioni_1-0-2.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo disegnato per questa libreria.
+
+sorgente-unifilare.elmt
+Versione v2: morsetti sulla griglia, dati compilati, sigle automatiche.
+
+sorgente_F_N_PE.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "110_network_supplies/src_1p_pe_n.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+suoneria.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "380_signaling_operating/12_acoustic_signaling/sonnerie.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+
+terre.elmt
+Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license
+
+trasformatore_monofase.elmt
+Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "330_transformers_power_supplies/10_transformers/transfo_mono.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
+Funzionale a sbarre: simboli LabElettrico / QElectroTech con attribuzioni originali conservate; nodi grafici di derivazione aggiunti. I ruoli master/slave e i riferimenti incrociati originari sono ripristinati nell’unico funzionale (foglio 1).
+
+REV05: modificati layout e percorsi delle tavole, relazioni, cartigli e versioni per le verifiche. La collezione incorporata conserva le attribuzioni di origine; alcuni simboli delle copie di identificazione hanno le marcature visibili oscurate per scopo didattico.

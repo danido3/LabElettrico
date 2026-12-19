@@ -1,0 +1,38 @@
+[
+  {
+    "file": "Punto_luce_interrotto.qet",
+    "errors": 0,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "duplicato_nello_stesso_foglio",
+    "errors": 0,
+    "warnings": 1,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (1):\n- Sigla S1 ripetuta nello stesso foglio 1 (Schema funzionale): controlla i componenti.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "tipo_incompatibile",
+    "errors": 0,
+    "warnings": 1,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (1):\n- Sigla S1 associata a tipi diversi nelle viste: interruttore 1P, lampada.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "mancano_tutti_i_collegamenti",
+    "errors": 1,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nERRORI (1):\n- Mancano tutti i collegamenti nel foglio 1 (Schema funzionale).\n\n\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "progetto_generico",
+    "errors": 0,
+    "warnings": 3,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (3):\n- Sigla X0 su 2 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa)\n- Sigla S1 su 2 simboli: controlla che siano lo stesso componente (Interruttore unipolare, Interruttore 1P – vista morsetti indicativa)\n- Sigla P1 su 2 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa)\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  },
+  {
+    "file": "due_master",
+    "errors": 1,
+    "warnings": 0,
+    "message": "Controllo dello schema\n\nERRORI (1):\n- Sigla S1 usata per 2 bobine/protezioni diverse (foglio 1 (Schema funzionale), foglio 2 (Schema di montaggio))\n\n\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+  }
+]
