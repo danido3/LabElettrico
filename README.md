@@ -70,6 +70,13 @@ I simboli che non sono in `00_Generici` vengono da altre librerie. Non sono rivi
 
 Per i simboli WEG e per quelli Solion dei prodotti la licenza **non è verificata**: se sei titolare dei diritti e non vuoi che siano distribuiti qui, apri una segnalazione (*Issues*) e verranno tolti.
 
+## Esercitazioni
+
+Progetti .qet pronti da aprire, realizzati con i simboli di questa libreria:
+
+- [Impianti civili](esercitazioni/impianti_civili/) – 19 esercitazioni con soluzioni e verifiche
+- [Logica cablata](esercitazioni/logica_cablata/) – 15 esercitazioni di comando motori, dalla marcia-arresto al Dahlander
+
 ## Installazione
 
 **Windows (consigliato)**
