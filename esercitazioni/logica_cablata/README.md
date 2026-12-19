@@ -1,6 +1,6 @@
 # Logica cablata
 
-Raccolta didattica per QElectroTech 0.200.x: **15 esercitazioni** di comando motori in logica cablata, ordinate dalla più semplice alla più complessa, in **17 progetti .qet** (il cancello automatico ha tre livelli).
+Raccolta didattica per QElectroTech 0.200.x: **16 esercitazioni** di comando motori in logica cablata, ordinate dalla più semplice alla più complessa, in **18 progetti .qet** (il cancello automatico ha tre livelli).
 
 Tutti i progetti sono in [Soluzioni docente](Soluzioni_docente/) e usano i simboli di questa libreria; quelli non presenti (morsettiere) vengono dalla collezione QElectroTech. I simboli sono incorporati nel file: il progetto si apre anche senza la libreria installata.
 
@@ -23,6 +23,7 @@ Tutti i progetti sono in [Soluzioni docente](Soluzioni_docente/) e usano i simbo
 | 13 | Avviamento stella-triangolo | [Avviamento_stella_triangolo](Soluzioni_docente/Avviamento_stella_triangolo.qet) | motore a 6 morsetti, commutazione temporizzata |
 | 14 | Motore Dahlander a due velocità | [Motore_Dahlander_due_velocita](Soluzioni_docente/Motore_Dahlander_due_velocita.qet) | bassa e alta velocità interbloccate |
 | 15 | Cancello automatico (livelli 1-2-3) | [Livello 1](Soluzioni_docente/Cancello_automatico.qet) · [Livello 2](Soluzioni_docente/Cancello_automatico_Livello_2.qet) · [Livello 3](Soluzioni_docente/Cancello_automatico_Livello_3.qet) | esercitazione di sintesi |
+| 16 | Cancello automatico con finecorsa, temporizzatore e fotocellula | [Cancello_automatico_finecorsa_temporizzatore_fotocellula](Soluzioni_docente/Cancello_automatico_finecorsa_temporizzatore_fotocellula.qet) | sosta temporizzata, riapertura con fotocellula tramite KA3 |
 
 ## Organizzazione di ogni progetto
 
@@ -31,7 +32,7 @@ Tutti i progetti sono in [Soluzioni docente](Soluzioni_docente/) e usano i simbo
 3. Montaggio sul pannello di laboratorio e tabella di cablaggio per numero di filo
 4. Morsettiere X1/X2, legenda dei cavi esterni e distinta materiali
 
-L'impianto semaforico non ha il circuito di potenza (tre fogli).
+L'impianto semaforico non ha il circuito di potenza (tre fogli). Nell'esercitazione 16 il foglio di comando è 20×10.
 
 **Convenzioni:** rete su X1:1-4 (PE su X1:4), motore su X1:5 e seguenti; 24 V~ su X2:1-2, dispositivi esterni su X2:3 e seguenti. Numerazione dei contatti secondo CEI EN 60947 (13-14 NA, 21-22 NC, 95-96/97-98 relè termico, 55-56/67-68 temporizzatori); colori delle lampade secondo CEI EN 60204-1.
 
