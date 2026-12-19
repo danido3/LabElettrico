@@ -1,6 +1,6 @@
 # Logica cablata
 
-Raccolta didattica per QElectroTech 0.200.x: **16 esercitazioni** di comando motori in logica cablata, ordinate dalla più semplice alla più complessa, in **18 progetti .qet** (il cancello automatico ha tre livelli).
+Raccolta didattica per QElectroTech 0.200.x: **31 esercitazioni** di logica cablata, ordinate dalla più semplice alla più complessa, in **33 progetti .qet** (il cancello automatico ha tre livelli).
 
 Tutti i progetti sono in [Soluzioni docente](Soluzioni_docente/) e usano i simboli di questa libreria; quelli non presenti (morsettiere) vengono dalla collezione QElectroTech. I simboli sono incorporati nel file: il progetto si apre anche senza la libreria installata.
 
@@ -24,6 +24,21 @@ Tutti i progetti sono in [Soluzioni docente](Soluzioni_docente/) e usano i simbo
 | 14 | Motore Dahlander a due velocità | [Motore_Dahlander_due_velocita](Soluzioni_docente/Motore_Dahlander_due_velocita.qet) | bassa e alta velocità interbloccate |
 | 15 | Cancello automatico (livelli 1-2-3) | [Livello 1](Soluzioni_docente/Cancello_automatico.qet) · [Livello 2](Soluzioni_docente/Cancello_automatico_Livello_2.qet) · [Livello 3](Soluzioni_docente/Cancello_automatico_Livello_3.qet) | esercitazione di sintesi |
 | 16 | Cancello automatico con finecorsa, temporizzatore e fotocellula | [Cancello_automatico_finecorsa_temporizzatore_fotocellula](Soluzioni_docente/Cancello_automatico_finecorsa_temporizzatore_fotocellula.qet) | sosta temporizzata, riapertura con fotocellula tramite KA3 |
+| 17 | Marcia a impulsi (jog) e marcia continua | [Marcia_a_impulsi_e_continua_MAT](Soluzioni_docente/Marcia_a_impulsi_e_continua_MAT.qet) | selettore MAN/AUT che esclude l'autoritenuta |
+| 18 | Comando locale/remoto con selettore e relè | [Comando_MAT_locale_remoto_selettore](Soluzioni_docente/Comando_MAT_locale_remoto_selettore.qet) | KA1 ripete il selettore; arresti sempre attivi |
+| 19 | Arresto di emergenza con fungo e riarmo | [Arresto_di_emergenza_con_riarmo](Soluzioni_docente/Arresto_di_emergenza_con_riarmo.qet) | relè di sicurezza KA0, riarmo, lampada rossa |
+| 20 | Comando con relè passo-passo | [Comando_MAT_rele_passo_passo](Soluzioni_docente/Comando_MAT_rele_passo_passo.qet) | un solo pulsante per marcia e arresto |
+| 21 | Arresto ritardato di un nastro | [Arresto_ritardato_nastro](Soluzioni_docente/Arresto_ritardato_nastro.qet) | temporizzatore alla diseccitazione (svuotamento) |
+| 22 | Successione automatica di 3 nastri | [Successione_automatica_3_nastri](Soluzioni_docente/Successione_automatica_3_nastri.qet) | tre motori, avvio dal nastro di scarico |
+| 23 | Ventilatore temporizzato dopo lo spegnimento della luce | [Ventilatore_temporizzato_dopo_spegnimento_luce](Soluzioni_docente/Ventilatore_temporizzato_dopo_spegnimento_luce.qet) | post-ventilazione |
+| 24 | Teleinversione con pausa obbligata | [Teleinversione_con_pausa_obbligata](Soluzioni_docente/Teleinversione_con_pausa_obbligata.qet) | blocco dell'inversione per il tempo T |
+| 25 | Elettropompa con galleggianti | [Elettropompa_con_galleggianti](Soluzioni_docente/Elettropompa_con_galleggianti.qet) | minimo, massimo e protezione contro la marcia a secco |
+| 26 | Comando a due mani per una pressa | [Comando_a_due_mani_pressa](Soluzioni_docente/Comando_a_due_mani_pressa.qet) | contemporaneità entro 0,5 s, elettrovalvola, senza potenza |
+| 27 | Sensore induttivo con relè di interfaccia 24 V DC | [Sensore_induttivo_con_rele_24VDC](Soluzioni_docente/Sensore_induttivo_con_rele_24VDC.qet) | sensore PNP a 3 fili, morsettiera X3 in continua |
+| 28 | Contapezzi su nastro | [Contapezzi_su_nastro](Soluzioni_docente/Contapezzi_su_nastro.qet) | contatore di impulsi preselezionabile |
+| 29 | Linea di smistamento bottiglie | [Linea_smistamento_bottiglie](Soluzioni_docente/Linea_smistamento_bottiglie.qet) | memoria, espulsore con elettrovalvola temporizzata |
+| 30 | Stella-triangolo con inversione di marcia | [Stella_triangolo_con_inversione](Soluzioni_docente/Stella_triangolo_con_inversione.qet) | quattro contattori |
+| 31 | Dahlander con inversione di marcia | [Dahlander_con_inversione](Soluzioni_docente/Dahlander_con_inversione.qet) | cinque contattori: senso e velocità |
 
 ## Organizzazione di ogni progetto
 
@@ -32,8 +47,10 @@ Tutti i progetti sono in [Soluzioni docente](Soluzioni_docente/) e usano i simbo
 3. Montaggio sul pannello di laboratorio e tabella di cablaggio per numero di filo
 4. Morsettiere X1/X2, legenda dei cavi esterni e distinta materiali
 
-L'impianto semaforico non ha il circuito di potenza (tre fogli). Nell'esercitazione 16 il foglio di comando è 20×10.
+L'impianto semaforico e il comando a due mani non hanno il circuito di potenza (tre fogli). Gli schemi più estesi usano fogli di comando più grandi (fino a 20×10).
 
-**Convenzioni:** rete su X1:1-4 (PE su X1:4), motore su X1:5 e seguenti; 24 V~ su X2:1-2, dispositivi esterni su X2:3 e seguenti. Numerazione dei contatti secondo CEI EN 60947 (13-14 NA, 21-22 NC, 95-96/97-98 relè termico, 55-56/67-68 temporizzatori); colori delle lampade secondo CEI EN 60204-1.
+**Convenzioni:** rete su X1:1-4 (PE su X1:4), motore su X1:5 e seguenti; 24 V~ su X2:1-2, dispositivi esterni su X2:3 e seguenti; 24 V DC su X3 (esercitazione 27). Numerazione dei contatti secondo CEI EN 60947 (13-14 NA, 21-22 NC, 95-96/97-98 relè termico, 55-56/67-68 temporizzatori); colori delle lampade secondo CEI EN 60204-1.
+
+Il comando a due mani (26) illustra il principio e non sostituisce un dispositivo di sicurezza certificato. Dove la libreria non ha il simbolo (contatore della 28) è usata la bobina di relè con la descrizione del componente.
 
 **Nota per i docenti:** le soluzioni sono pubbliche, come il resto del repository. Gli schemi sono stati controllati offline: non costituiscono un collaudo elettrico e non sostituiscono la verifica in QElectroTech e sul banco reale. Tarature, fusibili e sezioni sono indicativi e vanno adattati ai motori e al pannello effettivamente usati.
