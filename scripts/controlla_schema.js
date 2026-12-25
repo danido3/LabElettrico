@@ -16,6 +16,8 @@
     var NO_FILI_OK = /^morsett|fronte|cassetta|scatola|centralino|canalina|guida din|cartiglio/i;
     // simboli che si usano spesso solo in parte (moduli con molti ingressi/uscite)
     var PARTIAL_OK = /modulo logico|modulo di espansione|plc|cpu|^morsett|sorgente|alimentazione|rete|cassetta|scatola|trasformatore|shelly|inverter|contatore|relè a zoccolo|pulsantiera|trainer|nastro|robot/i;
+    // rimandi del foglio «Morsettiere»: ripetono apposta la sigla del componente a cui va il filo
+    var RIMANDO = /^dispositivo \(connessione|^etichetta morsettier/i;
     var labels = Object.create(null);   // sigla -> simboli (solo master e simboli semplici)
     var wiresNoNum = 0, wiresTot = 0, componenti = 0;
     var titoli = [];
@@ -28,13 +30,13 @@
         if (/- fronte$|^centralino/i.test(name)) return 'montaggio';
         var t = titoli[f];
         if (/topograf|planimetr|pianta/i.test(t)) return 'topografico';
-        if (/montaggio|cablaggio|layout|fronte|pannello|disposizione/i.test(t)) return 'montaggio';
+        if (/montaggio|morsettier|cablaggio|layout|fronte|pannello|disposizione/i.test(t)) return 'montaggio';
         if (/unifilare/i.test(t) || /\(unifilare\)|^sorgente unifilare/i.test(name)) return 'unifilare';
         return 'funzionale';
     }
     // tipo di componente dal nome del simbolo, per capire se la stessa sigla indica la stessa cosa
     var SINONIMI = { sorgente: 'alimentazione', linea: 'alimentazione', arrivo: 'alimentazione', cicalino: 'ronzatore', suoneria: 'ronzatore',
-                     campanello: 'ronzatore', campanella: 'ronzatore', scatola: 'cassetta', contatti: 'contatto' };
+                     campanello: 'ronzatore', campanella: 'ronzatore', scatola: 'cassetta', contatti: 'contatto', punto: 'lampada' };
     function tipo(name) {
         var w = name.toLowerCase().replace(/^bobina\s+/, '').split(/[\s(,-]+/)[0];
         return SINONIMI[w] || w;
@@ -73,7 +75,7 @@
             // sigle
             if (lt === 'master' || lt === 'simple') {
                 if (!lab && !NO_LABEL_OK.test(name)) err.push('Manca la sigla: «' + name + '», ' + where(f));
-                if (lab) (labels[lab] = labels[lab] || []).push({ lt: lt, w: where(f), n: name, v: vista(f, name), t: tipo(name) });
+                if (lab && !RIMANDO.test(name)) (labels[lab] = labels[lab] || []).push({ lt: lt, w: where(f), n: name, v: vista(f, name), t: tipo(name) });
             }
         }
         // fili
