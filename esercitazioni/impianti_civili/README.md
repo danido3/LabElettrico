@@ -1,14 +1,14 @@
-# Impianti civili – REV05
+# Impianti civili – REV06
 
-Raccolta didattica per QElectroTech 0.200.x: **19 esercitazioni**, **57 progetti .qet** e **285 fogli editabili**.
+Raccolta didattica per QElectroTech 0.200.x: **18 esercitazioni**, **54 progetti .qet** e **216 fogli editabili**.
 
 | Cartella | Contenuto |
 |---|---|
-| [Soluzioni docente](Soluzioni_docente/) | 19 progetti completi |
-| [Verifiche cablaggio](Verifiche_cablaggio/) | 19 progetti da completare con i collegamenti |
-| [Verifiche identificazione](Verifiche_identificazione/) | 19 progetti da completare con sigle e numerazioni |
-| [Anteprime PNG](Anteprime_PNG/) | 95 tavole delle soluzioni |
-| [Anteprime SVG](Anteprime_SVG/) | 95 tavole delle soluzioni |
+| [Soluzioni docente](Soluzioni_docente/) | 18 progetti completi |
+| [Verifiche cablaggio](Verifiche_cablaggio/) | 18 progetti da completare con i collegamenti |
+| [Verifiche identificazione](Verifiche_identificazione/) | 18 progetti da completare con sigle e numerazioni |
+| [Anteprime PNG](Anteprime_PNG/) | 72 tavole delle soluzioni |
+| [Anteprime SVG](Anteprime_SVG/) | 72 tavole delle soluzioni |
 | [Script](Script/) | Variante autonoma di `controlla_schema.js` |
 | [Controlli](Controlli/) | Esiti e dati dei controlli offline |
 
@@ -17,12 +17,11 @@ Raccolta didattica per QElectroTech 0.200.x: **19 esercitazioni**, **57 progetti
 1. Schema funzionale
 2. Schema di montaggio
 3. Schema topografico unifilare
-4. Schema di montaggio su pannello
-5. Relazione tecnica
+4. Relazione tecnica (nelle verifiche: relazione da compilare)
 
 Aprire il file `.qet` in QElectroTech. Per scaricare la raccolta completa, utilizzare **Code → Download ZIP** dalla [pagina principale del repository](https://github.com/danido3/LabElettrico).
 
-- [Istruzioni e limiti della REV05](LEGGIMI_REV05.txt)
+- [Istruzioni e limiti della REV06](LEGGIMI_REV06.txt)
 - [Elenco dei progetti e corrispondenze](Manifest_progetti.csv)
 - [Attribuzioni dei simboli](ATTRIBUZIONI_SIMBOLI.txt)
 

@@ -2,115 +2,109 @@
   {
     "file": "BTicino_F67SR_11_-_selettore_AUTO-0-MAN.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 4,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (4):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla KT1 su 3 simboli: controlla che siano lo stesso componente (Orologio programmatore, Contatto NO comandato da orologio, Temporizzatore – vista morsetti indicativa)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Selettore 3 posizioni 1-0-2, Selettore 1-0-2 – vista morsetti indicativa, Commutatore unipolare (unifilare))\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Camper_-_FV_accumulo_inverter_e_rete_esterna.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 11,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (11):\n- Collegato a metà (4 morsetti su 6): T2 «Regolatore di carica», foglio 1 (Schema funzionale)\n- Collegato a metà (4 morsetti su 6): T2 «Regolatore – vista morsetti indicativa», foglio 2 (Schema di montaggio)\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla G1 su 2 simboli: controlla che siano lo stesso componente (Modulo / stringa fotovoltaica, Modulo FV – vista morsetti indicativa)\n- Sigla G2 su 2 simboli: controlla che siano lo stesso componente (Modulo / stringa fotovoltaica, Modulo FV – vista morsetti indicativa)\n- Sigla T2 su 2 simboli: controlla che siano lo stesso componente (Regolatore di carica, Regolatore – vista morsetti indicativa)\n- Sigla G3 su 2 simboli: controlla che siano lo stesso componente (Batteria di accumulo, Batteria – vista morsetti indicativa)\n- Sigla G4 su 2 simboli: controlla che siano lo stesso componente (Batteria di accumulo, Batteria – vista morsetti indicativa)\n- Sigla T1 su 2 simboli: controlla che siano lo stesso componente (Inverter, Inverter – vista morsetti indicativa)\n- Sigla QS1 su 2 simboli: controlla che siano lo stesso componente (Trasferimento rete/inverter, Commutatore ATS di principio)\n- Sigla E1 su 3 simboli: controlla che siano lo stesso componente (Frigorifero / congelatore, Frigorifero – vista morsetti indicativa, Frigorifero (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Comando_luce_con_crepuscolare_e_bipolare.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 7,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (7):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Interruttore bipolare, Interruttore 2P – vista morsetti indicativa, Interruttore bipolare (unifilare))\n- Sigla P0 su 3 simboli: controlla che siano lo stesso componente (Lampada di segnalazione, Spia – vista morsetti indicativa, Lampada (unifilare))\n- Sigla B1 su 3 simboli: controlla che siano lo stesso componente (Relè crepuscolare (capovolto), Crepuscolare – vista morsetti indicativa, Crepuscolare (unifilare))\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\n- Sigla P2 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\n- Sigla P3 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Comando_ronzatore_12_V_da_due_pulsanti.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 5,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (5):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla T1 su 2 simboli: controlla che siano lo stesso componente (Trasformatore monofase (circuito di comando), Trasformatore – vista morsetti indicativa)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla S2 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Ronzatore (cicalino), Ronzatore – vista morsetti indicativa, Ronzatore (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Comando_suoneria_230_V_da_tre_pulsanti.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 5,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (5):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla S2 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla S3 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Suoneria / campanello, Suoneria – vista morsetti indicativa, Suoneria (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Due_lampade_interrotte_e_presa_comandata_da_bipolare.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 6,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (6):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Interruttore unipolare, Interruttore 1P – vista morsetti indicativa, Interruttore unipolare (unifilare))\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\n- Sigla P2 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\n- Sigla S2 su 3 simboli: controlla che siano lo stesso componente (Interruttore bipolare, Interruttore 2P – vista morsetti indicativa, Interruttore bipolare (unifilare))\n- Sigla X1 su 3 simboli: controlla che siano lo stesso componente (Presa 2P+T 10/16 A (bipasso), Presa 2P+T – vista morsetti indicativa, Presa 2P+T (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Illuminazione_pubblica_-_crepuscolare_AUTO-0-MAN.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 4,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (4):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla B1 su 3 simboli: controlla che siano lo stesso componente (Relè crepuscolare (capovolto), Crepuscolare – vista morsetti indicativa, Crepuscolare (unifilare))\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Selettore 3 posizioni 1-0-2, Selettore 1-0-2 – vista morsetti indicativa, Commutatore unipolare (unifilare))\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Illuminazione_pubblica_-_programmatore_orario.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
-  },
-  {
-    "file": "Illuminazione_pubblica_-_programmatore_orario_variante_2.qet",
-    "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 4,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (4):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla KT1 su 3 simboli: controlla che siano lo stesso componente (Orologio programmatore, Contatto NO comandato da orologio, Temporizzatore – vista morsetti indicativa)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Selettore 3 posizioni 1-0-2, Selettore 1-0-2 – vista morsetti indicativa, Commutatore unipolare (unifilare))\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Illuminazione_pubblica_con_crepuscolare_e_bypass.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 4,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (4):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla B1 su 3 simboli: controlla che siano lo stesso componente (Relè crepuscolare (capovolto), Crepuscolare – vista morsetti indicativa, Crepuscolare (unifilare))\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Interruttore unipolare, Interruttore 1P – vista morsetti indicativa, Interruttore unipolare (unifilare))\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Luce_con_rele_commutatore_-_eccitazione_comune_230_V.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 6,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (6):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla S2 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla RP1 su 2 simboli: controlla che siano lo stesso componente (Relè passo-passo (bobina), Relè passo-passo – vista morsetti indicativa)\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\n- Sigla P2 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Luce_con_rele_commutatore_-_eccitazione_separata_12_V.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 8,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (8):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla T1 su 2 simboli: controlla che siano lo stesso componente (Trasformatore monofase (circuito di comando), Trasformatore – vista morsetti indicativa)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla S2 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla S3 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla RP1 su 2 simboli: controlla che siano lo stesso componente (Relè passo-passo (bobina), Relè passo-passo – vista morsetti indicativa)\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\n- Sigla P2 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Luce_con_rele_interruttore_-_eccitazione_comune_230_V.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 6,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (6):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla S2 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla S3 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla RP1 su 2 simboli: controlla che siano lo stesso componente (Relè passo-passo (bobina), Relè passo-passo – vista morsetti indicativa)\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Luce_con_rele_interruttore_-_eccitazione_separata_12_V.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 6,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (6):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla T1 su 2 simboli: controlla che siano lo stesso componente (Trasformatore monofase (circuito di comando), Trasformatore – vista morsetti indicativa)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla S2 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla RP1 su 2 simboli: controlla che siano lo stesso componente (Relè passo-passo (bobina), Relè passo-passo – vista morsetti indicativa)\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Luci_scale_con_temporizzatore_monostabile.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 8,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (8):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla S2 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla S3 su 3 simboli: controlla che siano lo stesso componente (Pulsante (serie civile), Pulsante – vista morsetti indicativa, Pulsante (unifilare))\n- Sigla KT1 su 2 simboli: controlla che siano lo stesso componente (Relè temporizzato a comando esterno, Temporizzatore – vista morsetti indicativa)\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\n- Sigla P2 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\n- Sigla P3 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Punto_luce_crepuscolare_-_selettore_AUTO-0-MAN.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 5,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (5):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla B1 su 3 simboli: controlla che siano lo stesso componente (Relè crepuscolare (capovolto), Crepuscolare – vista morsetti indicativa, Crepuscolare (unifilare))\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Selettore 3 posizioni 1-0-2, Selettore 1-0-2 – vista morsetti indicativa, Commutatore unipolare (unifilare))\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\n- Sigla P2 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Punto_luce_deviato.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 4,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (4):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Deviatore (capovolto), Deviatore – vista morsetti indicativa, Deviatore (unifilare))\n- Sigla S2 su 3 simboli: controlla che siano lo stesso componente (Deviatore, Deviatore – vista morsetti indicativa, Deviatore (unifilare))\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Punto_luce_interrotto.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 3,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (3):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Interruttore unipolare, Interruttore 1P – vista morsetti indicativa, Interruttore unipolare (unifilare))\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   },
   {
     "file": "Punto_luce_invertito_-_due_lampade.qet",
     "errors": 0,
-    "warnings": 0,
-    "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
+    "warnings": 6,
+    "message": "Controllo dello schema\n\nNessun errore.\n\nDA CONTROLLARE (6):\n- Sigla X0 su 3 simboli: controlla che siano lo stesso componente (Alimentazione monofase L-N-PE, Alimentazione – vista morsetti indicativa, Sorgente unifilare)\n- Sigla S1 su 3 simboli: controlla che siano lo stesso componente (Deviatore (capovolto), Deviatore – vista morsetti indicativa, Deviatore (unifilare))\n- Sigla S2 su 3 simboli: controlla che siano lo stesso componente (Invertitore, Invertitore – vista morsetti indicativa, Invertitore (unifilare))\n- Sigla S3 su 3 simboli: controlla che siano lo stesso componente (Deviatore, Deviatore – vista morsetti indicativa, Deviatore (unifilare))\n- Sigla P1 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\n- Sigla P2 su 3 simboli: controlla che siano lo stesso componente (Punto luce (lampada), Punto luce – vista morsetti indicativa, Lampada (unifilare))\nControllo strutturale: non certifica il funzionamento o la sicurezza."
   }
 ]

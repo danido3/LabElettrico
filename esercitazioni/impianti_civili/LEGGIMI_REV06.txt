@@ -1,0 +1,69 @@
+﻿IMPIANTI CIVILI LABELETTRICO – REV06
+18 esercitazioni / 54 progetti .qet / 216 fogli editabili
+QElectroTech 0.200.x
+
+COME USARE L'ARCHIVIO
+1. Aprire i .qet in Soluzioni_docente per consultare le soluzioni.
+2. Distribuire agli studenti solo la relativa cartella di verifica:
+   Verifiche_cablaggio: i tre schemi senza conduttori; simboli e sigle al
+   loro posto.
+   Verifiche_identificazione: tutti i collegamenti conservati; sigle dei
+   componenti, identificativi dei fili e numeri dei morsetti del funzionale
+   da scrivere.
+   Nell'ultima pagina di entrambe le versioni: relazione da compilare.
+   Non è un sistema antimanomissione, e le soluzioni sono pubbliche.
+3. Anteprime_PNG e Anteprime_SVG: le 72 tavole delle soluzioni.
+   Il progetto QET resta il file editabile autorevole.
+
+ORDINE E TITOLI ESATTI
+1. Schema funzionale
+2. Schema di montaggio
+3. Schema topografico unifilare
+4. Relazione tecnica
+
+NOVITÀ DELLA REV06
+- Tolto il foglio «Schema di montaggio su pannello».
+- Schema funzionale in verticale, dall'alto in basso, con le sbarre L, N e
+  PE orizzontali.
+- Schema di montaggio: stessi apparecchi e collegamenti, una corsia per
+  ogni conduttore.
+- Schema topografico: conduttori e sezione indicati sulla linea (tacche:
+  una per conduttore, pallino = neutro, trattino = PE) al posto della
+  legenda. Suoneria, ronzatore, crepuscolare, moduli FV e batterie hanno
+  un simbolo proprio.
+- PE sempre giallo-verde. Per distinguere i fili: ritorno grigio nel punto
+  luce deviato, R2 grigio nei relè commutatori, R12 nero nel ronzatore,
+  C rosso nei relè con comando a 12 V.
+- Sezione dei fili a 12 V: 1,5 mm² (indicativa).
+- Tolta «Illuminazione pubblica - programmatore orario (variante 2)»:
+  era uguale all'esercitazione senza variante.
+
+PROTEZIONI E SICUREZZA
+- Fusibili, magnetotermici e differenziali non sono disegnati: sono a monte,
+  sul banco. Non significa che siano facoltativi: verificare sempre che le
+  protezioni siano adeguate, anche per le alimentazioni a 12 V.
+- Dove 230 V e 12 V stanno nella stessa cassetta, separarli con un setto o
+  usare conduttori isolati per la tensione più alta.
+- Cablaggio fuori tensione, secondo le procedure del docente responsabile.
+- L'esempio camper è solo uno studio di principio: nessun collegamento
+  reale a rete, FV, accumulo o inverter sulla base di queste tavole.
+- Riferimento generale: INAIL, Lavori su impianti elettrici in bassa
+  tensione (2018), par. 2.5.2, https://www.inail.it/content/dam/inail-hub-site/documenti/2018/07/LavoriElettriciBassaTensione2018.pdf
+
+SCRIPT
+Script/controlla_schema.js è una variante autonoma che non modifica il
+progetto. Per l'uso normale è preferibile quella nella cartella scripts del
+repository. Le versioni di verifica sono incomplete apposta e daranno errori
+o avvisi finché gli studenti non svolgono il lavoro.
+
+CONTROLLI E LIMITI
+- 18 soluzioni: 0 errori con lo script, eseguito fuori da QElectroTech
+  (Controlli/Risultati_controlla_schema.json).
+- Collegamenti del funzionale e del montaggio confrontati con la REV05:
+  equivalenti, salvo i nomi dei morsetti del temporizzatore delle luci scale
+  e il PE di riserva della suoneria, ora presente anche nel montaggio.
+- Alcuni file aperti in QElectroTech 0.9; nessun collaudo elettrico. Le
+  anteprime sono indicative: la resa va confermata nella versione 0.200.
+- Controlli/ contiene anche l'adattatore riproducibile, i casi limite e una
+  copia dello script precedente (riferiti alla REV05). Manifest_progetti.csv
+  contiene la corrispondenza tra le tre copie di ogni esercitazione.
