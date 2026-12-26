@@ -75,7 +75,7 @@ Per i simboli WEG e per quelli Solion dei prodotti la licenza **non è verificat
 Progetti .qet pronti da aprire, realizzati con i simboli di questa libreria:
 
 - [Impianti civili](esercitazioni/impianti_civili/) – 18 esercitazioni con soluzioni e verifiche
-- [Logica cablata](esercitazioni/logica_cablata/) – 30 esercitazioni con soluzioni e verifiche, dalla marcia-arresto al Dahlander con inversione, con sensori, galleggianti e temporizzatori
+- [Logica cablata](esercitazioni/logica_cablata/) – 29 esercitazioni con soluzioni e verifiche, dalla marcia-arresto al Dahlander con inversione, con sensori, galleggianti e temporizzatori
 
 ## Installazione
 

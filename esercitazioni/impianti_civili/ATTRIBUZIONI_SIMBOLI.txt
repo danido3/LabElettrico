@@ -456,3 +456,5 @@ Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
 Simbolo derivato dall'elemento "330_transformers_power_supplies/10_transformers/transfo_mono.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
 
 REV06: modificati layout e percorsi delle tavole, relazioni e versioni per le verifiche. Aggiunti i simboli unifilari di suoneria, ronzatore, crepuscolare, modulo FV, batteria e frigorifero (Apparecchi_pianta). La collezione incorporata conserva le attribuzioni di origine; nelle copie di identificazione le sigle visibili sono state tolte per scopo didattico.
+
+REV07: aggiunto 001_RP1.elmt, blocco morsetti del relè a eccitazione comune, disegnato per queste esercitazioni. Nelle copie di identificazione i simboli del foglio di montaggio si chiamano 001_apparecchio.elmt, 002_apparecchio.elmt e così via, per non mostrare la sigla: sono gli stessi simboli elencati sopra, con le stesse attribuzioni.

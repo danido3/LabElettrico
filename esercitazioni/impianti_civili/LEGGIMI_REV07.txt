@@ -1,4 +1,4 @@
-﻿IMPIANTI CIVILI LABELETTRICO – REV06
+﻿IMPIANTI CIVILI LABELETTRICO – REV07
 18 esercitazioni / 54 progetti .qet / 216 fogli editabili
 QElectroTech 0.200.x
 
@@ -20,6 +20,20 @@ ORDINE E TITOLI ESATTI
 2. Schema di montaggio
 3. Schema topografico unifilare
 4. Relazione tecnica
+
+NOVITÀ DELLA REV07
+- Relè passo-passo a eccitazione comune (interruttore e commutatore):
+  circuito rifatto. A1 è il comune sulla fase, i pulsanti collegano A2 al
+  neutro. A pulsanti aperti il filo di comando è in tensione attraverso la
+  bobina. Confrontare i morsetti con il disegno stampato sul relè.
+- Relè commutatori: scritta la sequenza 00 - 01 - 10 - 11.
+- Neutro segnato correttamente nel topografico di camper, crepuscolare con
+  bipolare, due lampade con presa comandata.
+- Numeri dei morsetti BTicino, contatti del programmatore, dati del
+  crepuscolare, del bipolare (16 A) e dei trasformatori (di sicurezza)
+  precisati; PE della suoneria riportato nella relazione.
+- Verifiche rigenerate: tolte alcune risposte rimaste nei nomi dei simboli
+  e nelle note.
 
 NOVITÀ DELLA REV06
 - Tolto il foglio «Schema di montaggio su pannello».
@@ -59,10 +73,12 @@ o avvisi finché gli studenti non svolgono il lavoro.
 CONTROLLI E LIMITI
 - 18 soluzioni: 0 errori con lo script, eseguito fuori da QElectroTech
   (Controlli/Risultati_controlla_schema.json).
-- Collegamenti del funzionale e del montaggio confrontati con la REV05:
+- Collegamenti del funzionale e del montaggio confrontati con la REV05
+  al momento della REV06:
   equivalenti, salvo i nomi dei morsetti del temporizzatore delle luci scale
   e il PE di riserva della suoneria, ora presente anche nel montaggio.
-- Alcuni file aperti in QElectroTech 0.9; nessun collaudo elettrico. Le
+- REV07 non aperta in QElectroTech né provata al banco. Alcuni file della
+  REV06 aperti in QElectroTech 0.9; nessun collaudo elettrico. Le
   anteprime sono indicative: la resa va confermata nella versione 0.200.
 - Controlli/ contiene anche l'adattatore riproducibile, i casi limite e una
   copia dello script precedente (riferiti alla REV05). Manifest_progetti.csv
