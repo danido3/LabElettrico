@@ -1,4 +1,4 @@
-﻿IMPIANTI CIVILI LABELETTRICO – REV07
+﻿IMPIANTI CIVILI LABELETTRICO – REV08
 18 esercitazioni / 54 progetti .qet / 216 fogli editabili
 QElectroTech 0.200.x
 
@@ -20,6 +20,19 @@ ORDINE E TITOLI ESATTI
 2. Schema di montaggio
 3. Schema topografico unifilare
 4. Relazione tecnica
+
+NOVITÀ DELLA REV08
+- Montaggio: il neutro delle lampade parte dall'arrivo linea X0 e non passa
+  più dal morsetto N di temporizzatore, programmatore, crepuscolare o
+  trasformatore (8 esercitazioni). I collegamenti elettrici non cambiano.
+- Luci scale: precisato il tipo di temporizzatore (riarmabile, tempo dal
+  rilascio del pulsante).
+- Relè commutatori: iniziare le prove con P1 e P2 spente; lo stato resta
+  memorizzato anche senza tensione.
+- Crepuscolare con bipolare: morsetti di B1 chiamati L, N, L1 anche nel
+  montaggio. Suoneria: PE nell'elenco delle reti.
+- Verifiche di identificazione: tolti i numeri dei morsetti disegnati nei
+  simboli. Relazione delle verifiche: funzionamento atteso e motivo.
 
 NOVITÀ DELLA REV07
 - Relè passo-passo a eccitazione comune (interruttore e commutatore):
@@ -77,7 +90,7 @@ CONTROLLI E LIMITI
   al momento della REV06:
   equivalenti, salvo i nomi dei morsetti del temporizzatore delle luci scale
   e il PE di riserva della suoneria, ora presente anche nel montaggio.
-- REV07 non aperta in QElectroTech né provata al banco. Alcuni file della
+- REV07 e REV08 non aperte in QElectroTech né provate al banco. Alcuni file della
   REV06 aperti in QElectroTech 0.9; nessun collaudo elettrico. Le
   anteprime sono indicative: la resa va confermata nella versione 0.200.
 - Controlli/ contiene anche l'adattatore riproducibile, i casi limite e una

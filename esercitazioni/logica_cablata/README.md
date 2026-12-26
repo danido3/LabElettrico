@@ -65,6 +65,14 @@ L'impianto semaforico e il comando a due mani non hanno il circuito di potenza (
 
 **Da verificare prima di cablare:** nelle esercitazioni 21, 23 e 24 il temporizzatore con ritardo alla diseccitazione è disegnato con la sola bobina `A1`-`A2`. I temporizzatori del laboratorio hanno anche i morsetti `B1` e `B2`: il collegamento va confermato sull'apparecchio.
 
+**Ripartenze.** Con una semplice autoritenuta il motore resta fermo dopo un arresto, uno scatto termico o una mancanza di tensione solo se il pulsante di marcia è rilasciato. Tenendolo premuto riparte: è normale in questi circuiti ed è un buon caso da far provare. Le ripartenze volute sono scritte nelle note del foglio di comando.
+
+**Due alimentazioni.** Se manca la 24 V~ del comando, il contattore cade. Se manca solo la 400 V, il contattore resta chiuso e il motore riparte appena torna la potenza. Le lampade segnalano lo stato del comando, non la rotazione del motore.
+
+**Da provare con `QS1` aperto:** nell'esercitazione 18 (locale/remoto) togliere e ridare la 24 V~ con `S5` in remoto e `S2` premuto; `Q1` non deve eccitarsi.
+
+**Relè passo-passo del motore:** `Comando_MAT_rele_passo_passo` richiede un relè con bobina a 24 V~ separata dal contatto. Un relè a eccitazione comune a 230 V non va bene.
+
 Il comando a due mani (26) illustra il principio e non sostituisce un dispositivo di sicurezza certificato. Dove la libreria non ha il simbolo (contatore della 28) è usata la bobina di relè con la descrizione del componente.
 
 **Nota per i docenti:** le soluzioni sono pubbliche, come il resto del repository. Gli schemi sono stati controllati offline: non costituiscono un collaudo elettrico e non sostituiscono la verifica in QElectroTech e sul banco reale. Tarature, fusibili e sezioni sono indicativi e vanno adattati ai motori e al pannello effettivamente usati.

@@ -1,4 +1,4 @@
-# Impianti civili – REV07
+# Impianti civili – REV08
 
 Raccolta didattica per QElectroTech 0.200.x: **18 esercitazioni**, **54 progetti .qet** e **216 fogli editabili**.
 
@@ -21,7 +21,7 @@ Raccolta didattica per QElectroTech 0.200.x: **18 esercitazioni**, **54 progetti
 
 Aprire il file `.qet` in QElectroTech. Per scaricare la raccolta completa, utilizzare **Code → Download ZIP** dalla [pagina principale del repository](https://github.com/danido3/LabElettrico).
 
-- [Istruzioni e limiti della REV07](LEGGIMI_REV07.txt)
+- [Istruzioni e limiti della REV08](LEGGIMI_REV08.txt)
 - [Elenco dei progetti e corrispondenze](Manifest_progetti.csv)
 - [Attribuzioni dei simboli](ATTRIBUZIONI_SIMBOLI.txt)
 
