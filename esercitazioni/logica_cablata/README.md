@@ -15,11 +15,11 @@ I progetti usano i simboli di questa libreria; quelli non presenti (morsettiere)
 | N. | Esercitazione | File | Contenuto |
 |---|---|---|---|
 | 1 | Marcia-arresto di un MAT | [01_Marcia_arresto_MAT](Soluzioni_docente/01_Marcia_arresto_MAT.qet) | teleavviatore con autoritenuta, protezione termica e lampade |
-| 2 | Comando da due punti | [02_Comando_MAT_da_due_punti](Soluzioni_docente/02_Comando_MAT_da_due_punti.qet) | pulsanti remoti su morsettiera |
+| 2 | Comando da due punti | [02_Comando_MAT_da_due_punti](Soluzioni_docente/02_Comando_MAT_da_due_punti.qet) | marcia da due punti, arresto unico; pulsante remoto su morsettiera |
 | 3 | Arresto a finecorsa | [03_Comando_MAT_finecorsa](Soluzioni_docente/03_Comando_MAT_finecorsa.qet) | finecorsa NC esterno |
 | 4 | Marcia a impulsi (jog) e marcia continua | [04_Marcia_a_impulsi_e_continua_MAT](Soluzioni_docente/04_Marcia_a_impulsi_e_continua_MAT.qet) | selettore MAN/AUT che esclude l'autoritenuta |
 | 5 | Comando con consenso impianto | [05_Comando_MAT_consenso_impianto](Soluzioni_docente/05_Comando_MAT_consenso_impianto.qet) | relè ausiliario KA1 di accensione impianto |
-| 6 | Comando con relè passo-passo | [06_Comando_MAT_rele_passo_passo](Soluzioni_docente/06_Comando_MAT_rele_passo_passo.qet) | un solo pulsante per marcia e arresto |
+| 6 | Comando con pulsante unico | [06_Comando_MAT_pulsante_unico](Soluzioni_docente/06_Comando_MAT_pulsante_unico.qet) | marcia e arresto con lo stesso pulsante, due relè ausiliari KA1 e KA2 |
 | 7 | Sensore induttivo con relè di interfaccia 24 V DC | [07_Sensore_induttivo_con_rele_24VDC](Soluzioni_docente/07_Sensore_induttivo_con_rele_24VDC.qet) | sensore PNP a 3 fili, morsettiera X3 in continua |
 | 8 | Elettropompa con galleggianti | [08_Elettropompa_con_galleggianti](Soluzioni_docente/08_Elettropompa_con_galleggianti.qet) | minimo, massimo e protezione contro la marcia a secco |
 | 9 | Contapezzi su nastro | [09_Contapezzi_su_nastro](Soluzioni_docente/09_Contapezzi_su_nastro.qet) | contatore di impulsi preselezionabile |
@@ -73,7 +73,7 @@ L'impianto semaforico e il comando a due mani non hanno il circuito di potenza (
 
 **Da provare con `QS1` aperto:** nell'esercitazione 11 (locale/remoto) togliere e ridare la 24 V~ con `S5` in remoto e `S2` premuto; `Q1` non deve eccitarsi.
 
-**Relè passo-passo del motore:** `06_Comando_MAT_rele_passo_passo` richiede un relè con bobina a 24 V~ separata dal contatto. Un relè a eccitazione comune a 230 V non va bene.
+**Pulsante unico:** nell'esercitazione 6 l'arresto usa un contatto NA: se il filo del pulsante si interrompe, il motore non si ferma da lì. È un esercizio sulle memorie a relè; in un impianto reale serve un arresto con contatto NC.
 
 Il comando a due mani (19) illustra il principio e non sostituisce un dispositivo di sicurezza certificato. Dove la libreria non ha il simbolo (contatore della 9) è usata la bobina di relè con la descrizione del componente.
 

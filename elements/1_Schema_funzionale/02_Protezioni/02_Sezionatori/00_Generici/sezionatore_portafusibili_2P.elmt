@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="master" width="40" height="60" hotspot_x="20" hotspot_y="30">
+    <uuid uuid="{93086a90-9044-5f22-ab89-9eade730e038}" />
+    <names>
+        <name lang="en">Fuse disconnector 2P</name>
+        <name lang="fr">Porte fusible 2P</name>
+        <name lang="it">Sezionatore portafusibili 2P</name>
+        </names>
+    <kindInformations>
+        <kindInformation name="type">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="description" show="1">Sezionatore portafusibili bipolare, un fusibile per polo</elementInformation>
+        <elementInformation name="category" show="1">Protezione</elementInformation>
+        <elementInformation name="device_type" show="1">Sezionatore portafusibili</elementInformation>
+        <elementInformation name="voltage_rating" show="1">230 V</elementInformation>
+        <elementInformation name="manufacturer" show="1" />
+        <elementInformation name="manufacturer_reference" show="1" />
+    </elementInformations>
+    <informations>Libreria "Laboratorio elettrico (IT)" per QElectroTech 0.200.
+Nomi italiani e dati precompilati per le esercitazioni di laboratorio.
+Simbolo derivato dall'elemento "200_fuses_protective_gears/10_fuses/porte_fusible_bi.elmt" della collezione ufficiale QElectroTech (The QElectroTech team), licenza CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/</informations>
+    <description>
+        <polygon x1="-15" y1="-10" x2="-10" y2="10" x3="-10" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="5" y1="-10" x2="10" y2="10" x3="10" y3="20" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="4.31" y1="-4.51" x2="6.81" y2="5.49" x3="10.69" y3="4.51" x4="8.19" y4="-5.49" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon x1="-15.69" y1="-4.51" x2="-13.19" y2="5.49" x3="-9.31" y3="4.51" x4="-11.81" y4="-5.49" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line x1="8" y1="-10" x2="12" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="10" y1="-20" x2="10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="-20" x2="-10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="30" y="-12" z="7" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{70c3eb03-c2e2-5b17-accf-7a4c586fc05d}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="-8" y1="-10" x2="-12" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-11" y1="0" x2="5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" />
+        <terminal uuid="{f4a5768a-3fb6-5554-862c-f5aa0f9a1c2d}" name="3" x="-10" y="-20" orientation="n" type="Generic" />
+        <terminal uuid="{3e7fcd90-ce81-587c-8303-84ff6b790057}" name="4" x="-10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{5feb84f0-d482-588a-a0db-44db45127682}" name="2" x="10" y="20" orientation="s" type="Generic" />
+        <terminal uuid="{d98e9278-1821-5c57-a84d-15075a33e473}" name="1" x="10" y="-20" orientation="n" type="Generic" />
+        <dynamic_text x="30" y="0" z="5" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{7da95827-90f1-5dcb-9754-46957ca78818}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text />
+            <info_name>current_rating</info_name>
+        </dynamic_text>
+        <text text="3" x="-8.5" y="-14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="1" x="11.5" y="-14" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="4" x="-8.5" y="19" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+        <text text="2" x="11.5" y="19" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" />
+    </description>
+</definition>

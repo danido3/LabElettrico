@@ -77,6 +77,7 @@ var SIMBOLI = {
     "Sensore induttivo PNP NA (3 fili)": ["sensore_induttivo_PNP_NA",[0,20,0]],
     "Sezionatore di stringa DC 2P": ["sezionatore_DC_2P",[-20,0,-20,0]],
     "Sezionatore portafusibili 1P+N": ["sezionatore_portafusibili_1P_N",[-10,10,-10,10]],
+    "Sezionatore portafusibili 2P": ["sezionatore_portafusibili_2P",[-10,10,-10,10]],
     "Sezionatore portafusibili 3P": ["sezionatore_portafusibili_3P",[-20,0,20,-20,0,20]],
     "Sorgente unifilare": ["sorgente-unifilare",[10]],
     "Suoneria (unifilare)": ["suoneria_n",[0]],

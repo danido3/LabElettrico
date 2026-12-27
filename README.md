@@ -2,7 +2,7 @@
 
 Libreria italiana di simboli per [QElectroTech](https://qelectrotech.org) 0.200, pensata per i laboratori di elettrotecnica ed elettronica degli istituti professionali: schemi di comando e potenza, impianti civili, quadri, fotovoltaico, domotica, PLC, pneumatica e trainer didattici.
 
-Contiene **4.145 simboli** in sei cartelle, ordinati per **tipo di schema** e per **funzione**, con la marca all'ultimo livello. I **165 simboli didattici** (cartelle `00_Generici`) sono disegnati e controllati per la scuola; gli altri sono simboli di prodotti e di altre librerie (vedi [Provenienza e licenze](#provenienza-e-licenze)).
+Contiene **4.146 simboli** in sei cartelle, ordinati per **tipo di schema** e per **funzione**, con la marca all'ultimo livello. I **166 simboli didattici** (cartelle `00_Generici`) sono disegnati e controllati per la scuola; gli altri sono simboli di prodotti e di altre librerie (vedi [Provenienza e licenze](#provenienza-e-licenze)).
 
 Il catalogo dei simboli didattici, da stampare o da dare agli studenti, è in [`docs/Catalogo_simboli_LabElettrico_IT.pdf`](docs/Catalogo_simboli_LabElettrico_IT.pdf).
 
