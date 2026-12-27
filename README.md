@@ -132,16 +132,19 @@ python strumenti/genera_catalogo.py elements elements/qet_labels.xml docs/Catalo
 
 ## Script per QElectroTech
 
-La cartella `scripts` contiene sei script per il menu *Script* di QElectroTech 0.200 (versione di sviluppo con il supporto agli script). `INSTALLA.bat` li copia in `%APPDATA%\QElectroTech\QElectroTech\scripts`; se uno script con lo stesso nome c'è già ed è diverso (per esempio perché avete cambiato le impostazioni), ne salva prima una copia con estensione `.backup_data-ora`.
+La cartella `scripts` contiene sette script per il menu *Script* di QElectroTech 0.200 (versione di sviluppo con il supporto agli script). `INSTALLA.bat` li copia in `%APPDATA%\QElectroTech\QElectroTech\scripts`; se uno script con lo stesso nome c'è già ed è diverso (per esempio perché avete cambiato le impostazioni), ne salva prima una copia con estensione `.backup_data-ora`.
 
 | Script | A cosa serve |
 |---|---|
 | `controlla_schema.js` | Autoverifica per gli studenti: simboli scollegati, contatti senza bobina, sigle mancanti o doppie, fili senza numero. Non modifica nulla. |
+| `simula_schema.js` | Prova il funzionamento degli schemi di logica cablata e degli impianti civili: cortocircuiti, ripartenze da sole, bobine o lampade con il ramo interrotto, differenze tra funzionale e montaggio. Non modifica nulla. |
 | `consegna_elaborato.js` | Controlla, salva e copia progetto e PDF nella cartella delle consegne con nome «Cognome Nome - titolo - data ora». |
 | `elenco_materiali.js` | Crea o aggiorna il foglio «Elenco materiali». |
 | `rinumera_sigle.js` | Rinumera le sigle per tipo (Q1, Q2… KA1, KA2…) nell'ordine dei fogli. |
 | `verifica_togli_collegamenti.js` | Salva la soluzione, poi una copia `_VERIFICA_collegamenti data ora` senza fili, da far collegare. |
 | `verifica_togli_sigle.js` | Salva la soluzione, poi una copia `_VERIFICA_sigle data ora` senza sigle, numeri dei morsetti e numeri dei fili. |
+
+`simula_schema.js` richiede QElectroTech in italiano e i simboli di questa libreria. Usa contatti e tempi ideali e aziona di norma un comando alla volta: «Nessun errore» non garantisce che lo schema sia giusto e non sostituisce la prova sul banco.
 
 Impostazioni da adattare in `consegna_elaborato.js` (in testa al file): `CARTELLA_CONSEGNE` (cartella delle consegne, es. `'//SERVER/consegne/2A'`; vuota = cartella del progetto), `CONSEGNA_ANCHE_CON_ERRORI` e `AUTORI_NON_VALIDI`, dove ogni docente aggiunge il proprio nome perché non venga accettato come autore dell'elaborato.
 
