@@ -1,6 +1,6 @@
 [
   {
-    "file": "Punto_luce_interrotto.qet",
+    "file": "01_Punto_luce_interrotto.qet",
     "errors": 0,
     "warnings": 0,
     "message": "Controllo dello schema\n\nNessuna anomalia trovata dai controlli automatici.\nControlla comunque che il circuito funzioni come richiesto.\n\nLe sigle possono ripetersi nelle quattro viste dello stesso componente. La relazione tecnica non viene controllata.\nControllo strutturale: non certifica il funzionamento o la sicurezza."
