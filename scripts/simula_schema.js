@@ -102,6 +102,7 @@ var SIMBOLI = {
     Reti.prototype.di = function (a) { var q; while ((q = this.p[a]) !== undefined && q !== a) a = q; return a; };
     Reti.prototype.unisci = function (a, b) { a = this.di(a); b = this.di(b); if (a !== b) this.p[a] = b; };
     function Raccolta() { this.k = []; this.v = Object.create(null); }
+    Raccolta.prototype.inizia = function (x) { return this.k.some(function (t) { return t.indexOf(x) === 0; }); };
     Raccolta.prototype.segna = function (t, dove) { if (this.v[t] === undefined) { this.k.push(t); this.v[t] = dove; } };
 
     // ---------------------------------------------------------------- lettura del progetto aperto
@@ -200,6 +201,12 @@ var SIMBOLI = {
         s.B = ord(s.bobine); s.Q = s.B.filter(function (q) { return q[0] === 'Q'; }); s.L = ord(s.luci); s.fas = ord(s.fasi); s.viste = {};
     }
 
+    Circuito.prototype.alimentaSensore = function (r, bn, bu) {      // vuoto se BN e' al positivo e BU al negativo
+        var g = this.sorg;
+        return [['BN', bn, 'L+'], ['BU', bu, 'L-']].filter(function (q) { return !g[q[2]] || r.di(q[1]) !== r.di(g[q[2]]); })
+            .map(function (q) { return q[0] + ' non arriva a ' + q[2]; }).join(', ');
+    };
+
     function Sim(c) {
         var s = this; s.c = c; s.t = 0; s.T = {};
         c.B.filter(function (q) { return q.indexOf('KT') === 0; }).forEach(function (q, i) { s.T[q] = 2 + i; });
@@ -228,7 +235,7 @@ var SIMBOLI = {
         reti: function () {
             var s = this, r = new Reti(s.c.base.p);
             s.c.contatti.forEach(function (k) { if (s.chiuso(k[0], k[1], k[2])) r.unisci(k[3], k[4]); });
-            s.c.sensori.forEach(function (k) { if (s.man[k[0]] && s.dc) r.unisci(k[1], k[2]); });
+            s.c.sensori.forEach(function (k) { if (s.man[k[0]] && s.dc && !s.c.alimentaSensore(r, k[1], k[3])) r.unisci(k[1], k[2]); });
             return r;
         },
         alimentato: function (r, a, b) {
@@ -286,6 +293,31 @@ var SIMBOLI = {
             });
             return fuori;
         },
+        guastiMotore: function () {                        // motori alimentati male con i contattori chiusi adesso
+            var s = this, c = s.c, chiusi = c.Q.filter(function (q) { return s.na[q]; }).join(', ');
+            if (!c.fas.length) return [];
+            c.memoM = c.memoM || {};
+            if (c.memoM[chiusi]) return c.memoM[chiusi];
+            var r = s.potenza(s.na), F = {}, fuori = [];
+            c.fas.forEach(function (k) { F[r.di(c.fasi[k])] = k; });
+            Object.keys(c.motori).forEach(function (m) {
+                var t = c.motori[m];
+                function z(g) { return g.map(function (x) { return r.di(t[x]); }); }
+                function diversi(a) { return Object.keys(insieme(a)).length; }
+                [['U1', 'V1', 'W1'], ['1U', '1V', '1W'], ['2U', '2V', '2W']].forEach(function (g) {
+                    if (!g.every(function (x) { return t[x]; })) return;
+                    var f = z(g).map(function (x) { return F[x]; }), tutte = f.every(Boolean);
+                    if (f.some(Boolean) && (!tutte || diversi(f) < 3)) {
+                        var senza = g.filter(function (x, i) { return !f[i]; });
+                        fuori.push(m + ' non riceve le tre fasi con ' + (chiusi || 'tutto a riposo') + ': ' + (senza.length ? 'manca ' + senza.join(', ') : 'due morsetti sulla stessa fase'));
+                    } else if (tutte && g[0] === 'U1' && t.U2) {
+                        var k = z(['U2', 'V2', 'W2']);
+                        if (diversi(k) > 1 && k.some(function (x, i) { return !F[x] || F[x] === f[i]; })) fuori.push(m + ' alimentato senza stella ne\' triangolo completi con ' + chiusi);
+                    } else if (tutte && g[0] === '2U' && diversi(z(['1U', '1V', '1W'])) !== 1) fuori.push(m + ' in alta velocita\' senza il ponte a stella completo');
+                });
+            });
+            return (c.memoM[chiusi] = fuori);
+        },
         avanza: function (durata) {
             var s = this, fine = s.t + durata, giri = 0, B = s.c.B;
             for (;;) {
@@ -315,12 +347,13 @@ var SIMBOLI = {
         chiave: function () {
             var s = this;
             return JSON.stringify([s.c.B.map(function (b) { return [s.att[b], s.fatto[b] && !!s.T[b]]; }), ord(s.man).map(function (k) { return s.man[k]; }),
-                ord(s.rp).map(function (k) { return [k, s.rp[k]]; }), ord(s.conta).map(function (k) { return [k, s.conta[k]]; })]);
+                ord(s.rp).map(function (k) { return [k, s.rp[k]]; }), ord(s.conta).map(function (k) { return [k, Math.min(s.conta[k], 3)]; })]);
         }
     };
     function meno(a, b) { return a.filter(function (x) { return b.indexOf(x) < 0; }); }
     function incl(a, b) { return a.filter(function (x) { return b.indexOf(x) >= 0; }); }
 
+    var MAX_STATI = 300, MAX_COMANDI = 12;            // limiti della ricerca: se li raggiunge lo scrive nelle note
     function proveLogica(c) {
         var err = new Raccolta(), avv = new Raccolta(), note = new Raccolta(), soli = {}, ordSoli = [], tenuti = {};
         var s0 = new Sim(c), long = 1; Object.keys(s0.T).forEach(function (k) { long += 3 * s0.T[k]; });
@@ -331,7 +364,7 @@ var SIMBOLI = {
         var stabili = ord(c.stabili).filter(function (k) { return termici.indexOf(k) < 0 && arresti.indexOf(k) < 0; });
         var marce = meno(pulsanti, arresti), sensori = stabili.filter(function (b) { return b[0] === 'B'; });
         s0.avanza(long);
-        var visti = {}, coda = [[s0, []]], stati = [], mai = insieme(c.B);
+        var visti = {}, coda = [[s0, []]], stati = [], mai = insieme(c.B), girati = {}, tagliate = 0;
         visti[s0.chiave()] = true;
         function via_(v) { return v.join(' > ') || 'riposo'; }
         function solo(parte, causa, dopo, via) {
@@ -343,6 +376,8 @@ var SIMBOLI = {
         function controlla(s, via) {
             Object.keys(s.scatti).forEach(function (b) { if (s.scatti[b]) delete mai[b]; });
             Object.keys(s.corti).forEach(function (x) { err.segna('corto circuito, ' + x, via_(via)); });
+            Object.keys(s.marcia()).forEach(function (m) { girati[m] = true; });
+            s.guastiMotore().forEach(function (x) { err.segna(x, via_(via)); });
         }
         var tuttiColori = ord(c.colori).map(function (l) { return c.colori[l]; });
         function lampade(s, via) {
@@ -361,10 +396,10 @@ var SIMBOLI = {
             return ord(parte);
         }
         if (s0.accesi().length) err.segna('appena data tensione, senza nessun comando, partono ' + s0.accesi().join(', '), 'riposo');
-        while (coda.length && stati.length < 120) {
+        while (coda.length && stati.length < MAX_STATI) {
             var x0 = coda.shift(), s = x0[0], via = x0[1];
             stati.push(x0); controlla(s, via); lampade(s, via);
-            if (via.length >= 5) continue;
+            if (via.filter(function (x) { return !/ s$/.test(x); }).length >= MAX_COMANDI) { tagliate++; continue; }
             marce.concat(stabili, arresti).forEach(function (k) {
                 [0, long].forEach(function (attesa) {
                     var n = s.copia(), passo = k; n.scatti = {};
@@ -424,6 +459,15 @@ var SIMBOLI = {
                         if (incl(z.accesi(), nuovi).length) avv.segna('con ' + p + ' gia\' premuto, ' + (mar ? 'premendo' : 'cambiando') + ' ' + q + ' parte subito ' + nuovi.join(', '), via_(via));
                     });
                 });
+                marce.forEach(function (p) {               // riarmo tenuto premuto mentre si sblocca l'emergenza
+                    arresti.filter(function (a) { return ini(c.manuali[a], ['pulsante_emergenza']); }).forEach(function (a) {
+                        var n = s.copia(); n.metti(p, true); n.avanza(0.3); n.metti(a, true); n.avanza(long);
+                        var prima = copia(n.att); n.metti(a, false); n.avanza(0.5);
+                        var k = n.copia(); k.metti(p, false); k.avanza(0.3);
+                        var mem = c.B.filter(function (b) { return b.indexOf('KA') === 0 && n.att[b] && !prima[b] && k.att[b]; });
+                        if (mem.length && !n.accesi().length) note.segna('con ' + p + ' tenuto premuto, sbloccando ' + a + ' si riarma subito ' + mem.join(', ') + ': il circuito non controlla che ' + p + ' sia stato rilasciato', via_(via));
+                    });
+                });
                 marce.forEach(function (p, i) {
                     marce.slice(i + 1).forEach(function (q) {
                         var n = s.copia(); n.man[p] = true; n.metti(q, true);
@@ -477,7 +521,10 @@ var SIMBOLI = {
         if (c.bobine[''] || c.luci[''] || c.manuali['']) err.segna('mancano delle sigle: bobine, contatti e comandi senza sigla non si possono abbinare', 'riposo');
         var tutto = new Reti(c.base.p), s1 = new Sim(c);
         c.contatti.forEach(function (x) { tutto.unisci(x[3], x[4]); });
-        c.sensori.forEach(function (x) { tutto.unisci(x[1], x[2]); });
+        c.sensori.forEach(function (x) {
+            var m = c.alimentaSensore(tutto, x[1], x[3]);
+            if (m) err.segna(x[0] + ' non e\' alimentato: ' + m, 'riposo'); else tutto.unisci(x[1], x[2]);
+        });
         ord(mai).forEach(function (b) {
             if (!b) return;
             if (s1.alimentato(tutto, c.bobine[b][0], c.bobine[b][1])) note.segna(b + ' non si e\' mai eccitato nelle prove: forse servono piu\' comandi insieme o ripetuti, provarlo a parte', 'riposo');
@@ -488,6 +535,12 @@ var SIMBOLI = {
             if (s1.alimentato(tutto, c.luci[l][0], c.luci[l][1])) note.segna(l + ' non si e\' mai accesa nelle prove: forse servono piu\' comandi insieme o ripetuti, provarla a parte', 'riposo');
             else err.segna(l + ' non puo\' accendersi: manca un collegamento nel suo ramo', 'riposo');
         });
+        if (c.fas.length) ord(c.motori).forEach(function (m) {
+            if (girati[m]) return;
+            if (c.Q.some(function (q) { return mai[q]; })) note.segna(m + ' non ha mai girato nelle prove: provarlo a parte', 'riposo');
+            else if (!err.inizia(m + ' ')) err.segna(m + ' non gira mai, anche con i contattori chiusi: controllare il circuito di potenza', 'riposo');
+        });
+        if (coda.length || tagliate) note.segna('ricerca non completa: fermata a ' + stati.length + ' stati, con ' + MAX_COMANDI + ' comandi di fila al massimo; il resto va provato a parte', 'riposo');
         if (!vuoto(c.sconosciuti)) note.segna('simboli non simulati: ' + ord(c.sconosciuti).join(', '), 'riposo');
         return { err: err, avv: avv, note: note, n: stati.length };
     }
