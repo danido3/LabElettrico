@@ -137,7 +137,7 @@ La cartella `scripts` contiene sette script per il menu *Script* di QElectroTech
 | Script | A cosa serve |
 |---|---|
 | `controlla_schema.js` | Autoverifica per gli studenti: simboli scollegati, contatti senza bobina, sigle mancanti o doppie, fili senza numero. Non modifica nulla. |
-| `simula_schema.js` | Prova il funzionamento degli schemi di logica cablata e degli impianti civili: cortocircuiti, ripartenze da sole, bobine o lampade con il ramo interrotto, differenze tra funzionale e montaggio. Non modifica nulla. |
+| `simula_schema.js` | Prova il funzionamento degli schemi di logica cablata e degli impianti civili: cortocircuiti, ripartenze da sole, arresti che non fermano, motori senza tre fasi, bobine o lampade con il ramo interrotto, differenze tra funzionale e montaggio. Non modifica nulla. |
 | `consegna_elaborato.js` | Controlla, salva e copia progetto e PDF nella cartella delle consegne con nome «Cognome Nome - titolo - data ora». |
 | `elenco_materiali.js` | Crea o aggiorna il foglio «Elenco materiali». |
 | `rinumera_sigle.js` | Rinumera le sigle per tipo (Q1, Q2… KA1, KA2…) nell'ordine dei fogli. |

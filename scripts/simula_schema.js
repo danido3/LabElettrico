@@ -364,7 +364,7 @@ var SIMBOLI = {
         var stabili = ord(c.stabili).filter(function (k) { return termici.indexOf(k) < 0 && arresti.indexOf(k) < 0; });
         var marce = meno(pulsanti, arresti), sensori = stabili.filter(function (b) { return b[0] === 'B'; });
         s0.avanza(long);
-        var visti = {}, coda = [[s0, []]], stati = [], mai = insieme(c.B), girati = {}, tagliate = 0;
+        var visti = {}, coda = [[s0, []]], stati = [], mai = insieme(c.B), girati = {}, tagliate = 0, efficaci = {};
         visti[s0.chiave()] = true;
         function via_(v) { return v.join(' > ') || 'riposo'; }
         function solo(parte, causa, dopo, via) {
@@ -420,13 +420,18 @@ var SIMBOLI = {
                 var parte = otto(n, []); controlla(n, via.concat(['24V-', '24V+']));
                 if (parte.length) solo(parte, 'torna la tensione', b[1], via);
             });
+            var fermati = [];
             arresti.forEach(function (a) {
                 var n = s.copia(); n.metti(a, true); n.avanza(long);
-                if ((a === 'S0' || arresti.length === 1 || a === 'S1') && n.accesi().length && Object.keys(c.motori).length < 2)
+                fermati = fermati.concat(meno(s.accesi(), n.accesi()));
+                if (c.B.some(function (b) { return s.att[b] && !n.att[b]; })) efficaci[a] = true;
+                if ((a === 'S0' || arresti.length === 1 || (a === 'S1' && Object.keys(c.motori).length < 2)) && n.accesi().length)
                     err.segna('tenendo premuto ' + a + ' restano eccitati ' + n.accesi().join(', '), via_(via));
                 var prima = n.accesi(); n.metti(a, false);
                 var parte = otto(n, prima); if (parte.length) solo(parte, 'si rilascia ' + a, '', via);
             });
+            var resta0 = meno(s.accesi(), fermati);
+            if (arresti.length && resta0.length) err.segna('nessun arresto ferma ' + resta0.join(', '), via_(via));
             termici.forEach(function (f) {
                 var m0 = s.marcia(), n = s.copia(); n.metti(f, true); n.avanza(0.1); lampade(n, via.concat([f + '+']));
                 var m1 = n.marcia();
@@ -518,6 +523,7 @@ var SIMBOLI = {
             var tk = ord(tenuti), dove = tk.map(function (p) { return tenuti[p]; }).sort(function (a, b) { return a.length - b.length; })[0];
             note.segna('con ' + tk.join(' o ') + ' tenuto premuto riparte al ritorno della tensione', dove);
         }
+        arresti.forEach(function (a) { if (a && !efficaci[a] && ord(mai).length < c.B.length) err.segna(a + ' non ferma niente in nessuno degli stati provati', 'riposo'); });
         if (c.bobine[''] || c.luci[''] || c.manuali['']) err.segna('mancano delle sigle: bobine, contatti e comandi senza sigla non si possono abbinare', 'riposo');
         var tutto = new Reti(c.base.p), s1 = new Sim(c);
         c.contatti.forEach(function (x) { tutto.unisci(x[3], x[4]); });
@@ -546,7 +552,7 @@ var SIMBOLI = {
     }
 
     // ================================================================ IMPIANTI CIVILI
-    var T_SCALE = 3, SEQ = [[0, 0], [0, 1], [1, 0], [1, 1]], NOMI_SEL = ['AUTO', '0', 'MAN'];
+    var T_SCALE = 3, MAX_CIVILI = 3000, SEQ = [[0, 0], [0, 1], [1, 0], [1, 1]], NOMI_SEL = ['AUTO', '0', 'MAN'];
     var CIV = [['sorgente', 'rete', 'L N PE'], ['interruttore_unipolare', 'int', 'a b'], ['interruttore_bipolare', 'bip', 'L N L2 N2'],
         ['1_deviatore', 'dev', 'C 1 2'], ['deviatore', 'dev', '1 2 C'], ['invertitore', 'inv', 'A B C D'], ['pulsante_civile', 'pul', 'a b'],
         ['selettore_3', 'sel', '13 23 14 24'], ['punto_luce', 'luce', '1 2'], ['lampada_spia', 'spia', '1 2'], ['ronzatore', 'suono', '1 2'],
@@ -770,10 +776,11 @@ var SIMBOLI = {
     };
     function statiCiv(imp) {
         var s0 = new Civ(imp), visti = {}, coda = [[s0, []]], o = []; visti[s0.chiave()] = true;
-        while (coda.length && o.length < 3000) {
+        while (coda.length && o.length < MAX_CIVILI) {
             var x = coda.shift(); o.push(x);
             x[0].comandi().forEach(function (p) { var n = x[0].copia(); n.esegui(p); var h = n.chiave(); if (!visti[h]) { visti[h] = true; coda.push([n, x[1].concat([p])]); } });
         }
+        imp.tagliata = coda.length > 0;
         return o;
     }
     var SERVE = { int: 'a b', bip: 'L N L2 N2', dev: 'C 1 2', inv: 'A B C D', pul: 'a b', sel: '13 14 23 24', luce: '1 2', spia: '1 2', suono: '1 2', presa: '1 2 PE',
@@ -830,7 +837,9 @@ var SIMBOLI = {
             if (!vuoto(imp.ignoti)) note.segna(dove + 'non simulati ' + ord(imp.ignoti).join(', '), 'lettura');
             if (manca.length) { err.fermo = true; return; }
             difettiFissi(imp, function (x) { err.segna(dove + x, 'tutti gli stati'); });
-            var st = statiCiv(imp), pul = imp.di('pul'), acc = {}, spe = {}, vivi = {}, eff = {}; n = n || st.length;
+            var st = statiCiv(imp);
+            if (imp.tagliata) note.segna(dove + 'ricerca non completa: fermata a ' + st.length + ' stati; il resto va provato a parte', 'lettura');
+            var pul = imp.di('pul'), acc = {}, spe = {}, vivi = {}, eff = {}; n = n || st.length;
             if (imp === a) tab = st;
             st.forEach(function (x) {
                 var s = x[0], C = [[]];
